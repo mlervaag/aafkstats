@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1963
   stage: regular_season
+  round: 2
+  roundDerived: true
 home:
   clubId: aalesunds-fk
   score: 0
@@ -17,7 +19,11 @@ away:
 neutralVenue: false
 venueId: aksla-stadion
 referee: Karl Kristiansen
-events: []
+events:
+  - minute: 72
+    type: penalty_goal
+    team: away
+    player: Kjell Hansen
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/363d89fcdfe1852717ae013d6b53ae77?page=4
@@ -36,6 +42,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Tidens Krav 13.5.1963 s. 5 av en assistent 8. desember 2026. Overskriften sier at Lillestrøm vant 1–0 «på Aksla stadion i går», søndag 12. mai, og referatet omtaler 2. divisjonskampen mellom Lillestrøm og Ålesund. Dommer var Karl Kristiansen fra Braatt, og Lillestrøm vant på straffespark. Resultatspalten på s. 10 fører Ålesund–Lillestrøm 0–1. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9b9189b11fd275d8b1d5ca20ec42c7dc?page=2
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 13.5.1963 s. 3 («Det gikk som vi fryktet på Aksla») 11. desember 2026. Etter 27 minutter av andre omgang ble det dømt straffespark mot ÅFK, og Lillestrøms Kjell Hansen scoret sikkert forbi Sigurd Tafjord.
 confidence: confirmed
 conflicts: []
 tags: []

@@ -1,0 +1,54 @@
+id: 1971-06-04-aalesunds-fk-orsta
+date: 1971-06-04
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1971
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: orsta
+  score: 1
+  halfTimeScore: 0
+extraTime:
+  home: 0
+  away: 0
+venueId: aksla-stadion
+neutralVenue: false
+events:
+  - type: goal
+    team: away
+    player: Stein Aam
+  - minute: 72
+    type: goal
+    team: home
+    player: Arnulf Klausen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/cc9edf15e772ece5715e3edfe94c637b?page=5
+    date: 1971-06-05
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cc9edf15e772ece5715e3edfe94c637b?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - extraTime
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten lørdag 5.6.1971 s. 6 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Overskriften er «ÅFK–Ørsta 1–1 e.e.o.», kampen i 1. runde i cupen ble spilt fredag 4. juni (varslet i SMP 3.6.1971 s. 6 som «førstkommende fredag» på Aksla stadion). Første omgang endte uten mål. Ørsta tok ledelsen i andre omgang ved den innbyttede Stein Aam; Arnulf Klausen utlignet da det «gjenstod 18 min. av ordinær tid». Ingen mål i ekstraomgangene, og kampen gikk til omkamp. Ingen avistekst er lagret utover ordene i anførselstegn.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []

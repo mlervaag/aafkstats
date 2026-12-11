@@ -6,6 +6,8 @@ competition:
   id: andredivisjon
   season: 1977
   stage: regular_season
+  round: 18
+  roundDerived: true
 home:
   clubId: aalesunds-fk
   score: 1
@@ -17,7 +19,14 @@ away:
 venueId: kramyra-stadion
 neutralVenue: false
 referee: Gunnar Aakernes
-events: []
+events:
+  - minute: 48
+    type: goal
+    team: home
+    player: Eivind Syversen
+  - type: goal
+    team: away
+    player: John Erik Fahle
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/c63f5e8ce5aabcef457722be912a140b?page=6
@@ -44,6 +53,12 @@ providers:
       - venueId
       - referee
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1977-09-26, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c63f5e8ce5aabcef457722be912a140b?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - events
     note: Lest i faksimile av Sunnmørsposten 1977-09-26, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed

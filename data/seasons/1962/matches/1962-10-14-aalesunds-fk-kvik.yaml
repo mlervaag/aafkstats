@@ -5,7 +5,7 @@ status: played
 competition:
   id: forstedivisjon
   season: 1962
-  stage: regular_season
+  stage: promotion_playoff
 home:
   clubId: aalesunds-fk
   score: 2
@@ -16,7 +16,15 @@ away:
   halfTimeScore: null
 venueId: aksla-stadion
 attendance: 3200
-events: []
+events:
+  - minute: 17
+    type: penalty_goal
+    team: home
+    player: Bror Johansen
+  - minute: 68
+    type: goal
+    team: home
+    player: Arnfinn Gjerde
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4ca25c03ac1afc9a1975883024c8be41?page=5
@@ -47,6 +55,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4ca25c03ac1afc9a1975883024c8be41?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 15.10.1962 s. 6 (kvalikkampen ÅFK–Kvik 2–0) 11. desember 2026. Etter 17 minutter stoppet en Kvik-back Rødlands pasning med armen, og Bror Johansen satte straffesparket rolig i nota. 23 minutter ut i 2. omgang skrudde Arnfinn Gjerde inn en «spesial» fra 33 meter under tverrliggeren.
 confidence: probable
 conflicts: []
 tags: []

@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1959
   stage: regular_season
+  round: 14
+  roundDerived: true
 home:
   clubId: aalesunds-fk
   score: 5
@@ -15,7 +17,34 @@ away:
   score: 2
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 1
+    type: goal
+    team: home
+    player: Kjell Luthentun
+    note: Langt innlegg som keeperen feilberegnet.
+  - minute: 15
+    type: goal
+    team: away
+    player: Hegseth
+  - minute: 16
+    type: goal
+    team: home
+    player: Torbjørn Østrem
+  - minute: 25
+    type: goal
+    team: away
+    player: Hegseth
+  - minute: 30
+    type: goal
+    team: home
+    player: Kjell Luthentun
+  - type: goal
+    team: home
+    player: Arne Finsnes
+  - type: goal
+    team: home
+    player: Arne Finsnes
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/ada96ee6fbb74f3919e76c2a5957feac?page=4
@@ -26,6 +55,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ada96ee6fbb74f3919e76c2a5957feac?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1.6.1959 s. 6 («Sjanseseilas på Stadion») 11. desember 2026. Luthentun etter ett minutt (innlegg keeperen feilberegnet), Voldas indre venstre Hegseth (fornavn ikke gitt) 1–1 etter 15 minutter, Torbjørn Østrem minuttet etter, Hegseth 2–2 etter 25 minutter, Luthentun 3–2 fem minutter senere og Arne Finsnes nr. 4 og 5 før pause.
 confidence: confirmed
 conflicts: []
 tags: []

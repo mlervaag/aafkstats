@@ -17,7 +17,27 @@ away:
 venueId: aksla-stadion
 neutralVenue: false
 referee: Hans Sødergren
-events: []
+events:
+  - minute: 30
+    type: goal
+    team: away
+  - type: goal
+    team: away
+  - type: goal
+    team: home
+    player: Per Mogstad
+  - type: goal
+    team: home
+    player: Jan Larsen
+  - type: penalty_goal
+    team: away
+    player: Harald Lunde
+  - type: goal
+    team: home
+    player: Karsten Nedregård
+  - type: goal
+    team: home
+    player: Jarle Kristoffersen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/453e5793f189242fb9fd3eefb6d66673?page=5
@@ -45,6 +65,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1955-07-30, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/453e5793f189242fb9fd3eefb6d66673?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten lørdag 30.7.1955 s. 6 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Herd ledet 1–0 ved ytre venstre etter en halvtime og 2–0 ved senterløperen, Per Mogstad reduserte til 1–2 etter møljespill. I 2. omgang utlignet høyre half Jan Larsen, Harald Lunde satte et straffespark for Herd til 3–2, og med 10 minutter igjen scoret Karsten Nedregård 3–3 og senterløper Jarle Kristoffersen 4–3. Herds to første skyttere er ikke navngitt.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "14"

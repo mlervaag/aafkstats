@@ -1,0 +1,63 @@
+id: 1956-09-23-aalesunds-fk-kfk
+date: 1956-09-23
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1957
+  stage: regular_season
+  round: 6
+  roundDerived: true
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+away:
+  clubId: kfk
+  score: 2
+  halfTimeScore: null
+neutralVenue: false
+venueId: aksla-stadion
+events:
+  - minute: 14
+    type: goal
+    team: away
+  - minute: 14
+    type: goal
+    team: home
+    player: Jarle Kristoffersen
+  - type: goal
+    team: home
+    player: Asbjørn Rutgerson
+  - minute: 80
+    type: goal
+    team: away
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/6cda75f27f9795118184fd978deef79a?page=1
+    date: 1956-09-24
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6cda75f27f9795118184fd978deef79a?page=1
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 24.9.1956 s. 2 og s. 6 av en assistent 8. desember 2026. På s. 2 omtales en forkamp til landsdelsseriekampen mellom ÅFK og KFK «på Aksla Stadion i går», søndag 23. september. Resultatspalten på s. 6 fører Ålesund–KFK 2–2. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c19e2bfb1d26cf50f7a04c41d00ca687?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 24.9.1956 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. KFKs ytre høyre scoret i 14. minutt, og sekunder etter utlignet Jarle Kristoffersen. I 2. omgang satte Asbjørn Rutgerson 2–1 etter innlegg fra Kristoffersen, og i 35. minutt av omgangen utlignet KFKs venstre half (ført som 80.). KFKs skyttere er ikke navngitt.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources: []

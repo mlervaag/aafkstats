@@ -6,6 +6,8 @@ competition:
   id: andredivisjon
   season: 1981
   stage: regular_season
+  round: 3
+  roundDerived: true
 home:
   clubId: aalesunds-fk
   score: 2
@@ -17,7 +19,16 @@ away:
 neutralVenue: false
 attendance: 800
 referee: Terje Nakken
-events: []
+events:
+  - minute: 22
+    type: goal
+    team: home
+    player: Stig Kavli
+  - minute: 90
+    stoppage: 1
+    type: goal
+    team: home
+    player: Jonn Kåre Storås
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/c6aa2fd6c6d06c168360d34708591862?page=6
@@ -38,9 +49,15 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Tidens Krav 11.5.1981 s. 7 av en assistent 8. desember 2026. Faktaboksen fører AaFK–Clausenengen 2–0, 1–0 ved pause, og referatet sier at AaFK vant «i går», søndag 10. mai, og kaller AaFK hjemmelaget. Målene kom etter 22 minutter og på overtid. Dommer var Terje Nakken, Rival, og faktaboksen oppgir 800 tilskuere. Referatet nevner ikke banen. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c6aa2fd6c6d06c168360d34708591862?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1981-05-11, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

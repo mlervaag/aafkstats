@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1962
   stage: regular_season
+  round: 21
+  roundDerived: true
 home:
   clubId: kfk
   score: 1
@@ -14,13 +16,28 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: null
-events: []
+events:
+  - minute: 3
+    type: goal
+    team: away
+    player: Steinar Nedregård
+  - minute: 45
+    type: goal
+    team: home
+    player: Kjell Larsen
+    note: I omgangens siste sekund, etter klynge.
 externalReports: []
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/18586f12ec0a927ed4a3c0305d7b0f30?page=8
     retrievedAt: 2026-08-23
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1b2b913a6494939da7fdd80fe39e8fbd?page=6
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1.10.1962 s. 7 («1-1 mellom KFK-ÅFK») 11. desember 2026. Senterløper Steinar Nedregård scoret fra kloss hold etter 3 minutter, og KFKs ytre høyre Kjell Larsen utliknet i 1. omgangs siste sekund etter klyngespill. Dommer Per Weiseth, Nordlandet.
 confidence: confirmed
 conflicts:
   - field: home.score

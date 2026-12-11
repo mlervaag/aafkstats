@@ -6,6 +6,8 @@ competition:
   id: andredivisjon
   season: 1964
   stage: regular_season
+  round: 5
+  roundDerived: true
 home:
   clubId: aalesunds-fk
   score: 1
@@ -15,7 +17,17 @@ away:
   score: 2
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 3
+    type: goal
+    team: away
+    player: Magne Fylling
+  - type: goal
+    team: away
+    player: Magne Fylling
+  - type: goal
+    team: home
+    player: John Johnsen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/407f748470b9cc075f4127aaef03c64e?page=2
@@ -26,6 +38,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/407f748470b9cc075f4127aaef03c64e?page=2
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1.6.1964 s. 3 («ÅFK–Langevåg 1–2. Storkamp av Magne Fylling, som også scoret gjestenes mål») 11. desember 2026. Magne Fylling skjøt knallhardt i nettaket etter tre minutter og åpnet andre omgang med et soloraid som endte med en kanon i hjørnet fra 20 meter. To minutter senere dundret John Johnsen inn returen etter at keeper Vestre ikke klarte å holde et innlegg.
 confidence: confirmed
 conflicts: []
 tags: []

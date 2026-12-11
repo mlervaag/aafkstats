@@ -19,12 +19,14 @@ describe("NB Visual Review Canonicalization (1945-1984) - PR 200", () => {
   it("enforces that canonical plan only admits canonicalEligibility: ready and rejects all other states", () => {
     expect(plan.contract).toBe("nb-source-result-canonicalization@1");
     expect(plan.summary.pr199ReadyInput).toBe(25);
-    // 11 shifted 1955 claims + 1 1976 conflict + Herd 1965, som Tidens Krav flyttet til 2. mai
-    expect(plan.summary.skippedInvalid).toBe(13);
+    // 11 shifted 1955 claims + 1 1976 conflict + Herd 1965, som Tidens Krav flyttet til 2. mai,
+    // + NM-kampen mot Rollon 1977, som Sunnmørsposten flyttet til 22. juni,
+    // + NM-kampen mot Rollon 1955, som Sunnmørsposten flyttet til lørdag 4. juni
+    expect(plan.summary.skippedInvalid).toBe(15);
     expect(plan.summary.newClubs).toBe(0);
     expect(plan.summary.canonicalMatchesDeleted).toBe(0);
     expect(plan.accounting.total).toBe(25);
-    expect(plan.accounting.invalid_input).toBe(13);
+    expect(plan.accounting.invalid_input).toBe(15);
 
     for (const item of plan.items) {
       expect(item.canonicalEligibility).toBe("ready");
@@ -81,7 +83,7 @@ describe("NB Visual Review Canonicalization (1945-1984) - PR 200", () => {
   it("F: observation re-apply gives 0 new writes on clean rerun", () => {
     expect(plan.idempotencyCheck.observationsCreated).toBe(0);
     expect(plan.idempotencyCheck.created).toBe(0);
-    expect(plan.summary.alreadyPresent + plan.summary.existingMatchesEnriched).toBe(12);
+    expect(plan.summary.alreadyPresent + plan.summary.existingMatchesEnriched).toBe(10);
     expect(plan.idempotencyCheck.filesWritten).toBe(plan.summary.existingMatchesEnriched);
   });
 
@@ -95,9 +97,9 @@ describe("NB Visual Review Canonicalization (1945-1984) - PR 200", () => {
 
   it("H: invalid ready cases are routed to community rest queue under source_reconciliation", () => {
     const queue = plan.communityRestQueue;
-    // 24 original candidates + 11 newly invalidated 1955 claims + Herd 1965
-    expect(queue.candidateCount).toBe(36);
-    expect(queue.summary.source_reconciliation).toBe(13);
+    // 24 original candidates + 11 newly invalidated 1955 claims + Herd 1965 + Rollon 1977 + Rollon 1955
+    expect(queue.candidateCount).toBe(38);
+    expect(queue.summary.source_reconciliation).toBe(15);
     expect(queue.summary.sibling_resolution).toBe(20);
     expect(queue.summary.score_conflict).toBe(1);
     expect(queue.summary.competition_conflict).toBe(1);

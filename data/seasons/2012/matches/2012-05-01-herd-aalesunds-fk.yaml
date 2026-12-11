@@ -19,12 +19,34 @@ away:
 venueId: sparebanken-more-arena
 neutralVenue: false
 referee: Christina Pedersen
+attendance: 1400
 events:
   - minute: 56
     type: goal
     team: away
     player: Jonatan Tollås
 lineups:
+  home:
+    starters:
+      - Henrik Reite Hansen
+      - Henrik Leknes Syversen
+      - Scott Drabløs Fellows
+      - Steven Loen Fellows
+      - Jonas Ingebrigtsen
+      - Dan Peter Stensøe Ulvestad
+      - Mads Pedersen
+      - Daniel Stensøe
+      - Eirik Skjelten Dalhus
+      - Robin Sæter Diallo
+      - Eirik Woll Kampenes
+    subs:
+      - Erik Starheim Breivik
+      - Vegard Bruland
+      - Andreas Stensøe
+      - Magnus Solevåg
+      - Eder Dodaj
+      - Petter Holand
+      - Øystein Volden
   away:
     starters:
       - Ole Christian Rørvik
@@ -78,6 +100,15 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2012-05-02, side 29, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=5633330
+    retrievedAt: 2026-12-11
+    fields:
+      - attendance
+      - lineups
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2012
     page: "36"

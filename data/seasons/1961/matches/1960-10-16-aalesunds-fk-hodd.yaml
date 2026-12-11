@@ -1,0 +1,69 @@
+id: 1960-10-16-aalesunds-fk-hodd
+date: 1960-10-16
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1961
+  stage: regular_season
+  round: 9
+  roundDerived: true
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: null
+away:
+  clubId: hodd
+  score: 2
+  halfTimeScore: null
+neutralVenue: false
+venueId: aksla-stadion
+events:
+  - type: goal
+    team: home
+    player: Kjell Iversen
+  - type: goal
+    team: away
+    player: Ertesvåg
+    note: Hødds ytre høyre, bror av Ertesvåg som la opp; fornavn ikke gitt.
+  - type: goal
+    team: away
+    player: Hasund
+    note: Etter overlegg fra Maggi Vik; fornavn ikke gitt.
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/aee81dd4c769c5fe5879d9b75f7cfb0a?page=7
+    date: 1960-10-17
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aee81dd4c769c5fe5879d9b75f7cfb0a?page=7
+    retrievedAt: 2026-12-07
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 17.10.1960 s. 8. Referatet sier at Hødd vant hengekampen mot Ålesund på Aksla stadion «i går», søndag 16. oktober. Resultatspalten på samme side fører Ålesund–Hødd 1–2. Kampen var satt opp til 25. september, men Tidens Krav 26.9.1960 s. 5 melder den avlyst. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5684674e209f8bac14ee9de66c5c7c66?page=7
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 17.10.1960 s. 8 («Toppdramatiske sekunder da Hødd slo ÅFK 2–1») 11. desember 2026. Alle målene kom i 2. omgang: Kjell Iversen ga ÅFK ledelsen, Ertesvåg la til sin bror på ytre høyre som utliknet, og fem minutter senere avgjorde Hasund etter overlegg fra Maggi Vik («Dagens mål»). Einar Aas reddet et straffespark for Hødd. Fornavnene på Ertesvåg og Hasund er ikke gitt."
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Hødd 1–2 i høstens seriekamper.

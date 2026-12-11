@@ -6,6 +6,8 @@ competition:
   id: andredivisjon
   season: 1977
   stage: regular_season
+  round: 8
+  roundDerived: true
 home:
   clubId: aalesunds-fk
   score: 3
@@ -17,7 +19,26 @@ away:
 venueId: kramyra-stadion
 neutralVenue: false
 referee: Storm Andresen
-events: []
+events:
+  - minute: 28
+    type: penalty_goal
+    team: home
+    player: Stan Williams
+  - minute: 30
+    type: goal
+    team: away
+    player: Svein Inge Urke
+  - minute: 35
+    type: goal
+    team: home
+    player: Stan Williams
+  - minute: 53
+    type: goal
+    team: home
+    player: Stan Williams
+  - type: penalty_goal
+    team: away
+    player: Svein Inge Urke
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/723b5202184caade35c220c4185b10db?page=6
@@ -44,6 +65,12 @@ providers:
       - venueId
       - referee
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1977-06-20, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/723b5202184caade35c220c4185b10db?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - events
     note: Lest i faksimile av Sunnmørsposten 1977-06-20, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed

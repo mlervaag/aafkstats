@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1958
   stage: regular_season
+  round: 14
+  roundDerived: true
 home:
   clubId: aalesunds-fk
   score: 4
@@ -16,7 +18,29 @@ away:
   halfTimeScore: null
 neutralVenue: false
 venueId: aksla-stadion
-events: []
+events:
+  - minute: 1
+    type: goal
+    team: away
+    note: Rett fra avspark; skytteren er ikke navngitt.
+  - minute: 7
+    type: goal
+    team: home
+    player: Tori Fladmark
+  - type: goal
+    team: home
+    player: Arne Finsnes
+  - type: goal
+    team: home
+    player: Kjell Iversen
+    note: Langskudd som en Clausenengen-forsvarer forandret retningen på.
+  - type: goal
+    team: away
+    note: Ytre høyre, ikke navngitt.
+  - type: goal
+    team: home
+    player: Jan Larsen
+    note: Frispark.
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/83d38048e6991c8dcc74d712c4dc5271?page=1
@@ -34,6 +58,12 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 2.6.1958 s. 2 av en assistent 8. desember 2026. Referatet sier at Ålesund vant 4–2 over Clausenengen i 2. divisjonskampen «på Aksla stadion i går», søndag 1. juni. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2220d0dcdfe1e580352b623990c80d83?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 2.6.1958 s. 2 («ÅFK uten serie-nederlag i vår») 11. desember 2026. Clausenengen scoret rett fra avspark, «Tori» Fladmark utliknet etter 7 minutter, Arne Finsnes 2–1, Kjell Iversen 3–1 (styrt av en forsvarer), Clausenengens ytre høyre 2–3 og Jan Larsen 4–2 på frispark. Avisen navngir ikke Clausenengen-skytterne.
 confidence: confirmed
 conflicts: []
 tags: []

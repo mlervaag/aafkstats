@@ -1,0 +1,96 @@
+id: 1952-08-24-aalesunds-fk-orsta
+date: 1952-08-24
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1953
+  stage: regular_season
+  round: 3
+  roundDerived: true
+home:
+  clubId: aalesunds-fk
+  score: 6
+  halfTimeScore: 3
+away:
+  clubId: orsta
+  score: 2
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Reidar Borch Walderhaug
+events:
+  - minute: 10
+    type: goal
+    team: away
+  - type: goal
+    team: home
+    player: Helge Ødegård
+  - type: goal
+    team: home
+    player: Trygve Olsen
+  - minute: 38
+    type: goal
+    team: home
+    player: Trygve Olsen
+  - minute: 51
+    type: goal
+    team: home
+    player: Karsten Nedregård
+  - type: goal
+    team: away
+  - minute: 80
+    type: goal
+    team: home
+    player: Helge Ødegård
+  - minute: 85
+    type: goal
+    team: home
+    player: Karsten Nedregård
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/aa2f8f090aa08342f0bc4ffef773eec7?page=1
+    date: 1952-08-25
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aa2f8f090aa08342f0bc4ffef773eec7?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 25.8.1952 s. 2 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at landsdelsseriekampen ble spilt på Aksla stadion «i går», søndag 24. august, og at AaFK vant 6–2 etter 3–1 ved pause. Tidens Krav 25.8.1952 s. 6 har samme resultat. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aa2f8f090aa08342f0bc4ffef773eec7?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1952-08-25, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aa2f8f090aa08342f0bc4ffef773eec7?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 25.8.1952 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Ørsta tok ledelsen etter 10 minutter, Ødegård utlignet etter et kvarter, Trygve Olsen ga ledelsen og økte til 3–1 i 38. minutt. Nedregård 4–1 seks minutter ut i 2. omgang, Ørsta 4–2 på skråskudd, Ødegård 5–2 i «35. min» av 2. omgang (ført som 80.) og Nedregård 6–2 fem minutter før slutt. Fornavn fra personregisteret. Ørstas målscorere er ikke navngitt.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "13"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1952 (s. 13) fører «ÅFK—Ørsta 6—2» under «1. divisjon», uten stjerne.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

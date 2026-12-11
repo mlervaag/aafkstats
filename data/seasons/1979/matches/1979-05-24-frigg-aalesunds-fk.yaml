@@ -6,16 +6,25 @@ competition:
   id: forstedivisjon
   season: 1979
   stage: regular_season
+  round: 5
+  roundDerived: true
 home:
   clubId: frigg
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: ullevaal
 neutralVenue: false
-events: []
+attendance: 334
+referee: Jan Kjell Johansen
+events:
+  - minute: 83
+    type: goal
+    team: home
+    player: Johan Vetlesen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/43d8d52dce9d31f1a0f79833dc992ed6?page=6
@@ -26,11 +35,17 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/43d8d52dce9d31f1a0f79833dc992ed6?page=6
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1979-05-25, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
     page: "3"
@@ -47,3 +62,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

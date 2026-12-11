@@ -1,0 +1,74 @@
+id: 1956-08-26-hodd-aalesunds-fk
+date: 1956-08-26
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1957
+  stage: regular_season
+  round: 3
+  roundDerived: true
+home:
+  clubId: hodd
+  score: 6
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+venueId: hoddvoll-stadion
+neutralVenue: false
+referee: Jakob Foss
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/39ef6e99637307607ff8dc849828ef71?page=1
+    date: 1956-08-27
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/8d0dc294d91886582964b377ccdb6506?page=1
+    date: 1956-08-27
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8d0dc294d91886582964b377ccdb6506?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten mandag 27.8.1956 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet «Stor Hødd seir 6–1 over ÅFK» sier at landsdelsseriekampen ble spilt «på Høddvoll i går», søndag 26. august, og at Hødd ledet 1–0 ved pause. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/39ef6e99637307607ff8dc849828ef71?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 27.8.1956 s. 2 hos Nasjonalbiblioteket. Referatet «Hødd-Ålesund 6-1» har samme resultat, 1–0 ved pause og 3–0 fem minutter ut i 2. omgang. Det sier ikke hvilken dag kampen ble spilt. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8d0dc294d91886582964b377ccdb6506?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1956-08-27, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1956 (s. 14) fører «ÅFK—Hødd* 1—6» blant høstkampene, merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

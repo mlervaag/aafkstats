@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 1
+venueId: orkanger-gressbane
 neutralVenue: false
 attendance: 90
 referee: Stig Rune Krokdal
@@ -100,6 +101,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Adresseavisen 1999-06-07, side 32, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/32b506cab3a3c4972406efae7c7c1a7b?page=19
+    retrievedAt: 2026-12-11
+    fields:
+      - venueId
+    note: Spillestedet «Orkanger gressbane» lest i faktaboksen i Sunnmørsposten 1999-06-07, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

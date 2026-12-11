@@ -16,6 +16,7 @@ away:
   score: 0
   halfTimeScore: 0
 neutralVenue: false
+referee: Trond Ivar Døvle
 events:
   - minute: 34
     type: goal
@@ -25,7 +26,31 @@ events:
     type: goal
     team: home
     player: Henrik Rørvik Bjørdal
-externalReports: []
+lineups:
+  home:
+    formation: 4-2-3-1
+    starters:
+      - Sten Grytebust
+      - Akeem Latifu
+      - Mikael Dyrestam
+      - Tero Mäntylä
+      - Jo Nymo Matland
+      - Henrik Rørvik Bjørdal
+      - Sakari Mattila
+      - Peter Orry Larsen
+      - Aron Elis Thrándarson
+      - Michael Barrantes
+      - Torbjørn Grytten
+    subs:
+      - Oddbjørn Lie
+      - Vebjørn Hoff
+      - Sondre Brunstad Fet
+      - Thomas Skog Martinussen
+      - Carl Björk
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/5b99b48ef7a39b70ad1bd81a2a2eeef6?page=19
+    date: 2015-02-20
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-tromso/2e5vky#1892207
@@ -43,6 +68,14 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5b99b48ef7a39b70ad1bd81a2a2eeef6?page=19
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2015-02-20, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

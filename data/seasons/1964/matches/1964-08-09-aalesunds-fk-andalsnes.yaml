@@ -6,6 +6,8 @@ competition:
   id: andredivisjon
   season: 1964
   stage: regular_season
+  round: 8
+  roundDerived: true
 home:
   clubId: aalesunds-fk
   score: 1
@@ -15,7 +17,10 @@ away:
   score: 0
   halfTimeScore: 0
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: home
+    player: Svein Rødland
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/1c703de4d529a792be7683c20f2cad69?page=7
@@ -34,6 +39,12 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Tidens Krav 10.8.1964 s. 8 av en assistent 8. desember 2026. Referatet under Ålesund–Åndalsnes 1–0 sier at kampen ble spilt «i Ålesund søndag», altså 9. august, at første omgang ble målløs og at Ålesund scoret i andre omgang. Resultatspalten på samme side fører Ålesund–Åndalsnes 1–0. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/617efee9bf3dd410b27fc3620c55027e?page=2
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 10.8.1964 s. 3 («ÅFK 1–0 over ÅIF») 11. desember 2026. I andre omgang droppet dommeren ballen; mens Åndalsnes stoppet opp i visshet om ny dropping, forserte Finsnes og la til Rødland, som usjenert satte den inn.
 confidence: confirmed
 conflicts: []
 tags: []

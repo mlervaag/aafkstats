@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 1
+venueId: ranheim-stadion
 neutralVenue: false
 attendance: 100
 referee: Jan Arild Kleven
@@ -104,6 +105,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Adresseavisen 1999-08-02, side 25, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4a7afd1ff9c62553f3ec27d1bac0924e?page=16
+    retrievedAt: 2026-12-11
+    fields:
+      - venueId
+    note: Spillestedet «Ranheim stadion» lest i faktaboksen i Sunnmørsposten 1999-08-02, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19990802-4a7afd1ff9c62553f3ec27d1bac0924e
     page: "17"

@@ -17,6 +17,7 @@ away:
   halfTimeScore: 1
 neutralVenue: false
 referee: Ole Bjørn Moen
+venueId: aker-stadion
 events:
   - minute: 13
     type: goal
@@ -70,6 +71,13 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1999-08-14, side 26, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=4768771
+    retrievedAt: 2026-12-11
+    fields:
+      - venueId
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Spillestedet
+      er NFFs anleggsregister, som bruker dagens navn på anlegget.
 sources:
   - sourceId: sunnmorsposten-19990814-94be228d478ef246160beb807ce47155
     page: "1"

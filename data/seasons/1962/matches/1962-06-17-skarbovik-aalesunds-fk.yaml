@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1962
   stage: regular_season
+  round: 15
+  roundDerived: true
 home:
   clubId: skarbovik
   score: 0
@@ -14,9 +16,25 @@ away:
   clubId: aalesunds-fk
   score: 3
   halfTimeScore: null
-events: []
+events:
+  - minute: 20
+    type: goal
+    team: away
+    player: Kjell Iversen
+  - type: goal
+    team: away
+    player: Asbjørn Rutgerson
+  - type: goal
+    team: away
+    player: Torbjørn Østrem
 externalReports: []
-providers: []
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c3c82d0f9cdca394e9e8fca7e4647a02?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 18.6.1962 s. 6 («ÅFK slo SIF 3–0») 11. desember 2026. Etter 20 minutter spilte Arne Finsnes fram Kjell Iversen, som skjøt forbi Skog. Etter pause nettet Rutgerson da Skog mistet ballen, og like etter tok v.h. Østrem ballen på direkten. Et mål av Finsnes kort før slutt ble annullert av dommer Bigset.
 confidence: confirmed
 conflicts: []
 tags: []

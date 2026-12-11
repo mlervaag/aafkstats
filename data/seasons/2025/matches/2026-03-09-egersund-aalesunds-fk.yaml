@@ -19,6 +19,7 @@ away:
 venueId: b-g-parken
 neutralVenue: false
 attendance: 807
+referee: Marius Waskaas Lien
 events:
   - minute: 5
     type: yellow_card
@@ -183,6 +184,12 @@ providers:
       - stats
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=8986128
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

@@ -20,8 +20,20 @@ extraTime:
   away: 0
 venueId: lerkendal-stadion
 neutralVenue: false
-attendance: 850
-events: []
+attendance: 350
+events:
+  - minute: 20
+    type: goal
+    team: away
+    player: Torbjørn Østrem
+  - minute: 42
+    type: goal
+    team: home
+    player: Bjarne Vangen
+  - minute: 115
+    type: goal
+    team: home
+    player: Stein Arnesen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/7f8be8c06689c6f894bc20145f664542?page=5
@@ -43,6 +55,13 @@ providers:
       - attendance
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 15.6.1959 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at 2. runde-kampen mellom Kvik og ÅFK ble spilt på Lerkendal stadion i Trondheim «i går», søndag 14. juni, foran 850 tilskuere. ÅFK scoret først, og Kvik utlignet tre minutter før pause. Det sto 1–1 etter ordinær tid, og Kvik vant 2–1 etter ekstraomganger. Tidens Krav 15.6.1959 s. 2 har resultatet, men ikke dagen. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7f8be8c06689c6f894bc20145f664542?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+      - attendance
+    note: Lest i faksimile av Sunnmørsposten 15.6.1959 s. 6 («Kvik heldigst med målsjansene») 11. desember 2026. Ytre venstre Torbjørn Østrem scoret for ÅFK etter 20 minutter på innlegg fra Kjell Luthentun, Kvik utliknet tre minutter før pause ved senterløper Bjarne Vangen, og i ekstraomgangene avgjorde indre høyre Stein Arnesen på frispark fem minutter før full tid. Avisen oppgir 350 tilskuere; arkivet har 850 fra en tidligere lesing av samme side.
 confidence: confirmed
 conflicts: []
 tags: []

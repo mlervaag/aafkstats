@@ -28,10 +28,25 @@ events:
     type: goal
     team: home
     player: Nils Ottar Sandø
+  - minute: 45
+    type: substitution
+    team: away
+    player: Kjetil Kristiansen
+    playerOff: Jonas Hoven Sørbye
   - minute: 51
     type: goal
     team: home
     player: Nils Ottar Sandø
+  - minute: 61
+    type: substitution
+    team: away
+    player: Kenneth Junge Kier Hermansen
+    playerOff: Mohammed Idris
+  - minute: 67
+    type: substitution
+    team: away
+    player: Rune Ideus Larsen
+    playerOff: Ronny Andersen
   - minute: 69
     type: substitution
     team: home
@@ -69,6 +84,25 @@ lineups:
       - Joakim Austnes
       - Eirik Hoseth
       - Ole Johnny Ødegaard
+  away:
+    starters:
+      - Helge Fjeld
+      - Tony Kirkhaug
+      - Geir Ludvigsen
+      - Glenn Andre Olsen
+      - Bjørn Erik Teigen
+      - Ronny Andersen
+      - Jonas Hoven Sørbye
+      - Jørgen Jalland
+      - Sven Pollen Solbakken
+      - Arvild Bruun
+      - Mohammed Idris
+    subs:
+      - Hans Arne Tveiten
+      - Jørgen Solli
+      - Kjetil Kristiansen
+      - Kenneth Junge Kier Hermansen
+      - Rune Ideus Larsen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4381e3e991f17efba63543867fdf6f60?page=16
@@ -99,6 +133,15 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-06-25, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3459384
+    retrievedAt: 2026-12-11
+    fields:
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources: []
 confidence: probable
 conflicts: []

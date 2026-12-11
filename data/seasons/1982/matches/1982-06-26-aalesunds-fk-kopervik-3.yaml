@@ -20,12 +20,32 @@ neutralVenue: false
 attendance: 500
 referee: Jan Gunnar Kvam
 events: []
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Torgeir Skauvik
+      - Bjørn Hatlø
+      - Gunnar Hagen
+      - Eivind Syversen
+      - Steinar Krøvel
+      - Jan Erik Sørnes
+      - John Helge Aam
+      - Stan Williams
+      - Harald Thorsen
+      - Stig Kavli
+    subs:
+      - Arild Holm
+      - Geir Sandal
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/ce8d34376587b0846c0cd2db1f9bbf60?page=7
     date: 1982-06-28
   - publisher: Haugesunds Avis
     url: https://www.nb.no/items/8bbc3fbc9b5b453d6770ca5dfc1e93ba?page=7
+    date: 1982-06-28
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/ed56e96f7b2f9690c80b85cbf22ffc98?page=10
     date: 1982-06-28
 providers:
   - providerId: fotball-no
@@ -56,9 +76,28 @@ providers:
       - attendance
       - externalReports
     note: Lest i faksimile av Haugesunds Avis 1982-06-28, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ed56e96f7b2f9690c80b85cbf22ffc98?page=10
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1982-06-28, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 500
+        providerId: nasjonalbiblioteket
+        note: https://www.nb.no/items/8bbc3fbc9b5b453d6770ca5dfc1e93ba?page=7
+      - value: 600
+        providerId: nasjonalbiblioteket
+        note: "Sunnmøre Arbeideravis: https://www.nb.no/items/ed56e96f7b2f9690c80b85cbf22ffc98?page=10"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "99063"

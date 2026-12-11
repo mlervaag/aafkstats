@@ -15,7 +15,10 @@ away:
   clubId: valerenga
   score: 1
   halfTimeScore: 0
+venueId: color-line-stadion
 neutralVenue: false
+attendance: 1710
+referee: Per Ivar Staberg
 events:
   - minute: 25
     type: goal
@@ -25,7 +28,26 @@ events:
     type: goal
     team: away
     player: Torgeir Børven
-externalReports: []
+lineups:
+  home:
+    starters:
+      - Sten Grytebust
+      - Hugues Wembangomo
+      - Jonatan Tollås Nation
+      - Edvard Skagestad
+      - Jo Nymo Matland
+      - Peter Orry Larsen
+      - Fredrik Ulvestad
+      - Michael Barrantes
+      - Lars Fuhre
+      - Leke James
+      - Demar Phillips
+    subs:
+      - Christian Myklebust
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3d3197909f99afeac27c419205eb6abe?page=45
+    date: 2013-03-02
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/valerenga-vs-aalesund/286lhq#1419245
@@ -43,6 +65,16 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3d3197909f99afeac27c419205eb6abe?page=45
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - attendance
+      - referee
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2013-03-02, side 46, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

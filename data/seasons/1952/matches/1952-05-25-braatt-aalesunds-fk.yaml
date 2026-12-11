@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1952
   stage: regular_season
+  round: 12
+  roundDerived: true
 home:
   clubId: braatt
   score: 1
@@ -17,7 +19,13 @@ away:
 venueId: kristiansund-stadion
 neutralVenue: false
 referee: Guldahl
-events: []
+events:
+  - minute: 25
+    type: goal
+    team: away
+    player: Helge Ødegård
+  - type: goal
+    team: home
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4792fae0de61bdb0450f1b9ecd328206?page=1
@@ -33,6 +41,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1952-05-26, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4792fae0de61bdb0450f1b9ecd328206?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 26.5.1952 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. AaFK tok ledelsen ved indre høyre Helge Ødegård i 25. minutt, og Brått utlignet i 2. omgang ved høyre half «i det 31. min.» (uten navn; minuttet er ikke ført fordi det er uklart om det gjelder omgangen).
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1952-7c90
     page: "48"

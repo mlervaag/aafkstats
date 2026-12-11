@@ -1,0 +1,131 @@
+id: 1982-08-07-steinkjer-aalesunds-fk
+date: 1982-08-07
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1982
+  stage: regular_season
+  round: 13
+home:
+  clubId: steinkjer
+  score: 4
+  halfTimeScore: 2
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+venueId: guldbergaunet-stadion
+neutralVenue: false
+attendance: 1000
+referee: Jan Gunnar Kvam
+events:
+  - minute: 4
+    type: goal
+    team: home
+    player: Jan Ola Ertsås
+  - minute: 27
+    type: goal
+    team: home
+    player: Dag Granamo
+  - minute: 42
+    type: goal
+    team: away
+    player: Harald Thorsen
+  - minute: 52
+    type: goal
+    team: home
+    player: Bjørn Johnsen
+  - minute: 71
+    type: goal
+    team: away
+    player: Harald Thorsen
+  - minute: 90
+    stoppage: 1
+    type: goal
+    team: home
+    player: Joar Vaadal
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Nils Skuggen
+      - Gunnar Hagen
+      - Steinar Krøvel
+      - Eivind Syversen
+      - Stig Kavli
+      - Jan Erik Sørnes
+      - John Helge Aam
+      - Bjørn Andersen
+      - Harald Thorsen
+      - Jarle Myking
+    subs:
+      - Reidar Roald
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3ef7ef99bf971c17e9acd6f571141368?page=6
+    date: 1982-08-09
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3ef7ef99bf971c17e9acd6f571141368?page=7
+    date: 1982-08-09
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/46cae5efe32b39e950a74928a31f287c?page=12
+    date: 1982-08-09
+providers:
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/turnering/hjem/?fiksId=83035&underside=kamper
+    retrievedAt: 2026-08-05
+    fields:
+      - date
+      - status
+      - competition
+      - competition.round
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: NFF kampnummer 99078.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3ef7ef99bf971c17e9acd6f571141368?page=6
+    retrievedAt: 2026-08-24
+    fields:
+      - externalReports
+      - home.halfTimeScore
+      - away.halfTimeScore
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3ef7ef99bf971c17e9acd6f571141368?page=7
+    retrievedAt: 2026-12-08
+    fields:
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1982-08-09, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3ef7ef99bf971c17e9acd6f571141368?page=7
+    retrievedAt: 2026-12-08
+    fields:
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten 1982-08-09, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/46cae5efe32b39e950a74928a31f287c?page=12
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1982-08-09, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: sunnmorsposten-19820809-3ef7ef99bf971c17e9acd6f571141368
+    page: "7"
+    fields:
+      - externalReports
+      - home.halfTimeScore
+      - away.halfTimeScore
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99078"
+manual: []
+note: Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.

@@ -36,6 +36,11 @@ events:
     type: goal
     team: home
     player: Tor Hogne Aarøy
+  - minute: 80
+    type: substitution
+    team: away
+    player: Eirik Bertheussen
+    playerOff: Håvard Ottesen
   - minute: 88
     type: goal
     team: home
@@ -57,6 +62,24 @@ lineups:
     subs:
       - Nils Ottar Sandø
       - Eirik Hoseth
+  away:
+    starters:
+      - Tommy Bertheussen
+      - Georg Jensen
+      - Henrik Hannu
+      - Sigbjørn Kollnes
+      - Tobias Appelbom
+      - Tom Erik Richardsen
+      - Aslak Sokki
+      - Vegard Berg Johansen
+      - David Lundblad
+      - Håvard Karlsen
+      - Håvard Ottesen
+    subs:
+      - Hans Henrik Johansen
+      - Erik Bertelsen
+      - Stein Berg-Johansen
+      - Eirik Bertheussen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/2d4d1e044c497b7ea1e2c5b9840cd7a0?page=14
@@ -92,6 +115,15 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2001-08-06, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3459429
+    retrievedAt: 2026-12-11
+    fields:
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources: []
 confidence: probable
 conflicts: []

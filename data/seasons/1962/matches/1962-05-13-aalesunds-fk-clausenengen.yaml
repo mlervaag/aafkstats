@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1962
   stage: regular_season
+  round: 10
+  roundDerived: true
 home:
   clubId: aalesunds-fk
   score: 7
@@ -14,9 +16,37 @@ away:
   clubId: clausenengen
   score: 0
   halfTimeScore: null
-events: []
+events:
+  - minute: 12
+    type: goal
+    team: home
+    player: Arne Finsnes
+  - type: goal
+    team: home
+    note: Et kvarter senere, etter keepertabbe; avisen skriver at Nedregård og Iversen «samarbeidet» om målet, så skytteren er usikker.
+  - type: goal
+    team: home
+    player: Kjell Iversen
+  - type: goal
+    team: home
+    player: Steinar Nedregård
+  - type: penalty_goal
+    team: home
+    player: Asbjørn Rutgerson
+  - type: goal
+    team: home
+    player: Kjell Iversen
+  - type: goal
+    team: home
+    player: Asbjørn Rutgerson
 externalReports: []
-providers: []
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ba29ee8cc05712254ae761b6dd36d7ae?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 14.5.1962 s. 6 («ÅFK gjorde 7–0 i pen oppvarming mot tamt CFK») 11. desember 2026. Finsnes scoret med vinkelskudd fra 17 meter etter 12 minutter, og et kvarter senere kom nr. 2 etter keepertabbe i samarbeid mellom Nedregård og Iversen. I 2. omgang satte Iversen inn Rødlands innlegg, og i de siste sju minuttene kom Nedregård (keepertabbe), Rutgerson (straffe), Iversen (innlegg fra Finsnes) og Rutgerson (markkryper fra 22 meter).
 confidence: confirmed
 conflicts: []
 tags: []

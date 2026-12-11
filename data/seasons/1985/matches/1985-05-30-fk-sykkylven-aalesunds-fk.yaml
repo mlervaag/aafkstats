@@ -18,9 +18,23 @@ away:
 extraTime:
   home: 0
   away: 0
+venueId: sykkylven-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 250
+referee: Einar Hellevik
+events:
+  - minute: 73
+    type: goal
+    team: away
+    player: Tor Øyvind Hummelsund
+  - minute: 82
+    type: goal
+    team: home
+    player: Geir Strømme
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/40626dd366bce012cabae2c4878f6b95?page=8
+    date: 1985-05-31
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1985/Cup.html
@@ -35,6 +49,17 @@ providers:
       - away.score
       - competition.round
       - extraTime
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/40626dd366bce012cabae2c4878f6b95?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1985-05-31, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

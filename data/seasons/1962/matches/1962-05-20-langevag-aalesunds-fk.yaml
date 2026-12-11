@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1962
   stage: regular_season
+  round: 11
+  roundDerived: true
 home:
   clubId: langevag
   score: 1
@@ -14,7 +16,13 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: null
-events: []
+events:
+  - type: goal
+    team: away
+    player: Bror Johansen
+  - type: goal
+    team: home
+    player: Magne Fylling
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/e8cfaf8298746fb2984241bf382df744?page=0
@@ -25,6 +33,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e8cfaf8298746fb2984241bf382df744?page=2
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 21.5.1962 s. 3 («ÅFK besto ildprøven») 11. desember 2026. Bror Johansen headet løst fra 16 meter, en Langevåg-forsvarer steppet til side, og ballen spratt i mål. Et kvarter før slutt utliknet Fylling på et indirekte frispark i samarbeid med Røssevold; ballen gikk forbi keeperen gjennom en klynge. 4500 tilskuere ifølge ingressen.
 confidence: confirmed
 conflicts: []
 tags: []

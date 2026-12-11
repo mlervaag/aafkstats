@@ -367,6 +367,8 @@ CREATE TABLE core_matches (
   season           INTEGER NOT NULL,
   stage            TEXT NOT NULL DEFAULT 'regular_season',
   round            INTEGER,
+  -- 1 når runden er avledet av kamprekkefølgen og ikke oppgitt i en kilde.
+  round_derived    INTEGER NOT NULL DEFAULT 0,
   leg              INTEGER,
   group_name       TEXT,
 
@@ -492,6 +494,7 @@ SELECT
   c.tier              AS competition_tier,
   m.stage,
   m.round,
+  m.round_derived,
   m.is_home,
   m.opponent_name     AS opponent,
   m.opponent_club_id,
@@ -678,6 +681,12 @@ SELECT
            WHERE u.season = m.season AND u.competition_id = m.competition_id
              AND u.status = 'scheduled') > 0 THEN 'season_in_progress'
     WHEN count(m."round") = 0 THEN 'isolated_matches_only'
+    -- Rundene er nummerert etter kamprekkefølgen. Da er det sluttabellen alene
+    -- som sier at kamplista er hel; rundenumrene bekrefter ingenting selv.
+    WHEN max(m.round_derived) = 1
+     AND (SELECT count(*) FROM core_standings t
+           WHERE t.competition_id = m.competition_id AND t.season = m.season
+             AND t.club_id = 'aalesunds-fk') > 0 THEN 'derived_rounds_and_standings'
     WHEN (SELECT count(*) FROM core_standings t
            WHERE t.competition_id = m.competition_id AND t.season = m.season
              AND t.club_id = 'aalesunds-fk') > 0 THEN 'rounds_and_standings'

@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1979
   stage: regular_season
+  round: 18
+  roundDerived: true
 home:
   clubId: aalesunds-fk
   score: 2
@@ -14,8 +16,27 @@ away:
   clubId: tromso
   score: 2
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1100
+referee: Audun Damås
+events:
+  - minute: 3
+    type: goal
+    team: home
+    player: Arne Grønvik
+  - minute: 48
+    type: goal
+    team: away
+    player: Einar Zimmermann
+  - minute: 49
+    type: goal
+    team: home
+    player: Arne Grønvik
+  - minute: 75
+    type: goal
+    team: away
+    player: Eivind Andreassen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/d9f0bd82b5be495635b97b0b87e93bd0?page=7
@@ -30,11 +51,13 @@ providers:
       - venueId
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d9f0bd82b5be495635b97b0b87e93bd0?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1979-09-10, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
     page: "3"
@@ -55,5 +78,8 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1100
-venueId: kramyra-stadion
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

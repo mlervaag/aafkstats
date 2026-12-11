@@ -1,0 +1,74 @@
+id: 1953-10-11-halsa-aalesunds-fk
+date: 1953-10-11
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1954
+  stage: regular_season
+  round: 9
+  roundDerived: true
+home:
+  clubId: halsa
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 1
+venueId: kristiansund-stadion
+neutralVenue: false
+referee: Edvard Roven
+events:
+  - minute: 42
+    type: own_goal
+    team: away
+  - minute: 81
+    type: goal
+    team: away
+    player: Johny Eide
+  - type: goal
+    team: away
+    player: Karsten Nedregård
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/3dfd714bd50597970c8d464d82be5b83?page=1
+    date: 1953-10-12
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3dfd714bd50597970c8d464d82be5b83?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 12.10.1953 s. 2 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at landsdelsseriekampen ble spilt på Gressbanen i Kristiansund «i går», søndag 11. oktober, og at AaFK vant 3–0 etter 1–0 ved pause. Tidens Krav 12.10.1953 s. 2 har samme resultat. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3dfd714bd50597970c8d464d82be5b83?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1953-10-12, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "13"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1953 (s. 13) fører «ÅFK—Halsa* 3—0» under «1. divisjon», merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

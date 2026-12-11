@@ -32,12 +32,32 @@ events:
     type: goal
     team: away
     player: Bjørn Nordheim
+lineups:
+  home:
+    starters:
+      - Sverre Engeskar
+      - Torgeir Skauvik
+      - Gunnar Hagen
+      - Steinar Krøvel
+      - Nils Skuggen
+      - Bjørn Hatlø
+      - Stan Williams
+      - John Helge Aam
+      - Tore Kristoffersen
+      - Harald Thorsen
+      - Elling Kjerstad
+    subs:
+      - Stig Kavli
+      - Jarle Myking
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/63349becf314d4c425e90139b48e79f2?page=7
     date: 1982-09-13
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/8c02a08f36ecf1915eb163a67ff5ecaf?page=6
+    date: 1982-09-13
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/c7d84e8596919eebb35882b4bbc0a4b1?page=11
     date: 1982-09-13
 providers:
   - providerId: fotball-no
@@ -71,6 +91,13 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1982-09-13, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c7d84e8596919eebb35882b4bbc0a4b1?page=11
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1982-09-13, side 12, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

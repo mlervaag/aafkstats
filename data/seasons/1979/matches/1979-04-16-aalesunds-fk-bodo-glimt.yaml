@@ -14,8 +14,29 @@ away:
   clubId: bodo-glimt
   score: 3
   halfTimeScore: 3
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+events:
+  - minute: 11
+    type: goal
+    team: away
+    player: Arnfinn Helgesen
+  - minute: 25
+    type: goal
+    team: away
+    player: Arnfinn Helgesen
+  - minute: 40
+    type: goal
+    team: away
+    player: Edd Medbye
+  - minute: 82
+    type: goal
+    team: home
+    player: Bjørn Andersen
+  - minute: 89
+    type: goal
+    team: home
+    player: Reidar Vågnes
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/0412af79f28950750847b95b18347813?page=5
@@ -28,11 +49,13 @@ providers:
       - externalReports
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0412af79f28950750847b95b18347813?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1979-04-17, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
     page: "3"
@@ -51,3 +74,8 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

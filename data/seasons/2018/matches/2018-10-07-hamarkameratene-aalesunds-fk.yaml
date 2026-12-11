@@ -18,6 +18,8 @@ away:
   halfTimeScore: 1
 venueId: briskeby
 neutralVenue: false
+attendance: 2033
+referee: Jan Morten Tennøy
 events:
   - minute: 31
     type: goal
@@ -147,6 +149,13 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=6902364
+    retrievedAt: 2026-12-11
+    fields:
+      - attendance
+      - referee
+    note: Lest fra NFFs kampside på fotball.no (Kampdetaljer og Dommere) i nettleser, etter beslutning fra prosjekteier 2026-12-11. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

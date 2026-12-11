@@ -6,6 +6,8 @@ competition:
   id: andredivisjon
   season: 1964
   stage: regular_season
+  round: 13
+  roundDerived: true
 home:
   clubId: braatt
   score: 0
@@ -15,7 +17,24 @@ away:
   score: 5
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: away
+    note: "Sunnmørsposten: vinkelskudd fra 20 m av Stakkeng midt i omgangen. Tidens Krav: ytre venstre T. Flatmark etter 5 minutter. Skytteren er derfor ikke ført."
+  - minute: 40
+    type: goal
+    team: away
+    player: Arthur Kornberg
+  - minute: 65
+    type: goal
+    team: away
+    player: John Johnsen
+  - type: goal
+    team: away
+    note: Et av to mål de siste ti minuttene, ved indre og ytre venstre ifølge Tidens Krav; ikke navngitt.
+  - type: goal
+    team: away
+    note: Et av to mål de siste ti minuttene, ved indre og ytre venstre ifølge Tidens Krav; ikke navngitt.
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/8b2057d8da098e04b68fae9041f402e3?page=7
@@ -32,6 +51,12 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 28.9.1964 s. 8 av en assistent 8. desember 2026. Referatet sier at Ålesund vant 5–0 over Braatt «på Gressbanen i går ettermiddag», søndag 27. september. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/647edfdc59d6450eeda81f4b4045d853?page=2
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 28.9.1964 s. 3 («Braatt–ÅFK 0–5») og Tidens Krav 28.9.1964 s. 8 («Braatt fortsatt uten poeng») 11. desember 2026. Arthur Kornberg laget 2–0 like før pause (40 min. etter Tidens Krav), og etter 20 minutter av andre omgang satte John Johnsen inn 3–0 på indirekte frispark. Avisene er uenige om hvem som laget 1–0, og de to siste målene står bare med posisjon.
 confidence: confirmed
 conflicts: []
 tags: []

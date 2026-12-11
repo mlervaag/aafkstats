@@ -5,7 +5,7 @@ status: played
 competition:
   id: forstedivisjon
   season: 1962
-  stage: regular_season
+  stage: promotion_playoff
 home:
   clubId: aalesunds-fk
   score: 1
@@ -31,7 +31,16 @@ lineups:
       - Kjell Iversen
       - Arnfinn Gjerde
       - Arne Finsnes
-events: []
+events:
+  - type: goal
+    team: home
+    player: Arne Finsnes
+  - type: goal
+    team: away
+    player: Solbrækken
+  - type: goal
+    team: away
+    player: Backe
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/d6bbeacfc0855c5ac120e41ecea40d5a?page=8
@@ -62,6 +71,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0d74dd0c112d702f0e70a2d0b12c4bec?page=2
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 5.11.1962 s. 3 og 7 11. desember 2026. Finsnes skrudde inn 1–0 etter en halvtimes spill. Etter 14 minutter (andre omgang) utliknet Solbrekken, og tre minutter senere satte Backe inn vinnermålet via stolpen.
 confidence: probable
 conflicts: []
 tags: []

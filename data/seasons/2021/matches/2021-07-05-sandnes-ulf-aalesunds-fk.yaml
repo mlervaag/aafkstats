@@ -18,6 +18,8 @@ away:
   halfTimeScore: 0
 venueId: oster-hus-arena
 neutralVenue: false
+attendance: 979
+referee: Stian Røvig Sletner
 events:
   - minute: 14
     type: yellow_card
@@ -132,6 +134,13 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=7810176
+    retrievedAt: 2026-12-11
+    fields:
+      - attendance
+      - referee
+    note: Lest fra NFFs kampside på fotball.no (Kampdetaljer og Dommere) i nettleser, etter beslutning fra prosjekteier 2026-12-11. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

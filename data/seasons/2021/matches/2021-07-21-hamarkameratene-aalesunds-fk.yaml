@@ -19,6 +19,7 @@ away:
 venueId: briskeby-arena
 neutralVenue: false
 attendance: 2000
+referee: Steinar Hauge
 events:
   - minute: 18
     type: yellow_card
@@ -167,6 +168,12 @@ providers:
     fields:
       - attendance
     note: Bare tilskuertallet er hentet. Dato og resultat på kampsiden stemmer med arkivet. Dommeren på siden er ikke brukt.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=7815680
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+    note: Lest fra NFFs kampside på fotball.no (Kampdetaljer og Dommere) i nettleser, etter beslutning fra prosjekteier 2026-12-11. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

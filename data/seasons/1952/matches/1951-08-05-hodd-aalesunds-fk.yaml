@@ -1,0 +1,62 @@
+id: 1951-08-05-hodd-aalesunds-fk
+date: 1951-08-05
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1952
+  stage: regular_season
+  round: 2
+  roundDerived: true
+home:
+  clubId: hodd
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+neutralVenue: false
+events:
+- minute: 25
+  type: goal
+  team: home
+  player: Moldskred
+- minute: 48
+  type: goal
+  team: home
+- type: goal
+  team: away
+  player: Per Mogstad
+externalReports:
+- publisher: Sunnmørsposten
+  url: https://www.nb.no/items/ce603ff6e2d6821eaad0e34b405bc0ad?page=1
+  date: 1951-08-06
+providers:
+- providerId: nasjonalbiblioteket
+  url: https://www.nb.no/items/ce603ff6e2d6821eaad0e34b405bc0ad?page=1
+  retrievedAt: 2026-12-10
+  fields:
+  - date
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - externalReports
+  - home.halfTimeScore
+  - away.halfTimeScore
+  - events
+  note: Lest i faksimile av Sunnmørsposten 1951-08-06, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Hødd–AaFK 2–1 (1–0) på Høddvoll. Hødds ytre høyre Moldskred scoret i 25. minutt, Hødd økte til 2–0 tre minutter ut i 2. omgang, og Per Mogstad reduserte på heading. Ingen avistekst er lagret.
+- providerId: nasjonalbiblioteket
+  url: https://www.nb.no/items/bd3ffb9b678d4fa0868f393e2d4c1b3a?page=2
+  retrievedAt: 2026-12-10
+  fields:
+  - competition
+  note: Poengstillingen etter høstterminen i Sunnmørsposten 1951-10-08, side 3, gir AaFK 9 kamper, 6–1–2 og 15–8. De ni høstkampene her summerer til det samme, og sammen med vårkampene 1952 gir de sluttabellen for Landsdelsserien 1951/52 (8–2–4, 20–14).
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+manual: []

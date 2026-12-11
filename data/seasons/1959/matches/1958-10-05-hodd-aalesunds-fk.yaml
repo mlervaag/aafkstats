@@ -1,0 +1,66 @@
+id: 1958-10-05-hodd-aalesunds-fk
+date: 1958-10-05
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1959
+  stage: regular_season
+  round: 8
+  roundDerived: true
+home:
+  clubId: hodd
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+neutralVenue: false
+venueId: hoddvoll-stadion
+events:
+  - type: goal
+    team: home
+    player: Peder Gjerde
+  - type: goal
+    team: away
+    player: Kjell Iversen
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/5cc222516930622d8a5417bdc43a09c1?page=1
+    date: 1958-10-06
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5cc222516930622d8a5417bdc43a09c1?page=1
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 6.10.1958 s. 2 av en assistent 8. desember 2026. Referatet under Hødd–ÅFK 1–1 sier at kampen ble spilt «på Høddvoll i går», søndag 5. oktober, og at omgangsresultatet var 0–0. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/97fa6348580672a82d5c24ddb1f53fac?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 6.10.1958 s. 2 («ÅFK tok poeng frå Hødd») 11. desember 2026. Begge målene kom i 2. omgang: Peder Gjerde scoret for Hødd «i det 28. minutt» etter corner, og Kjell Iversen utliknet «i det 36. minutt». Det går ikke fram om minuttene gjelder kampen eller omgangen, så de er ikke ført."
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1958 (s. 15) fører ÅFK–Hødd 1–1 som bortekamp under «Høst».

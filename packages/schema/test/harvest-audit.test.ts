@@ -1193,4 +1193,45 @@ describe("Cross-Layer Harvest Audit Engine", () => {
       ),
     ).toBe(true);
   });
+
+  it("lar et avgjort kampfunn følge kampen når den flyttes til ny dato og ny ID", () => {
+    const match = (id: string, date: string) =>
+      ({
+        id,
+        date,
+        status: "played",
+        competition: { id: "treningskamp", season: 1923, stage: "friendly" },
+        home: { clubId: "aalesunds-fk", score: 1 },
+        away: { clubId: "rollon", score: 0 },
+        sources: [{ sourceId: "nff-arbok-1923", fields: ["home.score", "away.score"] }],
+        providers: [],
+        conflicts: [],
+      }) as unknown as Match;
+    const finding = (target: string): HarvestBatchManifest["findings"][number] =>
+      ({
+        id: "res-001",
+        source: { sourceId: "nff-arbok-1923", page: "6" },
+        type: "match_result",
+        claim: { text: "Resultatet." },
+        disposition: "canonical_enriched",
+        targets: [{ entity: "match", id: target }],
+        status: "normalized",
+      }) as HarvestBatchManifest["findings"][number];
+    const base = { ...completeManifestWithFindings([finding("1923-06-21-aalesunds-fk-rollon")]), status: "normalized" } as HarvestBatchManifest;
+    const head = { ...base, findings: [finding("1923-06-22-aalesunds-fk-rollon")] } as HarvestBatchManifest;
+
+    const ctx = createMinimalContext(head);
+    ctx.baseMatches.set("1923-06-21-aalesunds-fk-rollon", match("1923-06-21-aalesunds-fk-rollon", "1923-06-21"));
+    ctx.headMatches.set("1923-06-22-aalesunds-fk-rollon", match("1923-06-22-aalesunds-fk-rollon", "1923-06-22"));
+    const message = "finnes ikke i BASE (bruk «canonical_created»)";
+
+    // Den gamle kampen er borte i HEAD, og den nye er samme kamp en dag senere.
+    expect(auditHarvestBatch(ctx).issues.some((i) => i.message.includes(message))).toBe(false);
+    ctx.baseManifests = new Map([[base.id, base]]);
+    expect(auditHarvestBatch(ctx).issues.some((i) => i.message.includes(message))).toBe(false);
+
+    // Finnes den gamle kampen fortsatt, er det ikke en flytting.
+    ctx.headMatches.set("1923-06-21-aalesunds-fk-rollon", match("1923-06-21-aalesunds-fk-rollon", "1923-06-21"));
+    expect(auditHarvestBatch(ctx).issues.some((i) => i.message.includes(message))).toBe(true);
+  });
 });

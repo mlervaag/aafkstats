@@ -5161,3 +5161,1220 @@ exceptions:
       side 2, lest i faksimile, fører det i 28. minutt. Sunnmørsposten samme dag, side 6, gir ikke
       minuttet, men sier at målet kom omtrent midt i første omgang. Målet føres på nytt med minuttet
       og ellers uendret.
+  - entity: match
+    id: 1977-07-29-aalesunds-fk-skarbovik
+    path: home/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 1–2 til 0–1. Medlemsbladets sesongoversikt (s. 11) har to lister, vår
+      og høst, og «+» betyr bortekamp. 1–2 er vårkampen borte mot Skarbøvik (29.4.1977). Høstlisten
+      fører hjemmekampen med 0–1, og Sunnmørsposten 30.7.1977 s. 6, lest i faksimile, har referatet
+      med 0–1 (0–0), Steinar Larsen 66.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+  - entity: match
+    id: 1977-07-29-aalesunds-fk-skarbovik
+    path: away/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 1–2 til 0–1. Medlemsbladets sesongoversikt (s. 11) har to lister, vår
+      og høst, og «+» betyr bortekamp. 1–2 er vårkampen borte mot Skarbøvik (29.4.1977). Høstlisten
+      fører hjemmekampen med 0–1, og Sunnmørsposten 30.7.1977 s. 6, lest i faksimile, har referatet
+      med 0–1 (0–0), Steinar Larsen 66.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+  - entity: match
+    id: 1977-07-29-aalesunds-fk-skarbovik
+    path: sources/sourceId=medlemsblad-for-aalesunds-fotb-1977-fbae:11/note
+    change: mutate
+    reason: >
+      Resultatet rettes fra 1–2 til 0–1. Medlemsbladets sesongoversikt (s. 11) har to lister, vår
+      og høst, og «+» betyr bortekamp. 1–2 er vårkampen borte mot Skarbøvik (29.4.1977). Høstlisten
+      fører hjemmekampen med 0–1, og Sunnmørsposten 30.7.1977 s. 6, lest i faksimile, har referatet
+      med 0–1 (0–0), Steinar Larsen 66.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+  - entity: match
+    id: 1977-08-06-bud-aalesunds-fk
+    path: home/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 0–3 til 2–2. 3–0 er vårkampen hjemme mot Bud (8.5.1977) i
+      medlemsbladets sesongoversikt (s. 11). Sunnmørsposten 8.8.1977 s. 8, lest i faksimile, har
+      referatet fra Bud–AaFK med 2–2 (1–2) og målrekke, og s. 6 nevner Bud blant rundens
+      overraskelser. Høstlisten i bladet har 4–3; avisas samtidige referat brukes, og bladet
+      beholdes som kilde bare for status.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+      - sourceId: sunnmorsposten-19770808-a4b4cba558dc9a6531ce1d57ab9f9e3c
+        page: "8"
+  - entity: match
+    id: 1977-08-06-bud-aalesunds-fk
+    path: away/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 0–3 til 2–2. 3–0 er vårkampen hjemme mot Bud (8.5.1977) i
+      medlemsbladets sesongoversikt (s. 11). Sunnmørsposten 8.8.1977 s. 8, lest i faksimile, har
+      referatet fra Bud–AaFK med 2–2 (1–2) og målrekke, og s. 6 nevner Bud blant rundens
+      overraskelser. Høstlisten i bladet har 4–3; avisas samtidige referat brukes, og bladet
+      beholdes som kilde bare for status.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+      - sourceId: sunnmorsposten-19770808-a4b4cba558dc9a6531ce1d57ab9f9e3c
+        page: "8"
+  - entity: match
+    id: 1977-08-06-bud-aalesunds-fk
+    path: sources/sourceId=medlemsblad-for-aalesunds-fotb-1977-fbae:11/fields[1]
+    change: remove
+    reason: >
+      Resultatet rettes fra 0–3 til 2–2. 3–0 er vårkampen hjemme mot Bud (8.5.1977) i
+      medlemsbladets sesongoversikt (s. 11). Sunnmørsposten 8.8.1977 s. 8, lest i faksimile, har
+      referatet fra Bud–AaFK med 2–2 (1–2) og målrekke, og s. 6 nevner Bud blant rundens
+      overraskelser. Høstlisten i bladet har 4–3; avisas samtidige referat brukes, og bladet
+      beholdes som kilde bare for status.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+      - sourceId: sunnmorsposten-19770808-a4b4cba558dc9a6531ce1d57ab9f9e3c
+        page: "8"
+  - entity: match
+    id: 1977-08-06-bud-aalesunds-fk
+    path: sources/sourceId=medlemsblad-for-aalesunds-fotb-1977-fbae:11/fields[2]
+    change: remove
+    reason: >
+      Resultatet rettes fra 0–3 til 2–2. 3–0 er vårkampen hjemme mot Bud (8.5.1977) i
+      medlemsbladets sesongoversikt (s. 11). Sunnmørsposten 8.8.1977 s. 8, lest i faksimile, har
+      referatet fra Bud–AaFK med 2–2 (1–2) og målrekke, og s. 6 nevner Bud blant rundens
+      overraskelser. Høstlisten i bladet har 4–3; avisas samtidige referat brukes, og bladet
+      beholdes som kilde bare for status.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+      - sourceId: sunnmorsposten-19770808-a4b4cba558dc9a6531ce1d57ab9f9e3c
+        page: "8"
+  - entity: match
+    id: 1977-08-06-bud-aalesunds-fk
+    path: sources/sourceId=medlemsblad-for-aalesunds-fotb-1977-fbae:11/note
+    change: mutate
+    reason: >
+      Resultatet rettes fra 0–3 til 2–2. 3–0 er vårkampen hjemme mot Bud (8.5.1977) i
+      medlemsbladets sesongoversikt (s. 11). Sunnmørsposten 8.8.1977 s. 8, lest i faksimile, har
+      referatet fra Bud–AaFK med 2–2 (1–2) og målrekke, og s. 6 nevner Bud blant rundens
+      overraskelser. Høstlisten i bladet har 4–3; avisas samtidige referat brukes, og bladet
+      beholdes som kilde bare for status.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+      - sourceId: sunnmorsposten-19770808-a4b4cba558dc9a6531ce1d57ab9f9e3c
+        page: "8"
+  - entity: match
+    id: 1977-08-12-aalesunds-fk-rollon
+    path: home/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 1–0 til 6–2. 1–0 er vårkampen borte mot Rollon (19.5.1977) i
+      medlemsbladets sesongoversikt (s. 11). Høstlisten fører hjemmekampen med 6–2, og
+      Sunnmørsposten 13.8.1977 s. 6, lest i faksimile, har referatet med 6–2 (2–1) og målrekke.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+  - entity: match
+    id: 1977-08-12-aalesunds-fk-rollon
+    path: away/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 1–0 til 6–2. 1–0 er vårkampen borte mot Rollon (19.5.1977) i
+      medlemsbladets sesongoversikt (s. 11). Høstlisten fører hjemmekampen med 6–2, og
+      Sunnmørsposten 13.8.1977 s. 6, lest i faksimile, har referatet med 6–2 (2–1) og målrekke.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+  - entity: match
+    id: 1977-08-12-aalesunds-fk-rollon
+    path: sources/sourceId=medlemsblad-for-aalesunds-fotb-1977-fbae:11/note
+    change: mutate
+    reason: >
+      Resultatet rettes fra 1–0 til 6–2. 1–0 er vårkampen borte mot Rollon (19.5.1977) i
+      medlemsbladets sesongoversikt (s. 11). Høstlisten fører hjemmekampen med 6–2, og
+      Sunnmørsposten 13.8.1977 s. 6, lest i faksimile, har referatet med 6–2 (2–1) og målrekke.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+  - entity: match
+    id: 1977-08-20-aalesunds-fk-orsta
+    path: home/score
+    change: mutate
+    reason: >
+      Resultatet rettes fra 0–1 til 1–1. 0–1 er vårkampen borte mot Ørsta (22.5.1977) i
+      medlemsbladets sesongoversikt (s. 11). Høstlisten fører hjemmekampen med 1–1, og
+      Sunnmørsposten 22.8.1977 s. 6, lest i faksimile, har referatet med 1–1 (0–0), Williams på
+      straffe 78.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+  - entity: match
+    id: 1977-08-20-aalesunds-fk-orsta
+    path: sources/sourceId=medlemsblad-for-aalesunds-fotb-1977-fbae:11/note
+    change: mutate
+    reason: >
+      Resultatet rettes fra 0–1 til 1–1. 0–1 er vårkampen borte mot Ørsta (22.5.1977) i
+      medlemsbladets sesongoversikt (s. 11). Høstlisten fører hjemmekampen med 1–1, og
+      Sunnmørsposten 22.8.1977 s. 6, lest i faksimile, har referatet med 1–1 (0–0), Williams på
+      straffe 78.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1977-fbae
+    path: seasons/year=1977/results/claimId=srcclaim-46bc261a0dab00b874020d497a09ecab/date
+    change: mutate
+    reason: >
+      Påstanden «Skarbøvik 1–2» står i vårlisten i medlemsbladets sesongoversikt (s. 11), der «+»
+      betyr bortekamp. Den var koblet til høstkampen med samme motstander. Den kobles til vårkampen
+      1977-04-29-skarbovik-aalesunds-fk (29.4.1977), som Sunnmørsposten bekrefter, og dato og note
+      følger med.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1977-fbae
+    path: seasons/year=1977/results/claimId=srcclaim-46bc261a0dab00b874020d497a09ecab/matchId
+    change: mutate
+    reason: >
+      Påstanden «Skarbøvik 1–2» står i vårlisten i medlemsbladets sesongoversikt (s. 11), der «+»
+      betyr bortekamp. Den var koblet til høstkampen med samme motstander. Den kobles til vårkampen
+      1977-04-29-skarbovik-aalesunds-fk (29.4.1977), som Sunnmørsposten bekrefter, og dato og note
+      følger med.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1977-fbae
+    path: seasons/year=1977/results/claimId=srcclaim-46bc261a0dab00b874020d497a09ecab/note
+    change: mutate
+    reason: >
+      Påstanden «Skarbøvik 1–2» står i vårlisten i medlemsbladets sesongoversikt (s. 11), der «+»
+      betyr bortekamp. Den var koblet til høstkampen med samme motstander. Den kobles til vårkampen
+      1977-04-29-skarbovik-aalesunds-fk (29.4.1977), som Sunnmørsposten bekrefter, og dato og note
+      følger med.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1977-fbae
+    path: seasons/year=1977/results/claimId=srcclaim-1741909be8957d7f4ede92b210b14e65/date
+    change: mutate
+    reason: >
+      Påstanden «Bud 3–0» står i vårlisten i medlemsbladets sesongoversikt (s. 11), der «+» betyr
+      bortekamp. Den var koblet til høstkampen med samme motstander. Den kobles til vårkampen
+      1977-05-08-aalesunds-fk-bud (8.5.1977), som Sunnmørsposten bekrefter, og dato og note følger
+      med.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1977-fbae
+    path: seasons/year=1977/results/claimId=srcclaim-1741909be8957d7f4ede92b210b14e65/matchId
+    change: mutate
+    reason: >
+      Påstanden «Bud 3–0» står i vårlisten i medlemsbladets sesongoversikt (s. 11), der «+» betyr
+      bortekamp. Den var koblet til høstkampen med samme motstander. Den kobles til vårkampen
+      1977-05-08-aalesunds-fk-bud (8.5.1977), som Sunnmørsposten bekrefter, og dato og note følger
+      med.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1977-fbae
+    path: seasons/year=1977/results/claimId=srcclaim-1741909be8957d7f4ede92b210b14e65/note
+    change: mutate
+    reason: >
+      Påstanden «Bud 3–0» står i vårlisten i medlemsbladets sesongoversikt (s. 11), der «+» betyr
+      bortekamp. Den var koblet til høstkampen med samme motstander. Den kobles til vårkampen
+      1977-05-08-aalesunds-fk-bud (8.5.1977), som Sunnmørsposten bekrefter, og dato og note følger
+      med.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1977-fbae
+    path: seasons/year=1977/results/claimId=srcclaim-a5188ed132f89ac5cbaad372e8c00531/date
+    change: mutate
+    reason: >
+      Påstanden «Rollon 1–0» står i vårlisten i medlemsbladets sesongoversikt (s. 11), der «+»
+      betyr bortekamp. Den var koblet til høstkampen med samme motstander. Den kobles til vårkampen
+      1977-05-19-rollon-aalesunds-fk (19.5.1977), som Sunnmørsposten bekrefter, og dato og note
+      følger med.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1977-fbae
+    path: seasons/year=1977/results/claimId=srcclaim-a5188ed132f89ac5cbaad372e8c00531/matchId
+    change: mutate
+    reason: >
+      Påstanden «Rollon 1–0» står i vårlisten i medlemsbladets sesongoversikt (s. 11), der «+»
+      betyr bortekamp. Den var koblet til høstkampen med samme motstander. Den kobles til vårkampen
+      1977-05-19-rollon-aalesunds-fk (19.5.1977), som Sunnmørsposten bekrefter, og dato og note
+      følger med.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1977-fbae
+    path: seasons/year=1977/results/claimId=srcclaim-a5188ed132f89ac5cbaad372e8c00531/note
+    change: mutate
+    reason: >
+      Påstanden «Rollon 1–0» står i vårlisten i medlemsbladets sesongoversikt (s. 11), der «+»
+      betyr bortekamp. Den var koblet til høstkampen med samme motstander. Den kobles til vårkampen
+      1977-05-19-rollon-aalesunds-fk (19.5.1977), som Sunnmørsposten bekrefter, og dato og note
+      følger med.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1977-fbae
+    path: seasons/year=1977/results/claimId=srcclaim-fbb0db39238edba098687e96f07a7fb8/date
+    change: mutate
+    reason: >
+      Påstanden «Ørsta 0–1» står i vårlisten i medlemsbladets sesongoversikt (s. 11), der «+» betyr
+      bortekamp. Den var koblet til høstkampen med samme motstander. Den kobles til vårkampen
+      1977-05-22-orsta-aalesunds-fk (22.5.1977), som Sunnmørsposten bekrefter, og dato og note
+      følger med.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1977-fbae
+    path: seasons/year=1977/results/claimId=srcclaim-fbb0db39238edba098687e96f07a7fb8/matchId
+    change: mutate
+    reason: >
+      Påstanden «Ørsta 0–1» står i vårlisten i medlemsbladets sesongoversikt (s. 11), der «+» betyr
+      bortekamp. Den var koblet til høstkampen med samme motstander. Den kobles til vårkampen
+      1977-05-22-orsta-aalesunds-fk (22.5.1977), som Sunnmørsposten bekrefter, og dato og note
+      følger med.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1977-fbae
+    path: seasons/year=1977/results/claimId=srcclaim-fbb0db39238edba098687e96f07a7fb8/note
+    change: mutate
+    reason: >
+      Påstanden «Ørsta 0–1» står i vårlisten i medlemsbladets sesongoversikt (s. 11), der «+» betyr
+      bortekamp. Den var koblet til høstkampen med samme motstander. Den kobles til vårkampen
+      1977-05-22-orsta-aalesunds-fk (22.5.1977), som Sunnmørsposten bekrefter, og dato og note
+      følger med.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "11"
+  - entity: match
+    id: 2014-06-27-aalesunds-fk-lillestrom
+    path: lineups/home/subs[7]
+    change: remove
+    reason: >
+      FotMob førte Sten Michael Grytebust på AaFK-benken. Resultatboksen i Aftenposten 28. juni 2014,
+      side 50, har ham i startelleveren, og Sunnmørsposten skriver om redningene hans i kampen. Han
+      står i startelleveren etter PR #511 og fjernes fra benken så han ikke står to steder.
+  - entity: match
+    id: 2014-06-27-aalesunds-fk-lillestrom
+    path: lineups/away/subs[4]
+    change: remove
+    reason: >
+      FotMob førte keeper Arnold Origi Otieno på Lillestrøm-benken. Resultatboksen i Aftenposten
+      28. juni 2014, side 50, har ham i startelleveren, og Sunnmørsposten gir ham gult kort i kampen.
+      Han står i startelleveren etter PR #511 og fjernes fra benken så han ikke står to steder.
+  - entity: match
+    id: 1977-06-21-aalesunds-fk-rollon
+    path: file
+    change: delete_file
+    reason: >
+      Datoen er feil. Sunnmørsposten 22.6.1977 s. 7 omtaler NM-kampen mot Rollon som «i kveld», og
+      referatet 23.6.1977 s. 8 sier at den ble spilt på Kråmyra «i går kveld», onsdag 22. juni.
+      Datoen er en del av ID-en, så kampen føres på nytt som 1977-06-22-aalesunds-fk-rollon med
+      alt annet uendret.
+    sources:
+      - sourceId: sunnmorsposten-19770622-0285dd33df575cee3de59d621eb2a09f
+        page: "7"
+  - entity: source_result
+    id: sunnmore-fotballkrets-arsrapport-1977
+    path: seasons/year=1977/results/claimId=srcclaim-c31b621f74d6528cd0a4d6e98f27b8b7/matchId
+    change: mutate
+    reason: >
+      Påstanden om NM-kampen Aalesund–Rollon 1–0 peker på kampen 21. juni 1977, som får ny ID når
+      datoen rettes til 22. juni. Årsrapporten gir ingen dato selv.
+    sources:
+      - sourceId: sunnmorsposten-19770622-0285dd33df575cee3de59d621eb2a09f
+        page: "7"
+  - entity: match
+    id: 1979-08-06-aalesunds-fk-mo-il
+    path: file
+    change: delete_file
+    reason: >
+      Datoen er feil. Sunnmørsposten mandag 6.8.1979 s. 6 sier at kampen mot Mo ble spilt «i går»,
+      søndag 5. august. Årsberetningen i medlemsbladet 1980 s. 3 har 6. august, som er utgavedagen
+      for referatet. Datoen er en del av ID-en, så kampen føres på nytt som
+      1979-08-05-aalesunds-fk-mo-il med alt annet uendret; medlemsbladet står fortsatt som kilde for
+      lag og resultat.
+    sources:
+      - sourceId: sunnmorsposten-19790806-1e33d3bcbaa235c312f0f415cb119ffc
+        page: "6"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1980-bec4
+    path: seasons/year=1979/results/claimId=srcclaim-39f298751c6b7cb116c5af4e6cbd0803/matchId
+    change: mutate
+    reason: >
+      Påstanden om AaFK–Mo IL 1–2 peker på kampen 6. august 1979, som får ny ID når datoen rettes
+      til 5. august. Påstandens egen dato (6. august) står uendret, slik medlemsbladet trykker den.
+    sources:
+      - sourceId: sunnmorsposten-19790806-1e33d3bcbaa235c312f0f415cb119ffc
+        page: "6"
+  - entity: match
+    id: 1979-04-19-valder-aalesunds-fk
+    path: externalReports
+    change: remove
+    reason: >
+      Lenken til Sunnmørsposten 17.4.1979 s. 6 er et OCR-treff fra før kampen ble spilt. Treffet
+      gjelder resultatlista «Valder–Aksla 0–3» fra påsken, ikke AaFK. Kampen selv står fortsatt med
+      årsberetningen i medlemsbladet 1980 som kilde.
+    sources:
+      - sourceId: sunnmorsposten-19790417-0412af79f28950750847b95b18347813
+        page: "6"
+  - entity: match
+    id: 1979-04-19-valder-aalesunds-fk
+    path: providers
+    change: remove
+    reason: >
+      Leverandørraden gjelder bare den feile lenken til Sunnmørsposten 17.4.1979, som gjelder
+      Valder–Aksla 0–3.
+    sources:
+      - sourceId: sunnmorsposten-19790417-0412af79f28950750847b95b18347813
+        page: "6"
+  - entity: match
+    id: 1979-04-19-valder-aalesunds-fk
+    path: sources/sunnmorsposten-19790417-0412af79f28950750847b95b18347813:6
+    change: remove
+    reason: >
+      Kildeoppføringen gjelder bare den feile lenken til Sunnmørsposten 17.4.1979 s. 6, en utgave fra
+      før kampen. Treffet der er Valder–Aksla 0–3.
+    sources:
+      - sourceId: sunnmorsposten-19790417-0412af79f28950750847b95b18347813
+        page: "6"
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/home/subs[1]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til AaFKs startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/home/subs[2]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til AaFKs startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/home/subs[4]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til AaFKs startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/home/subs[7]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til AaFKs startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/home/subs[8]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til AaFKs startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/home/subs[10]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til AaFKs startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/home/subs[11]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til AaFKs startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/home/subs[12]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til AaFKs startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/home/subs[13]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til AaFKs startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/home/subs[14]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til AaFKs startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/home/subs[17]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til AaFKs startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/away/subs[0]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til Starts startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/away/subs[2]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til Starts startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/away/subs[5]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til Starts startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/away/subs[6]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til Starts startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/away/subs[8]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til Starts startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/away/subs[9]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til Starts startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/away/subs[10]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til Starts startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/away/subs[13]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til Starts startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/away/subs[14]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til Starts startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/away/subs[16]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til Starts startellever, så han ikke står to steder.
+  - entity: match
+    id: 2011-09-22-aalesunds-fk-start
+    path: lineups/away/subs[17]
+    change: remove
+    reason: >
+      NM-semifinalen 2011 hadde troppene fra FotMob som innbyttere og ingen startellever.
+      Sunnmørsposten 23. september 2011, side 35 (faktaboksen), gir begge startellevene. Spilleren
+      flyttes fra innbytterne til Starts startellever, så han ikke står to steder.
+  - entity: match
+    id: 1982-08-08-steinkjer-aalesunds-fk
+    path: file
+    change: delete_file
+    reason: >
+      Datoen er feil. Kampen ble spilt lørdag 7. august 1982. Trønder-Avisa 7.8.1982 s. 19 og
+      Adresseavisen 7.8.1982 s. 11 omtaler kampen mot Aalesund på Guldbergaunet som
+      «ettermiddagens kamp» og «i ettermiddag», og Sunnmøre Arbeideravis 9.8.1982 s. 13 kaller den
+      lørdagens oppgjør. Arkivet hadde søndag 8.8 fra fotball.no. Datoen er en del av ID-en, så kampen
+      føres på nytt som 1982-08-07-steinkjer-aalesunds-fk med alt annet uendret.
+    sources:
+      - sourceId: sunnmorsposten-19820809-3ef7ef99bf971c17e9acd6f571141368
+        page: "7"
+  - entity: match
+    id: 1952-08-03-aalesunds-fk-traeff
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1952-08-03 hører til sesongen 1952/53, som sluttabellen i data/standings/forstedivisjon/1953.yaml gjelder, og flyttes fra sesong 1952 til 1953. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1952-08-10-clausenengen-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1952-08-10 hører til sesongen 1952/53, som sluttabellen i data/standings/forstedivisjon/1953.yaml gjelder, og flyttes fra sesong 1952 til 1953. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1952-08-24-aalesunds-fk-orsta
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1952-08-24 hører til sesongen 1952/53, som sluttabellen i data/standings/forstedivisjon/1953.yaml gjelder, og flyttes fra sesong 1952 til 1953. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1952-08-31-langevag-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1952-08-31 hører til sesongen 1952/53, som sluttabellen i data/standings/forstedivisjon/1953.yaml gjelder, og flyttes fra sesong 1952 til 1953. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1952-09-07-molde-fk-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1952-09-07 hører til sesongen 1952/53, som sluttabellen i data/standings/forstedivisjon/1953.yaml gjelder, og flyttes fra sesong 1952 til 1953. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1952-09-14-aalesunds-fk-kfk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1952-09-14 hører til sesongen 1952/53, som sluttabellen i data/standings/forstedivisjon/1953.yaml gjelder, og flyttes fra sesong 1952 til 1953. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1952-09-21-hodd-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1952-09-21 hører til sesongen 1952/53, som sluttabellen i data/standings/forstedivisjon/1953.yaml gjelder, og flyttes fra sesong 1952 til 1953. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1952-09-28-aalesunds-fk-hodd
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1952-09-28 hører til sesongen 1952/53, som sluttabellen i data/standings/forstedivisjon/1953.yaml gjelder, og flyttes fra sesong 1952 til 1953. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1952-10-12-kfk-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1952-10-12 hører til sesongen 1952/53, som sluttabellen i data/standings/forstedivisjon/1953.yaml gjelder, og flyttes fra sesong 1952 til 1953. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1953-08-02-aalesunds-fk-halsa
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1953-08-02 hører til sesongen 1953/54, som sluttabellen i data/standings/forstedivisjon/1954.yaml gjelder, og flyttes fra sesong 1953 til 1954. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1953-08-16-molde-fk-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1953-08-16 hører til sesongen 1953/54, som sluttabellen i data/standings/forstedivisjon/1954.yaml gjelder, og flyttes fra sesong 1953 til 1954. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1953-08-23-aalesunds-fk-hodd
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1953-08-23 hører til sesongen 1953/54, som sluttabellen i data/standings/forstedivisjon/1954.yaml gjelder, og flyttes fra sesong 1953 til 1954. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1953-08-30-rollon-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1953-08-30 hører til sesongen 1953/54, som sluttabellen i data/standings/forstedivisjon/1954.yaml gjelder, og flyttes fra sesong 1953 til 1954. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1953-09-06-aalesunds-fk-kfk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1953-09-06 hører til sesongen 1953/54, som sluttabellen i data/standings/forstedivisjon/1954.yaml gjelder, og flyttes fra sesong 1953 til 1954. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1953-09-20-langevag-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1953-09-20 hører til sesongen 1953/54, som sluttabellen i data/standings/forstedivisjon/1954.yaml gjelder, og flyttes fra sesong 1953 til 1954. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1953-09-27-aalesunds-fk-orsta
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1953-09-27 hører til sesongen 1953/54, som sluttabellen i data/standings/forstedivisjon/1954.yaml gjelder, og flyttes fra sesong 1953 til 1954. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1953-10-04-orsta-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1953-10-04 hører til sesongen 1953/54, som sluttabellen i data/standings/forstedivisjon/1954.yaml gjelder, og flyttes fra sesong 1953 til 1954. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1953-10-11-halsa-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1953-10-11 hører til sesongen 1953/54, som sluttabellen i data/standings/forstedivisjon/1954.yaml gjelder, og flyttes fra sesong 1953 til 1954. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1954-08-01-fk-sykkylven-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1954-08-01 hører til sesongen 1954/55, som sluttabellen i data/standings/forstedivisjon/1955.yaml gjelder, og flyttes fra sesong 1954 til 1955. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1954-08-11-aalesunds-fk-rollon
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1954-08-11 hører til sesongen 1954/55, som sluttabellen i data/standings/forstedivisjon/1955.yaml gjelder, og flyttes fra sesong 1954 til 1955. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1954-08-15-langevag-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1954-08-15 hører til sesongen 1954/55, som sluttabellen i data/standings/forstedivisjon/1955.yaml gjelder, og flyttes fra sesong 1954 til 1955. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1954-08-22-aalesunds-fk-clausenengen
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1954-08-22 hører til sesongen 1954/55, som sluttabellen i data/standings/forstedivisjon/1955.yaml gjelder, og flyttes fra sesong 1954 til 1955. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1954-09-05-molde-fk-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1954-09-05 hører til sesongen 1954/55, som sluttabellen i data/standings/forstedivisjon/1955.yaml gjelder, og flyttes fra sesong 1954 til 1955. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1954-09-12-aalesunds-fk-kfk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1954-09-12 hører til sesongen 1954/55, som sluttabellen i data/standings/forstedivisjon/1955.yaml gjelder, og flyttes fra sesong 1954 til 1955. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1954-09-26-hodd-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1954-09-26 hører til sesongen 1954/55, som sluttabellen i data/standings/forstedivisjon/1955.yaml gjelder, og flyttes fra sesong 1954 til 1955. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1954-10-10-aalesunds-fk-hodd
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1954-10-10 hører til sesongen 1954/55, som sluttabellen i data/standings/forstedivisjon/1955.yaml gjelder, og flyttes fra sesong 1954 til 1955. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1954-10-17-kfk-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1954-10-17 hører til sesongen 1954/55, som sluttabellen i data/standings/forstedivisjon/1955.yaml gjelder, og flyttes fra sesong 1954 til 1955. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1955-08-07-traeff-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1955-08-07 hører til sesongen 1955/56, som sluttabellen i data/standings/forstedivisjon/1956.yaml gjelder, og flyttes fra sesong 1955 til 1956. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1955-08-14-aalesunds-fk-kfk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1955-08-14 hører til sesongen 1955/56, som sluttabellen i data/standings/forstedivisjon/1956.yaml gjelder, og flyttes fra sesong 1955 til 1956. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1955-08-20-langevag-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1955-08-20 hører til sesongen 1955/56, som sluttabellen i data/standings/forstedivisjon/1956.yaml gjelder, og flyttes fra sesong 1955 til 1956. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1955-08-28-hodd-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1955-08-28 hører til sesongen 1955/56, som sluttabellen i data/standings/forstedivisjon/1956.yaml gjelder, og flyttes fra sesong 1955 til 1956. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1955-09-04-aalesunds-fk-braatt
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1955-09-04 hører til sesongen 1955/56, som sluttabellen i data/standings/forstedivisjon/1956.yaml gjelder, og flyttes fra sesong 1955 til 1956. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1955-09-18-clausenengen-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1955-09-18 hører til sesongen 1955/56, som sluttabellen i data/standings/forstedivisjon/1956.yaml gjelder, og flyttes fra sesong 1955 til 1956. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1955-09-25-aalesunds-fk-molde-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1955-09-25 hører til sesongen 1955/56, som sluttabellen i data/standings/forstedivisjon/1956.yaml gjelder, og flyttes fra sesong 1955 til 1956. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1955-10-02-aalesunds-fk-traeff
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1955-10-02 hører til sesongen 1955/56, som sluttabellen i data/standings/forstedivisjon/1956.yaml gjelder, og flyttes fra sesong 1955 til 1956. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1955-10-09-kfk-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1955-10-09 hører til sesongen 1955/56, som sluttabellen i data/standings/forstedivisjon/1956.yaml gjelder, og flyttes fra sesong 1955 til 1956. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1956-08-03-aalesunds-fk-rollon
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1956-08-03 hører til sesongen 1956/57, som sluttabellen i data/standings/forstedivisjon/1957.yaml gjelder, og flyttes fra sesong 1956 til 1957. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1956-08-19-aalesunds-fk-braatt
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1956-08-19 hører til sesongen 1956/57, som sluttabellen i data/standings/forstedivisjon/1957.yaml gjelder, og flyttes fra sesong 1956 til 1957. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1956-08-26-hodd-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1956-08-26 hører til sesongen 1956/57, som sluttabellen i data/standings/forstedivisjon/1957.yaml gjelder, og flyttes fra sesong 1956 til 1957. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1956-09-02-aalesunds-fk-framtid
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1956-09-02 hører til sesongen 1956/57, som sluttabellen i data/standings/forstedivisjon/1957.yaml gjelder, og flyttes fra sesong 1956 til 1957. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1956-09-09-molde-fk-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1956-09-09 hører til sesongen 1956/57, som sluttabellen i data/standings/forstedivisjon/1957.yaml gjelder, og flyttes fra sesong 1956 til 1957. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1956-09-23-aalesunds-fk-kfk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1956-09-23 hører til sesongen 1956/57, som sluttabellen i data/standings/forstedivisjon/1957.yaml gjelder, og flyttes fra sesong 1956 til 1957. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1956-09-30-langevag-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1956-09-30 hører til sesongen 1956/57, som sluttabellen i data/standings/forstedivisjon/1957.yaml gjelder, og flyttes fra sesong 1956 til 1957. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1956-10-07-aalesunds-fk-rollon
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1956-10-07 hører til sesongen 1956/57, som sluttabellen i data/standings/forstedivisjon/1957.yaml gjelder, og flyttes fra sesong 1956 til 1957. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1956-10-14-braatt-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1956-10-14 hører til sesongen 1956/57, som sluttabellen i data/standings/forstedivisjon/1957.yaml gjelder, og flyttes fra sesong 1956 til 1957. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1957-07-27-aalesunds-fk-kfk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1957-07-27 hører til sesongen 1957/58, som sluttabellen i data/standings/forstedivisjon/1958.yaml gjelder, og flyttes fra sesong 1957 til 1958. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1957-08-11-langevag-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1957-08-11 hører til sesongen 1957/58, som sluttabellen i data/standings/forstedivisjon/1958.yaml gjelder, og flyttes fra sesong 1957 til 1958. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1957-08-18-rollon-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1957-08-18 hører til sesongen 1957/58, som sluttabellen i data/standings/forstedivisjon/1958.yaml gjelder, og flyttes fra sesong 1957 til 1958. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1957-08-25-braatt-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1957-08-25 hører til sesongen 1957/58, som sluttabellen i data/standings/forstedivisjon/1958.yaml gjelder, og flyttes fra sesong 1957 til 1958. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1957-08-29-aalesunds-fk-hodd
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1957-08-29 hører til sesongen 1957/58, som sluttabellen i data/standings/forstedivisjon/1958.yaml gjelder, og flyttes fra sesong 1957 til 1958. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1957-09-08-aalesunds-fk-spjelkavik
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1957-09-08 hører til sesongen 1957/58, som sluttabellen i data/standings/forstedivisjon/1958.yaml gjelder, og flyttes fra sesong 1957 til 1958. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1957-09-15-clausenengen-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1957-09-15 hører til sesongen 1957/58, som sluttabellen i data/standings/forstedivisjon/1958.yaml gjelder, og flyttes fra sesong 1957 til 1958. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1957-09-28-kfk-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1957-09-28 hører til sesongen 1957/58, som sluttabellen i data/standings/forstedivisjon/1958.yaml gjelder, og flyttes fra sesong 1957 til 1958. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1957-10-06-aalesunds-fk-langevag
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1957-10-06 hører til sesongen 1957/58, som sluttabellen i data/standings/forstedivisjon/1958.yaml gjelder, og flyttes fra sesong 1957 til 1958. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1958-08-03-aalesunds-fk-hodd
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1958-08-03 hører til sesongen 1958/59, som sluttabellen i data/standings/forstedivisjon/1959.yaml gjelder, og flyttes fra sesong 1958 til 1959. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1958-08-17-kfk-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1958-08-17 hører til sesongen 1958/59, som sluttabellen i data/standings/forstedivisjon/1959.yaml gjelder, og flyttes fra sesong 1958 til 1959. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1958-08-24-aalesunds-fk-langevag
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1958-08-24 hører til sesongen 1958/59, som sluttabellen i data/standings/forstedivisjon/1959.yaml gjelder, og flyttes fra sesong 1958 til 1959. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1958-08-31-aalesunds-fk-dahle
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1958-08-31 hører til sesongen 1958/59, som sluttabellen i data/standings/forstedivisjon/1959.yaml gjelder, og flyttes fra sesong 1958 til 1959. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1958-09-07-volda-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1958-09-07 hører til sesongen 1958/59, som sluttabellen i data/standings/forstedivisjon/1959.yaml gjelder, og flyttes fra sesong 1958 til 1959. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1958-09-21-aalesunds-fk-molde-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1958-09-21 hører til sesongen 1958/59, som sluttabellen i data/standings/forstedivisjon/1959.yaml gjelder, og flyttes fra sesong 1958 til 1959. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1958-09-28-clausenengen-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1958-09-28 hører til sesongen 1958/59, som sluttabellen i data/standings/forstedivisjon/1959.yaml gjelder, og flyttes fra sesong 1958 til 1959. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1958-10-05-hodd-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1958-10-05 hører til sesongen 1958/59, som sluttabellen i data/standings/forstedivisjon/1959.yaml gjelder, og flyttes fra sesong 1958 til 1959. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1958-10-12-aalesunds-fk-kfk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1958-10-12 hører til sesongen 1958/59, som sluttabellen i data/standings/forstedivisjon/1959.yaml gjelder, og flyttes fra sesong 1958 til 1959. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1959-08-02-kfk-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1959-08-02 hører til sesongen 1959/60, som sluttabellen i data/standings/forstedivisjon/1960.yaml gjelder, og flyttes fra sesong 1959 til 1960. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1959-08-11-aalesunds-fk-langevag
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1959-08-11 hører til sesongen 1959/60, som sluttabellen i data/standings/forstedivisjon/1960.yaml gjelder, og flyttes fra sesong 1959 til 1960. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1959-08-16-clausenengen-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1959-08-16 hører til sesongen 1959/60, som sluttabellen i data/standings/forstedivisjon/1960.yaml gjelder, og flyttes fra sesong 1959 til 1960. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1959-08-23-aalesunds-fk-molde-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1959-08-23 hører til sesongen 1959/60, som sluttabellen i data/standings/forstedivisjon/1960.yaml gjelder, og flyttes fra sesong 1959 til 1960. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1959-08-30-aalesunds-fk-braatt
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1959-08-30 hører til sesongen 1959/60, som sluttabellen i data/standings/forstedivisjon/1960.yaml gjelder, og flyttes fra sesong 1959 til 1960. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1959-09-06-hodd-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1959-09-06 hører til sesongen 1959/60, som sluttabellen i data/standings/forstedivisjon/1960.yaml gjelder, og flyttes fra sesong 1959 til 1960. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1959-09-20-skarbovik-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1959-09-20 hører til sesongen 1959/60, som sluttabellen i data/standings/forstedivisjon/1960.yaml gjelder, og flyttes fra sesong 1959 til 1960. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1959-09-27-aalesunds-fk-kfk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1959-09-27 hører til sesongen 1959/60, som sluttabellen i data/standings/forstedivisjon/1960.yaml gjelder, og flyttes fra sesong 1959 til 1960. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1959-10-04-langevag-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1959-10-04 hører til sesongen 1959/60, som sluttabellen i data/standings/forstedivisjon/1960.yaml gjelder, og flyttes fra sesong 1959 til 1960. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1960-07-31-framtid-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1960-07-31 hører til sesongen 1960/61, som sluttabellen i data/standings/forstedivisjon/1961.yaml gjelder, og flyttes fra sesong 1960 til 1961. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1960-08-06-aalesunds-fk-molde-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1960-08-06 hører til sesongen 1960/61, som sluttabellen i data/standings/forstedivisjon/1961.yaml gjelder, og flyttes fra sesong 1960 til 1961. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1960-08-12-herd-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1960-08-12 hører til sesongen 1960/61, som sluttabellen i data/standings/forstedivisjon/1961.yaml gjelder, og flyttes fra sesong 1960 til 1961. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1960-08-21-aalesunds-fk-kfk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1960-08-21 hører til sesongen 1960/61, som sluttabellen i data/standings/forstedivisjon/1961.yaml gjelder, og flyttes fra sesong 1960 til 1961. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1960-09-04-langevag-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1960-09-04 hører til sesongen 1960/61, som sluttabellen i data/standings/forstedivisjon/1961.yaml gjelder, og flyttes fra sesong 1960 til 1961. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1960-09-11-braatt-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1960-09-11 hører til sesongen 1960/61, som sluttabellen i data/standings/forstedivisjon/1961.yaml gjelder, og flyttes fra sesong 1960 til 1961. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1960-10-02-aalesunds-fk-framtid
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1960-10-02 hører til sesongen 1960/61, som sluttabellen i data/standings/forstedivisjon/1961.yaml gjelder, og flyttes fra sesong 1960 til 1961. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1960-10-09-molde-fk-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1960-10-09 hører til sesongen 1960/61, som sluttabellen i data/standings/forstedivisjon/1961.yaml gjelder, og flyttes fra sesong 1960 til 1961. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1960-10-16-aalesunds-fk-hodd
+    path: competition/season
+    change: mutate
+    reason: >
+      Landsdelsserien ble spilt høst–vår. Kampen 1960-10-16 hører til sesongen 1960/61, som sluttabellen i data/standings/forstedivisjon/1961.yaml gjelder, og flyttes fra sesong 1960 til 1961. Med flyttingen stemmer kamptallet i hver sesong med sluttabellen (14). Bare sesongnummer og mappe endres; kampens ID, dato og resultat er uendret. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1961-07-30-clausenengen-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Kampen 1961-07-30 er første kamp i maratonserien 1961/62 (høsten 1961 og hele 1962, 21 kamper), som sluttabellen i data/standings/forstedivisjon/1962.yaml gjelder. Den flyttes fra sesong 1961 til 1962. Da har 1961 de 14 kampene i 1960/61-tabellen og 1962 de 21 i maratontabellen. Bare sesongnummer og mappe endres. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1961-08-13-aalesunds-fk-hodd
+    path: competition/season
+    change: mutate
+    reason: >
+      Kampen 1961-08-13 er første kamp i maratonserien 1961/62 (høsten 1961 og hele 1962, 21 kamper), som sluttabellen i data/standings/forstedivisjon/1962.yaml gjelder. Den flyttes fra sesong 1961 til 1962. Da har 1961 de 14 kampene i 1960/61-tabellen og 1962 de 21 i maratontabellen. Bare sesongnummer og mappe endres. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1961-08-20-aalesunds-fk-skarbovik
+    path: competition/season
+    change: mutate
+    reason: >
+      Kampen 1961-08-20 er første kamp i maratonserien 1961/62 (høsten 1961 og hele 1962, 21 kamper), som sluttabellen i data/standings/forstedivisjon/1962.yaml gjelder. Den flyttes fra sesong 1961 til 1962. Da har 1961 de 14 kampene i 1960/61-tabellen og 1962 de 21 i maratontabellen. Bare sesongnummer og mappe endres. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1961-08-27-aalesunds-fk-langevag
+    path: competition/season
+    change: mutate
+    reason: >
+      Kampen 1961-08-27 er første kamp i maratonserien 1961/62 (høsten 1961 og hele 1962, 21 kamper), som sluttabellen i data/standings/forstedivisjon/1962.yaml gjelder. Den flyttes fra sesong 1961 til 1962. Da har 1961 de 14 kampene i 1960/61-tabellen og 1962 de 21 i maratontabellen. Bare sesongnummer og mappe endres. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1961-09-03-molde-fk-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Kampen 1961-09-03 er første kamp i maratonserien 1961/62 (høsten 1961 og hele 1962, 21 kamper), som sluttabellen i data/standings/forstedivisjon/1962.yaml gjelder. Den flyttes fra sesong 1961 til 1962. Da har 1961 de 14 kampene i 1960/61-tabellen og 1962 de 21 i maratontabellen. Bare sesongnummer og mappe endres. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1961-09-10-aalesunds-fk-braatt
+    path: competition/season
+    change: mutate
+    reason: >
+      Kampen 1961-09-10 er første kamp i maratonserien 1961/62 (høsten 1961 og hele 1962, 21 kamper), som sluttabellen i data/standings/forstedivisjon/1962.yaml gjelder. Den flyttes fra sesong 1961 til 1962. Da har 1961 de 14 kampene i 1960/61-tabellen og 1962 de 21 i maratontabellen. Bare sesongnummer og mappe endres. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1961-09-24-kfk-aalesunds-fk
+    path: competition/season
+    change: mutate
+    reason: >
+      Kampen 1961-09-24 er første kamp i maratonserien 1961/62 (høsten 1961 og hele 1962, 21 kamper), som sluttabellen i data/standings/forstedivisjon/1962.yaml gjelder. Den flyttes fra sesong 1961 til 1962. Da har 1961 de 14 kampene i 1960/61-tabellen og 1962 de 21 i maratontabellen. Bare sesongnummer og mappe endres. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1961-10-01-aalesunds-fk-skarbovik
+    path: competition/season
+    change: mutate
+    reason: >
+      Kampen 1961-10-01 er første kamp i maratonserien 1961/62 (høsten 1961 og hele 1962, 21 kamper), som sluttabellen i data/standings/forstedivisjon/1962.yaml gjelder. Den flyttes fra sesong 1961 til 1962. Da har 1961 de 14 kampene i 1960/61-tabellen og 1962 de 21 i maratontabellen. Bare sesongnummer og mappe endres. Magnus valgte omgrupperingen 11. desember 2026.
+  - entity: match
+    id: 1962-10-06-kvik-aalesunds-fk
+    path: competition/stage
+    change: mutate
+    reason: >
+      Kampen mot Kvik eller Gjøvik-Lyn høsten 1962 var opprykkskvalifisering etter at AaFK vant maratonserien 1961/62 (tabellen sier «promotion_playoff»), ikke seriekamp. Den står som regular_season og telles da med i sesongen, som da får 25 kamper mot tabellens 21. Stage endres til promotion_playoff, som for kvalifiseringen i 1951.
+  - entity: match
+    id: 1962-10-14-aalesunds-fk-kvik
+    path: competition/stage
+    change: mutate
+    reason: >
+      Kampen mot Kvik eller Gjøvik-Lyn høsten 1962 var opprykkskvalifisering etter at AaFK vant maratonserien 1961/62 (tabellen sier «promotion_playoff»), ikke seriekamp. Den står som regular_season og telles da med i sesongen, som da får 25 kamper mot tabellens 21. Stage endres til promotion_playoff, som for kvalifiseringen i 1951.
+  - entity: match
+    id: 1962-10-21-gjovik-lyn-aalesunds-fk
+    path: competition/stage
+    change: mutate
+    reason: >
+      Kampen mot Kvik eller Gjøvik-Lyn høsten 1962 var opprykkskvalifisering etter at AaFK vant maratonserien 1961/62 (tabellen sier «promotion_playoff»), ikke seriekamp. Den står som regular_season og telles da med i sesongen, som da får 25 kamper mot tabellens 21. Stage endres til promotion_playoff, som for kvalifiseringen i 1951.
+  - entity: match
+    id: 1962-11-04-aalesunds-fk-gjovik-lyn
+    path: competition/stage
+    change: mutate
+    reason: >
+      Kampen mot Kvik eller Gjøvik-Lyn høsten 1962 var opprykkskvalifisering etter at AaFK vant maratonserien 1961/62 (tabellen sier «promotion_playoff»), ikke seriekamp. Den står som regular_season og telles da med i sesongen, som da får 25 kamper mot tabellens 21. Stage endres til promotion_playoff, som for kvalifiseringen i 1951.
+  - entity: match
+    id: 1956-08-03-aalesunds-fk-rollon
+    path: file
+    change: delete_file
+    reason: >
+      Hjemmelaget er feil. Annonsen i Sunnmørsposten torsdag 2.8.1956 s. 3
+      (https://www.nb.no/items/967d569e7e5bb806060123ae37f63d43?page=2) lyder «Landsdelsserien
+      Rollon—AaFK på Aksla stadion fredag 3. august kl. 19,00», så Rollon arrangerte kampen. Begge
+      lagene spilte hjemmekampene på Aksla stadion, og returkampen 7. oktober var AaFKs hjemmekamp.
+      Lagene er en del av ID-en, så kampen føres på nytt som 1956-08-03-rollon-aalesunds-fk med
+      hjemme og borte byttet og alt annet uendret.
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1956/results/claimId=srcclaim-ff7ead93a6976ffbf2adcb53362009bf/matchId
+    change: mutate
+    reason: >
+      Påstanden «ÅFK—Rollon 0—0» peker på seriekampen 3. august 1956, som får ny ID når Rollon
+      føres som hjemmelag. Medlemsbladet skriver alltid ÅFK først.
+  - entity: match
+    id: 1955-06-05-aalesunds-fk-rollon
+    path: file
+    change: delete_file
+    reason: >
+      Datoen er feil. Referatet i Sunnmørsposten mandag 6.6.1955 s. 2 sier at NM-kampen i første
+      runde mellom AaFK og Rollon ble spilt på Aksla stadion «lørdag», altså 4. juni 1955. Datoen er
+      en del av ID-en, så kampen føres på nytt som 1955-06-04-aalesunds-fk-rollon med alt annet uendret.
+    sources:
+      - sourceId: sunnmorsposten-19550606-d722a0fd7209e7619b820218ec0cefe8
+        page: "2"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1955/results/claimId=srcclaim-91344d75735abca8eae12cce4b24fcd9/matchId
+    change: mutate
+    reason: >
+      Påstanden om NM-kampen mot Rollon 1955 peker på kampen 5. juni, som får ny ID når datoen
+      rettes til lørdag 4. juni. Medlemsbladet gir ingen dato selv.
+    sources:
+      - sourceId: sunnmorsposten-19550606-d722a0fd7209e7619b820218ec0cefe8
+        page: "2"
+  - entity: source_result
+    id: sunnmore-fotballkrets-arsrapport-1955
+    path: seasons/year=1955/results/claimId=srcclaim-d36fdc42f88958491c05d29350400750/matchId
+    change: mutate
+    reason: >
+      Påstanden om NM-kampen Aalesund–Rollon 2–0 peker på kampen 5. juni 1955, som får ny ID når
+      datoen rettes til lørdag 4. juni. Årsrapporten gir ingen dato selv.
+    sources:
+      - sourceId: sunnmorsposten-19550606-d722a0fd7209e7619b820218ec0cefe8
+        page: "2"
+  - entity: match
+    id: 1959-06-14-kvik-trondheim-aalesunds-fk
+    path: attendance
+    change: mutate
+    reason: >
+      Arkivet har 850 tilskuere. Referatet «Kvik heldigst med målsjansene» i Sunnmørsposten
+      15.6.1959 s. 6 (https://www.nb.no/items/7f8be8c06689c6f894bc20145f664542?page=5) skriver
+      «Bare 350 tilskuere». Tallet rettes til 350.
+  - entity: match
+    id: 1962-09-05-aalesunds-fk-sk-brann
+    path: away/score
+    change: mutate
+    reason: >
+      Omkampen i 4. runde av NM står som 1–2 etter ordinær tid. Sunnmørsposten 6.9.1962 s. 8
+      (https://www.nb.no/items/c95cb352395b21ae4609f6c06d04a847?page=7) sier at det stod 1–1 ved
+      full tid og at Rolf Birger «Pesen» Pedersen avgjorde i 1. ekstraomgangs 12. minutt. Bortelagets
+      mål etter 90 minutter rettes til 1, og ekstraomgangene føres som 0–1.

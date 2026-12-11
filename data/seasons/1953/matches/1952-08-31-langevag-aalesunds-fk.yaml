@@ -1,0 +1,61 @@
+id: 1952-08-31-langevag-aalesunds-fk
+date: 1952-08-31
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1953
+  stage: regular_season
+  round: 4
+  roundDerived: true
+home:
+  clubId: langevag
+  score: 3
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 2
+neutralVenue: false
+referee: Henningsen
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/11cf8af3011d74736d01817294c77dd7?page=2
+    date: 1952-09-01
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/11cf8af3011d74736d01817294c77dd7?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 1.9.1952 s. 3 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at kampen ble spilt på Langevågbanen «i går», søndag 31. august, og endte 3–3 etter 1–2 ved pause. Tidens Krav 1.9.1952 s. 6 har samme resultat. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/11cf8af3011d74736d01817294c77dd7?page=2
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1952-09-01, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "13"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1952 (s. 13) fører «ÅFK—Langevåg* 3—3» under «1. divisjon», merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

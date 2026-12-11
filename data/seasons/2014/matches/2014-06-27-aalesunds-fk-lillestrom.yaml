@@ -22,6 +22,7 @@ extraTime:
 venueId: color-line-stadion
 neutralVenue: false
 attendance: 2589
+referee: Kristoffer Helgerud
 events:
   - minute: 10
     type: substitution
@@ -71,7 +72,18 @@ events:
     player: Tommy Hoeiland
 lineups:
   home:
-    starters: []
+    starters:
+      - Sten Michael Grytebust
+      - Akeem Latifu
+      - Oddbjørn Lie
+      - Mikael Dyrestam
+      - Daniel Arnefjord
+      - Fredrik Carlsen
+      - Demar Phillips
+      - Fredrik Ulvestad
+      - Torbjørn Grytten
+      - Leke James
+      - Tor Hogne Aarøy
     subs:
       - Sakari Mattila
       - Jo Nymo Matland
@@ -80,18 +92,33 @@ lineups:
       - Andreas Lie
       - Henrik Roervik Bjoerdal
       - Thomas Skog Martinussen
-      - Sten Michael Grytebust
   away:
-    starters: []
+    starters:
+      - Arnold Origi Otieno
+      - Ruben Gabrielsen
+      - Magnar Ødegaard
+      - Frode Kippe
+      - Stian Ringstad
+      - Marius Lundemo
+      - Ohi Omoijuanfo
+      - Erik Mjelde
+      - Moryke Fofana
+      - Petter Vaagan Moen
+      - Erling Knudtzon
     subs:
       - Tommy Hoeiland
       - Anders Oestli
       - Fred Friday
       - Simen Kind Mikalsen
-      - Arnold Origi Otieno
       - Simen Nordermoen
       - Kenneth Udjus
-externalReports: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/23481e3dae256d0ba629f121f6e6ee26?page=65
+    date: 2014-06-28
+  - publisher: Aftenposten
+    url: https://www.nb.no/items/a8e0a1260b72fe14fbb8aa07d8563a95?page=49
+    date: 2014-06-28
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2014
     page: "39"
@@ -118,6 +145,22 @@ providers:
       - events
       - lineups
     note: "Kildestatus: AET"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a8e0a1260b72fe14fbb8aa07d8563a95?page=49
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - lineups.home
+      - lineups.away
+      - externalReports
+    note: "Startellevere lest i resultatboksen i Aftenposten 2014-06-28, side 50, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket: «Lagene», begge i 4-4-2, med bytter. Resultat 1–3 e.o. (0–0), 2589 tilskuere og målrekka stemmer med arkivet. Aftenposten har byttene i 67. og 82. minutt der FotMob har 66. og 81. Ingen avistekst er lagret."
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/23481e3dae256d0ba629f121f6e6ee26?page=65
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - externalReports
+    note: "Kampfakta i Sunnmørsposten 2014-06-28, side 66: AaFK–Lillestrøm 1–3 e.o. (0–0), Color Line stadion, 2589 tilskuere, dommer Kristoffer Helgerud, Lier. Boksen har ikke lagene. Ingen avistekst er lagret."
 confidence: probable
 conflicts: []
 tags: []

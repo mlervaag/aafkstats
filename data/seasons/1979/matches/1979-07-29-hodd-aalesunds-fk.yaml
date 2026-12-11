@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1979
   stage: regular_season
+  round: 12
+  roundDerived: true
 home:
   clubId: hodd
   score: 3
@@ -14,8 +16,27 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 1
+venueId: hoddvoll-stadion
 neutralVenue: false
-events: []
+attendance: 1500
+referee: Viglund Rimolsrønning
+events:
+  - minute: 16
+    type: goal
+    team: away
+    player: Eivind Syversen
+  - minute: 36
+    type: penalty_goal
+    team: home
+    player: Idar Vattøy
+  - minute: 77
+    type: goal
+    team: home
+    player: Jan Arild Roppen
+  - minute: 90
+    type: goal
+    team: home
+    player: Bjørn Seljeset
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/e2f1010e31f46c825bf27b781a75b3c9?page=5
@@ -29,11 +50,14 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e2f1010e31f46c825bf27b781a75b3c9?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1979-07-30, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
     page: "3"
@@ -53,4 +77,8 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 1500
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

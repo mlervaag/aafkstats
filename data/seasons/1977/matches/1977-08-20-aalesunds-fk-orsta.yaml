@@ -6,23 +6,43 @@ competition:
   id: andredivisjon
   season: 1977
   stage: regular_season
+  round: 13
+  roundDerived: true
 home:
   clubId: aalesunds-fk
-  score: 0
-  halfTimeScore: null
+  score: 1
+  halfTimeScore: 0
 away:
   clubId: orsta
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
-externalReports: []
-providers: []
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+referee: Arne Thrana
+events:
+  - minute: 78
+    type: penalty_goal
+    team: home
+    player: Stan Williams
+  - type: penalty_goal
+    team: away
+    player: Stein Aam
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/43c17379ab23f506d68ab8fcc8722f56?page=5
+    date: 1977-08-22
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/43c17379ab23f506d68ab8fcc8722f56?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1977-08-22, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1977-f5fc
     page: "10"
@@ -38,4 +58,9 @@ sources:
       - status
       - home.score
       - away.score
-    note: "Sesongoversiktens seriekamper (s. 11) fører kampen mot Ørsta hjemme med 0–1 sett fra AaFK."
+    note: Sesongoversikten (s. 11) fører høstkampen mot Ørsta hjemme med 1–1. Sunnmørsposten 22.8.1977 s. 6 har samme resultat.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

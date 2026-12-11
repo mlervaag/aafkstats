@@ -24,6 +24,8 @@ penaltyShootout:
   away: 6
 venueId: color-line-stadion
 neutralVenue: false
+referee: Mohammad Usman Aslam
+attendance: 1400
 events:
   - minute: 25
     type: goal
@@ -121,6 +123,13 @@ providers:
       - events
       - lineups
     note: "Kildestatus: Pen"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=8379382
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+      - attendance
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2023
     page: "48"

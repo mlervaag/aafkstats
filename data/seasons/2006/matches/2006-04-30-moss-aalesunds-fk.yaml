@@ -28,10 +28,25 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
+  - minute: 68
+    type: substitution
+    team: home
+    player: Tor Erik Moen
+    playerOff: Jon André Fredriksen
+  - minute: 68
+    type: substitution
+    team: home
+    player: Steffen Lilleng
+    playerOff: Lars Herbert Nordgård
   - minute: 79
     type: goal
     team: away
     player: Tor Hogne Aarøy
+  - minute: 81
+    type: substitution
+    team: home
+    player: Knut Hovel Heiaas
+    playerOff: Tom Reidar Haraldsen
   - minute: 83
     type: goal
     team: away
@@ -41,6 +56,27 @@ events:
     team: away
     player: Joakim Austnes
 lineups:
+  home:
+    starters:
+      - Erik Holtan
+      - John Muiruri
+      - Fabien Serge Vidalon
+      - Tom Reidar Haraldsen
+      - Amin Soleiman Askar
+      - Christian Michelsen
+      - Lars Herbert Nordgård
+      - Gard Kristiansen
+      - Steffen Nystrøm
+      - Jon André Fredriksen
+      - Tommy Edvardsen
+    subs:
+      - Joacim Lund Heier
+      - Henning Alexander Forsberg
+      - Knut Hovel Heiaas
+      - Jonas Krogstad
+      - Steffen Lilleng
+      - Anders Juliussen
+      - Tor Erik Moen
   away:
     starters:
       - Andreas Lie
@@ -99,6 +135,15 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Moss Avis 2006-05-02, side 20, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om fire av målminuttene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3486846
+    retrievedAt: 2026-12-11
+    fields:
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources: []
 confidence: probable
 conflicts:

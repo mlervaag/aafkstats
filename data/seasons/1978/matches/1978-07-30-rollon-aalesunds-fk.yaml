@@ -6,6 +6,8 @@ competition:
   id: andredivisjon
   season: 1978
   stage: regular_season
+  round: 10
+  roundDerived: true
 home:
   clubId: rollon
   score: 0
@@ -17,7 +19,10 @@ away:
 neutralVenue: false
 attendance: 700
 referee: Kjartan Mork
-events: []
+events:
+  - type: goal
+    team: away
+    player: Jan Refsnes
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/c24ddeb806571abc227141bf5de710e5?page=7
@@ -44,6 +49,12 @@ providers:
       - attendance
       - referee
       - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1978-07-31, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c24ddeb806571abc227141bf5de710e5?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - events
     note: Lest i faksimile av Sunnmørsposten 1978-07-31, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed

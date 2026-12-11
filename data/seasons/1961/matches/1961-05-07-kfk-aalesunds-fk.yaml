@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1961
   stage: regular_season
+  round: 11
+  roundDerived: true
 home:
   clubId: kfk
   score: 3
@@ -17,7 +19,32 @@ away:
 venueId: atlanten
 neutralVenue: false
 referee: Nils Henriksen
-events: []
+events:
+  - minute: 16
+    type: goal
+    team: home
+    player: Kjell Larsen
+  - minute: 35
+    type: goal
+    team: home
+    player: Kjell Larsen
+  - type: goal
+    team: away
+    player: Arne Finsnes
+  - minute: 38
+    type: goal
+    team: home
+    note: Ikke navngitt; avisen mener det var offside.
+  - minute: 43
+    type: goal
+    team: away
+    player: Kjell Iversen
+  - type: goal
+    team: away
+    player: Rolf Sperre
+  - type: goal
+    team: away
+    player: Bror Johansen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/89e7262c51715862f7183904afebefed?page=5
@@ -45,6 +72,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1961-05-08, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/89e7262c51715862f7183904afebefed?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 8.5.1961 s. 6 («ÅFK snudde 1–3 til 4–3!») 11. desember 2026. KFKs Kjell Larsen scoret etter 16 og 35 minutter, Finsnes reduserte etter samarbeid med Bror, KFK fikk inn nr. 3 sju minutter før pause (skytter ikke navngitt), og Kjell Iversen gjorde 2–3 i det 43. minutt. Etter pause utliknet Rolf Sperre etter kryssball fra Finsnes, og Bror Johansen stanget inn seiersmålet på corner fra Sperre.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1961-a9f8
     page: "36"

@@ -1,0 +1,78 @@
+id: 1953-09-20-langevag-aalesunds-fk
+date: 1953-09-20
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1954
+  stage: regular_season
+  round: 6
+  roundDerived: true
+home:
+  clubId: langevag
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+neutralVenue: false
+referee: Sverre Myklebust
+events:
+  - type: goal
+    team: home
+  - minute: 65
+    type: goal
+    team: away
+    player: Karsten Nedregård
+  - type: goal
+    team: away
+    player: Trygve Olsen
+  - type: goal
+    team: home
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d794268cd0b0cbd2933fd517b6add6b4?page=1
+    date: 1953-09-21
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d794268cd0b0cbd2933fd517b6add6b4?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 21.9.1953 s. 2 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at landsdelsseriekampen ble spilt i Langevåg «i går», søndag 20. september, og endte 2–2 etter 1–0 til Langevåg ved pause. Tidens Krav 21.9.1953 s. 1 har samme resultat. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d794268cd0b0cbd2933fd517b6add6b4?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1953-09-21, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d794268cd0b0cbd2933fd517b6add6b4?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 21.9.1953 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Langevåg scoret 1. omgangs eneste mål, Karsten Nedregård utlignet etter 20 minutter av 2. omgang (ført som 65.), Trygve Olsen satte 2–1 like etter med et langskudd etter soloraid, og Langevåg utlignet til 2–2. Langevågs målscorere er ikke navngitt.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "13"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1953 (s. 13) fører «ÅFK—Langevåg* 2—2» under «1. divisjon», merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -170,6 +170,13 @@ export const matchCompetition = z
     stage: stage.default("regular_season"),
     /** Serierunde eller cuprunde. */
     round: z.number().int().positive().optional(),
+    /**
+     * Runden er avledet av kamprekkefølgen i sesongen, ikke oppgitt i en kilde.
+     * Brukes for eldre serier der avisene ikke trykket rundenummer: kamp nummer N
+     * etter dato får runde N. Rekkefølgen er sikker, men nummeret kan avvike fra
+     * terminlista når kamper ble flyttet.
+     */
+    roundDerived: z.literal(true).optional(),
     /** For tokampsoppgjør: 1 eller 2. */
     leg: z.number().int().min(1).max(2).optional(),
     groupName: z.string().optional(),

@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1953
   stage: regular_season
+  round: 10
+  roundDerived: true
 home:
   clubId: aalesunds-fk
   score: 1
@@ -17,7 +19,17 @@ away:
 venueId: aksla-stadion
 neutralVenue: false
 referee: Reidar Borch Walderhaug
-events: []
+events:
+  - minute: 30
+    type: goal
+    team: away
+  - minute: 40
+    type: goal
+    team: away
+  - minute: 70
+    type: goal
+    team: home
+    player: Karsten Nedregård
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/60a78ec1499cabfeba60cc66106c2619?page=1
@@ -47,6 +59,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1953-05-04, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ec2bab76b7b4d7223ce05d3b68e404aa?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 4.5.1953 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Molde scoret etter halvtimen på frispark inne i AaFKs straffefelt og igjen etter 40 min. (skyttere ikke navngitt). 25 min. ut i 2. omgang reduserte Nedregård til 2–1 (ført som 70.).
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"

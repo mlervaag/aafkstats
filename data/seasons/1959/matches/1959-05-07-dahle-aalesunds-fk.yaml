@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1959
   stage: regular_season
+  round: 11
+  roundDerived: true
 home:
   clubId: dahle
   score: 0
@@ -15,7 +17,11 @@ away:
   score: 1
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 66
+    type: goal
+    team: away
+    player: Jarle Kristoffersen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/caf3b3ba501af2928095bced072aff97?page=1
@@ -26,6 +32,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/caf3b3ba501af2928095bced072aff97?page=1
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 8.5.1959 s. 2 («Dårlig kamp Dahle–AaFK») 11. desember 2026. ÅFKs seiersmål kom etter 21 minutter av 2. omgang ved senterløper Jarle Kristoffersen.
 confidence: confirmed
 conflicts: []
 tags: []

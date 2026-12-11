@@ -6,19 +6,37 @@ competition:
   id: forstedivisjon
   season: 1979
   stage: regular_season
+  round: 22
+  roundDerived: true
 home:
   clubId: aalesunds-fk
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: lyn
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+referee: Per Berge
+events:
+  - minute: 25
+    type: goal
+    team: away
+    player: Jon Kåre Storås
+  - minute: 65
+    type: goal
+    team: away
+    player: John Helge Aam
+  - type: goal
+    team: home
+    player: Bjørn Hatlø
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/ccae94a38af8f0261942c28126c44573?page=6
+    date: 1979-10-08
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ccae94a38af8f0261942c28126c44573?page=7
     date: 1979-10-08
 providers:
   - providerId: nasjonalbiblioteket
@@ -26,11 +44,17 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ccae94a38af8f0261942c28126c44573?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1979-10-08, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
     page: "3"
@@ -47,3 +71,8 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

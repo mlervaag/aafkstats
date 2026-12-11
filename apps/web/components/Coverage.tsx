@@ -231,6 +231,8 @@ function coverageExplanation(season: SeasonSummary): string {
     case "complete":
       return `${season.coverageEvidence === "rounds_and_standings"
         ? `Sluttabellen sier at AaFK spilte ${season.expectedMatches} kamper, og arkivet har like mange, med hver runde fra første til siste.`
+        : season.coverageEvidence === "derived_rounds_and_standings"
+        ? `Sluttabellen sier at AaFK spilte ${season.expectedMatches} kamper, og arkivet har like mange. Kildene oppgir ikke rundenummer, så rundene er nummerert etter kamprekkefølgen.`
         : `Arkivet har hver runde fra første til siste, ${season.expectedMatches} kamper, som er det omfanget sesongfila oppgir.`
       } Merket gjelder kamplista i serien, ikke hvor mye som står på hver kamp.`;
     case "partial":

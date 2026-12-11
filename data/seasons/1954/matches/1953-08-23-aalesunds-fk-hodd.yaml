@@ -1,0 +1,87 @@
+id: 1953-08-23-aalesunds-fk-hodd
+date: 1953-08-23
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1954
+  stage: regular_season
+  round: 3
+  roundDerived: true
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 2
+away:
+  clubId: hodd
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Arthur Johannessen
+events:
+  - minute: 4
+    type: goal
+    team: home
+    player: Tobben Aarøe
+  - minute: 35
+    type: goal
+    team: home
+    player: Tobben Aarøe
+  - type: goal
+    team: home
+    player: Trygve Olsen
+  - type: goal
+    team: away
+externalReports:
+  - publisher: Sunnmørsposten
+    title: 3—1 over Hødd på sin gode 1. omgang. ÅFK-HØDD 3—1
+    url: https://www.nb.no/items/dd7a9b1eb4db00a7752eebc9aa569ae4?page=1
+    date: 1953-08-24
+  - publisher: Sunnmørsposten
+    title: AaFK viste også positive ting mot Hødd og klarte biffen på Aksla med 3—1
+    url: https://www.nb.no/items/16c876c294fc004bdf165ac9d678c782?page=3
+    date: 1953-08-25
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dd7a9b1eb4db00a7752eebc9aa569ae4?page=1
+    retrievedAt: 2026-08-21
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dd7a9b1eb4db00a7752eebc9aa569ae4?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+    note: Lest i faksimile av Sunnmørsposten 1953-08-24, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dd7a9b1eb4db00a7752eebc9aa569ae4?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 24.8.1953 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Ytre høyre Tobben Aarøe scoret etter fire minutter og igjen 10 min. før pause, Trygve Olsen satte 3–0 midt i 2. omgang, og like før slutt fikk Hødd ballen i nettet etter at en AaFK-forsvarer hadde siste fot på den (ført som Hødd-mål uten navn).
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "13"
+    fields:
+      - home.score
+      - away.score
+    note: 1. divisjon. trykt «ÅFK—Hødd 3—1».
+  - sourceId: sunnmorsposten-19530824-dd7a9b1eb4db00a7752eebc9aa569ae4
+    page: "2"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: Landsdelsseriekamp (1. divisjon Møre) spilt på Aksla stadion søndag 23. august 1953.

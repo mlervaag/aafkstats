@@ -6,6 +6,8 @@ competition:
   id: andredivisjon
   season: 1980
   stage: regular_season
+  round: 8
+  roundDerived: true
 home:
   clubId: clausenengen
   score: 0
@@ -14,10 +16,26 @@ away:
   clubId: aalesunds-fk
   score: 4
   halfTimeScore: 3
-neutralVenue: false
 venueId: atlanten
+neutralVenue: false
 referee: Werner Strand
-events: []
+events:
+  - minute: 5
+    type: goal
+    team: away
+    player: Harald Thorsen
+  - minute: 11
+    type: goal
+    team: away
+    player: Bjørn Hatlø
+  - minute: 40
+    type: goal
+    team: away
+    player: Terje Eriksen
+  - minute: 52
+    type: goal
+    team: away
+    player: Stan Williams
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/6886d13b166bf561a8e677d7451179a2?page=7
@@ -38,9 +56,15 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Tidens Krav 9.6.1980 s. 8 av en assistent 8. desember 2026. Faktaboksen fører CFK–Aalesund 0–4, 0–3 ved pause, og referatet under sier at Aalesund gjestet Atlanten «søndag», 8. juni. Målene kom etter 5, 11 og 40 minutter, og det fjerde etter 52 minutter. Dommer var Werner Strand, Nordlandet. Tilskuertallet er ikke oppgitt. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6886d13b166bf561a8e677d7451179a2?page=7
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1980-06-09, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

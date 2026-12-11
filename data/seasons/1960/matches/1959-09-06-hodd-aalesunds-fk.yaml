@@ -1,0 +1,71 @@
+id: 1959-09-06-hodd-aalesunds-fk
+date: 1959-09-06
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1960
+  stage: regular_season
+  round: 6
+  roundDerived: true
+home:
+  clubId: hodd
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 2
+neutralVenue: false
+events:
+  - minute: 10
+    type: goal
+    team: away
+    player: Torbjørn Østrem
+    note: Frispark fra 16-meteren.
+  - minute: 44
+    type: goal
+    team: away
+    player: Torbjørn Østrem
+    note: Frispark fra 16-meteren.
+  - type: goal
+    team: away
+    note: Etter møljespill foran Hødds mål midt i 2. omgang; skytteren er ikke navngitt.
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/0be444bb4aa78b79714e647eee38abd6?page=5
+    date: 1959-09-07
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0be444bb4aa78b79714e647eee38abd6?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 7.9.1959 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at to frisparkmål ga ÅFK 2–0-ledelse mot Hødd «i Ulsteinvik søndag», 6. september, etter 10 og 44 minutter. Overskriften fører 3–0 til ÅFK. Tidens Krav 7.9.1959 s. 2 har resultatet, men ikke dagen. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0be444bb4aa78b79714e647eee38abd6?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 7.9.1959 s. 6 («ÅFK beviste at godt forsvar er farlig angrep: 3–0 mot Hødd») 11. desember 2026. Torbjørn Østrem scoret på frispark etter 10 og 44 minutter; det tredje målet kom etter møljespill midt i 2. omgang uten at skytteren nevnes."
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Hødd 3–0 som bortekamp i landsdelsserien 1959/60, høstomgangen.

@@ -1,0 +1,58 @@
+id: 1971-05-01-molde-fk-aalesunds-fk
+date: 1971-05-01
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1971
+  stage: regular_season
+  round: 1
+  roundDerived: true
+home:
+  clubId: molde-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+neutralVenue: false
+attendance: 2317
+referee: Bjørn Eriksen
+events:
+  - minute: 26
+    type: goal
+    team: away
+    player: Kjell Havnevik
+externalReports:
+  - publisher: Romsdals Budstikke
+    url: https://www.nb.no/items/5fd3432304b9d6df9fec9ee434adb54c?page=4
+    date: 1971-05-03
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5fd3432304b9d6df9fec9ee434adb54c?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Romsdals Budstikke mandag 3.5.1971 s. 5 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gjelder «2.divisjonspremieren» mellom Molde FK og AaFK, som AaFK vant 1–0 på mål av Kjell Havnevik etter 26 minutter. Pausestillingen 0–1 følger av at det var kampens eneste mål. Dommer var Bjørn Eriksen, Brage, og det var 2317 betalende tilskuere, «slett ikke verst på en 1. mai», altså lørdag 1. mai. Sunnmørsposten 3.5.1971 finnes ikke hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b67b83480fe66aae8861098b30b6ad82?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.score
+      - away.score
+    note: Tabellen for 2. divisjon avdeling B i Sunnmørsposten 18.5.1971 s. 6 viser ÅFK med tre kamper, to seire og 2–0 i mål etter Eidsvold Turn–ÅFK 0–1 16. mai. Sammen med AaFK–Aurskog 0–0 9. mai gir det 1–0 i Molde. Romsdals Budstikke 15.5.1971 s. 12 sier at det var 2300 tilskuere mot Aalesund. Ingen avistekst er lagret.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []

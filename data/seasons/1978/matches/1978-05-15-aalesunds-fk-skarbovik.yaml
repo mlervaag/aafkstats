@@ -6,6 +6,8 @@ competition:
   id: andredivisjon
   season: 1978
   stage: regular_season
+  round: 3
+  roundDerived: true
 home:
   clubId: aalesunds-fk
   score: 7
@@ -14,13 +16,47 @@ away:
   clubId: skarbovik
   score: 1
   halfTimeScore: 0
-neutralVenue: false
 venueId: kramyra-stadion
+neutralVenue: false
+attendance: 1400
 referee: Per Berge
-events: []
+events:
+  - minute: 1
+    type: goal
+    team: home
+    player: Reidar Vågnes
+  - minute: 12
+    type: own_goal
+    team: home
+  - minute: 13
+    type: goal
+    team: home
+    player: Kjell Tynes
+  - minute: 28
+    type: goal
+    team: home
+    player: Arne Grønvik
+  - minute: 40
+    type: goal
+    team: home
+    player: Svein Viddal
+  - minute: 54
+    type: own_goal
+    team: home
+  - minute: 58
+    type: penalty_goal
+    team: away
+    player: Steinar Larsen
+  - minute: 61
+    type: goal
+    team: home
+    player: Helge Nøstdahl
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/44dd2a0f8e3430033e7d77e61fc6ddab?page=6
+    date: 1978-05-16
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6f46b19471c364ffb5723f175dd32c65?page=10
     date: 1978-05-16
 providers:
   - providerId: nasjonalbiblioteket
@@ -38,9 +74,17 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Tidens Krav 16.5.1978 s. 7 og 16 av en assistent 8. desember 2026. Referatet sier at Aalesund slo Skarbøvik 7–1 på Kråmyra «i går», og at det sto 5–0 ved pause. Avisen kom ikke ut mandag 15. mai, 2. pinsedag, og utgaven 16. mai er en tirsdag, så «i går» er mandag 15. mai. Tippekupongen på s. 16 fører kampen med kampdager 13.–15. mai, og det stemmer. Referatet fortsetter på s. 16, der Per Berge, Goma, er oppgitt som dommer. Tilskuertallet er ikke oppgitt. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6f46b19471c364ffb5723f175dd32c65?page=10
+    retrievedAt: 2026-12-10
+    fields:
+      - attendance
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1978-05-16, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: confirmed
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-sources: []

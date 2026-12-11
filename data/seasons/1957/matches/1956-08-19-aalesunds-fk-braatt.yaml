@@ -1,0 +1,62 @@
+id: 1956-08-19-aalesunds-fk-braatt
+date: 1956-08-19
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1957
+  stage: regular_season
+  round: 2
+  roundDerived: true
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+away:
+  clubId: braatt
+  score: 2
+  halfTimeScore: null
+neutralVenue: false
+venueId: aksla-stadion
+events:
+  - minute: 60
+    type: goal
+    team: away
+  - type: goal
+    team: home
+    player: Jan Larsen
+  - type: goal
+    team: home
+    player: Jan Larsen
+  - minute: 80
+    type: goal
+    team: away
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/867302b18136a2d30cc6c557c42216a9?page=1
+    date: 1956-08-20
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/867302b18136a2d30cc6c557c42216a9?page=1
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 20.8.1956 s. 2 av en assistent 8. desember 2026. Overskriften sier at Braatt spilte uavgjort 2–2 mot Ålesund «på Aksla», og referatet omtaler «kampen på Stadion i går», søndag 19. august. Resultatspalten på samme side fører Ålesund–Braatt 2–2. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6c8a954e78462194c98565773b88293e?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 20.8.1956 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. I 15. minutt av 2. omgang tok Braatt ledelsen på et oppløp (ført som 60.). Indre venstre Jan Larsen scoret to ganger i løpet av tre minutter etter knapt en halvtime av omgangen, etter forarbeid av Karsten Nedregård og Asbjørn Ystenes. Braatt utlignet da det gjensto 10 minutter. Braatts skyttere er ikke navngitt.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources: []

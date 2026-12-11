@@ -26,50 +26,55 @@ events:
     player: Haraldur Gudmundsson
 lineups:
   home:
-    starters: []
-    subs:
-      - Christian Myklebust
-      - Daniel Arnefjord
-      - Demar Phillips
-      - Edvard Skagestad
+    formation: 4-2-1-3
+    starters:
+      - Sten Michael Grytebust
       - Enar Jääger
-      - Fredrik Carlsen
-      - Fredrik Ulvestad
-      - Jason Morrison
-      - Jo Nymo Matland
-      - Jonas Sandqvist
       - Jonatan Tollås Nation
+      - Daniel Arnefjord
+      - Jo Nymo Matland
+      - Jason Morrison
+      - Peter Orry Larsen
+      - Michael Barrantes
       - Kjell Rune Sellin
       - Magnus Sylling Olsen
-      - Michael Barrantes
-      - Peter Orry Larsen
+      - Demar Phillips
+    subs:
+      - Christian Myklebust
+      - Edvard Skagestad
+      - Fredrik Carlsen
+      - Fredrik Ulvestad
+      - Jonas Sandqvist
       - Sander Post
       - Solomon Okoronkwo
-      - Sten Michael Grytebust
     coach: Kjetil Rekdal
   away:
-    starters: []
-    subs:
+    formation: 4-4-2
+    starters:
       - Alexander Lund Hansen
-      - Amin Nouri
       - Avni Pepa
-      - Bård Borgersen
-      - Christer Kleiven
-      - Ernest Asante
-      - Espen Børufsen
-      - Espen Knudsen
-      - Espen Søgård
       - Haraldur Gudmundsson
       - Jesper Mathisen
+      - Rolf Daniel Vikstøl
+      - Ernest Asante
+      - Oladapo Olufemi
+      - Espen Søgård
+      - Solomon James Owello
+      - Espen Børufsen
+      - Olav Tuelo Johannesen
+    subs:
+      - Amin Nouri
+      - Bård Borgersen
+      - Christer Kleiven
+      - Espen Knudsen
       - Kenneth Høie
       - Øyvind Gausdal
-      - Oladapo Olufemi
-      - Olav Tuelo Johannesen
       - Ole Martin Årst
-      - Rolf Daniel Vikstøl
-      - Solomon James Owello
     coach: Mons Ivar Mjelde
-externalReports: []
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/52c1b6fda2b56120278031f8d133961b?page=34
+    date: 2011-09-23
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-start/2ryd31#1100081
@@ -97,6 +102,14 @@ providers:
       - attendance
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/52c1b6fda2b56120278031f8d133961b?page=34
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+      - lineups.home
+      - lineups.away
+    note: Lest i faksimile av Sunnmørsposten 2011-09-23, side 35, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2011
     page: "36"

@@ -1,0 +1,77 @@
+id: 1959-08-30-aalesunds-fk-braatt
+date: 1959-08-30
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1960
+  stage: regular_season
+  round: 5
+  roundDerived: true
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: null
+away:
+  clubId: braatt
+  score: 1
+  halfTimeScore: null
+neutralVenue: false
+venueId: aksla-stadion
+attendance: 1400
+events:
+  - minute: 1
+    type: goal
+    team: home
+    player: Furseth
+    note: Retur etter Iversens skudd i stanga.
+  - type: penalty_goal
+    team: away
+    note: Straffe for hands på Østrem; skytteren er ikke navngitt.
+  - type: own_goal
+    team: home
+    note: Braatts høyre back sendte Finsnes' innlegg mellom egen keepers ben.
+  - type: goal
+    team: home
+    player: Jarle Kristoffersen
+  - type: goal
+    team: home
+    player: Arne Finsnes
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/803e9eb0f7b9c4cfb3506c7b894c0cf4?page=1
+    date: 1959-08-31
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/803e9eb0f7b9c4cfb3506c7b894c0cf4?page=1
+    retrievedAt: 2026-12-07
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - attendance
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 31.8.1959 s. 2. Referatet sier at 1400 tilskuere så kampen på Aksla stadion «i går», søndag 30. august. Resultatspalten på samme side fører Ålesund–Braatt 4–1. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b2db3817a8bbfb42f38ebb3886eb620e?page=7
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 31.8.1959 s. 8 («ÅFK laget Braatt-sjø på Stadion: 4–1») 11. desember 2026. Furseth (fornavn ikke gitt) scoret på retur i 1. minutt, Braatt utliknet på straffe, Braatts høyre back styrte Finsnes' innlegg i eget mål, og etter pause scoret «Jarle» på ytre venstre (Jarle Kristoffersen) og Arne Finsnes."
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Braatt 4–1 i landsdelsserien 1959/60, høstomgangen. Raden ble rettet til dette resultatet 7. desember 2026.

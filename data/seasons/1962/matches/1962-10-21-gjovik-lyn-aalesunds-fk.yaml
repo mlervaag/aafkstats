@@ -5,7 +5,7 @@ status: played
 competition:
   id: forstedivisjon
   season: 1962
-  stage: regular_season
+  stage: promotion_playoff
 home:
   clubId: gjovik-lyn
   score: 1
@@ -15,7 +15,15 @@ away:
   score: 1
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 20
+    type: goal
+    team: away
+    player: Kjell Iversen
+  - minute: 22
+    type: goal
+    team: home
+    player: Solbrækken
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/8b1bf6508899704c12d95bd7e9532881?page=2
@@ -46,6 +54,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c09e06c519691d61cff780d3c0d91083?page=2
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 22.10.1962 s. 3 («Første Elite-duellen i Oppland – Gjøvik-Lyn heldig som fikk 1–1») 11. desember 2026. Etter 20 minutter avsluttet Kjell Iversen et pent samarbeid med et skudd i vinkelen, og Gjøvik/Lyns ytre venstre Solbrækken utliknet etter 22 minutter med et hardt skudd under tverrliggeren.
 confidence: probable
 conflicts: []
 tags: []

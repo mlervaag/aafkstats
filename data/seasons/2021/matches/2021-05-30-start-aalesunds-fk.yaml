@@ -18,6 +18,8 @@ away:
   halfTimeScore: 0
 venueId: sor-arena
 neutralVenue: false
+attendance: 0
+referee: Mohammad Usman Aslam
 events:
   - minute: 29
     type: yellow_card
@@ -144,6 +146,18 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=7809493
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+    note: Lest fra NFFs kampside på fotball.no (Kampdetaljer og Dommere) i nettleser, etter beslutning fra prosjekteier 2026-12-11. Bare felt som sto tomme er fylt.
+  - providerId: aafk-no
+    url: https://www.aafk.no/nyheter/senket-av-to-langskudd
+    retrievedAt: 2026-12-11
+    fields:
+      - attendance
+    note: "Klubbens kampreferat 30.05.2021: «På grunn av strenge smittevernregler i Kristiansand og omegn var det ikke åpnet for publikummere». IK Starts billettinformasjon (ikstart.no, rettet 28.05.2021) sier også at kampen ble spilt uten publikum. Derfor 0."
 sources: []
 confidence: probable
 conflicts: []

@@ -18,6 +18,8 @@ away:
   halfTimeScore: 3
 venueId: byasen-arena
 neutralVenue: false
+referee: Bendik Haarberg
+attendance: 286
 events:
   - minute: 12
     type: goal
@@ -39,21 +41,109 @@ events:
     type: goal
     team: away
     player: Kristoffer Ødemarksbakken
+  - minute: 63
+    type: substitution
+    team: home
+    player: Per Siavash Jamehdar
+    playerOff: Martin Mork Breivik
+  - minute: 63
+    type: substitution
+    team: home
+    player: Stian Westavik Ludvigsen
+    playerOff: Brede Frøysa
+  - minute: 70
+    type: substitution
+    team: away
+    player: Sebastian Berntsen
+    playerOff: Alexander Stølås
+  - minute: 70
+    type: substitution
+    team: away
+    player: Henrik Melland
+    playerOff: Erlend Segberg
   - minute: 75
     type: goal
     team: away
     player: Kristoffer Barmen
+  - minute: 75
+    type: substitution
+    team: home
+    player: Pål Martin Benum
+    playerOff: Alexander Øyangen Johansen
+  - minute: 75
+    type: substitution
+    team: home
+    player: Jonas Næss Nilsen
+    playerOff: Jonas Lian Horten
   - minute: 80
     type: goal
     team: away
     player: Kristoffer Barmen
+  - minute: 82
+    type: substitution
+    team: home
+    player: Elias Røsten
+    playerOff: Patrick Singstad Johansen
+  - minute: 82
+    type: substitution
+    team: away
+    player: Kristoffer Strand Ødven
+    playerOff: Kristoffer Barmen
+  - minute: 82
+    type: substitution
+    team: away
+    player: Eivind Strømsheim Kolve
+    playerOff: Bjørn Martin Kristensen
+  - minute: 90
+    type: substitution
+    team: away
+    player: Iver Krogh Hagen
+    playerOff: Trace Murray
 lineups:
   home:
-    starters: []
-    subs: []
+    starters:
+      - Sondre Kroglund
+      - Joakim Barstad
+      - Lars Valderhaug
+      - Sander Halgunset
+      - Alexander Øyangen Johansen
+      - Preben Magnus Westgård Mohaug
+      - Martin Mork Breivik
+      - Brede Frøysa
+      - Jonas Lian Horten
+      - Patrick Singstad Johansen
+      - Mats Romsdalen
+    subs:
+      - Gard Rueda Trollskar
+      - Pål Martin Benum
+      - Brage Fjellheim Wiik
+      - Per Siavash Jamehdar
+      - Stian Westavik Ludvigsen
+      - Gisle Myrle
+      - Elias Røsten
+      - Heine Enger Kleiven
+      - Jonas Næss Nilsen
   away:
-    starters: []
-    subs: []
+    starters:
+      - Michael Lansing
+      - Jeppe Arctander Moe
+      - Simen Haram
+      - Stian Aarønes Holte
+      - Trace Murray
+      - Erlend Segberg
+      - Kristoffer Barmen
+      - Alexander Stølås
+      - Kristoffer Ødemarksbakken
+      - Markus Seehusen Karlsbakk
+      - Bjørn Martin Kristensen
+    subs:
+      - Tor Erik Valderhaug Larsen
+      - Kristoffer Strand Ødven
+      - Sebastian Berntsen
+      - Henrik Melland
+      - Henrik Andreassen Olset
+      - Eivind Strømsheim Kolve
+      - Iver Krogh Hagen
 externalReports: []
 providers:
   - providerId: fotmob
@@ -75,6 +165,17 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=8378753
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+      - attendance
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2023
     page: "48"

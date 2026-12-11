@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1962
   stage: regular_season
+  round: 19
+  roundDerived: true
 home:
   clubId: molde-fk
   score: 1
@@ -14,7 +16,25 @@ away:
   clubId: aalesunds-fk
   score: 5
   halfTimeScore: null
-events: []
+events:
+  - type: goal
+    team: away
+    player: Steinar Nedregård
+  - type: goal
+    team: away
+    note: Avisen skriver at «et Gjerde-gjennombrudd» ga 2–0, uten å si hvem som avsluttet.
+  - type: goal
+    team: away
+    player: Asbjørn Rutgerson
+  - type: goal
+    team: away
+    player: Arne Finsnes
+  - type: goal
+    team: away
+    player: Asbjørn Rutgerson
+  - type: goal
+    team: home
+    player: Lauvrak
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4f0445715b278790f48c24d6b8cf9e55?page=1
@@ -25,6 +45,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4f0445715b278790f48c24d6b8cf9e55?page=2
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 10.9.1962 s. 3 («Foreldet Molde-lag ble totalt overspilt i 2. omgang av ÅFK») 11. desember 2026. I 1. omgang smalt Gjerde et frispark fra 20 meter i brystet på keeper Halle, og Nedregård satte inn returen. I 2. omgang ga et Gjerde-gjennombrudd 2–0, Rutgerson la på med et langskudd via stolpen, Finsnes satte foten til et innlegg, og Rutgerson scoret det siste. Moldes Lauvrak scoret trøstemålet i slutten.
 confidence: confirmed
 conflicts:
   - field: away.score

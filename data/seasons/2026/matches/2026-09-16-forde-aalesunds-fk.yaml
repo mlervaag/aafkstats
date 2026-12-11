@@ -21,6 +21,8 @@ extraTime:
   away: 2
 venueId: forde-stadion
 neutralVenue: false
+attendance: 872
+referee: Steinar Hauge
 events:
   - minute: 3
     type: red_card
@@ -209,6 +211,18 @@ providers:
       - events
       - lineups
     note: "Kildestatus: AET"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=9233421
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt.
+  - providerId: ntb
+    url: https://radioh.no/aalesund-videre-i-cupen-etter-vilt-drama/
+    retrievedAt: 2026-12-11
+    fields:
+      - attendance
+    note: "NTBs kampreferat 16.09.2026, trykt likt hos radioh.no, fvn.no og tipsbladet.no: «872 håpet forgjeves på en ny cupbombe i Førde». Norskfotball.com skrev «rundt 1000 tilskuere». NFFs kampside (fiksId 9233421) og FotMob har ikke tallet. Ført etter beslutning fra prosjekteier 2026-12-11."
 sources: []
 confidence: probable
 conflicts: []

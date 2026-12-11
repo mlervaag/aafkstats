@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1955
   stage: regular_season
+  round: 13
+  roundDerived: true
 home:
   clubId: clausenengen
   score: 1
@@ -15,7 +17,15 @@ away:
   score: 2
   halfTimeScore: 1
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: away
+    player: Per Mogstad
+  - type: goal
+    team: away
+    player: Trygve Olsen
+  - type: goal
+    team: home
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/8cdc175e98670f99e7d0bc531e8659ac?page=1
@@ -34,6 +44,12 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Tidens Krav 23.5.1955 s. 2 av en assistent 8. desember 2026. Referatet sier at Ålesund sikret seg to poeng «i går», søndag 22. mai, ved å slå C.F.K. 2–1 på gressbanen i Kristiansund, og at stillingen ved pause var 1–0 til Ålesund. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9759f12b77e52a51e08f31b3ac0af359?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 23.5.1955 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Indre høyre Per Mogstad ga AaFK 1–0 før pause, ytre høyre Trygve Olsen økte til 2–0 i 2. omgang, og Clausenengen reduserte få minutter før full tid (skytter ikke navngitt).
 confidence: confirmed
 conflicts: []
 tags: []

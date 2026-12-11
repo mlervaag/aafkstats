@@ -1,0 +1,59 @@
+id: 1959-08-11-aalesunds-fk-langevag
+date: 1959-08-11
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1960
+  stage: regular_season
+  round: 2
+  roundDerived: true
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: null
+away:
+  clubId: langevag
+  score: 0
+  halfTimeScore: null
+neutralVenue: false
+events:
+  - type: goal
+    team: home
+    player: Tori Fladmark
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/2a8cb49b3fa0824c446cfd726d9387f7?page=4
+    date: 1959-08-12
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2a8cb49b3fa0824c446cfd726d9387f7?page=4
+    retrievedAt: 2026-12-07
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 12.8.1959 s. 5. Notisen «Ålesund–Langevåg 1–0» sier at hjemmelaget vant annendivisjonskampen i Ålesund «i går», tirsdag 11. august. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/efbd2b8ca309abc280ca090c9deea047?page=4
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 12.8.1959 s. 5 («da ÅFK slo Langevåg 1–0») 11. desember 2026. Seiersmålet kom ved «Tori» Fladmark «etter 25 minutter». Det står i avsnittet om 2. omgang, men det går ikke klart fram om minuttene regnes fra avspark eller fra pause, så minuttet er ikke ført."
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Langevåg 1–0 i landsdelsserien 1959/60, høstomgangen.

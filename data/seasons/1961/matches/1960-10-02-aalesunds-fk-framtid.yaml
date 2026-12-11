@@ -1,0 +1,127 @@
+id: 1960-10-02-aalesunds-fk-framtid
+date: 1960-10-02
+dateConfidence: exact
+kickoff: "16:00"
+status: played
+competition:
+  id: forstedivisjon
+  season: 1961
+  stage: regular_season
+  round: 7
+  roundDerived: true
+home:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 1
+away:
+  clubId: framtid
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+events:
+  - minute: 45
+    type: goal
+    team: home
+    player: Kjell Iversen
+  - type: goal
+    team: home
+    player: Kjell Iversen
+  - type: goal
+    team: home
+    player: Kjell Iversen
+  - type: goal
+    team: away
+    note: Ikke navngitt.
+  - type: goal
+    team: home
+    player: Sverre Strømsheim
+  - type: penalty_goal
+    team: home
+    player: Karsten Vadseth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/100d8364807df6350846131d208c9745?page=5
+    date: 1960-10-03
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/75f1cf27cf4d744a71fdd3a7a1f1474e?page=3
+    date: 1960-10-03
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/738c0b408e368781bc173a06eb59c261?page=2
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - kickoff
+      - home.clubId
+      - away.clubId
+      - venueId
+    note: Lest i faksimile av Sunnmørsposten lørdag 1.10.1960 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen gjelder seriekampen Aa.F.K.–Framtid «søndag 2. oktober kl. 16 (4) på Aksla Stadion». Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/100d8364807df6350846131d208c9745?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten mandag 3.10.1960 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra Aksla sier at ÅFK ledet 3–0 før Framtid reduserte, og at det endte 5–1. Tidens Krav 3.10.1960 s. 8 har resultatet, men ikke dagen. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/100d8364807df6350846131d208c9745?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+    note: Lest i faksimile av Sunnmørsposten 1960-10-03, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/75f1cf27cf4d744a71fdd3a7a1f1474e?page=3
+    retrievedAt: 2026-12-10
+    fields:
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis 1960-10-03, side 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/100d8364807df6350846131d208c9745?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 3.10.1960 s. 6 («Kjell Iversen i storform») 11. desember 2026. Kjell Iversen scoret i 1. omgangs siste minutt og to ganger etter pause («ekte hat trick»); Framtid reduserte (skytter ikke navngitt), før Strømsheim og Vadseth på straffe la på til 5–1.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Framtid 5–1 i høstens seriekamper. Medlemsbladet 1965 s. 15 fører samme rad som 5–0, og det er feil.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - home.score
+    note: Oversikten over 1960 (s. 15) fører «ÅFK—Framtid 5—0» under høsten. Framtids mål er ikke ført herfra, se konflikten.
+confidence: confirmed
+conflicts:
+  - field: away.score
+    values:
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 3.10.1960 s. 6: ÅFK–Framtid 5–1."
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Sunnmøre Arbeideravis 3.10.1960 s. 4: eget referat, ÅFK–Framtid 5–1."
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1960 s. 60: ÅFK–Framtid 5–1."
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1965 s. 15: «ÅFK—Framtid 5—0»."
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-10
+    reason: "Sunnmøre Arbeideravis avgjør: avisa har eget referat med 5–1, som Sunnmørsposten og medlemsbladet for 1960. 50-årsoversikten i 1965 har 5–0."
+    locked: false
+tags: []
+aliases: {}
+manual: []

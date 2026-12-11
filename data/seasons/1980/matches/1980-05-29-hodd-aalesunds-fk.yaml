@@ -15,8 +15,15 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 1
+venueId: hoddvoll-stadion
 neutralVenue: false
-events: []
+attendance: 500
+referee: Robert Iversen
+events:
+  - minute: 26
+    type: goal
+    team: away
+    player: Nils J. Skuggen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/55041ac502669ad62fbad09cadaf1782?page=6
@@ -42,16 +49,21 @@ providers:
       - attendance
       - home.halfTimeScore
       - away.halfTimeScore
-confidence: probable
-conflicts: []
-tags: []
-aliases:
-  rsssf: 1980-cup-1980-05-29-hodd-aalesunds-fk
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/55041ac502669ad62fbad09cadaf1782?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1980-05-30, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1980
     page: "14"
-    fields: [home.score, away.score, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition.round
     note: Senior-NM-resultat i eksplisitt årsrapporttabell.
   - sourceId: sunnmorsposten-19800530-55041ac502669ad62fbad09cadaf1782
     page: "7"
@@ -61,4 +73,9 @@ sources:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-attendance: 500
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  rsssf: 1980-cup-1980-05-29-hodd-aalesunds-fk
+manual: []

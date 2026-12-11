@@ -18,6 +18,7 @@ away:
 extraTime:
   home: 1
   away: 0
+venueId: tuil-arena
 neutralVenue: false
 attendance: 830
 referee: Tor-Arne Fiskum
@@ -102,6 +103,19 @@ providers:
       - home.score
       - extraTime
     note: Lest i faksimile av Sunnmørsposten 1999-10-11, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f15e67f870779fca91d9610ad4503a45?page=18
+    retrievedAt: 2026-12-11
+    fields:
+      - venueId
+    note: Spillestedet «Tromsdalen kunstgress» lest i faktaboksen i Sunnmørsposten 1999-10-11, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3458161
+    retrievedAt: 2026-12-11
+    fields:
+      - venueId
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Spillestedet
+      er NFFs anleggsregister, som bruker dagens navn på anlegget.
 sources:
   - sourceId: sunnmorsposten-19991011-f15e67f870779fca91d9610ad4503a45
     page: "19"

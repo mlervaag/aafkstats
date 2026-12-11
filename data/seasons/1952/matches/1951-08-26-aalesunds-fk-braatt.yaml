@@ -1,0 +1,69 @@
+id: 1951-08-26-aalesunds-fk-braatt
+date: 1951-08-26
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1952
+  stage: regular_season
+  round: 5
+  roundDerived: true
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 3
+away:
+  clubId: braatt
+  score: 1
+  halfTimeScore: 1
+neutralVenue: false
+attendance: 1200
+events:
+- minute: 5
+  type: goal
+  team: home
+  player: Ole Walderhaug
+- minute: 15
+  type: goal
+  team: home
+  player: Per Mogstad
+- type: goal
+  team: home
+  player: Per Mogstad
+- minute: 43
+  type: goal
+  team: away
+  player: Kleive
+externalReports:
+- publisher: Sunnmørsposten
+  url: https://www.nb.no/items/8c30e340b4e870d926ac43d2b6ae4e59?page=1
+  date: 1951-08-27
+providers:
+- providerId: nasjonalbiblioteket
+  url: https://www.nb.no/items/8c30e340b4e870d926ac43d2b6ae4e59?page=1
+  retrievedAt: 2026-12-10
+  fields:
+  - date
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - externalReports
+  - home.halfTimeScore
+  - away.halfTimeScore
+  - attendance
+  - events
+  note: Lest i faksimile av Sunnmørsposten 1951-08-27, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. AaFK–Braatt 3–1 på Stadion, 1200 tilskuere. Walderhaug (5), Per Mogstad (15) og Mogstad igjen til 3–0 før Braatts Kleive reduserte i det 43. minutt. Ingen avistekst er lagret.
+- providerId: nasjonalbiblioteket
+  url: https://www.nb.no/items/bd3ffb9b678d4fa0868f393e2d4c1b3a?page=2
+  retrievedAt: 2026-12-10
+  fields:
+  - competition
+  note: Poengstillingen etter høstterminen i Sunnmørsposten 1951-10-08, side 3, gir AaFK 9 kamper, 6–1–2 og 15–8. De ni høstkampene her summerer til det samme, og sammen med vårkampene 1952 gir de sluttabellen for Landsdelsserien 1951/52 (8–2–4, 20–14).
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+manual: []

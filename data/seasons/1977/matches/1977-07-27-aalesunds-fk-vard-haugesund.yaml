@@ -15,8 +15,23 @@ away:
   clubId: vard-haugesund
   score: 2
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+attendance: 1022
+referee: Roald Håvåg
+events:
+  - minute: 43
+    type: goal
+    team: home
+    player: Olav Grønningsæter
+  - minute: 51
+    type: goal
+    team: away
+    player: Leo Austvik
+  - minute: 89
+    type: goal
+    team: away
+    player: Arne Andreassen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/79d5d00433370bc257cd2307d9a8a503?page=5
@@ -41,6 +56,15 @@ providers:
       - externalReports
       - home.halfTimeScore
       - away.halfTimeScore
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/79d5d00433370bc257cd2307d9a8a503?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - venueId
+      - attendance
+      - referee
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1977-07-28, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1977
     page: "13"

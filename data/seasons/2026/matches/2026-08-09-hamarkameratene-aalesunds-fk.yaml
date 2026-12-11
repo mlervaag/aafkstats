@@ -19,6 +19,7 @@ away:
 venueId: briskeby-arena
 neutralVenue: false
 referee: Ola Hobber Nilsen
+attendance: 4014
 events:
   - minute: 20
     type: yellow_card
@@ -177,6 +178,12 @@ providers:
       - stats
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=8986257
+    retrievedAt: 2026-12-11
+    fields:
+      - attendance
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

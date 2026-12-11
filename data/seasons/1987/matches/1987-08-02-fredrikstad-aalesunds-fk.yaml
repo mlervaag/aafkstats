@@ -10,14 +10,59 @@ competition:
 home:
   clubId: fredrikstad
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
+venueId: fredrikstad-stadion
 neutralVenue: false
-events: []
-externalReports: []
+attendance: 2166
+referee: Harald Hanssen
+events:
+  - minute: 7
+    type: goal
+    team: away
+    player: Erling Ytterland
+  - minute: 17
+    type: substitution
+    team: away
+    player: Sture Fladmark
+    playerOff: Frank Austdal
+  - minute: 35
+    type: penalty_goal
+    team: home
+    player: Morten Thomassen
+  - minute: 74
+    type: goal
+    team: away
+    player: Jan Erik Halkjelsvik
+  - minute: 87
+    type: substitution
+    team: away
+    player: Arild Holm
+    playerOff: Einar Arne Roth
+lineups:
+  away:
+    starters:
+      - Sverre Engeskar
+      - Tore Kristoffersen
+      - Jan Erik Halkjelsvik
+      - Eivind Syversen
+      - Frank Austdal
+      - Erling Ytterland
+      - Morten Kristiansen
+      - Olav Aarø
+      - Tore Brogstad
+      - Einar Arne Roth
+      - Rune Ulvestad
+    subs:
+      - Sture Fladmark
+      - Arild Holm
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/55749e6ec4623518d590b95405270407?page=8
+    date: 1987-08-03
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1987/Cup.html
@@ -31,6 +76,20 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/55749e6ec4623518d590b95405270407?page=8
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - lineups.away
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1987-08-03, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources: []
 confidence: probable
 conflicts: []
 tags: []

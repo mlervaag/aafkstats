@@ -1,0 +1,100 @@
+id: 1952-08-03-aalesunds-fk-traeff
+date: 1952-08-03
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1953
+  stage: regular_season
+  round: 1
+  roundDerived: true
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 2
+away:
+  clubId: traeff
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Sverre Myklebust
+events:
+  - type: goal
+    team: home
+    player: Karsten Nedregård
+  - type: goal
+    team: home
+    player: Helge Ødegård
+  - type: goal
+    team: home
+    player: Bernt Sulebust
+  - type: goal
+    team: home
+    player: Bernt Sulebust
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/d78da562f79e88359448e3c5d870d393?page=1
+    date: 1952-08-04
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d78da562f79e88359448e3c5d870d393?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 4.8.1952 s. 2 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at kampen ble spilt på Aksla stadion «i går», søndag 3. august, og at AaFK vant 4–0 etter 2–0 ved pause. Referatet i Tidens Krav 4.8.1952 s. 4 sier 3–0, men tabellen der 5.8 og Sunnmøre Arbeideravis 4.8.1952 s. 6 har 4–0. Se konflikten. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d78da562f79e88359448e3c5d870d393?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1952-08-04, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "13"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1952 (s. 13) fører «ÅFK—Træff 4—0» under «1. divisjon», uten stjerne.
+confidence: confirmed
+conflicts:
+  - field: home.score
+    values:
+      - value: 4
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 4.8.1952 s. 2, lest i faksimile: AaFK vant 4–0."
+      - value: 3
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav 4.8.1952 s. 4: referatet sier 3–0, med 2–0 ved pause."
+      - value: 4
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav 5.8.1952: tabellen går bare opp med 4–0."
+      - value: 4
+        providerId: nasjonalbiblioteket
+        note: "Sunnmøre Arbeideravis 4.8.1952 s. 6, lest i faksimile: fire mål bak Træff-keeperen."
+      - value: 4
+        providerId: nasjonalbiblioteket
+        note: "Medlemsbladet 1965 s. 13: «ÅFK—Træff 4—0»."
+    resolved: true
+    chosen: 4
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-10
+    reason: To uavhengige referater dagen etter, i Sunnmørsposten og Sunnmøre Arbeideravis, sier 4–0, og det gjør også tabellen i Tidens Krav og medlemsbladet.
+    locked: false
+tags: []
+aliases: {}
+manual: []

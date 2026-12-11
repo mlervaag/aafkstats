@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1963
   stage: regular_season
+  round: 11
+  roundDerived: true
 home:
   clubId: ostsiden-il
   score: 4
@@ -15,7 +17,23 @@ away:
   score: 1
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: home
+    player: Egil Olsen
+  - type: penalty_goal
+    team: home
+    player: Willy Robert Nilsen
+  - minute: 34
+    type: goal
+    team: home
+    player: Egil Olsen
+  - type: goal
+    team: home
+    player: Bjørn Molteberg
+  - type: goal
+    team: away
+    player: Svein Rødland
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/21f4201f3a7bfc63f1aa4807cfda8c3f?page=1
@@ -26,6 +44,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/21f4201f3a7bfc63f1aa4807cfda8c3f?page=2
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 9.9.1963 s. 3 («ÅFKs kamp mot Østsiden ble et nytt skritt vekk fra solsiden: 4–1») 11. desember 2026. Senterløper Egil Olsen satte inn 1–0 i tredje forsøk, senterhalf Willy Robert Nilsen scoret 2–0 på straffespark, og etter 34 minutter ble senteren gjennomspilt til 3–0. Et par minutter ut i andre omgang laget indre høyre Bjørn Molteberg 4–0, og Svein «Boble» Rødland reduserte etter frispark-innlegg fra Tobben Aarø."
 confidence: confirmed
 conflicts: []
 tags: []

@@ -6,31 +6,66 @@ competition:
   id: andredivisjon
   season: 1977
   stage: regular_season
+  round: 12
+  roundDerived: true
 home:
   clubId: aalesunds-fk
-  score: 1
-  halfTimeScore: null
+  score: 6
+  halfTimeScore: 2
 away:
   clubId: rollon
-  score: 0
-  halfTimeScore: null
+  score: 2
+  halfTimeScore: 1
+venueId: kramyra-stadion
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: home
+    player: Arne Grønvik
+  - type: goal
+    team: away
+    player: Eidskrem
+  - type: goal
+    team: home
+    player: Kjell Tynes
+  - type: goal
+    team: home
+    player: Rune Eidskrem
+  - type: goal
+    team: away
+    player: Gunnar Hagen
+  - type: goal
+    team: home
+    player: Stan Williams
+  - type: goal
+    team: home
+    player: Bjørn Hatlø
+  - type: goal
+    team: home
+    player: Stan Williams
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/9ea1547ddaa2d4647e13216bad368402?page=5
     date: 1977-08-12
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9ec14e5167baeacdd66df6964f5ea223?page=5
+    date: 1977-08-13
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/9ea1547ddaa2d4647e13216bad368402?page=5
     retrievedAt: 2026-08-23
     fields:
       - externalReports
-confidence: confirmed
-conflicts: []
-tags: []
-aliases: {}
-manual: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9ec14e5167baeacdd66df6964f5ea223?page=5
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1977-08-13, side 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1977-f5fc
     page: "10"
@@ -46,9 +81,14 @@ sources:
       - status
       - home.score
       - away.score
-    note: Sesongoversiktens seriekamper (s. 11) fører kampen mot Rollon hjemme med 1–0 sett fra AaFK.
+    note: Sesongoversikten (s. 11) fører høstkampen mot Rollon hjemme med 6–2 sett fra AaFK. Sunnmørsposten 13.8.1977 s. 6 har samme resultat.
   - sourceId: sunnmorsposten-19770812-9ea1547ddaa2d4647e13216bad368402
     page: "6"
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

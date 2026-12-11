@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1953
   stage: regular_season
+  round: 14
+  roundDerived: true
 home:
   clubId: traeff
   score: 1
@@ -17,7 +19,20 @@ away:
 venueId: rivalbanen
 neutralVenue: false
 referee: Ragnvald Sele
-events: []
+events:
+  - minute: 1
+    type: goal
+    team: home
+    player: Kjell Bekkelund
+  - minute: 1
+    type: own_goal
+    team: away
+  - minute: 6
+    type: goal
+    team: away
+  - minute: 64
+    type: goal
+    team: away
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/967e0f20ef35304b9f2dcea214496d79?page=1
@@ -47,6 +62,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1953-06-01, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/69ff2d9c170d93ff3be14f88d4c50190?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 1.6.1953 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Træff ledet etter 1 minutt ved ytre venstre Kjell Bekkelund, AaFK utlignet sekunder etter da en Træff-spiller sendte ballen i eget nett, AaFKs senterløper (uten navn) satte 2–1 i 6. minutt, og AaFK økte til 3–1 «i det 19. min.» av 2. omgang (ført som 64.; skytter ikke navngitt).
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"

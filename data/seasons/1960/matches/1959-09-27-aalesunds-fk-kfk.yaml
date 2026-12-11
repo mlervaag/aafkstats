@@ -1,0 +1,77 @@
+id: 1959-09-27-aalesunds-fk-kfk
+date: 1959-09-27
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1960
+  stage: regular_season
+  round: 8
+  roundDerived: true
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: null
+away:
+  clubId: kfk
+  score: 5
+  halfTimeScore: null
+neutralVenue: false
+venueId: aksla-stadion
+events:
+  - type: goal
+    team: away
+    player: Lyngvær
+  - type: goal
+    team: away
+    player: Aspen
+  - type: goal
+    team: away
+    player: Duås
+  - type: goal
+    team: away
+    player: Aspen
+  - type: goal
+    team: away
+    player: Aspen
+  - type: goal
+    team: home
+    player: Arne Finsnes
+    note: Etter legg fra Fladmark; avisen mener målet var offside.
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/f2db36c68727c426af868e4f8cb0b82e?page=5
+    date: 1959-09-28
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f2db36c68727c426af868e4f8cb0b82e?page=5
+    retrievedAt: 2026-12-07
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 28.9.1959 s. 6 og s. 2. Overskriften sier at KFK vant 5–1 på Aksla stadion «i går», søndag 27. september. Resultatspalten på s. 2 fører Ålesund–KFK 1–5. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bf266ff753a2af22a4d4c422d21f375b?page=1
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 28.9.1959 s. 2 («Det GLEI for KFK – ÅFKerne GLEI») 11. desember 2026. KFK: ytre høyre Lyngvær 1–0, venstre ving Aspen 2–0 før pause, Duås nr. 3 og Aspen nr. 4 og 5 (fornavn ikke gitt). ÅFKs mål: Finsnes etter legg fra Fladmark, «et soleklart offsidemål» etter avisen. Rekkefølgen av ÅFK-målet går ikke fram."
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1959-515a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–KFK 1–5 i landsdelsserien 1959/60, høstomgangen. Raden ble rettet til dette resultatet 7. desember 2026.

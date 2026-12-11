@@ -1,0 +1,78 @@
+id: 1954-09-05-molde-fk-aalesunds-fk
+date: 1954-09-05
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1955
+  stage: regular_season
+  round: 5
+  roundDerived: true
+home:
+  clubId: molde-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+venueId: rivalbanen
+neutralVenue: false
+referee: Olai Moe
+events:
+  - minute: 20
+    type: goal
+    team: away
+    player: Trygve Olsen
+  - type: goal
+    team: home
+    player: M. Årøe
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/4673dca68107e8b33222457f068beef2?page=1
+    date: 1954-09-06
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4c638b62b9d244b7ed5c67926129cbce?page=1
+    date: 1954-09-06
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4673dca68107e8b33222457f068beef2?page=1
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 6.9.1954 s. 2 av en assistent 8. desember 2026. Referatet omtaler seriekampen på Rivalbanen «i går», søndag 5. september, med resultat 1–1 i overskriften. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4673dca68107e8b33222457f068beef2?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+      - referee
+    note: Lest i faksimile av Tidens Krav 1954-09-06, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4c638b62b9d244b7ed5c67926129cbce?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1954-09-06, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1954 (s. 14) fører ÅFK–Molde 1–1 som bortekamp under «1. divisjon».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

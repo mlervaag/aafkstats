@@ -18,16 +18,115 @@ away:
   halfTimeScore: 1
 venueId: spjelkavik-kunstgress
 neutralVenue: false
+referee: Even Myrheim
+attendance: 700
 events:
   - minute: 20
     type: goal
     team: away
     player: Sander Hestetun Kilen
+  - minute: 31
+    type: substitution
+    team: away
+    player: John Ruud Norvik
+    playerOff: Markus Seehusen Karlsbakk
+  - minute: 60
+    type: substitution
+    team: away
+    player: Sebastian Berntsen
+    playerOff: Thomas Grøgaard
+  - minute: 60
+    type: substitution
+    team: away
+    player: Eivind Strømsheim Kolve
+    playerOff: Isaac Atanga
+  - minute: 63
+    type: substitution
+    team: home
+    player: Sigurd Vidhammer Tafjord
+    playerOff: Gaute Sætre Kvalsvik
+  - minute: 63
+    type: substitution
+    team: home
+    player: Simon Ringdal Vågnes
+    playerOff: Peter Røvreit Frostad
   - minute: 70
     type: goal
     team: away
     player: Claudio Braga
+  - minute: 81
+    type: substitution
+    team: away
+    player: Tellef Brattberg Ytterland
+    playerOff: Håkon Butli Hammer
+  - minute: 81
+    type: substitution
+    team: away
+    player: Thomas Gulbrandsen
+    playerOff: Sander Hestetun Kilen
+  - minute: 84
+    type: substitution
+    team: home
+    player: Mathias Gangsøy
+    playerOff: Sondre Rolland Roth
+  - minute: 84
+    type: substitution
+    team: home
+    player: Arianit Morina
+    playerOff: Henrik Hanken
+  - minute: 84
+    type: substitution
+    team: home
+    player: Martin Flo Alnes
+    playerOff: Ruben Kolseth Myers
 externalReports: []
+lineups:
+  home:
+    starters:
+      - Mads Berentzen Finseth
+      - Mateusz Janusz Wojtalik
+      - Magnus Støylen Rødset
+      - Sander Svorkmo Finnøy
+      - Henrik Hanken
+      - Andreas Hanche-Olsen
+      - Ruben Kolseth Myers
+      - Sondre Rolland Roth
+      - Gaute Sætre Kvalsvik
+      - Peter Røvreit Frostad
+      - Adrian Hustad Amdam
+    subs:
+      - Isak Moen Endal
+      - Sigurd Vidhammer Tafjord
+      - Simon Ringdal Vågnes
+      - Iver Kirkholm Høihjelle
+      - Glenn Wetland
+      - Filip Dubicki
+      - Martin Flo Alnes
+      - Mathias Gangsøy
+      - Arianit Morina
+  away:
+    starters:
+      - Sten Michael Grytebust
+      - Thomas Grøgaard
+      - Simen Haram
+      - Metodi Maksimov
+      - Amidou Diop
+      - Håkon Butli Hammer
+      - David Snær Johannsson
+      - Markus Seehusen Karlsbakk
+      - Claudio Braga
+      - Sander Hestetun Kilen
+      - Isaac Atanga
+    subs:
+      - Tor Erik Valderhaug Larsen
+      - Kristoffer Nessø
+      - Eivind Strømsheim Kolve
+      - Magnus Alexander von Løwensprung
+      - John Ruud Norvik
+      - Kristian Hemmingsen Lonebu
+      - Tellef Brattberg Ytterland
+      - Thomas Gulbrandsen
+      - Sebastian Berntsen
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/spjelkavik-vs-aalesund/y8ayv#4457150
@@ -47,6 +146,17 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=8611856
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+      - attendance
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 confidence: probable
 conflicts: []
 tags: []

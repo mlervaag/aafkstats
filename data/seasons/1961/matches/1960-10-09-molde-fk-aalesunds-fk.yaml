@@ -1,0 +1,63 @@
+id: 1960-10-09-molde-fk-aalesunds-fk
+date: 1960-10-09
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1961
+  stage: regular_season
+  round: 8
+  roundDerived: true
+home:
+  clubId: molde-fk
+  score: 1
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: null
+neutralVenue: false
+events:
+  - type: goal
+    team: home
+    player: Kåre Elvsås
+    note: Heading etter innlegg fra Haukebø i 1. omgang.
+  - type: goal
+    team: away
+    note: I 2. omgang, etter at Bror Johansen fikk ballen fra et frispark og slo videre; skytteren er ikke navngitt.
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/0d3cc3b37c5ad6b2721735c2f5a197ae?page=5
+    date: 1960-10-10
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0d3cc3b37c5ad6b2721735c2f5a197ae?page=5
+    retrievedAt: 2026-12-07
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 10.10.1960 s. 6 og s. 8. Referatet sier at «søndagens seriekamp» mot Ålesund på Molde stadion endte 1–1. Resultatspalten på s. 8 fører Molde–Ålesund 1–1. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3dd5f18f8fa9fed3934eee56324a8d3e?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 10.10.1960 s. 6 («God ÅFK-tendens: Best i 2. omgang etter sterkt Molde-overtak i 1.») 11. desember 2026. Molde ledet 1–0 ved pause da Haukebø slo inn mot Elvsås, som stanget inn; ÅFKs utlikning kom i 2. omgang da Bror Johansen fikk ballen fra et frispark og slo videre til en medspiller som ikke navngis."
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Molde 1–1 i høstens seriekamper uten bortemerke. Medlemsbladet 1965 s. 15 og Tidens Krav har kampen på Molde stadion.

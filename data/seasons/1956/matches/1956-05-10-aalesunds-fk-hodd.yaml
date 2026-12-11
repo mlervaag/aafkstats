@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1956
   stage: regular_season
+  round: 11
+  roundDerived: true
 home:
   clubId: aalesunds-fk
   score: 1
@@ -15,7 +17,18 @@ away:
   score: 2
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 43
+    type: goal
+    team: home
+    player: Asbjørn Ystenes
+  - type: goal
+    team: away
+    player: Ottar Seljeseth
+  - minute: 70
+    type: goal
+    team: away
+    player: Olav Saunes
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/15bd51f31401c0a184efcc350feee452?page=1
@@ -26,6 +39,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/15bd51f31401c0a184efcc350feee452?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten fredag 11.5.1956 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Asbjørn Ystenes ga AaFK ledelsen i 43. minutt, Ottar Seljeseth utlignet like etter, og i 25. minutt av 2. omgang scoret Hødds senterløper Olav Saunes 2–1 (ført som 70.).
 confidence: confirmed
 conflicts: []
 tags: []

@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1960
   stage: regular_season
+  round: 13
+  roundDerived: true
 home:
   clubId: aalesunds-fk
   score: 0
@@ -15,7 +17,23 @@ away:
   score: 5
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 40
+    type: goal
+    team: away
+    player: Kjetil Hasund
+  - type: goal
+    team: away
+    note: Hødds ytre høyre, ikke navngitt.
+  - type: goal
+    team: away
+    player: Eivind Ertesvåg
+  - type: goal
+    team: away
+    player: Kjetil Hasund
+  - type: goal
+    team: away
+    player: Magnar Vik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/548315c78608312cb783a126dca6a565?page=5
@@ -26,6 +44,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/548315c78608312cb783a126dca6a565?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 23.5.1960 s. 6 («Hødd-oppvisning mot ÅFK: 5–0») 11. desember 2026. Kjetil Hasund scoret 1–0 etter 40 minutter; i 2. omgang ga Hødds ytre høyre (ikke navngitt) 2–0, senter Eivind (Ertesvåg) 3–0, Kjetil 4–0 og «Maggi» (Magnar Vik) 5–0."
 confidence: confirmed
 conflicts:
   - field: away.score

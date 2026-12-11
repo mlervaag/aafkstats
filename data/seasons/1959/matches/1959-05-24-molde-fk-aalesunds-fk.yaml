@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1959
   stage: regular_season
+  round: 13
+  roundDerived: true
 home:
   clubId: molde-fk
   score: 1
@@ -15,9 +17,23 @@ away:
   score: 1
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 42
+    type: goal
+    team: home
+    player: Kåre Elvsås
+  - minute: 90
+    type: goal
+    team: away
+    player: Arne Finsnes
 externalReports: []
-providers: []
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dc858da289d44e5050d416e1afdb2752?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 25.5.1959 s. 6 («ÅFK utliknet fortjent i siste sekunder mot Molde») 11. desember 2026. Molde ledet ved indre venstre Kåre Elvsås tre minutter før pause; Arne Finsnes utliknet i kampens siste sekunder etter innlegg fra Kjell Luthentun.
 confidence: confirmed
 conflicts: []
 tags: []

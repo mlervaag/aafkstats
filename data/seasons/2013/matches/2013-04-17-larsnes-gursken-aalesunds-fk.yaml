@@ -33,15 +33,51 @@ events:
     type: goal
     team: away
     player: Abderrazak Hamdallah
+  - minute: 67
+    type: substitution
+    team: home
+    player: Aleksander Kostopoulos Rekdal
+    playerOff: Johnny Moltubakk
+  - minute: 71
+    type: substitution
+    team: home
+    player: Robert Auflem Vik
+    playerOff: Leiv Sindre Muren
   - minute: 75
     type: goal
     team: away
     player: Abderrazak Hamdallah
+  - minute: 77
+    type: substitution
+    team: home
+    player: Richard Andreassen Lynge
+    playerOff: Stian Ristesund
   - minute: 87
     type: goal
     team: away
     player: Andreas Nordvik
 lineups:
+  home:
+    starters:
+      - Kjell Edward Johansen Fure
+      - Leiv Sindre Muren
+      - Tor Arne Voldsund Dyrhol
+      - Oskar Gunnarstein
+      - Stian Ristesund
+      - Anders Vaagen
+      - Preben Alexander Sætre
+      - Christoffer Rekdal
+      - Johnny Moltubakk
+      - Thomas Sætre Hauge
+      - Ronny Jørgensen
+    subs:
+      - Kurt Ove Longva
+      - Richard Andreassen Lynge
+      - Jørn Olsen
+      - Aleksander Kostopoulos Rekdal
+      - Karl Gerhard Bringsvor
+      - Robert Auflem Vik
+      - Tor-Jørgen Sætre Kleppe
   away:
     formation: 4-3-3
     starters:
@@ -97,6 +133,15 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2013-04-18, side 34, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=5820958
+    retrievedAt: 2026-12-11
+    fields:
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2013
     page: "34"

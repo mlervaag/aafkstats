@@ -21,12 +21,102 @@ extraTime:
   away: 0
 venueId: hoddvoll-kunstgress
 neutralVenue: false
+referee: Mathias Smehus Kringstad
+attendance: 1408
 events:
+  - minute: 62
+    type: substitution
+    team: home
+    player: Isak Gabriel Skotheim
+    playerOff: Robin Hjelmeseth
+  - minute: 62
+    type: substitution
+    team: home
+    player: Daniel Brandal
+    playerOff: Martin Håheim Elveseter
+  - minute: 75
+    type: substitution
+    team: home
+    player: Iver Krogh Hagen
+    playerOff: Trace Murray
+  - minute: 75
+    type: substitution
+    team: home
+    player: Fredrik Dimmen Gjerde
+    playerOff: Elias Heggland Myrlid
+  - minute: 80
+    type: substitution
+    team: away
+    player: Martin Ramsland
+    playerOff: David Snær Johannsson
+  - minute: 80
+    type: substitution
+    team: away
+    player: Amidou Diop
+    playerOff: Eivind Strømsheim Kolve
+  - minute: 90
+    type: substitution
+    team: home
+    player: Andreas Hofset Televik
+    playerOff: Andreas Fjørtoft
+  - minute: 91
+    type: substitution
+    team: away
+    player: Sebastian Berntsen
+    playerOff: Thomas Grøgaard
   - minute: 98
     type: goal
     team: home
     player: Andreas Hofset Televik
+  - minute: 106
+    type: substitution
+    team: away
+    player: Kristian Hemmingsen Lonebu
+    playerOff: Isaac Atanga
 externalReports: []
+lineups:
+  home:
+    starters:
+      - Ole-Monrad Alme
+      - Eirik Espelid Blikstad
+      - Mirza Mulac
+      - Tage Johansen
+      - Trace Murray
+      - Andreas Fjørtoft
+      - Halvard Urnes
+      - Torbjørn Kallevåg
+      - Robin Hjelmeseth
+      - Elias Heggland Myrlid
+      - Martin Håheim Elveseter
+    subs:
+      - Sander Rød
+      - Isak Gabriel Skotheim
+      - Olai Bjørdal
+      - Iver Krogh Hagen
+      - Daniel Brandal
+      - Fredrik Dimmen Gjerde
+      - Andreas Hofset Televik
+  away:
+    starters:
+      - Sten Michael Grytebust
+      - Nikolai Hopland
+      - Thomas Grøgaard
+      - Simen Haram
+      - Metodi Maksimov
+      - Håkon Butli Hammer
+      - David Snær Johannsson
+      - Eivind Strømsheim Kolve
+      - Claudio Braga
+      - Sander Hestetun Kilen
+      - Isaac Atanga
+    subs:
+      - Tor Erik Valderhaug Larsen
+      - Martin Ramsland
+      - Amidou Diop
+      - John Ruud Norvik
+      - Kristian Hemmingsen Lonebu
+      - Thomas Gulbrandsen
+      - Sebastian Berntsen
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/hodd-vs-aalesund/27i0yj#4462937
@@ -47,6 +137,17 @@ providers:
       - extraTime
       - events
     note: "Kildestatus: AET"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=8627908
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+      - attendance
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2024
     page: "47"

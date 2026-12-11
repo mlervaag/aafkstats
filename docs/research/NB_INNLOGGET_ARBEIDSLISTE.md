@@ -50,6 +50,7 @@ lista holder rede på hva som er lest, hva lesingen fant, og hva som gjenstår.
 | 2007 | Sunnmørsposten | 30 av 30 | |
 | 2008 | Sunnmørsposten | 32 av 32 | |
 | 2009 | Sunnmørsposten | 37 av 37 | |
+| NM 1978 og 1985–1989 | Sunnmørsposten | 16 av 16 | Kampene manglet i arkivet. 1985–1989 er ført inn fra RSSSF (#486), AaFK–KFK 1978 fra lesingen. Fire bokser har AaFKs lag, to av dem bare med etternavn. Tilskuertallet mot Hødd 1987 (906 eller 908) er ikke ført. Se `sunnmorsposten-nm-1978-1989.yaml` |
 
 Lesingene ligger i `data/discovery/facsimile-readings/`. Alle er kjørt inn med
 `ingest:nb-facsimile-ledger`, og en ny kjøring endrer ingenting.
@@ -573,8 +574,8 @@ som «ca. 2000» er ikke ført som tilskuertall, bare i lesingen.
   og dommer. Den er lest i `tidens-krav-ntb-1982.yaml`. «Nils J. Skuggen» er ført som Nils
   Skuggen, slik arkivet har ham fra 1970-tallet.
 
-- `1982-08-08-steinkjer-aalesunds-fk`: referatet sier at kampen ble spilt lørdag, altså
-  7. august. Arkivet har 8. august. Datoen er ikke endret.
+- `1982-08-07-steinkjer-aalesunds-fk`: referatet sier at kampen ble spilt lørdag. Trønder-Avisa
+  og Adresseavisen 7. august omtaler den som samme ettermiddag. Datoen er rettet fra 8. til 7. august.
 - `1982-05-27-hareid-aalesunds-fk` (NM): boksen trykker pause 0–2, men målrekka har bare
   ett mål før pause (41. minutt). Pausen er ikke ført.
 - `1982-06-26-aalesunds-fk-kopervik-3`: ingen faktaboks. Bane og dommer er lest av
@@ -783,8 +784,8 @@ står uten minutt og er bare i lesefila.
 
 - `1988-05-18-aalesunds-fk-hareid`: boksen har ikke laget.
 - `1988-06-11-aalesunds-fk-clausenengen`: boksen sier «Ca. 300 tilskuere», mens arkivet har
-  300 som eksakt tall. Tallet er ikke endret. AaFKs lag står bare med etternavn. Seriekampene
-  gir nå fornavnene til alle, så laget kan føres i en egen endring. Kampen er ikke rørt her.
+  300 som eksakt tall. Tallet er ikke endret. AaFKs lag står bare med etternavn. Fornavnene
+  er tatt fra seriekampboksene, og laget er ført.
 - `1988-07-10-mjolner-aalesunds-fk`: boksen gir bare ti spillere i AaFKs lag, og en brett går
   gjennom boksen. Laget er ikke ført, og innbytterne står i lesingens note.
 - `1988-07-03-aalesunds-fk-sunndal`: boksen har ikke tilskuertall.
@@ -1334,6 +1335,31 @@ faktaboksen og AaFKs lag i spillerbørsen, med startelleveren først. Karakteren
 - AaFK–Sarpsborg 08 i NM 2011 har bare Sarpsborgs lag, og ingen spillerbørs for AaFK.
 - Tornado Måløy–AaFK 2011: boksen setter både Robert Sandnes (46.) og Michael Barrantes
   (54.) i parentes etter Skiri; Barrantes er ført inn for Sandnes.
+
+### 2011: Europa, NM-semifinalen og treningskamper
+
+Lest 10. desember 2026 (`sunnmorsposten-2011-europa-nm-trening.yaml`): AaFKs lag i de fire
+Europaliga-kampene mot Ferencváros og Elfsborg, med Elfsborgs lag i hjemmekampen, og i fem
+treningskamper januar–mars 2011. Tilskuere og dommer der arkivet manglet dem.
+
+- AaFK–Start, NM-semifinalen 22.9.2011: arkivet hadde troppene fra FotMob som innbyttere.
+  Begge startellevene og formasjonene fra boksen er ført, med unntak (#515) og rettelse.
+- Treningskampene 2016–2026: faktaboksene i Sunnmørsposten har ikke laguttak (sjekket 2016 og
+  2017). NM 2023–2025 har ingen faktaboks.
+
+### Treningskamper 2012–2015
+
+Lest 10. desember 2026 (`sunnmorsposten-treningskamper-2012-2015.yaml`): AaFKs lag i 29
+treningskamper 2012–2015 (Spania-turneringene, Storhallen og Color Line stadion), med
+motstanderens lag mot Hødd og Molde 2012 og Molde 2013. Arkivet hadde målene fra før, så de
+holdes tilbake. Avvik avisa har, står i merknaden ved kampen.
+
+- AaFK–Twente 12.1.2012 (bronsefinale i Maspalomas Cup, 1-1, AaFK vant 4-3 på straffer)
+  manglet i arkivet og er ført inn fra avisa.
+- AaFK–Kristiansund 1.2.2013: avisa trykket «X-X (0-0)»; resultatet er ikke bekreftet.
+- Hødd–AaFK 20.3.2015: tittellinjen sier 0-0, målrekka 2-1; Hødds siste mål er Sveen i avisa
+  og Eirik Ulland Andersen i arkivet.
+- Treningskampene 2011 er lest (se over); 2016–2026 har ikke lag i boksene.
 
 ### NM 2012–2018
 

@@ -18,6 +18,8 @@ away:
   halfTimeScore: 1
 venueId: color-line-stadion
 neutralVenue: false
+attendance: 0
+referee: Stian Røvig Sletner
 events:
   - minute: 31
     type: yellow_card
@@ -169,6 +171,18 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=7808857
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+    note: Lest fra NFFs kampside på fotball.no (Kampdetaljer og Dommere) i nettleser, etter beslutning fra prosjekteier 2026-12-11. Bare felt som sto tomme er fylt.
+  - providerId: aafk-no
+    url: https://www.aafk.no/nyheter/opp-i-ringa
+    retrievedAt: 2026-12-11
+    fields:
+      - attendance
+    note: "Klubbens forhåndsomtale av KFUM-kampen 22.05.2021: «Publikum var det ikke tillatt med under hjemmekampen mot Bryne.» Også aafk.no 12.05.2021 («Dette har gledet ham mest»): ingen publikum på grunn av smittevernreglene i Ålesund kommune. Kampen ble spilt for tomme tribuner, derfor 0."
 sources: []
 confidence: probable
 conflicts: []

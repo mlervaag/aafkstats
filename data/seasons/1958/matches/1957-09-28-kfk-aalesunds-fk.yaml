@@ -1,0 +1,77 @@
+id: 1957-09-28-kfk-aalesunds-fk
+date: 1957-09-28
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1958
+  stage: regular_season
+  round: 8
+  roundDerived: true
+home:
+  clubId: kfk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+neutralVenue: false
+events:
+  - minute: 37
+    type: goal
+    team: home
+    player: Jakob Jæger
+  - type: goal
+    team: home
+    player: Claus Andersen
+  - minute: 90
+    type: goal
+    team: away
+    player: Asbjørn Ystenes
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/98de6025d82385d0392667a822986cd9?page=1
+    date: 1957-09-30
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/98de6025d82385d0392667a822986cd9?page=1
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 30.9.1957 s. 2 av en assistent 8. desember 2026. Referatet sier at 2. divisjonskampen mellom K.F.K. og Ålesund ble spilt på gressbanen i Kristiansund «lørdag ettermiddag», altså lørdag 28. september, og endte 2–1 til hjemmelaget etter 1–0 for KFK ved halvtid. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4c2232718f86e4d991f0074e8e0a4105?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 30.9.1957 s. 2 («ÅFK tapte 1–2 for KFK») 11. desember 2026. KFK-målene ved Jakob Jæger etter 37 minutter og «kort tid etter» Claus Andersen; ÅFK-målet ved ytre venstre Asbjørn Ystenes i kampens siste minutt. SMP skriver 2–0 ved pause, Tidens Krav 1–0; pausestillingen er ikke endret.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+    page: "44"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Medlemsbladet 1957 (s. 44) fører KFK–ÅFK 2–1 i landsdelsserien høsten 1957.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1957 (s. 15) fører ÅFK–KFK 1–2 uten stjerne for bortekamp. Tidens Krav og medlemsbladet 1957 fører KFK som hjemmelag.

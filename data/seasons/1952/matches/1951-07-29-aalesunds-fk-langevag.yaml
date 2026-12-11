@@ -1,0 +1,56 @@
+id: 1951-07-29-aalesunds-fk-langevag
+date: 1951-07-29
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1952
+  stage: regular_season
+  round: 1
+  roundDerived: true
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: langevag
+  score: 0
+  halfTimeScore: 0
+neutralVenue: false
+events:
+- minute: 50
+  type: goal
+  team: home
+  player: Øie
+externalReports:
+- publisher: Sunnmørsposten
+  url: https://www.nb.no/items/d158da6e3e340016cd4b83430fdad1bb?page=1
+  date: 1951-07-30
+providers:
+- providerId: nasjonalbiblioteket
+  url: https://www.nb.no/items/d158da6e3e340016cd4b83430fdad1bb?page=1
+  retrievedAt: 2026-12-10
+  fields:
+  - date
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - externalReports
+  - home.halfTimeScore
+  - away.halfTimeScore
+  - events
+  note: Lest i faksimile av Sunnmørsposten 1951-07-30, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. AaFK–Langevåg 1–0 (0–0) i åpningskampen i Landsdelsserien. Målet kom fem minutter ut i 2. omgang ved ytre venstre Øie, etter forarbeid av Nedregård. Langevåg var gjester. Ingen avistekst er lagret.
+- providerId: nasjonalbiblioteket
+  url: https://www.nb.no/items/bd3ffb9b678d4fa0868f393e2d4c1b3a?page=2
+  retrievedAt: 2026-12-10
+  fields:
+  - competition
+  note: Poengstillingen etter høstterminen i Sunnmørsposten 1951-10-08, side 3, gir AaFK 9 kamper, 6–1–2 og 15–8. De ni høstkampene her summerer til det samme, og sammen med vårkampene 1952 gir de sluttabellen for Landsdelsserien 1951/52 (8–2–4, 20–14).
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+manual: []

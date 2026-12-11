@@ -1,0 +1,60 @@
+id: 1957-08-25-braatt-aalesunds-fk
+date: 1957-08-25
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1958
+  stage: regular_season
+  round: 4
+  roundDerived: true
+home:
+  clubId: braatt
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 1
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/311df4f484807c14c2bbce2cbb52f351?page=1
+    date: 1957-08-26
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/311df4f484807c14c2bbce2cbb52f351?page=1
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 26.8.1957 s. 2 av en assistent 8. desember 2026. Referatet sier at 2. divisjonskampen mellom Braatt og Ålesund ble spilt på gressbanen i Kristiansund «i går», søndag 25. august, og endte 4–1 til gjestene etter 1–0 til Ålesund ved halvtid. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
+    page: "44"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Medlemsbladet 1957 (s. 44) fører Braatt–ÅFK 1–4 i Kristiansund i landsdelsserien høsten 1957.
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1957 (s. 15) fører ÅFK–Braatt 4–1 som bortekamp.

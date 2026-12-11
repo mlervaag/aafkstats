@@ -1,0 +1,72 @@
+id: 1957-08-11-langevag-aalesunds-fk
+date: 1957-08-11
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1958
+  stage: regular_season
+  round: 2
+  roundDerived: true
+home:
+  clubId: langevag
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+neutralVenue: false
+referee: Einar Wangsvik
+events:
+  - minute: 75
+    type: goal
+    team: home
+    player: Jarle Sæther
+  - type: goal
+    team: home
+    player: Jarle Sæther
+  - minute: 85
+    type: missed_penalty
+    team: away
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/c4db852e22c3dbd8bb231bb23e10dc3d?page=1
+    date: 1957-08-12
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c4db852e22c3dbd8bb231bb23e10dc3d?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 12.8.1957 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Langevåg vant 2–0 «på Langevågbanen i går», søndag 11. august. Banen er ikke ført i arkivet. Raden i Tidens Krav sesong for sesong har samme resultat. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c4db852e22c3dbd8bb231bb23e10dc3d?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1957-08-12, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1957 (s. 14) fører «ÅFK—Langevåg* 0—2» blant høstkampene, merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

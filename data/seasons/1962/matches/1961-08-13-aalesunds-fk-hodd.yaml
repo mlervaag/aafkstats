@@ -1,0 +1,67 @@
+id: 1961-08-13-aalesunds-fk-hodd
+date: 1961-08-13
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1962
+  stage: regular_season
+  round: 2
+  roundDerived: true
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+away:
+  clubId: hodd
+  score: 1
+  halfTimeScore: null
+neutralVenue: false
+venueId: aksla-stadion
+events:
+  - type: goal
+    team: home
+    player: Torbjørn Østrem
+  - type: goal
+    team: away
+    player: Ertresvåg
+  - type: goal
+    team: home
+    player: Kjell Iversen
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/d3ef6c03ade51022a8e01fa1368a6044?page=5
+    date: 1961-08-14
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d3ef6c03ade51022a8e01fa1368a6044?page=5
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 14.8.1961 s. 6 av en assistent 8. desember 2026. Referatet sier at Ålesund vant 2–1 over Hødd på Aksla Stadion «i går», søndag 13. august. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ec40485663d22ff6a59d046cbdab8bc7?page=1
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 14.8.1961 s. 2 («ÅFK 2–1 over ujevnt Hødd») 11. desember 2026. T. Østrem gjorde 1–0 etter halvtimen med skudd fra 20 meter, Hødds Ertresvåg utliknet halvtimen før slutt, og Kjell Iversen satte inn vinnermålet et kvarter før slutt da Hødd-keeperen mistet et ufarlig innlegg. Kjetil Hasund fikk et mål annullert av dommer Bigset.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1961 (s. 16) fører ÅFK–Hødd 2–1 under «Høst».

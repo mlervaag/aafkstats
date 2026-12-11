@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1963
   stage: regular_season
+  round: 8
+  roundDerived: true
 home:
   clubId: aalesunds-fk
   score: 2
@@ -15,7 +17,14 @@ away:
   score: 0
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 20
+    type: goal
+    team: home
+    player: Arnfinn Gjerde
+  - type: goal
+    team: home
+    player: Kjell Iversen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/512fa3ae75a99ac6388202d8f9052140?page=1
@@ -26,6 +35,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/512fa3ae75a99ac6388202d8f9052140?page=2
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 5.8.1963 s. 3 («Frimodig 1. omg. med skuddvilje ga 2–0 i ÅFKs store ildprøve») 11. desember 2026. Gjerde fikk en løs ball etter forspill på høyresida og skjøt inn under tverrliggeren fra 19 meter etter 20 minutter. Kort før pause vant Iversen en spurtduell og skrenset ballen inn i åpent mål.
 confidence: confirmed
 conflicts: []
 tags: []

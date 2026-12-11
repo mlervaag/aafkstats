@@ -16,7 +16,11 @@ away:
   score: 0
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: home
+    player: Egil Nygård
+    note: Midt i 1. omgang, etter corner.
 externalReports: []
 providers:
   - providerId: rsssf
@@ -39,6 +43,12 @@ providers:
       - competition.round
       - home.clubId
       - away.clubId
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b2533cfcfff609a0a75360513177ab10?page=1
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 7.8.1961 s. 2 («Også ÅFK rauk på corner-mål!») 11. desember 2026. Rosenborgs Egil Nygård (egentlig sidehalf) satte inn kampens eneste mål på en corner midt i 1. omgang.
 confidence: confirmed
 conflicts: []
 tags: []

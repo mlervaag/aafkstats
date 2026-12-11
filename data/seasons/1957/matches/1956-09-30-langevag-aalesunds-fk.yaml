@@ -1,0 +1,59 @@
+id: 1956-09-30-langevag-aalesunds-fk
+date: 1956-09-30
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1957
+  stage: regular_season
+  round: 7
+  roundDerived: true
+home:
+  clubId: langevag
+  score: 1
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+neutralVenue: false
+events:
+  - minute: 59
+    type: goal
+    team: away
+    player: Asbjørn Ystenes
+  - type: goal
+    team: away
+    player: Bjarne Skytterholm
+  - minute: 85
+    type: goal
+    team: home
+    player: Arild Sandvik
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/a5f98a2c3dd84aa1c610d786664b853c?page=1
+    date: 1956-10-01
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a5f98a2c3dd84aa1c610d786664b853c?page=1
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1.10.1956 s. 2 av en assistent 8. desember 2026. Referatet sier at Ålesund «i går», søndag 30. september, vant 2–1 over favoritten Langevåg «i Langevåg». Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/dbd14108ef7815356ab4045c76e3a892?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 1.10.1956 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. 0–0 ved pause. Etter 14 minutter av 2. omgang scoret Asbjørn Ystenes (ført som 59.), senterløper Bjarne Skytterholm satte 2–0 en stund senere, og i 40. minutt av omgangen reduserte Langevågs ytre venstre Arild Sandvik etter innlegg fra Magne Fylling (ført som 85.).
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources: []

@@ -25,7 +25,31 @@ events:
     type: goal
     team: home
     player: Pablo Herrera
-externalReports: []
+lineups:
+  home:
+    formation: 4-2-3-1
+    starters:
+      - Sten Grytebust
+      - Enar Jääger
+      - Edvard Skagestad
+      - Jonatan Tollås Nation
+      - Jonathan Parr
+      - Peter Orry Larsen
+      - Fredrik Carlsen
+      - Kjell Rune Sellin
+      - Michael Barrantes
+      - Lars Fuhre
+      - Christian Myklebust
+    subs:
+      - Amund Skiri
+      - Didrik Fløtre
+      - Daniel Arnefjord
+      - Fredrik Ulvestad
+      - Pablo Herrera
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/94cc98b45f30938e7dfa308482203a56?page=34
+    date: 2011-01-28
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-wisa-krakow/2vri0v#971182
@@ -43,6 +67,13 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/94cc98b45f30938e7dfa308482203a56?page=34
+    retrievedAt: 2026-12-10
+    fields:
+      - lineups.home
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 2011-01-28, side 35, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts: []

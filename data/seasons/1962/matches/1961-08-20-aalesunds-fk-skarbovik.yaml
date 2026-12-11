@@ -1,0 +1,88 @@
+id: 1961-08-20-aalesunds-fk-skarbovik
+date: 1961-08-20
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1962
+  stage: regular_season
+  round: 3
+  roundDerived: true
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 3
+away:
+  clubId: skarbovik
+  score: 1
+  halfTimeScore: 0
+neutralVenue: false
+referee: Jacob Foss
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Torbjørn Østrem
+  - type: goal
+    team: home
+    player: Kjell Iversen
+  - type: goal
+    team: home
+    player: Asbjørn Rutgerson
+  - type: goal
+    team: home
+    note: Finsnes krysset fra høyre til en lagkamerat som plasserte ballen forbi Skog; skytteren nevnes ikke.
+  - type: goal
+    team: away
+    player: Jarle Skuseth
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/aab091e8242ff3ad9bd7134a3f23c48d?page=6
+    date: 1961-08-21
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b0a9ba95c610f489f40915bc3166b9e3?page=5
+    retrievedAt: 2026-12-09
+    fields:
+      - date
+    note: Lest i faksimile av Sunnmørsposten lørdag 19.8.1961 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Notisspalten sier hvem ÅFK stiller «i morgen» mot SIF, altså søndag 20. august. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aab091e8242ff3ad9bd7134a3f23c48d?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: "Lest i faksimile av Sunnmørsposten mandag 21.8.1961 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at ÅFK vant 4–1 over SIF etter 3–0 ved pause, og resultatspalten på s. 6 fører ÅFK–SIF 4–1 i 2. divisjon. SIF er Skarbøvik: Tidens Krav 21.8.1961 s. 5 sier at Skarbøvik tapte for Ålesund i samme runde. Ingen avistekst er lagret utover ordene i anførselstegn."
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aab091e8242ff3ad9bd7134a3f23c48d?page=6
+    retrievedAt: 2026-12-09
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1961-08-21, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aab091e8242ff3ad9bd7134a3f23c48d?page=6
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 21.8.1961 s. 7 («ÅFK for trekvart maskin vant 4–1 over tamt SIF») 11. desember 2026. Kjell Iversen tvang fram Østrems 1–0 etter 5 minutter, headet selv inn nr. 2 og la opp til Rutgersons 3–0 via stolpen før pause. 2. omgang endte 1–1: en lagkamerat satte inn Finsnes' innlegg fra høyre, og Jarle Skuseth reduserte for SIF fra kort hold."
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1961 (s. 16) fører ÅFK–Skarbøvik 4–1 under Høst.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

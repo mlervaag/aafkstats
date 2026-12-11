@@ -6,6 +6,8 @@ competition:
   id: forstedivisjon
   season: 1963
   stage: regular_season
+  round: 12
+  roundDerived: true
 home:
   clubId: aalesunds-fk
   score: 1
@@ -17,7 +19,14 @@ away:
 venueId: aksla-stadion
 neutralVenue: false
 attendance: 2000
-events: []
+events:
+  - minute: 62
+    type: penalty_goal
+    team: away
+    player: Per Lund
+  - type: penalty_goal
+    team: home
+    player: Arne Finsnes
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/5a39148a14ea01b0856a7404a7c65642?page=2
@@ -45,6 +54,12 @@ providers:
       - attendance
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1963-09-23, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5a39148a14ea01b0856a7404a7c65642?page=2
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 23.9.1963 s. 3 («Svært svakt og 1–1 mellom ÅFK–Lisleby») og Sunnmøre Arbeideravis 23.9.1963 s. 6 11. desember 2026. Lisleby fikk straffespark i andre omgangs 17. minutt, og senterløper Per Lund scoret. Arne Finsnes utliknet på straffespark; Arbeideravisen sier omgangens 37. minutt, Sunnmørsposten sju minutter før full tid, så minuttet er ikke ført.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "16"
