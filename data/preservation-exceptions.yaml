@@ -31,14 +31,12 @@ exceptions:
     path: file
     change: delete_file
     reason: >
-      Hjemmelaget er feil. Annonsen i Sunnmørsposten torsdag 2.8.1956 s. 3 lyder «Landsdelsserien
+      Hjemmelaget er feil. Annonsen i Sunnmørsposten torsdag 2.8.1956 s. 3
+      (https://www.nb.no/items/967d569e7e5bb806060123ae37f63d43?page=2) lyder «Landsdelsserien
       Rollon—AaFK på Aksla stadion fredag 3. august kl. 19,00», så Rollon arrangerte kampen. Begge
       lagene spilte hjemmekampene på Aksla stadion, og returkampen 7. oktober var AaFKs hjemmekamp.
       Lagene er en del av ID-en, så kampen føres på nytt som 1956-08-03-rollon-aalesunds-fk med
       hjemme og borte byttet og alt annet uendret.
-    sources:
-      - sourceId: sunnmorsposten-19560802-967d569e7e5bb806060123ae37f63d43
-        page: "3"
   - entity: source_result
     id: medlemsblad-for-aalesunds-fotb-1965-a2c9
     path: seasons/year=1956/results/claimId=srcclaim-ff7ead93a6976ffbf2adcb53362009bf/matchId
@@ -46,9 +44,6 @@ exceptions:
     reason: >
       Påstanden «ÅFK—Rollon 0—0» peker på seriekampen 3. august 1956, som får ny ID når Rollon
       føres som hjemmelag. Medlemsbladet skriver alltid ÅFK først.
-    sources:
-      - sourceId: sunnmorsposten-19560802-967d569e7e5bb806060123ae37f63d43
-        page: "3"
   - entity: match
     id: 1955-06-05-aalesunds-fk-rollon
     path: file
