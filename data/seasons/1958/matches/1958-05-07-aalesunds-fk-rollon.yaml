@@ -15,7 +15,14 @@ away:
   score: 0
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 35
+    type: goal
+    team: home
+    player: Tori Fladmark
+  - type: goal
+    team: home
+    player: Kjell Iversen
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/3c7b2cd4c5ab166c75a7ce4177c549c4?page=0
@@ -32,6 +39,12 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 8.5.1958 s. 1 av en assistent 8. desember 2026. Notisen i torsdagsavisa sier at den utsatte annendivisjonskampen mellom Ålesund og Rollon «ble spilt i går», altså onsdag 7. mai, og at Ålesund vant 2–0. Overskriften fører kampen som Ålesund–Rollon. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d88208c68a6f28c7f4554fc2fbe33454?page=4
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 8.5.1958 s. 5 («Skuffende ÅFK-lag slo Rollon 2–0») 11. desember 2026. 1–0 etter 35 minutter ved Tori Fladmark (avisen: «Flatmark»), 2–0 ved Kjell Iversen etter få minutters spill i 2. omgang."
 confidence: confirmed
 conflicts: []
 tags: []
