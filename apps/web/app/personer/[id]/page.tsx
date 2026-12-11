@@ -22,7 +22,7 @@ import { HistoricalObservations } from "@/components/HistoricalObservations";
 import { getPersonObservations } from "@/lib/historical-observations";
 import { formatDate } from "@/lib/date";
 import { getPlayerMatches } from "@aafkstats/query/services/player-matches";
-import { totals } from "@/lib/player-career";
+import { playedSeasonSpan, totals } from "@/lib/player-career";
 import type { PlayerMatch } from "@/lib/player-career";
 import { PlayerCareer } from "@/components/people/PlayerCareer";
 
@@ -71,9 +71,8 @@ function personDescription(person: PersonSummary, matches: PlayerMatch[]): strin
   const facts: string[] = [];
   const career = totals(matches);
   if (career.played > 0) {
-    const span = person.first_season && person.last_season && person.first_season !== person.last_season
-      ? ` ${person.first_season}–${person.last_season}`
-      : person.first_season ? ` i ${person.first_season}` : "";
+    const seasons = playedSeasonSpan(matches);
+    const span = seasons ? (seasons.first === seasons.last ? ` i ${seasons.first}` : ` ${seasons.first}–${seasons.last}`) : "";
     const goals = career.goals > 0 ? ` og ${career.goals} mål` : "";
     facts.push(`${career.played} ${career.played === 1 ? "kamp" : "kamper"}${goals} for AaFK${span}`);
   }
@@ -143,9 +142,12 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
   const observations = getPersonObservations(id);
   const matches = getPlayerMatches({ personId: id });
   const career = totals(matches);
+  const matchSpan = playedSeasonSpan(matches);
   const squadNumbers = Object.fromEntries(seasons.map((season) => [season.season, season.number]));
   const initials = person.name.split(/\s+/).slice(0, 2).map((part) => part[0]).join("");
-  const played = person.appearances > 0;
+  // Kampene, ikke lagoppstillingene alene: en målscorer fra 1950-tallet har
+  // ingen oppstilling, men har spilt.
+  const played = career.played > 0;
   const missingMatchLinks = person.position !== null && !played;
   const squadSpan = seasons.length > 0
     ? ` i stallister fra ${seasons.at(-1)!.season} til ${seasons[0]!.season}`
@@ -185,7 +187,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
           <div className={styles.detailMeta}>
             {person.position ? <span>{POSITION_LABELS[person.position] ?? person.position}</span> : null}
             {person.nationality ? <span>{person.nationality}</span> : null}
-            {person.first_season ? <span>Kamper {person.last_season && person.last_season !== person.first_season ? `${person.first_season}–${person.last_season}` : person.first_season}</span> : null}
+            {matchSpan ? <span>Kamper {matchSpan.first === matchSpan.last ? matchSpan.first : `${matchSpan.first}–${matchSpan.last}`}</span> : null}
             {person.first_role_year ? <span>Roller {person.first_role_year}–{person.last_role_year}</span> : null}
           </div>
         </div>

@@ -1,5 +1,4 @@
 import { all, open } from "@aafkstats/db";
-import { personKey } from "@aafkstats/schema";
 
 /**
  * Hva spilleren gjorde i kampen, så langt kildene sier det.
@@ -14,7 +13,7 @@ import { personKey } from "@aafkstats/schema";
  *   enten spilt eller ikke spilt ville vært å gjette. Gjelder særlig 1999–2008.
  * - `unlisted`: står ikke i oppstillingen, men en hendelse (typisk et mål)
  *   nevner spilleren. Spilleren var altså på banen, men oppstillingen er
- *   ufullstendig.
+ *   ufullstendig eller ukjent (se `lineupKnown`).
  */
 export type PlayerMatchRole = "start" | "sub" | "bench" | "bench_unknown" | "unlisted";
 
@@ -42,6 +41,8 @@ export interface PlayerMatch {
   opponentScore: number | null;
   result: string | null;
   role: PlayerMatchRole;
+  /** Kampen har en kjent AaFK-oppstilling. Før 1982 har de fleste ikke det. */
+  lineupKnown: boolean;
   /** Minuttet spilleren kom inn, når byttet står som hendelse. */
   subOn: number | null;
   /** Minuttet spilleren gikk av, ved bytte eller rødt kort. */
@@ -97,59 +98,71 @@ interface EventRow {
 
 const GOAL_TYPES = new Set(["goal", "penalty_goal"]);
 
+interface EventPersonRow {
+  match_id: string;
+  event_index: number;
+  field: "player" | "assist" | "player_off";
+}
+
 /**
  * Én rad per kamp spilleren er knyttet til, eldste først.
  *
- * Grunnlaget er lagoppstillingene (`core_appearances`), slik at identiteten er
- * den byggesteget allerede har avgjort per sesong. Hendelsene peker på navn,
- * ikke på personer, så de knyttes til spilleren med samme `personKey()` som
- * oppstillingene bruker, og bare innenfor sesonger der spilleren står i en
- * oppstilling. Det holder navnebrødre i hver sin epoke fra hverandre, slik
- * `core_appearances.person_id` gjør.
+ * To kilder avgjør hvilke kamper det er:
  *
- * Kamper der spilleren bare finnes i en hendelse, tas med som `unlisted`. Mål
- * fra før lagoppstillingene (før 1982) kommer ikke med her: der finnes det ingen
- * oppstilling å avgjøre identiteten mot.
+ * - Lagoppstillingene (`core_appearances`), med identiteten byggesteget har
+ *   avgjort per sesong. De gir rollen: start eller benk.
+ * - Hendelsene (`core_event_people`), koblet til personen i byggesteget etter
+ *   samme regel. De gir mål, målgivende, kort og bytter, og de rekker lenger
+ *   tilbake enn oppstillingene: målscorerne står i referatene fra 1950-tallet.
+ *
+ * En kamp der spilleren bare finnes i en hendelse, blir `unlisted`. Om kampen i
+ * det hele tatt har en kjent AaFK-oppstilling, står i `lineupKnown`, slik at
+ * sida kan skille «mangler i oppstillingen» fra «oppstillingen er ukjent».
+ *
+ * Med `personKey` er det spillerne uten personfil som menes: rader med samme
+ * nøkkel som er koblet til en personfil, hører til den personen og tas ikke med.
  */
 export function getPlayerMatches(who: PlayerIdentity): PlayerMatch[] {
   const db = open();
   try {
-    const appearances = "personId" in who
-      ? all<AppearanceRow>(
-        db,
-        `SELECT a.match_id, a.season, a.person_key, a.role
-           FROM core_appearances a
-           JOIN core_played m ON m.id = a.match_id
-          WHERE a.person_id = ?`,
-        who.personId,
-      )
-      : all<AppearanceRow>(
-        db,
-        `SELECT a.match_id, a.season, a.person_key, a.role
-           FROM core_appearances a
-           JOIN core_played m ON m.id = a.match_id
-          WHERE a.person_key = ? AND a.person_id IS NULL`,
-        who.personKey,
-      );
-    if (appearances.length === 0) return [];
+    const [where, value] = "personId" in who
+      ? ["person_id = ?", who.personId]
+      : ["person_key = ? AND person_id IS NULL", who.personKey];
 
-    const keys = new Set(appearances.map((row) => row.person_key));
-    const seasons = [...new Set(appearances.map((row) => row.season))];
-    const isPlayer = (name: string | null): boolean => name !== null && keys.has(personKey(name));
+    const appearances = all<AppearanceRow>(
+      db,
+      `SELECT a.match_id, a.season, a.person_key, a.role
+         FROM core_appearances a
+         JOIN core_played m ON m.id = a.match_id
+        WHERE a.${where}`,
+      value,
+    );
+    const eventPeople = all<EventPersonRow>(
+      db,
+      `SELECT ep.match_id, ep.event_index, ep.field
+         FROM core_event_people ep
+         JOIN core_played m ON m.id = ep.match_id
+        WHERE ep.${where}`,
+      value,
+    );
+    if (appearances.length === 0 && eventPeople.length === 0) return [];
 
-    // Alle AaFK-kamper i sesongene spilleren er kjent fra, for å finne mål i kamper
-    // der oppstillingen mangler navnet. Selvmål står med motstanderen som lag.
+    const mine = new Set(eventPeople.map((row) => `${row.match_id}#${row.event_index}#${row.field}`));
+    const is = (event: EventRow, field: EventPersonRow["field"]) =>
+      mine.has(`${event.match_id}#${event.event_index}#${field}`);
+
+    const appearanceByMatch = new Map(appearances.map((row) => [row.match_id, row]));
+    const matchIds = [...new Set([...appearanceByMatch.keys(), ...eventPeople.map((row) => row.match_id)])];
+    const ids = JSON.stringify(matchIds);
+
     const events = all<EventRow>(
       db,
-      `SELECT e.match_id, e.event_index, e.minute, e.stoppage, e.event_type, e.team,
-              e.player, e.assist, e.player_off
-         FROM match_events e
-         JOIN core_played m ON m.id = e.match_id
-        WHERE e.season IN (SELECT value FROM json_each(?))
-        ORDER BY e.match_id, e.event_index`,
-      JSON.stringify(seasons),
+      `SELECT match_id, event_index, minute, stoppage, event_type, team, player, assist, player_off
+         FROM match_events
+        WHERE match_id IN (SELECT value FROM json_each(?))
+        ORDER BY match_id, event_index`,
+      ids,
     );
-
     const eventsByMatch = new Map<string, EventRow[]>();
     for (const event of events) {
       const list = eventsByMatch.get(event.match_id) ?? [];
@@ -157,18 +170,11 @@ export function getPlayerMatches(who: PlayerIdentity): PlayerMatch[] {
       eventsByMatch.set(event.match_id, list);
     }
 
-    const appearanceByMatch = new Map(appearances.map((row) => [row.match_id, row]));
-    const matchIds = new Set(appearanceByMatch.keys());
-    for (const [matchId, list] of eventsByMatch) {
-      if (matchIds.has(matchId)) continue;
-      // Bare egne hendelser der spilleren var på banen. Et selvmål alene er ikke
-      // nok: med motstanderen som lag kan det like gjerne være en motspiller med
-      // samme navn.
-      if (list.some((event) => event.team === "aafk" && (isPlayer(event.player) || isPlayer(event.assist)) &&
-        event.event_type !== "substitution")) {
-        matchIds.add(matchId);
-      }
-    }
+    const withLineup = new Set(all<{ match_id: string }>(
+      db,
+      `SELECT DISTINCT match_id FROM core_appearances WHERE match_id IN (SELECT value FROM json_each(?))`,
+      ids,
+    ).map((row) => row.match_id));
 
     const matches = all<MatchRow>(
       db,
@@ -177,31 +183,26 @@ export function getPlayerMatches(who: PlayerIdentity): PlayerMatch[] {
          FROM matches
         WHERE match_id IN (SELECT value FROM json_each(?))
         ORDER BY date, match_id`,
-      JSON.stringify([...matchIds]),
+      ids,
     );
 
     return matches.map((match) => {
       const list = eventsByMatch.get(match.match_id) ?? [];
-      const own = list.filter((event) => event.team === "aafk");
       const moment = (event: EventRow): PlayerMatchMoment => ({ minute: event.minute, stoppage: event.stoppage });
-
-      const goals = own
-        .filter((event) => GOAL_TYPES.has(event.event_type) && isPlayer(event.player))
+      // Koblingen tar bare med AaFKs egne hendelser, så laget trenger ikke
+      // sjekkes her. Selvmål for oss står med motstanderen som lag.
+      const goals = list
+        .filter((event) => GOAL_TYPES.has(event.event_type) && is(event, "player"))
         .map((event) => ({ ...moment(event), penalty: event.event_type === "penalty_goal" }));
-      const assists = own.filter((event) => isPlayer(event.assist)).map(moment);
-      const yellowCards = own.filter((event) => event.event_type === "yellow_card" && isPlayer(event.player)).map(moment);
-      const redCards = own.filter((event) => event.event_type === "red_card" && isPlayer(event.player)).map(moment);
-      const appearance = appearanceByMatch.get(match.match_id);
-      // Selvmål telles bare når spilleren står i oppstillingen; se over.
-      const ownGoals = appearance
-        ? list
-          .filter((event) => event.team === "opponent" && event.event_type === "own_goal" && isPlayer(event.player))
-          .map(moment)
-        : [];
+      const ownGoals = list.filter((event) => event.event_type === "own_goal" && is(event, "player")).map(moment);
+      const assists = list.filter((event) => is(event, "assist")).map(moment);
+      const yellowCards = list.filter((event) => event.event_type === "yellow_card" && is(event, "player")).map(moment);
+      const redCards = list.filter((event) => event.event_type === "red_card" && is(event, "player")).map(moment);
 
-      const substitutions = own.filter((event) => event.event_type === "substitution");
-      const on = substitutions.find((event) => isPlayer(event.player));
-      const off = substitutions.find((event) => isPlayer(event.player_off));
+      const substitutions = list.filter((event) => event.team === "aafk" && event.event_type === "substitution");
+      const on = substitutions.find((event) => is(event, "player"));
+      const off = substitutions.find((event) => is(event, "player_off"));
+      const appearance = appearanceByMatch.get(match.match_id);
 
       let role: PlayerMatchRole;
       if (!appearance) role = "unlisted";
@@ -224,6 +225,7 @@ export function getPlayerMatches(who: PlayerIdentity): PlayerMatch[] {
         opponentScore: match.opponent_score,
         result: match.result,
         role,
+        lineupKnown: withLineup.has(match.match_id),
         subOn: on?.minute ?? null,
         subOff: off?.minute ?? redCards[0]?.minute ?? null,
         goals,
