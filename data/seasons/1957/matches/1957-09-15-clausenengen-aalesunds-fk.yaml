@@ -15,7 +15,19 @@ away:
   score: 1
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: home
+  - minute: 30
+    type: goal
+    team: away
+    player: Sverre Strømsheim
+  - minute: 80
+    type: goal
+    team: home
+    player: «Enga»
+  - type: penalty_goal
+    team: home
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/132c36a9c1311389b10f63e1d13c6160?page=1
@@ -32,6 +44,12 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 16.9.1957 s. 2 av en assistent 8. desember 2026. Referatet sier at Ålesund og Clausenengen møttes i 2. divisjon på gressbanen i Kristiansund «i går ettermiddag», søndag 15. september, og at hjemmelaget vant 3–1. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9d6ecc9aeceaf767d0200e205561f929?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 16.9.1957 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Clausenengen tok ledelsen tidlig etter møljespill, og etter en halvtime utlignet AaFKs ytre venstre Strømsheim. Ti minutter før slutt satte «Enga» (kallenavn i avisen) 2–1, og Clausenengen økte til 3–1 på straffespark. Clausenengens øvrige skyttere er ikke navngitt.
 confidence: confirmed
 conflicts: []
 tags: []
