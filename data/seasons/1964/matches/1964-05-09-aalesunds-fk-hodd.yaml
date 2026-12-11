@@ -15,7 +15,14 @@ away:
   score: 1
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: away
+    player: Bernt Myklebust
+  - minute: 53
+    type: goal
+    team: home
+    player: Svein Rødland
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/2464994240db852f822fb390c1c98ee1?page=5
@@ -32,6 +39,12 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 11.5.1964 s. 6 av en assistent 8. desember 2026. Notisen sier at Hødd og Aalesund spilte 1–1 «i Ålesund lørdag», altså 9. mai. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/deb53da58f6043a07c1cd9577705954e?page=2
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 11.5.1964 s. 3 («ÅFK–Hødd 1–1») 11. desember 2026. Litt etter halvtimen sendte Kjetil Hasund en flat ball til ytreløperen Myklebust, som satte inn halvmeteren fra stolpen. Etter 8 minutter av andre omgang smalt Rødland ballen inn forbi Sindre Sundal. Myklebusts fornavn er tatt fra arkivets Hødd–ÅFK 16.8.1964.
 confidence: confirmed
 conflicts:
   - field: date

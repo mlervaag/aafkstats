@@ -15,13 +15,30 @@ away:
   score: 1
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 5
+    type: own_goal
+    team: away
+    note: En KFK-back styrte et skråskudd fra Oddmund Pedersen i eget nett.
+  - type: goal
+    team: home
+    note: Utlikning på et godt skudd i andre omgang; skytteren er ikke navngitt.
+  - minute: 85
+    type: own_goal
+    team: home
+    note: Selvmål i ÅFKs bakre rekker; spilleren er ikke navngitt.
 externalReports: []
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/d9c8cddedbfbd314610918f2b88dae3e?page=1
     retrievedAt: 2026-08-23
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d9c8cddedbfbd314610918f2b88dae3e?page=2
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 25.5.1964 s. 3 («KFK–ÅFK 2–1 i spennende vippekamp der begge laga laget sjølmål») 11. desember 2026. Fem minutter etter avspark styrte en KFK-back et skråskudd fra Oddmund Pedersen i eget nett. KFK utliknet i andre omgang, og 80 minutter etter det første selvmålet fikk ÅFK et selvmål i egne bakre rekker. Hverken utliknerens eller selvmålsskytternes navn står i referatet.
 confidence: confirmed
 conflicts: []
 tags: []
