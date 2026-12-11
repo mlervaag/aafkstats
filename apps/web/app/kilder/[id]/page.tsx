@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { publicSourceNote } from "@/lib/source-note";
 import { SourceTypeBadge, SOURCE_TYPE_LABELS } from "@/components/sources/SourceTypeBadge";
 import { SourceCard } from "@/components/sources/SourceCard";
 import { SourceCover } from "@/components/sources/SourceCover";
@@ -241,7 +242,7 @@ export default async function SourceDetailPage({ params }: { params: Promise<{ i
                         {match.competition}
                         {source.source_type === "series" ? ` · ${match.source_title}` : ""}
                         {match.page ? ` · Side ${match.page}` : ""}
-                        {match.note ? ` · ${match.note}` : ""}
+                        {match.note ? ` · ${publicSourceNote(match.note)}` : ""}
                       </span>
                     </Link>
                   </li>
@@ -275,7 +276,7 @@ export default async function SourceDetailPage({ params }: { params: Promise<{ i
                 <Link href={`/sesong/${season.season}`}>
                   <span className="match-date num">{season.season}</span>
                   <span className="match-opponent">{season.competition}</span>
-                  <span className="match-meta muted">{season.page ? `Side ${season.page}` : "Sesongkilde"}{season.note ? ` · ${season.note}` : ""}</span>
+                  <span className="match-meta muted">{season.page ? `Side ${season.page}` : "Sesongkilde"}{season.note ? ` · ${publicSourceNote(season.note)}` : ""}</span>
                 </Link>
               </li>
             ))}

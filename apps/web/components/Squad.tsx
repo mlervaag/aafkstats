@@ -72,13 +72,16 @@ export function SeasonCoaches({
  * hentet — en som var skadet hele fjoråret ser like ny ut — og merkelappen sier
  * derfor det den vet, ikke det den kunne gjettet.
  */
-export function SquadList({ players, transfers, season }: {
+export function SquadList({ players, transfers, season, lineupMatches, playedMatches }: {
   players: SquadPlayer[];
   transfers: SeasonTransfer[];
   season: number;
+  /** Spilte kamper i sesongen med lagoppstilling, og alle spilte kamper. */
+  lineupMatches?: number;
+  playedMatches?: number;
 }) {
-  // Oppstillingene finnes fra 2010, men overgangene kan være eldre: medlemsbladene
-  // dokumenterer overganger fra 1950. En sesong uten stall skal derfor fortsatt
+  // Mange sesonger mangler lagoppstillinger helt, men overgangene kan likevel være
+  // kildeført: medlemsbladene dokumenterer overganger fra 1950. En sesong uten stall skal derfor fortsatt
   // vise bevegelsene, uten en tom tabell over dem.
   if (players.length === 0) {
     return transfers.length > 0
@@ -163,13 +166,15 @@ export function SquadList({ players, transfers, season }: {
       <SquadMovements transfers={transfers} season={season} />
 
       <p className="small muted prose">
-        «I kamptropp», «fra start» og mål er utledet av lagoppstillingene, som
-        arkivet har fra 2010. Å stå i troppen er ikke det samme som å ha spilt:
-        benken teller med, fordi kilden ikke skiller mellom en som satt der og
-        en som kom inn. «Ny» betyr
-        at spilleren ikke var med i fjor, ikke at han ble hentet.
+        Tallene er talt opp fra lagoppstillingene arkivet har for {season}
+        {lineupMatches !== undefined && playedMatches !== undefined && playedMatches > 0 && (
+          <>, som dekker {lineupMatches === playedMatches ? `alle ${playedMatches}` : `${lineupMatches} av ${playedMatches}`} kampene</>
+        )}. «I kamptropp» betyr at spilleren sto i laguttaket, fra start eller på
+        benken. Det er ikke det samme som å ha spilt, for en innbytter som ble
+        sittende, teller også med. «Ny» betyr at spilleren ikke var i troppen året
+        før, ikke nødvendigvis at spilleren ble hentet.
         {withRegister > 0 && (
-          <> Draktnummer og posisjon står for {withRegister} av dem, fra Wikipedias stallmal.</>
+          <> Draktnummer eller posisjon er kjent for {withRegister} av dem.</>
         )}
         {transfers.length > 0 && (
           <> Der en kilde dokumenterer overgangen, står klubben i stedet for «ny».</>

@@ -201,7 +201,13 @@ export default async function SeasonPage({ params }: Props) {
         validOpponentIds={loadOpponentIds()}
       />
 
-      <SquadList players={squad} transfers={transfers} season={year} />
+      <SquadList
+        players={squad}
+        transfers={transfers}
+        season={year}
+        playedMatches={gaps.played}
+        lineupMatches={gaps.played - (gaps.gaps.find((gap) => gap.field === "lineups")?.matches ?? 0)}
+      />
 
       <Contributions contributions={contributions} />
 

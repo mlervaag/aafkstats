@@ -281,6 +281,26 @@ table,
 .header-control:hover { border-color: var(--accent); color: var(--accent); }
 .header-control:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .mobile-menu { display: none; }
+.project-menu { position: relative; }
+.project-menu summary { color: var(--muted); cursor: pointer; list-style: none; }
+.project-menu summary::-webkit-details-marker { display: none; }
+.project-menu summary::after { content: " ▾"; font-size: 0.75em; }
+.project-menu summary:hover, .project-menu[open] summary { color: var(--text); }
+.project-menu summary[aria-current="page"] { color: var(--text); text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 0.35rem; }
+.project-menu-list {
+  position: absolute;
+  z-index: 20;
+  top: calc(100% + 0.6rem);
+  right: 0;
+  display: grid;
+  min-width: 12rem;
+  padding: 0.4rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.primary-nav .project-menu-list a { padding: 0.5rem 0.65rem; color: var(--text); border-radius: var(--radius); }
+.primary-nav .project-menu-list a:hover, .primary-nav .project-menu-list a[aria-current="page"] { color: var(--accent); background: var(--surface-2); text-decoration: none; }
 
 .search-dialog {
   width: min(46rem, calc(100vw - 2rem));

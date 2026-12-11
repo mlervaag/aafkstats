@@ -362,7 +362,8 @@ export function loadOverview(): { recent: ArchiveMatch[]; totals: ArchiveTotals 
     const totals = one<ArchiveTotals>(
       db,
       `SELECT count(*) AS matches, count(DISTINCT season) AS seasons,
-              count(DISTINCT opponent_club_id) AS opponents,
+              -- Bare motstandere med spilte kamper, som lista på /motstandere.
+              (SELECT count(DISTINCT opponent_club_id) FROM matches WHERE ${SPILT}) AS opponents,
               (SELECT min(date) FROM matches WHERE ${SPILT}) AS first,
               (SELECT max(date) FROM matches WHERE ${SPILT}) AS last,
               (SELECT count(*) FROM matches WHERE ${SPILT}) AS played,
@@ -1131,32 +1132,45 @@ export function loadSquad(season: number): SquadPlayer[] {
     const previous = one<{ n: number }>(
       db, "SELECT count(*) AS n FROM squad WHERE season = ?", season - 1,
     );
-    const before = new Set(
-      previous && previous.n > 0
-        ? all<{ person_key: string }>(
-            db, "SELECT person_key FROM squad WHERE season = ?", season - 1,
-          ).map((row) => row.person_key)
-        : [],
-    );
+    const previousRows = previous && previous.n > 0
+      ? all<{ person_key: string; person_id: string | null }>(
+          db, "SELECT person_key, person_id FROM squad WHERE season = ?", season - 1,
+        )
+      : [];
+    const before = new Set(previousRows.flatMap((row) => [row.person_key, row.person_id ?? ""]));
     const knowPrevious = (previous?.n ?? 0) > 0;
     const personIds = loadPersonIds(db);
 
-    return rows.map((row) => ({
-      personKey: row.person_key,
-      name: row.name,
-      appearances: row.appearances,
-      starts: row.starts,
-      goals: row.goals,
-      number: row.number,
-      position: row.position,
-      nationality: row.nationality,
-      wikidata: row.wikidata,
-      firstMatch: row.first_match,
-      lastMatch: row.last_match,
-      isNew: knowPrevious && !before.has(row.person_key),
-      arrivedFrom: row.person_id === null ? null : arrivals.get(row.person_id) ?? null,
-      url: playerUrl(row.person_id, row.person_key, personIds),
-    }));
+    // Samme person kan stå med flere skrivemåter i lagoppstillingene
+    // («Izatullah Ahmadzi», «Izantullah Ahmadzai»). Viewet grupperer på
+    // skrivemåten, så når personfila knytter dem sammen, slås radene sammen her.
+    // Rekkefølgen fra spørringen gjør at skrivemåten med flest kamper vinner.
+    const groups = new Map<string, typeof rows>();
+    for (const row of rows) {
+      const key = row.person_id ?? `navn:${row.person_key}`;
+      groups.set(key, [...(groups.get(key) ?? []), row]);
+    }
+
+    return [...groups.values()].map((group) => {
+      const row = group[0]!;
+      const sum = (pick: (entry: typeof row) => number) => group.reduce((total, entry) => total + pick(entry), 0);
+      return {
+        personKey: row.person_key,
+        name: row.name,
+        appearances: sum((entry) => entry.appearances),
+        starts: sum((entry) => entry.starts),
+        goals: sum((entry) => entry.goals),
+        number: row.number,
+        position: row.position,
+        nationality: row.nationality,
+        wikidata: row.wikidata,
+        firstMatch: group.map((entry) => entry.first_match).sort()[0]!,
+        lastMatch: group.map((entry) => entry.last_match).sort().at(-1)!,
+        isNew: knowPrevious && !group.some((entry) => before.has(entry.person_key) || (entry.person_id !== null && before.has(entry.person_id))),
+        arrivedFrom: row.person_id === null ? null : arrivals.get(row.person_id) ?? null,
+        url: playerUrl(row.person_id, row.person_key, personIds),
+      };
+    }).sort((a, b) => b.appearances - a.appearances || a.name.localeCompare(b.name, "nb"));
   } finally {
     db.close();
   }

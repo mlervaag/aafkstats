@@ -40,33 +40,41 @@ function NavigationLinks({ links, pathname }: { links: NavigationLink[]; pathnam
   ));
 }
 
+/**
+ * Menyen på store skjermer.
+ *
+ * Prosjektsidene (Nytt, Hva mangler?, Datasettet, For utviklere, Om) sto bare i
+ * mobilmenyen og bunnteksten. På stor skjerm fantes de ikke i toppen i det hele
+ * tatt, og den som sto på /mangler, så ingen menylenke markert. De ligger nå
+ * under «Mer», foran Bidra, så hovedlenkene fortsatt får plassen.
+ */
 export function PrimaryNavigation() {
   const pathname = usePathname();
-  return <nav className="primary-nav" aria-label="Hovedmeny"><NavigationLinks links={primary} pathname={pathname} /></nav>;
-}
-
-function MobileNavigation() {
-  const pathname = usePathname();
+  const ref = useDismissableDetails();
+  const projectActive = project.some((link) => link.active(pathname));
+  const cta = primary.filter((link) => link.className === "nav-cta");
+  const main = primary.filter((link) => link.className !== "nav-cta");
   return (
-    <nav aria-label="Mobilmeny">
-      <NavigationLinks links={primary} pathname={pathname} />
-      <span className="mobile-menu-divider">Prosjektet</span>
-      <NavigationLinks links={project} pathname={pathname} />
+    <nav className="primary-nav" aria-label="Hovedmeny">
+      <NavigationLinks links={main} pathname={pathname} />
+      <details className="project-menu" ref={ref}>
+        <summary aria-current={projectActive ? "page" : undefined}>Mer</summary>
+        <div className="project-menu-list">
+          <NavigationLinks links={project} pathname={pathname} />
+        </div>
+      </details>
+      <NavigationLinks links={cta} pathname={pathname} />
     </nav>
   );
 }
 
 /**
- * Menyen på smale skjermer.
- *
- * `<details>` åpner og lukker seg selv uten skript, og gjør det fortsatt hvis
- * skriptet ikke lastes. Det den ikke gjør, er å lukke seg når leseren trykker
- * Escape eller et sted utenfor — menyen ble liggende over innholdet til man
- * traff knappen igjen. De to tingene legges på her, og bare dem.
+ * `<details>` åpner og lukker seg selv uten skript, men lukker seg ikke når
+ * leseren trykker Escape eller et sted utenfor. Det legges på her, for både
+ * mobilmenyen og «Mer».
  */
-export function MobileMenu() {
+function useDismissableDetails() {
   const ref = useRef<HTMLDetailsElement>(null);
-
   useEffect(() => {
     function onKeyDown(event: KeyboardEvent) {
       const menu = ref.current;
@@ -88,6 +96,23 @@ export function MobileMenu() {
       document.removeEventListener("pointerdown", onPointerDown);
     };
   }, []);
+  return ref;
+}
+
+function MobileNavigation() {
+  const pathname = usePathname();
+  return (
+    <nav aria-label="Mobilmeny">
+      <NavigationLinks links={primary} pathname={pathname} />
+      <span className="mobile-menu-divider">Prosjektet</span>
+      <NavigationLinks links={project} pathname={pathname} />
+    </nav>
+  );
+}
+
+/** Menyen på smale skjermer. */
+export function MobileMenu() {
+  const ref = useDismissableDetails();
 
   return (
     <details className="mobile-menu" ref={ref}>
