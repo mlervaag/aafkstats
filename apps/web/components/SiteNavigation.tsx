@@ -13,6 +13,7 @@ type NavigationLink = {
 const primary: NavigationLink[] = [
   { href: "/sesonger", label: "Sesonger", active: (path) => path === "/sesonger" || path.startsWith("/sesong/") },
   { href: "/motstandere", label: "Motstandere", active: (path) => path === "/motstandere" || path.startsWith("/motstander/") },
+  { href: "/rekorder", label: "Rekorder", active: (path) => path === "/rekorder" },
   { href: "/klubben", label: "Klubben", active: (path) => ["/klubben", "/personer", "/organisasjon", "/hjemmebaner"].some((root) => path === root || path.startsWith(`${root}/`)) },
   { href: "/kilder", label: "Kilder", active: (path) => path === "/kilder" || path.startsWith("/kilder/") },
   { href: "/bidra", label: "Bidra", active: (path) => path === "/bidra", className: "nav-cta" },

@@ -7,3 +7,4 @@ export * from "./style.js";
 export * from "./services/missing.js";
 export * from "./services/derived-players.js";
 export * from "./services/research.js";
+export * from "./services/records.js";
