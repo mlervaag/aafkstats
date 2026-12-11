@@ -25,6 +25,8 @@ import { getPlayerMatches } from "@aafkstats/query/services/player-matches";
 import { playedSeasonSpan, totals } from "@/lib/player-career";
 import type { PlayerMatch } from "@/lib/player-career";
 import { PlayerCareer } from "@/components/people/PlayerCareer";
+import { PlayerPartners } from "@/components/people/PlayerPartners";
+import { getGoalPartners, getTeammates } from "@aafkstats/query/services/partners";
 import { CoachSection } from "@/components/people/CoachSection";
 import {
   getCoachMatches,
@@ -206,7 +208,14 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
       </header>
 
       {matches.length > 0 ? (
-        <PlayerCareer name={person.name} matches={matches} squadNumbers={squadNumbers} />
+        <>
+          <PlayerCareer name={person.name} matches={matches} squadNumbers={squadNumbers} />
+          <PlayerPartners
+            name={person.name}
+            teammates={getTeammates({ personId: id })}
+            goalPartners={getGoalPartners({ personId: id })}
+          />
+        </>
       ) : null}
       {coach ? <CoachSection name={person.name} alsoPlayer={matches.length > 0} {...coach} /> : null}
 
@@ -610,6 +619,11 @@ function DerivedPlayerPage({ player }: { player: DerivedPlayer }) {
       </header>
 
       <PlayerCareer name={player.name} matches={matches} />
+      <PlayerPartners
+        name={player.name}
+        teammates={getTeammates({ personKey: player.personKey })}
+        goalPartners={getGoalPartners({ personKey: player.personKey })}
+      />
 
       <div className={styles.derivedNote}>
         <section className={styles.dataGap}>
