@@ -71,13 +71,19 @@ const checks: Check[] = [
     page: "personer/jan-jonsson",
     must: ["Jan Jönsson", "Dette vet arkivet", "Roller og verv"],
   },
+  // Kamplista på en spiller med personfil: nøkkeltall, filtre og kampene,
+  // også med skrivemåten «Aaroey» fra en av oppstillingene.
+  {
+    page: "personer/tor-hogne-aaroy",
+    must: ["Tor Hogne Aarøy", "Kampene", "Kamper spilt", "Fra start", "Filtrer kampene", "Raufoss"],
+  },
   // En spiller arkivet bare kjenner fra lagoppstillingene. Sida finnes uten at
   // noen har skrevet en personfil, og den skal si tydelig at den er utledet.
   {
     page: "personer/fixture-spiller-b",
     must: [
       "Spiller i AaFK-arkivet", "Utledet av lagoppstillingene",
-      "Sesong for sesong", "Legg til en personfil",
+      "Kampene", "Kamper spilt", "Legg til en personfil",
     ],
     // En utledet side har ingen kilde for noe av dette, og skal ikke påstå det.
     mustNot: ["Roller og verv", "Omtalt i"],
