@@ -20,7 +20,8 @@ venueId: hoddvoll-stadion
 neutralVenue: false
 referee: Reidar Borch Walderhaug
 events:
-  - type: goal
+  - minute: 28
+    type: goal
     team: away
     player: Arne Finsnes
 externalReports:
@@ -67,6 +68,12 @@ providers:
     fields:
       - externalReports
     note: Lest i faksimile av Sunnmøre Arbeideravis 1958-05-16, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9aa009ced69ed2a8fa41ea6661eb9907?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmøre Arbeideravis fredag 16.5.1958 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisa fører målet til Arne Finsnes i 28. minutt. Sunnmørsposten gir ikke minuttet, men sier at målet kom omtrent midt i første omgang. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1958-5725
     page: "75"
