@@ -143,11 +143,13 @@ jobs:
               fi
             done
           fi
+          # Alle batchene i én kjøring: de deler innlesingen av arkivet, som
+          # ellers ble gjort på nytt for hver batch (rundt 100 s mot 10 s).
           if [ -d "data/harvests" ] && compgen -G "data/harvests/*.yaml" > /dev/null; then
-            for f in data/harvests/*.yaml; do
-              echo "Sjekker innhøstingsbatch: $f"
-              pnpm data:historical-harvest:check --file "$f"
-            done
+            ARGS=()
+            for f in data/harvests/*.yaml; do ARGS+=(--file "$f"); done
+            echo "Sjekker $(( ${#ARGS[@]} / 2 )) innhøstingsbatcher"
+            pnpm data:historical-harvest:check "${ARGS[@]}"
           fi
 
       # Rapporterer, feller ikke bygget. Nesten like klubbnavn kan være samme
