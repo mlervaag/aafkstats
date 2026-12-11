@@ -15,13 +15,34 @@ away:
   score: 2
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 30
+    type: goal
+    team: away
+    player: Magne Fylling
+  - minute: 53
+    type: goal
+    team: away
+    player: Magne Fylling
+  - minute: 65
+    type: goal
+    team: home
+    player: Karsten Nedregård
+  - minute: 84
+    type: own_goal
+    team: home
 externalReports: []
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/84977f41aa99b45805fa180739426d6b?page=1
     retrievedAt: 2026-08-23
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/84977f41aa99b45805fa180739426d6b?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 7.5.1956 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Magne Fylling ga Langevåg ledelsen etter en halvtime og økte til 2–0 åtte minutter ut i 2. omgang (ført som 53.). Karsten Nedregård reduserte etter 20 minutter av omgangen (ført som 65.), og 6 minutter før full tid styrte en Langevåg-forsvarer et frisparkinnlegg i eget nett (selvmål).
 confidence: confirmed
 conflicts: []
 tags: []

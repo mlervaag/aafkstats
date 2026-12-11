@@ -15,7 +15,22 @@ away:
   score: 2
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: away
+    player: Jarle Kristoffersen
+  - type: goal
+    team: away
+    player: Jarle Kristoffersen
+  - type: goal
+    team: home
+    player: Magnar Aarøe
+  - type: goal
+    team: home
+    player: O. Eikrem
+  - type: goal
+    team: home
+    player: Kåre Elvsås
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/584db697467b8fb27614761e55436851?page=1
@@ -32,6 +47,12 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 10.9.1956 s. 2 av en assistent 8. desember 2026. Referatet omtaler oppgjøret mot Ålesund «i går», søndag 9. september, og sier at Molde vant. Resultatspalten på samme side fører Molde–Ålesund 3–2. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/98b5cc4d78532aed5cd2c53c9b2e17a8?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 10.9.1956 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. AaFK ledet 2–0 tidlig i 1. omgang på to mål av Jarle Kristoffersen. Magnar Aarøe reduserte og O. Eikrem utlignet til 2–2 før pause, og Moldes indre venstre Kåre Elvsås scoret seiersmålet i 2. omgang.
 confidence: confirmed
 conflicts: []
 tags: []

@@ -15,7 +15,19 @@ away:
   score: 2
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: away
+  - type: goal
+    team: away
+  - minute: 30
+    type: goal
+    team: home
+    player: Jan Larsen
+  - minute: 55
+    type: goal
+    team: home
+    player: Asbjørn Ystenes
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/ce9283667ba2bc0d859fdd99ea77c5bc?page=1
@@ -26,6 +38,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ce9283667ba2bc0d859fdd99ea77c5bc?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten tirsdag 22.5.1956 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Clausenengen ledet 2–0 etter 25 minutter (skyttere ikke navngitt). I 30. minutt scoret Jan Larsen etter innlegg fra Jarle Kristoffersen, og etter 10 minutter av 2. omgang headet ytre høyre Asbjørn Ystenes inn 2–2 etter corner (ført som 55.).
 confidence: confirmed
 conflicts: []
 tags: []

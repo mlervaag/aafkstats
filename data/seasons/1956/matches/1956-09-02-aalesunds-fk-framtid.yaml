@@ -16,7 +16,21 @@ away:
   halfTimeScore: 0
 neutralVenue: false
 venueId: aksla-stadion
-events: []
+events:
+  - minute: 10
+    type: goal
+    team: home
+    player: Karsten Nedregård
+  - minute: 30
+    type: penalty_goal
+    team: home
+    player: Karsten Vadseth
+  - type: goal
+    team: home
+    player: Jan Larsen
+  - type: penalty_goal
+    team: home
+    player: Karsten Vadseth
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/a89712ec21965c91f26932161c357d54?page=1
@@ -36,6 +50,12 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 3.9.1956 s. 2 av en assistent 8. desember 2026. Referatet sier at Ålesund slo Framtid 4–0 på Aksla stadion «i går», søndag 2. september, og at stillingen var 3–0 ved pause. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/159963489f4e5ad768d2058379779517?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 3.9.1956 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Karsten Nedregård scoret med et langskudd etter 10 minutter, Karsten Vadseth satte et straffespark etter en halvtime, og like etter scoret indre høyre Jan Larsen 3–0. Omgangens eneste scoring i 2. omgang var også et straffespark av Karsten Vadseth.
 confidence: confirmed
 conflicts: []
 tags: []
