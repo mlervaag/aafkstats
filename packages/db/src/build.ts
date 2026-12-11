@@ -6,6 +6,7 @@ import {
   completeness,
   missingFields,
   nameAt,
+  ourEventPeople,
   personIndex,
   personKey,
   preferredPersonName,
@@ -14,6 +15,7 @@ import {
   flattenSourceResults,
 } from "@aafkstats/schema";
 import type { Archive } from "@aafkstats/schema/load";
+import type { EventPerson } from "@aafkstats/schema";
 import { openForBuild } from "./index.js";
 
 const schemaSql = () =>
@@ -371,6 +373,9 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
     // Samles under kamploopen og skrives etterpå, når alle navnevariantene er
     // kjent. Se under COMMIT.
     const appearances: { matchId: string; season: number; name: string; role: "start" | "bench" }[] = [];
+    // Spillernavnene i hendelsene, på vår egen side. De kobles til personer etter
+    // at alle kampene er lest, med samme regel som oppstillingene.
+    const eventPeople: EventPerson[] = [];
     const coachMatches: { matchId: string; season: number; date: string; name: string }[] = [];
 
     const insertMatch = db.prepare(
@@ -454,6 +459,8 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
         }
       }
 
+      eventPeople.push(...ourEventPeople(m));
+
       if (m.report?.summary || m.report?.body) {
         insertReport.run(
           m.id, m.date, m.competition.season, opponentName, bool(p.isHome),
@@ -520,6 +527,23 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
       const key = personKey(a.name);
       insertAppearance.run(
         a.matchId, a.season, key, people.find(a.name, a.season)?.id ?? null, display.get(key) ?? a.name, a.role,
+      );
+    }
+
+    // Hendelsene får samme nøkkel og samme personoppslag som oppstillingene. Før
+    // 1980 finnes nesten ingen oppstillinger, men målscorerne står i referatene;
+    // uten denne koblingen telte ikke de målene på personen. Et navn som bare er
+    // et etternavn får sin egen nøkkel og kobles ikke: «Nedregård» kan være to.
+    const insertEventPerson = db.prepare(
+      `INSERT OR IGNORE INTO core_event_people (match_id, event_index, field, season, person_key, person_id, name)
+       VALUES (?, ?, ?, ?, ?, ?, ?)`,
+    );
+    for (const e of eventPeople) {
+      const key = personKey(e.name);
+      const person = people.find(e.name, e.season);
+      insertEventPerson.run(
+        e.matchId, e.eventIndex, e.field, e.season, key,
+        person?.id ?? null, display.get(key) ?? person?.name ?? e.name,
       );
     }
 

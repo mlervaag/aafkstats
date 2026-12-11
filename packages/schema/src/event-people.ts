@@ -1,0 +1,179 @@
+import { toAafkPerspective } from "./derive.js";
+import { isLongerNameForm, personKey, preferredPersonName } from "./identity.js";
+import type { Archive } from "./load.js";
+import type { Match, MatchEvent } from "./match.js";
+import { personIndex } from "./person-index.js";
+import type { Person } from "./person.js";
+
+/**
+ * Hvilke navn i en kamps hendelser som er AaFKs egne spillere.
+ *
+ * ## Hvorfor dette finnes
+ *
+ * Personstatistikken ble bygget fra lagoppstillingene, og de finnes i praksis
+ * fra 1980. Målscorerne står derimot i referatene helt fra 1950-tallet. Uten en
+ * kobling fra hendelse til person telte ikke Arne Finsnes' 59 mål på Arne
+ * Finsnes, og en toppscorerliste ville stått uten ham.
+ *
+ * Regelen ligger her, ett sted, fordi både byggesteget og rapporten over
+ * ukoblede målscorere må svare likt på hvem som var «vår».
+ *
+ * ## Selvmål
+ *
+ * Et selvmål står på laget som fikk målet. Et selvmål ført på motstanderen ble
+ * altså laget av en av våre, og et selvmål ført på oss av en av deres.
+ */
+export type EventPersonField = "player" | "assist" | "player_off";
+
+export interface EventPerson {
+  matchId: string;
+  season: number;
+  date: string;
+  eventIndex: number;
+  field: EventPersonField;
+  type: MatchEvent["type"];
+  name: string;
+}
+
+export function isOurEvent(match: Match, event: MatchEvent): boolean {
+  const ourSide = toAafkPerspective(match).isHome ? "home" : "away";
+  return event.type === "own_goal" ? event.team !== ourSide : event.team === ourSide;
+}
+
+/** Alle navngitte AaFK-spillere i kampens hendelser, i hendelsesrekkefølge. */
+export function ourEventPeople(match: Match): EventPerson[] {
+  const out: EventPerson[] = [];
+  match.events.forEach((event, eventIndex) => {
+    if (!isOurEvent(match, event)) return;
+    const base = { matchId: match.id, season: match.competition.season, date: match.date, eventIndex, type: event.type };
+    if (event.player) out.push({ ...base, field: "player", name: event.player });
+    if (event.assist) out.push({ ...base, field: "assist", name: event.assist });
+    if (event.playerOff) out.push({ ...base, field: "player_off", name: event.playerOff });
+  });
+  return out;
+}
+
+const SCORING = new Set(["goal", "penalty_goal"]);
+
+/** Et navn i målscorerlistene som ingen personfil dekker. */
+export interface UnlinkedScorer {
+  personKey: string;
+  /** Skrivemåten som vises, valgt med samme regel som stallen. */
+  name: string;
+  /** Alle skrivemåtene kildene bruker. */
+  spellings: string[];
+  goals: number;
+  firstSeason: number;
+  lastSeason: number;
+  /** Kamper med mål, eldste først. Nok til å slå opp kilden. */
+  matchIds: string[];
+  /** Bare ett ord: et etternavn, som kan høre til flere personer. */
+  surnameOnly: boolean;
+  /**
+   * Personfiler som kan være samme person: samme etternavn, eller et lengre
+   * navn med de samme ordene. Forslag til et menneske, aldri en kobling.
+   */
+  candidates: { id: string; name: string }[];
+  /**
+   * Andre ukoblede navn i rapporten som kan være samme person: et kortere eller
+   * lengre navn med de samme ordene, eller samme etternavn når ett av dem bare
+   * er et etternavn. «Bugge Aarøe» og «Leif Bugge Aarøe» er et eksempel.
+   */
+  relatedNames: string[];
+}
+
+export interface UnlinkedScorerReport {
+  /** AaFK-mål med navngitt målscorer (selvmål ikke medregnet). */
+  namedGoals: number;
+  /** Av dem: koblet til en personfil. */
+  linkedGoals: number;
+  /** AaFK-mål der kilden ikke oppgir målscorer. */
+  anonymousGoals: number;
+  unlinked: UnlinkedScorer[];
+}
+
+function words(name: string): string[] {
+  return personKey(name).split(" ").filter(Boolean);
+}
+
+function candidatesFor(key: string, people: Person[]): { id: string; name: string }[] {
+  const own = key.split(" ").filter(Boolean);
+  const surname = own.at(-1);
+  if (surname === undefined) return [];
+  return people
+    .filter((person) =>
+      [person.name, ...person.names].some((written) => {
+        const theirs = words(written);
+        if (theirs.at(-1) !== surname) return false;
+        // Ett ord: alle med samme etternavn er kandidater. Flere ord: bare et
+        // lengre navn med de samme ordene, ellers blir hver Hansen en kandidat.
+        return own.length === 1 || own.every((word) => theirs.includes(word));
+      }),
+    )
+    .map((person) => ({ id: person.id, name: person.name }))
+    .sort((a, b) => a.name.localeCompare(b.name, "nb"));
+}
+
+/** AaFK-målscorere som ikke er koblet til noen personfil, flest mål først. */
+export function unlinkedScorers(archive: Pick<Archive, "matches" | "people">): UnlinkedScorerReport {
+  const index = personIndex(archive.people);
+  const played = archive.matches.filter((m) => m.status === "played" || m.status === "awarded");
+
+  let namedGoals = 0;
+  let linkedGoals = 0;
+  let anonymousGoals = 0;
+  interface Group { spellings: Map<string, number>; goals: number; seasons: number[]; matches: { id: string; date: string }[] }
+  const groups = new Map<string, Group>();
+
+  for (const match of played) {
+    for (const event of match.events) {
+      if (!SCORING.has(event.type) || !isOurEvent(match, event)) continue;
+      if (!event.player) {
+        anonymousGoals += 1;
+        continue;
+      }
+    }
+    for (const person of ourEventPeople(match)) {
+      if (person.field !== "player" || !SCORING.has(person.type)) continue;
+      namedGoals += 1;
+      if (index.find(person.name, person.season)) {
+        linkedGoals += 1;
+        continue;
+      }
+      const key = personKey(person.name);
+      const group: Group = groups.get(key) ?? { spellings: new Map(), goals: 0, seasons: [], matches: [] };
+      group.spellings.set(person.name, (group.spellings.get(person.name) ?? 0) + 1);
+      group.goals += 1;
+      group.seasons.push(person.season);
+      if (!group.matches.some((m) => m.id === person.matchId)) group.matches.push({ id: person.matchId, date: person.date });
+      groups.set(key, group);
+    }
+  }
+
+  const unlinked = [...groups].map(([key, group]): UnlinkedScorer => ({
+    personKey: key,
+    name: preferredPersonName([...group.spellings].map(([name, count]) => ({ name, count }))),
+    spellings: [...group.spellings.keys()].sort((a, b) => a.localeCompare(b, "nb")),
+    goals: group.goals,
+    firstSeason: Math.min(...group.seasons),
+    lastSeason: Math.max(...group.seasons),
+    matchIds: group.matches.sort((a, b) => a.date.localeCompare(b.date)).map((m) => m.id),
+    surnameOnly: key.split(" ").filter(Boolean).length === 1,
+    candidates: candidatesFor(key, archive.people),
+    relatedNames: [],
+  }));
+  for (const scorer of unlinked) {
+    const surname = scorer.personKey.split(" ").at(-1);
+    scorer.relatedNames = unlinked
+      .filter((other) => other !== scorer)
+      .filter((other) =>
+        isLongerNameForm(scorer.name, other.name)
+        || isLongerNameForm(other.name, scorer.name)
+        || ((scorer.surnameOnly || other.surnameOnly) && other.personKey.split(" ").at(-1) === surname))
+      .map((other) => other.name)
+      .sort((a, b) => a.localeCompare(b, "nb"));
+  }
+  unlinked.sort((a, b) => b.goals - a.goals || a.name.localeCompare(b.name, "nb"));
+
+  return { namedGoals, linkedGoals, anonymousGoals, unlinked };
+}
