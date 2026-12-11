@@ -15,7 +15,20 @@ away:
   score: 1
   halfTimeScore: 1
 neutralVenue: false
-events: []
+events:
+  - minute: 15
+    type: goal
+    team: home
+    player: Tori Fladmark
+  - type: goal
+    team: away
+    player: Karsten Moldværsmyr
+  - type: goal
+    team: home
+    player: Arne Finsnes
+  - type: goal
+    team: home
+    player: Arne Finsnes
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/ab32813d201ed8e6ec82395a2301642b?page=1
@@ -34,6 +47,12 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Tidens Krav 7.10.1957 s. 2 av en assistent 8. desember 2026. Referatet sier at Aalesund vant oppgjøret mot Langevåg «i går», søndag 6. oktober, med 3–1 etter 1–1 ved pause. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0eaf24267c06e79762ff3c89ce32b3d5?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 7.10.1957 s. 2 («Vant 3–1 over Langevåg under vanskelige forhold») 11. desember 2026. 1–0 ved Tori Fladmark etter 15 minutter, 1–1 ved Karsten Moldværsmyr, 2–1 ved senterløper Arne Finsnes «nesten direkte» etter avspark i 2. omgang, 3–1 ved Finsnes på et flott skudd.
 confidence: confirmed
 conflicts: []
 tags: []

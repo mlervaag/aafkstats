@@ -21,7 +21,17 @@ extraTime:
 venueId: aksla-stadion
 neutralVenue: false
 referee: Reidar Borch Walderhaug
-events: []
+events:
+  - minute: 31
+    type: goal
+    team: home
+    player: Jarle Kristoffersen
+  - type: goal
+    team: away
+  - minute: 100
+    type: goal
+    team: away
+    player: Knut Osnes
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/5962b690e16ce80499f948cd46086304?page=1
@@ -50,6 +60,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1957-06-11, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5962b690e16ce80499f948cd46086304?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten tirsdag 11.6.1957 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Jarle Kristoffersen ga AaFK ledelsen i 31. minutt, Eid utlignet etter pause (skytter ikke navngitt), og Knut Osnes avgjorde med et hardt skudd fem minutter før pause i 1. ekstraomgang (ført som 100.).
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
     page: "44"
