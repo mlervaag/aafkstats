@@ -105,6 +105,19 @@ export function formatWeekdayDate(iso: string): string {
 }
 
 /**
+ * «lør. 2. aug.». Til kamplister som allerede står under en månedsoverskrift.
+ *
+ * Ukedagen er med fordi det er den folk husker en kamp etter: søndagskampen,
+ * onsdagskampen i cupen. Året står i overskriften og gjentas ikke.
+ */
+export function formatWeekdayShort(iso: string): string {
+  const parts = parseIso(iso);
+  if (!parts) return iso;
+  const weekday = WEEKDAYS[new Date(Date.UTC(parts.year, parts.month - 1, parts.day)).getUTCDay()]!.slice(0, 3);
+  return `${weekday}. ${parts.day}. ${MONTHS_SHORT[parts.month - 1]}`;
+}
+
+/**
  * Dato og klokkeslett i Ålesund akkurat nå, som «2026-08-09» og «17:42».
  *
  * Serveren står i UTC, og forskjellen er ikke akademisk: en kamp med avspark

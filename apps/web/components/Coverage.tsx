@@ -469,10 +469,15 @@ export function CompetitionSpread() {
   try {
     rows = all<{ type: string; matches: number; first: number; last: number }>(
       db,
-      `SELECT competition_type AS type, count(*) AS matches,
-              min(season) AS first, max(season) AS last
+      // Kvalifiseringskampene føres på seriekonkurransen de gjelder plass i,
+      // med stadiet som eneste kjennetegn. Uten denne CASE-en telte de som
+      // seriekamper, og boksen sa at kvalifiseringen «mangler helt».
+      `SELECT CASE WHEN competition_type = 'league'
+                    AND stage IN ('promotion_playoff', 'relegation_playoff', 'playoff')
+                   THEN 'playoff' ELSE competition_type END AS type,
+              count(*) AS matches, min(season) AS first, max(season) AS last
        FROM matches WHERE ${PLAYED_SQL}
-       GROUP BY competition_type ORDER BY matches DESC`,
+       GROUP BY 1 ORDER BY matches DESC`,
     );
   } finally {
     db.close();
