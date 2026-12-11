@@ -19,6 +19,7 @@ away:
 venueId: bryne-stadion
 neutralVenue: false
 attendance: 790
+referee: Marius Waskaas Lien
 events:
   - minute: 23
     type: yellow_card
@@ -183,6 +184,12 @@ providers:
       - stats
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=7816323
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+    note: Lest fra NFFs kampside på fotball.no (Kampdetaljer og Dommere) i nettleser, etter beslutning fra prosjekteier 2026-12-11. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

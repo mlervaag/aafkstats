@@ -19,6 +19,7 @@ away:
 venueId: brattvag-kunstgress
 neutralVenue: false
 attendance: 494
+referee: Mathias Smehus Kringstad
 events:
   - minute: 7
     type: goal
@@ -160,10 +161,20 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=7924522
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+    note: Lest fra NFFs kampside på fotball.no (Kampdetaljer og Dommere) i nettleser, etter beslutning fra prosjekteier 2026-12-11. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2021
     page: "41"
-    fields: [home.score, away.score, competition, competition.round]
+    fields:
+      - home.score
+      - away.score
+      - competition
+      - competition.round
 confidence: probable
 conflicts: []
 tags: []

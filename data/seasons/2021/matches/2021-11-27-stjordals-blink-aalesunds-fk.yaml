@@ -19,6 +19,7 @@ away:
 venueId: mus-stadion-sandskogan
 neutralVenue: false
 attendance: 495
+referee: Magnus Nicolai Koløy
 events:
   - minute: 36
     type: goal
@@ -163,6 +164,12 @@ providers:
       - stats
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=7817373
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+    note: Lest fra NFFs kampside på fotball.no (Kampdetaljer og Dommere) i nettleser, etter beslutning fra prosjekteier 2026-12-11. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

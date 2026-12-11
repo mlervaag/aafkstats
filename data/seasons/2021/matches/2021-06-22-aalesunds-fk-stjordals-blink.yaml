@@ -19,6 +19,7 @@ away:
 venueId: color-line-stadion
 neutralVenue: false
 attendance: 2000
+referee: Ole-Alexander Ekeli Valen
 events:
   - minute: 2
     type: goal
@@ -186,6 +187,12 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=7810017
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+    note: Lest fra NFFs kampside på fotball.no (Kampdetaljer og Dommere) i nettleser, etter beslutning fra prosjekteier 2026-12-11. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

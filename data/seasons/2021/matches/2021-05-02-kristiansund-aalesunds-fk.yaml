@@ -15,7 +15,9 @@ away:
   clubId: aalesunds-fk
   score: 4
   halfTimeScore: 4
+venueId: nordmore-stadion
 neutralVenue: false
+referee: Sigurd Smehus Kringstad
 events:
   - minute: 13
     type: goal
@@ -33,6 +35,54 @@ events:
     type: goal
     team: away
     player: Isak Dybvik
+lineups:
+  home:
+    starters:
+      - Sean Mcdermott
+      - Dan Peter Stensøe Ulvestad
+      - Ivar Erlien Furu
+      - Amin Soleiman Askar
+      - Bent Langåssve Sørmo
+      - Andreas Eines Hopmark
+      - Sander Erik Kartum
+      - Agon Mucolli
+      - Liridon Kalludra
+      - Amidou Diop
+      - Flamur Kastrati
+    subs:
+      - Elias Hadaya
+      - Snorre Strand-Nilsen
+      - Olaus Jair Skarsem
+      - Bendik Bårdstu Bye
+      - Horenus Zewdu Tadesse
+      - Aliou Coly
+      - Pål Erik Stensøe Ulvestad
+      - Max Normann Williamsen
+      - Pemi Moumbagna Faris
+      - Oskar Siira Sivertsen
+  away:
+    starters:
+      - Michael Lansing
+      - Jonas Grønner
+      - Jørgen Hatlehol
+      - Simen Rafn
+      - Nikolai Hopland
+      - Erlend Segberg
+      - Simen Bolkan Nordli
+      - Torbjørn Kallevåg
+      - Niklas Castro
+      - Kristoffer Ødemarksbakken
+      - Isak Dybvik Määttä
+    subs:
+      - Enock Mwimba
+      - Quint Jansen
+      - Mamadou Diaw
+      - Oscar Solnørdal
+      - Torbjørn Agdestein
+      - Kristoffer Strand Ødven
+      - Stian Aarønes Holte
+      - Christian Mork Breivik
+      - Henrik Melland
 externalReports: []
 providers:
   - providerId: fotmob
@@ -51,6 +101,14 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=7806366
+    retrievedAt: 2026-12-11
+    fields:
+      - venueId
+      - referee
+      - lineups
+    note: Lest fra NFFs kampside på fotball.no (Kampdetaljer, Kamptropper og Dommere) i nettleser, etter beslutning fra prosjekteier 2026-12-11. AaFK-navnene er skrevet slik arkivet ellers skriver dem.
 sources: []
 confidence: probable
 conflicts: []
@@ -58,4 +116,4 @@ tags: []
 aliases:
   fotmob: "3574086"
 manual: []
-note: FotMob viser et standardspillested for treningskampen; spillestedet er ikke arkivert uten uavhengig bekreftelse.
+note: Spillestedet Nordmøre stadion er bekreftet av NFFs kampside.
