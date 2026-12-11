@@ -1,121 +1,69 @@
 import React from "react";
-import { ImageResponse } from "next/og";
-import { loadSeason } from "@/lib/archive";
+import { Badge, Eyebrow, Headline, OG, OgFrame, ResultStrip, StatRow, renderOg } from "@/lib/og/card";
+import { loadSeasonCard } from "@/lib/og/season";
 import { SOCIAL_IMAGE_SIZE, SocialCard } from "@/lib/social-card";
 
 export const runtime = "nodejs";
-export const alt = "Sesong i AaFK-arkivet";
 export const size = SOCIAL_IMAGE_SIZE;
 export const contentType = "image/png";
 
-export default async function Image({
-  params,
-}: {
-  params: Promise<{ year: string }>;
-}) {
-  const { year: rawYear } = await params;
+type Params = { year: string };
+type ParamsArg = Params | Promise<Params>;
+
+function cardFor(rawYear: string) {
   const year = Number(rawYear);
-  const data = Number.isInteger(year) ? loadSeason(year) : undefined;
+  return Number.isInteger(year) ? loadSeasonCard(year) : null;
+}
 
-  if (!data) {
-    return new ImageResponse(
-      <SocialCard
-        eyebrow="Sesong i AaFK-arkivet"
-        title="Sesongen finnes ikke"
-        subtitle="Se sesongoversikten i AaFK-arkivet."
-        footer={`aafkarkivet.no/sesong/${rawYear}`}
-      />,
-      size,
+/**
+ * Alt-teksten følger bildet. En skjermleser i en feed får da det samme som den
+ * seende: plassering, seire, tap og toppscorer, ikke bare «Sesong i AaFK-arkivet».
+ */
+export async function generateImageMetadata({ params }: { params: ParamsArg }) {
+  const { year } = await params;
+  const card = cardFor(year);
+  return [{ id: "kort", alt: card?.alt ?? "Sesong i AaFK-arkivet", size, contentType }];
+}
+
+export default async function Image({ params }: { params: ParamsArg }) {
+  const { year: rawYear } = await params;
+  const card = cardFor(rawYear);
+
+  if (!card) {
+    return renderOg(
+      <SocialCard kind="SESONG" title="Sesongen finnes ikke" subtitle="Se alle sesongene i AaFK-arkivet." path="/sesonger" />,
     );
   }
 
-  const { summaries, sourceResults } = data;
-  const lead = summaries[0] ?? null;
-
-  if (!lead) {
-    return new ImageResponse(
-      <SocialCard
-        eyebrow="Historiske kilder · Sesongoversikt"
-        title={
-          <div style={{ display: "flex", alignItems: "baseline", gap: "20px" }}>
-            <span style={{ fontSize: 72, fontWeight: 800, color: "#16130f" }}>Sesongen</span>
-            <span style={{ fontSize: 72, fontWeight: 800, color: "#e2570f" }}>{year}</span>
-          </div>
-        }
-        subtitle={`${sourceResults.length} kildedokumenterte oppgjør fra historiske publikasjoner.`}
-        stats={[
-          { label: "Kilderesultater", value: sourceResults.length },
-          { label: "Status", value: "Ufullstendig" },
-        ]}
-        footer={`aafkarkivet.no/sesong/${year}`}
-      />,
-      size,
-    );
-  }
-
-  const totalPlayed = summaries.reduce((sum, s) => sum + s.played, 0);
-  const hasMultipleComps = summaries.length > 1;
-
-  const eyebrowParts = [
-    lead.competition,
-    lead.competitionTier ? `Nivå ${lead.competitionTier}` : null,
-    "Sesongoversikt",
-  ].filter(Boolean);
-
-  let subtitle = `${lead.competition} · ${lead.played} seriekamper`;
-  if (hasMultipleComps) {
-    const otherNames = summaries.slice(1).map((s) => s.competition).join(", ");
-    subtitle = `${lead.competition} og ${otherNames} · ${totalPlayed} kamper totalt`;
-  }
-
-  const stats: Array<{ label: string; value: React.ReactNode }> = [
-    { label: "Kamper", value: lead.played },
-    { label: "Seire", value: lead.wins },
-    { label: "Uavgjort", value: lead.draws },
-    { label: "Tap", value: lead.losses },
-    { label: "Mål", value: `${lead.goalsFor}–${lead.goalsAgainst}` },
-  ];
-
-  return new ImageResponse(
-    <SocialCard
-      eyebrow={eyebrowParts.join(" · ")}
-      title={
-        <div
-          style={{
-            display: "flex",
-            alignItems: "center",
-            justifyContent: "space-between",
-            width: "100%",
-          }}
-        >
-          <div style={{ display: "flex", alignItems: "baseline", gap: "20px" }}>
-            <span style={{ fontSize: 72, fontWeight: 800, color: "#16130f" }}>Sesongen</span>
-            <span style={{ fontSize: 72, fontWeight: 800, color: "#e2570f" }}>{year}</span>
-          </div>
-          {lead.finalPosition !== null && (
-            <div
-              style={{
-                display: "flex",
-                alignItems: "center",
-                padding: "8px 24px",
-                borderRadius: 16,
-                background: "rgba(226, 87, 15, 0.12)",
-                border: "2px solid #e2570f",
-                color: "#e2570f",
-                fontSize: 34,
-                fontWeight: 800,
-                flexShrink: 0,
-              }}
-            >
-              {lead.finalPosition}. plass
-            </div>
-          )}
+  return renderOg(
+    <OgFrame kind="SESONG" path={`/sesong/${rawYear}`}>
+      <Eyebrow>{card.eyebrow}</Eyebrow>
+      <div style={{ display: "flex", alignItems: "center", justifyContent: "space-between" }}>
+        <Headline size={112}>
+          <span>AaFK&nbsp;</span>
+          <span style={{ color: OG.accent }}>{rawYear}</span>
+        </Headline>
+        {card.badge ? (
+          <Badge color={card.badge.tone === "accent" ? OG.accent : OG.muted}>{card.badge.text}</Badge>
+        ) : null}
+      </div>
+      {card.lines.map((line) => (
+        <div key={line} style={{ display: "flex", marginTop: 6, fontSize: 28, color: OG.muted }}>
+          {line}
         </div>
-      }
-      subtitle={subtitle}
-      stats={stats}
-      footer={`aafkarkivet.no/sesong/${year}`}
-    />,
-    size,
+      ))}
+      <div style={{ display: "flex", flex: 1 }} />
+      {card.strip.length >= 4 ? (
+        <div style={{ display: "flex", flexDirection: "column", marginBottom: 24 }}>
+          <ResultStrip results={card.strip} />
+          {card.stripCaption ? (
+            <span style={{ marginTop: 8, fontSize: 18, fontWeight: 500, color: OG.muted }}>{card.stripCaption}</span>
+          ) : null}
+        </div>
+      ) : null}
+      <div style={{ display: "flex", marginBottom: 26 }}>
+        <StatRow stats={card.stats} />
+      </div>
+    </OgFrame>,
   );
 }
