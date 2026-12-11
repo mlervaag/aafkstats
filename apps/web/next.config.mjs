@@ -145,7 +145,8 @@ export default {
   // Arkivfilen leses av serverkoden ved kjøring. Uten dette sporer ikke Next den
   // inn i funksjonsbunten, og den finnes ikke i produksjon.
   outputFileTracingIncludes: {
-    "/**": [".data/aafkstats.sqlite"],
+    // Skriftene til delingsbildene leses fra disk på samme måte; se lib/og/fonts.ts.
+    "/**": [".data/aafkstats.sqlite", "assets/og-fonts/*.woff"],
   },
 
   turbopack: {

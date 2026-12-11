@@ -170,9 +170,9 @@ export function sourceDescription(s: SourceMetaInput): string {
 /**
  * Metadata-objektet Next forventer, med kanonisk adresse og delingskort.
  *
- * Bildet arves fra rotoppsettet. Et eget bilde per kamp ville krevd en
- * bildegenerator, og et generelt bilde med riktig tittel og beskrivelse er
- * allerede hele forskjellen for den som deler en lenke.
+ * Bildet settes ikke her. Kamp-, sesong-, motstander- og personsidene har egne
+ * `opengraph-image.tsx` som tegner kortet av sidens egne data, og Next legger
+ * dem foran det som står i dette objektet. De andre sidene arver forsidebildet.
  */
 export function pageMetadata(
   title: string,

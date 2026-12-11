@@ -1,131 +1,113 @@
 import React from "react";
-import { ImageResponse } from "next/og";
-import { one, open } from "@aafkstats/db";
-import { formatDate } from "@/lib/date";
+import { Badge, Eyebrow, OG, OgFrame, SERIF, renderOg } from "@/lib/og/card";
+import { loadMatchCard, type MatchCard } from "@/lib/og/match";
 import { SOCIAL_IMAGE_SIZE, SocialCard } from "@/lib/social-card";
 
 export const runtime = "nodejs";
-export const alt = "Kamp i AaFK-arkivet";
 export const size = SOCIAL_IMAGE_SIZE;
 export const contentType = "image/png";
 
-interface MatchImageRow {
-  id: string;
-  match_date: string;
-  status: string;
-  season: number;
-  is_home: number;
-  opponent_name: string;
-  home_name: string;
-  away_name: string;
-  home_score: number | null;
-  away_score: number | null;
-  home_et_score: number | null;
-  away_et_score: number | null;
-  home_pens: number | null;
-  away_pens: number | null;
-}
+type Params = { id: string };
+type ParamsArg = Params | Promise<Params>;
 
-function titleFontSize(home: string, away: string): number {
-  const len = home.length + away.length;
-  if (len <= 20) return 72;
-  if (len <= 30) return 58;
-  if (len <= 40) return 48;
-  return 40;
-}
-
-function loadMatch(id: string): MatchImageRow | undefined {
-  const db = open();
-  try {
-    return one<MatchImageRow>(
-      db,
-      `SELECT m.id, m.match_date, m.status, m.season,
-              m.is_home, m.opponent_name,
-              h.name AS home_name, a.name AS away_name,
-              m.home_score, m.away_score,
-              m.home_et_score, m.away_et_score, m.home_pens, m.away_pens
-       FROM core_matches m
-       JOIN core_clubs h ON h.id = m.home_club_id
-       JOIN core_clubs a ON a.id = m.away_club_id
-       WHERE m.id = ?`,
-      id,
-    );
-  } finally {
-    db.close();
-  }
-}
-
-function isPlayed(status: string): boolean {
-  return status === "played" || status === "awarded";
-}
-
-export default async function Image({
-  params,
-}: {
-  params: Promise<{ id: string }>;
-}) {
+export async function generateImageMetadata({ params }: { params: ParamsArg }) {
   const { id } = await params;
-  const match = loadMatch(id);
+  const card = loadMatchCard(id);
+  return [{ id: "kort", alt: card?.alt ?? "Kamp i AaFK-arkivet", size, contentType }];
+}
 
-  if (!match) {
-    return new ImageResponse(
-      <SocialCard
-        eyebrow="Kamp"
-        title="Kampen finnes ikke"
-        subtitle="Se kampoversikten i AaFK-arkivet."
-        footer={`aafkarkivet.no/kamp/${id}`}
-      />,
-      size,
-    );
-  }
+/** Lagnavnet i resultattavla. Lange navn krymper, så resultatet holder seg i midten. */
+function nameSize(name: string): number {
+  if (name.length <= 10) return 58;
+  if (name.length <= 16) return 50;
+  if (name.length <= 22) return 42;
+  return 36;
+}
 
-  const played = isPlayed(match.status);
-  const homeScore = match.home_score === null
-    ? null
-    : match.home_score + (match.home_et_score ?? 0);
-  const awayScore = match.away_score === null
-    ? null
-    : match.away_score + (match.away_et_score ?? 0);
+const TONE = { win: OG.win, draw: OG.draw, loss: OG.loss };
 
-  const homeName = match.is_home === 1 ? match.home_name : match.opponent_name;
-  const awayName = match.is_home === 1 ? match.opponent_name : match.away_name;
+function Team({ name, scorers, align }: { name: string; scorers: string[] | null; align: "left" | "right" }) {
+  return (
+    <div
+      style={{
+        display: "flex",
+        flexDirection: "column",
+        flex: 1,
+        alignItems: align === "right" ? "flex-end" : "flex-start",
+        textAlign: align,
+      }}
+    >
+      <span
+        style={{
+          fontFamily: SERIF,
+          fontWeight: 700,
+          fontSize: nameSize(name),
+          lineHeight: 1.05,
+          letterSpacing: "-0.01em",
+        }}
+      >
+        {name}
+      </span>
+      {scorers && scorers.length > 0 ? (
+        <div style={{ display: "flex", flexDirection: "column", alignItems: align === "right" ? "flex-end" : "flex-start", marginTop: 14 }}>
+          {scorers.slice(0, 4).map((line) => (
+            <span key={line} style={{ fontSize: 23, lineHeight: 1.35, color: OG.muted }}>{line}</span>
+          ))}
+          {scorers.length > 4 ? <span style={{ fontSize: 23, color: OG.muted }}>{`+ ${scorers.length - 4} til`}</span> : null}
+        </div>
+      ) : null}
+    </div>
+  );
+}
 
-  let scoreText = "mot";
-  if (played && homeScore !== null && awayScore !== null) {
-    scoreText = `${homeScore}–${awayScore}`;
-  }
-
-  let dateSubtitle = formatDate(match.match_date);
-  if (match.home_pens !== null && match.away_pens !== null) {
-    dateSubtitle = `${dateSubtitle} (${match.home_pens}–${match.away_pens} e.str.)`;
-  } else if (match.status === "postponed") {
-    dateSubtitle = `${dateSubtitle} · Utsatt`;
-  } else if (match.status === "cancelled") {
-    dateSubtitle = `${dateSubtitle} · Avlyst`;
-  }
-
-  return new ImageResponse(
-    <SocialCard
-      eyebrow={`Sesongen ${match.season}`}
-      title={
-        <div
+function Board({ card }: { card: MatchCard }) {
+  return (
+    <div style={{ display: "flex", alignItems: "flex-start", width: "100%", gap: 36 }}>
+      <Team name={card.home} scorers={card.scorers?.home ?? null} align="right" />
+      <div
+        style={{
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          minWidth: 220,
+        }}
+      >
+        <span
           style={{
-            display: "flex",
-            alignItems: "baseline",
-            flexWrap: "wrap",
-            gap: "18px",
-            fontSize: titleFontSize(homeName, awayName),
-            lineHeight: 1.1,
+            fontSize: card.score ? 120 : 64,
+            fontWeight: 700,
+            lineHeight: 0.9,
+            letterSpacing: "-0.03em",
+            color: card.score ? OG.ink : OG.muted,
+            marginTop: card.score ? -6 : 0,
           }}
         >
-          <span>{homeName}</span>
-          <span style={{ color: "#e2570f" }}>{scoreText}</span>
-          <span>{awayName}</span>
-        </div>
-      }
-      subtitle={dateSubtitle}
-      footer={`aafkarkivet.no/kamp/${id}`}
-    />,
-    size,
+          {card.score ?? "mot"}
+        </span>
+      </div>
+      <Team name={card.away} scorers={card.scorers?.away ?? null} align="left" />
+    </div>
+  );
+}
+
+export default async function Image({ params }: { params: ParamsArg }) {
+  const { id } = await params;
+  const card = loadMatchCard(id);
+
+  if (!card) {
+    return renderOg(<SocialCard kind="KAMP" title="Kampen finnes ikke" subtitle="Se kampene i AaFK-arkivet." path="/sesonger" />);
+  }
+
+  return renderOg(
+    <OgFrame kind="KAMP" path={`/kamp/${id}`}>
+      <Eyebrow>{card.eyebrow}</Eyebrow>
+      <div style={{ display: "flex", flex: 1, alignItems: "center", paddingBottom: 12 }}>
+        <Board card={card} />
+      </div>
+      <div style={{ display: "flex", alignItems: "center", gap: 22, marginBottom: 26, fontSize: 24, color: OG.muted }}>
+        {card.outcome ? <Badge color={TONE[card.outcome.tone]}>{card.outcome.text}</Badge> : null}
+        <span style={{ display: "flex" }}>{[card.scoreNote, ...card.facts].filter(Boolean).join("  ·  ")}</span>
+      </div>
+    </OgFrame>,
   );
 }

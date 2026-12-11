@@ -131,7 +131,10 @@ export function PlayerCareer({
     {
       label: "Mål",
       value: String(sum.goals),
-      detail: sum.penalties > 0 ? `${sum.penalties} på straffe` : sum.played > 0 && sum.goals > 0
+      // Snittet per kamp gir bare mening når kampene uten mål også er kjent. Før
+      // oppstillingene er de det ikke, og snittet ville blitt kunstig høyt.
+      detail: sum.penalties > 0 ? `${sum.penalties} på straffe` : sum.played > 0 && sum.goals > 0 &&
+        shown.every((match) => !played(match) || match.lineupKnown)
         ? `${(sum.goals / sum.played).toFixed(2).replace(".", ",")} per kamp`
         : "",
     },
@@ -158,7 +161,7 @@ export function PlayerCareer({
 
   const notes: string[] = [];
   if (matches.some((match) => match.season < LINEUPS_FROM_SEASON)) {
-    notes.push(`Før ${LINEUPS_FROM_SEASON} kjenner arkivet bare enkelte lagoppstillinger. Kampene herfra er de der ${name} står i en oppstilling, eller har et mål i en sesong med en kjent oppstilling. Kamper og mål er derfor ufullstendige for de årene.`);
+    notes.push(`Før ${LINEUPS_FROM_SEASON} kjenner arkivet bare enkelte lagoppstillinger. Kampene herfra er de der ${name} står i en oppstilling eller har et mål eller en annen hendelse. Kamper uten mål mangler derfor for de årene, mens målene er med der referatet navngir målscoreren.`);
   }
   if (all.benchUnknown > 0) {
     notes.push(`${all.benchUnknown} ${all.benchUnknown === 1 ? "kamp" : "kamper"} der ${name} sto på benken, men kilden ikke viser om det ble et innbytte. De telles ikke som spilt.`);
@@ -168,7 +171,7 @@ export function PlayerCareer({
   } else if (matches.some((match) => played(match) && match.season < ASSISTS_FROM_SEASON)) {
     notes.push(`Målgivende er registrert fra ${ASSISTS_FROM_SEASON}, og bare i omtrent halvparten av kampene.`);
   }
-  const unlisted = matches.filter((match) => match.role === "unlisted").length;
+  const unlisted = matches.filter((match) => match.role === "unlisted" && match.lineupKnown).length;
   if (unlisted > 0) {
     notes.push(`${unlisted} ${unlisted === 1 ? "kamp" : "kamper"} der ${name} har en hendelse, men mangler i oppstillingen. De telles som spilt.`);
   }

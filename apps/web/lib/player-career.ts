@@ -163,6 +163,13 @@ export function totals(matches: PlayerMatch[]): CareerTotals {
   return result;
 }
 
+/** Første og siste sesong spilleren var på banen, eller null uten kamper. */
+export function playedSeasonSpan(matches: PlayerMatch[]): { first: number; last: number } | null {
+  const seasons = matches.filter(played).map((match) => match.season);
+  if (seasons.length === 0) return null;
+  return { first: Math.min(...seasons), last: Math.max(...seasons) };
+}
+
 export interface SeasonBar {
   season: number;
   /** Sesongen har ingen kamper for spilleren i arkivet i det hele tatt. */
@@ -264,15 +271,19 @@ export function highlights(matches: PlayerMatch[], { formatDate }: HighlightInpu
     });
   }
 
-  const decided = playedMatches.filter((match) => match.result !== null);
+  // Uten oppstilling er spilleren bare kjent fra kamper med mål, og de vinnes
+  // oftere enn andre. Resultatene regnes derfor bare på kampene med oppstilling.
+  const decided = playedMatches.filter((match) => match.result !== null && match.lineupKnown);
+  const skipped = playedMatches.filter((match) => match.result !== null).length - decided.length;
   if (decided.length > 0) {
     const wins = decided.filter((match) => match.result === "S").length;
     const draws = decided.filter((match) => match.result === "U").length;
     const losses = decided.length - wins - draws;
     out.push({
       label: "Resultater med spilleren på banen",
-      value: `${wins} seire, ${draws} uavgjort, ${losses} tap`,
-      detail: `${Math.round((100 * wins) / decided.length)} % seire`,
+      value: `${wins} ${wins === 1 ? "seier" : "seire"}, ${draws} uavgjort, ${losses} tap`,
+      detail: `${Math.round((100 * wins) / decided.length)} % seire`
+        + (skipped > 0 ? `, i de ${decided.length} kampene med kjent oppstilling` : ""),
     });
   }
 
@@ -314,7 +325,7 @@ export function roleText(match: PlayerMatch): string {
       if (match.subOn === null) return "Byttet inn";
       return match.subOff !== null ? `Inn ${match.subOn}', ut ${match.subOff}'` : `Byttet inn ${match.subOn}'`;
     case "unlisted":
-      return "Spilte, ikke i oppstillingen";
+      return match.lineupKnown ? "Spilte, ikke i oppstillingen" : "Spilte, oppstilling ukjent";
     case "bench":
       return "På benken";
     case "bench_unknown":

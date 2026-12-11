@@ -1,5 +1,5 @@
 import React from "react";
-import { ImageResponse } from "next/og";
+import { OG, renderOg } from "@/lib/og/card";
 import type { VerificationCaseView } from "@/lib/verifications";
 import { loadVerificationCase } from "@/lib/verifications";
 import { SOCIAL_IMAGE_SIZE, SocialCard } from "@/lib/social-card";
@@ -10,11 +10,11 @@ export const size = SOCIAL_IMAGE_SIZE;
 export const contentType = "image/png";
 
 const CATEGORY_LABELS: Record<VerificationCaseView["category"], string> = {
-  role: "KLUBBHISTORIE",
-  identity: "PERSON",
-  match: "KAMP",
-  source_reading: "KILDE",
-  club: "KLUBB",
+  role: "Klubbhistorie",
+  identity: "Person",
+  match: "Kamp",
+  source_reading: "Kilde",
+  club: "Klubb",
 };
 
 function questionFontSize(question: string): number {
@@ -39,14 +39,13 @@ export default async function Image({ params }: { params: Promise<{ id: string }
   const item = loadVerificationCase(id);
 
   if (!item || item.publishedAt === null) {
-    return new ImageResponse(
+    return renderOg(
       <SocialCard
-        eyebrow="AaFK-arkivet"
+        kind="ARKIVSAK"
         title="Arkivsaken finnes ikke"
         subtitle="Se de åpne spørsmålene og hjelp oss med en kilde."
-        footer="Historien trenger en kilde"
+        path="/mangler"
       />,
-      size,
     );
   }
 
@@ -54,21 +53,21 @@ export default async function Image({ params }: { params: Promise<{ id: string }
   const isResolved = item.status === "resolved" || item.status === "rejected";
   const context = [CATEGORY_LABELS[item.category], year].filter(Boolean).join(" · ");
 
-  return new ImageResponse(
+  return renderOg(
     <SocialCard
-      eyebrow={`${isResolved ? "LØST" : "KAN DU HJELPE ARKIVET?"} · ${context}`}
+      kind={isResolved ? "LØST ARKIVSAK" : "KAN DU HJELPE?"}
+      eyebrow={context}
       title={
         <span style={{ fontSize: questionFontSize(item.question) }}>
           {item.question}
         </span>
       }
       subtitle={
-        <span style={{ color: "#e2570f", fontSize: 38, fontWeight: 800 }}>
+        <span style={{ color: OG.accent, fontSize: 36, fontWeight: 700 }}>
           {isResolved ? resolvedAnswer(item) : "JA, NEI eller usikkert?"}
         </span>
       }
-      footer={isResolved ? "Se kildene bak svaret" : "Historien trenger en kilde"}
+      path={`/mangler/${id}`}
     />,
-    size,
   );
 }
