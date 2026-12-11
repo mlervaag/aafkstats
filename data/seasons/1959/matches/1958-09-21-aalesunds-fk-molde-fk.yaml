@@ -1,0 +1,66 @@
+id: 1958-09-21-aalesunds-fk-molde-fk
+date: 1958-09-21
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1959
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+away:
+  clubId: molde-fk
+  score: 1
+  halfTimeScore: null
+neutralVenue: false
+venueId: aksla-stadion
+events:
+  - minute: 2
+    type: goal
+    team: home
+    player: Tori Fladmark
+  - type: goal
+    team: home
+    player: Sverre Strømsheim
+  - type: goal
+    team: away
+    player: Haukebø
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/a1576356eecee43bcd6a652cc601a20c?page=1
+    date: 1958-09-22
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a1576356eecee43bcd6a652cc601a20c?page=1
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 22.9.1958 s. 2 og s. 6 av en assistent 8. desember 2026. Referatet på s. 2 omtaler byoppgjøret Ålesund–Molde «på Aksla stadion i går», søndag 21. september, og sier at Ålesund vant. Resultatspalten for 2. divisjon på s. 6 fører Ålesund–Molde 2–1. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e475b8d93633a0a99e10e1d56b56bff2?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 22.9.1958 s. 2 («Innsatsrikt ÅFK-lag berget seier mot Molde») 11. desember 2026. 1–0 i 2. minutt ved T. Fladmark etter forarbeid av Finsnes og Larsen, 2–0 ved Strømsheim midt i 1. omgang (omdiskutert, se «Dommerne om ÅFK's andre mål»), Moldes redusering midtveis i 2. omgang ved indre venstre Haukebø (fornavn ikke gitt).
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "15"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1958 (s. 15) fører ÅFK–Molde 2–1 under «Høst».

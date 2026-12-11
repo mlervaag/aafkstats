@@ -1,0 +1,63 @@
+id: 1960-08-06-aalesunds-fk-molde-fk
+date: 1960-08-06
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1961
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+away:
+  clubId: molde-fk
+  score: 0
+  halfTimeScore: null
+neutralVenue: false
+venueId: aksla-stadion
+events:
+  - minute: 7
+    type: goal
+    team: home
+    player: Bror Johansen
+  - type: goal
+    team: home
+    player: Bror Johansen
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/3db87e4db2176aca7d1b59e0b956d309?page=4
+    date: 1960-08-08
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3db87e4db2176aca7d1b59e0b956d309?page=4
+    retrievedAt: 2026-12-07
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - externalReports
+    note: 'Lest i faksimile av Tidens Krav 8.8.1960 s. 5. Referatet sier at Ålesund vant 2–0 over Molde på Aksla stadion lørdag 6. august. Pauseresultatet er ikke ført: referatet sier både «ett mål i hver omgang» og at Ålesund økte til 2–0 i det 40. minutt. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.'
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2166f98259e0010d585ec68ba2b7fa00?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 8.8.1960 s. 6 11. desember 2026. Bror Johansen scoret 1–0 etter sju minutter (forarbeid av Iversen og Kristoffersen) og 2–0 langt ute i 2. omgang etter legg fra Holand.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+    page: "60"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Resultatlisten (s. 60) fører ÅFK–Molde 2–0 i høstens seriekamper.

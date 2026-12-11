@@ -1,0 +1,88 @@
+id: 1952-09-14-aalesunds-fk-kfk
+date: 1952-09-14
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1953
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 1
+away:
+  clubId: kfk
+  score: 4
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Birger Lie
+events:
+  - minute: 27
+    type: goal
+    team: home
+    player: Korsnes
+  - minute: 36
+    type: goal
+    team: away
+    player: Per Olaf Røe
+  - minute: 46
+    type: goal
+    team: away
+    player: Per Olaf Røe
+  - minute: 56
+    type: goal
+    team: home
+    player: Karsten Nedregård
+  - minute: 61
+    type: goal
+    team: home
+    player: Karsten Nedregård
+  - minute: 82
+    type: penalty_goal
+    team: away
+    player: Wirum
+  - minute: 87
+    type: goal
+    team: away
+    player: Jarl Brun
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/c496a31fc4ea270452b3a2629c823f53?page=0
+    date: 1952-09-15
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c496a31fc4ea270452b3a2629c823f53?page=0
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 15.9.1952 s. 1 av en assistent 8. desember 2026. Referatet sier at landsdelsseriekampen mellom Ålesund og K.F.K. ble spilt på Aksla stadion «i går», søndag 14. september, og at K.F.K. vant 4–3 etter 1–1 ved pause. Dommer var Birger Lie fra Rollon. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c496a31fc4ea270452b3a2629c823f53?page=0
+    retrievedAt: 2026-12-09
+    fields:
+      - events
+    note: Lest i faksimile av Tidens Krav 1952-09-15, side 1, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "13"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1952 (s. 13) fører ÅFK–KFK 3–4 under «1. divisjon».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

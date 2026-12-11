@@ -1,0 +1,70 @@
+id: 1956-10-07-aalesunds-fk-rollon
+date: 1956-10-07
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1957
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 3
+away:
+  clubId: rollon
+  score: 1
+  halfTimeScore: 0
+neutralVenue: false
+venueId: aksla-stadion
+events:
+  - minute: 23
+    type: goal
+    team: home
+    player: Jan Larsen
+  - minute: 38
+    type: penalty_goal
+    team: home
+    player: Karsten Vadseth
+  - minute: 41
+    type: goal
+    team: home
+    player: Asbjørn Ystenes
+  - minute: 63
+    type: penalty_goal
+    team: away
+    player: Ørvar Tollås
+  - minute: 77
+    type: goal
+    team: home
+    player: Asbjørn Ystenes
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/3d0dd4f2099dae13bbacd9a6ebd4cd57?page=1
+    date: 1956-10-08
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3d0dd4f2099dae13bbacd9a6ebd4cd57?page=1
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 8.10.1956 s. 2 av en assistent 8. desember 2026. Referatet sier at landsdelsseriekampen mellom Ålesund og Rollon ble spilt «på Aksla stadion i Ålesund i går», søndag 7. oktober, og at Ålesund vant 4–1 etter 3–0 ved pause. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9e0b48ebefa9f444631e7ff14e0c949a?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Målrekken lest i faksimile av Sunnmørsposten mandag 8.10.1956 s. 2 av en assistent 10. desember 2026, med innlogget forskningstilgang hos Nasjonalbiblioteket. Jan Larsen scoret i 23. minutt, ytre høyre Karsten Vadset satte et straffespark i 38. minutt, og tre minutter senere scoret indre venstre Asbjørn Ystenes 3–0. I 18. minutt av 2. omgang reduserte Ørvar Tollås på straffe (ført som 63.), og i 32. minutt av omgangen satte Ystenes 4–1 etter forarbeid av Skytterholm og Vadset (ført som 77.).
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources: []

@@ -1,0 +1,76 @@
+id: 1953-08-16-molde-fk-aalesunds-fk
+date: 1953-08-16
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1954
+  stage: regular_season
+home:
+  clubId: molde-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+venueId: rivalbanen
+neutralVenue: false
+referee: Olai Hoel
+events:
+  - minute: 62
+    type: goal
+    team: away
+    player: Trygve Olsen
+  - type: goal
+    team: away
+    player: Trygve Olsen
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/a3afb52d0fcadc6f646729005b8542b1?page=1
+    date: 1953-08-17
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/7c5e17d5a5825eaf4c22d705d1dfd16e?page=1
+    date: 1953-08-17
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a3afb52d0fcadc6f646729005b8542b1?page=1
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 17.8.1953 s. 2 av en assistent 8. desember 2026. Referatet sier at landsdelsseriekampen mellom Molde og Ålesund ble spilt på Rivals gressbane «i går», søndag 16. august, og endte 2–0 til gjestene etter 0–0 ved pause. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a3afb52d0fcadc6f646729005b8542b1?page=1
+    retrievedAt: 2026-12-09
+    fields:
+      - venueId
+    note: Lest i faksimile av Tidens Krav 1953-08-17, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7c5e17d5a5825eaf4c22d705d1dfd16e?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1953-08-17, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "13"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1953 (s. 13) fører ÅFK–Molde 2–0 som bortekamp under «1. divisjon».
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

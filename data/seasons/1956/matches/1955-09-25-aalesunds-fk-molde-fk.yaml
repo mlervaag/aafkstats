@@ -1,0 +1,60 @@
+id: 1955-09-25-aalesunds-fk-molde-fk
+date: 1955-09-25
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1956
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: molde-fk
+  score: 1
+  halfTimeScore: 1
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    title: Ålesund ble slått med 1—0 av Molde
+    date: 1955-09-26
+    url: https://www.nb.no/items/27936dca7e5f8ad1bf499a8e9c05e731?page=1
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/27936dca7e5f8ad1bf499a8e9c05e731?page=1
+    retrievedAt: 2026-12-07
+    fields:
+      - date
+      - status
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "14"
+    fields:
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: "50-årsoversikten fører «ÅFK—Molde 0—1» blant seriekampene i 1955, uten dato."
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual:
+  - date
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+note: "Tidens Krav 26.9.1955 s. 2, lest i faksimile: Molde vant 1–0 på Aksla dagen før, med mål i det 30. minutt. Langevåg–Aalesund 2–0 på samme dato er ikke en Aalesund-kamp: resultatet er fra Langevågs kamp mot Træff i Molde."

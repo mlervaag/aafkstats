@@ -1,0 +1,48 @@
+id: 1961-10-01-aalesunds-fk-skarbovik
+date: 1961-10-01
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1962
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+away:
+  clubId: skarbovik
+  score: 1
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/5b37cb2a31c481fd4198dd6e5b32e08a?page=6
+    date: 1961-10-02
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5b37cb2a31c481fd4198dd6e5b32e08a?page=6
+    retrievedAt: 2026-12-08
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 2.10.1961 s. 7 av en assistent 8. desember 2026. Referatet sier at Ålesund vant 2–1 over Skarbøvik «i går», søndag 1. oktober. Resultatspalten på samme side fører Ålesund–Skarbøvik 2–1. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "16"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1961 (s. 16) fører ÅFK–Skarbøvik 2–1 under «Høst».

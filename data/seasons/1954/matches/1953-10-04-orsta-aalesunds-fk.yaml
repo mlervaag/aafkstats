@@ -1,0 +1,78 @@
+id: 1953-10-04-orsta-aalesunds-fk
+date: 1953-10-04
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1954
+  stage: regular_season
+home:
+  clubId: orsta
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 2
+neutralVenue: false
+referee: Knut Paulsen
+events:
+  - type: goal
+    team: away
+    player: Asbjørn Ystenes
+  - type: goal
+    team: away
+    player: Trygve Olsen
+  - type: goal
+    team: away
+    player: Asbjørn Ystenes
+  - type: goal
+    team: away
+    player: Johny Eide
+  - type: goal
+    team: home
+    player: Alf Eiken
+  - type: goal
+    team: away
+    player: Karsten Nedregård
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9d4b9149b23fec58957e39717c1095a4?page=1
+    date: 1953-10-05
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9d4b9149b23fec58957e39717c1095a4?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest i faksimile av Sunnmørsposten mandag 5.10.1953 s. 2 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at AaFK vant på Ørsta stadion «i går», søndag 4. oktober, 5–1 etter 2–0 ved pause. Tidens Krav 5.10.1953 s. 6 har samme resultat. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9d4b9149b23fec58957e39717c1095a4?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1953-10-05, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "13"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1953 (s. 13) fører «ÅFK—Ørsta* 5—1» under «1. divisjon», merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
