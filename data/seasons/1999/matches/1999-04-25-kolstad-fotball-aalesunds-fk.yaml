@@ -15,6 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 1
+venueId: abrahallen
 neutralVenue: false
 attendance: 70
 referee: Jan Arild Kleven
@@ -102,6 +103,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Adresseavisen 1999-04-26, side 37, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/04f44ef030ccdf35565b98ae6d909a73?page=17
+    retrievedAt: 2026-12-11
+    fields:
+      - venueId
+    note: Spillestedet «Abrahallen, Malvik» lest i faktaboksen i Sunnmørsposten 1999-04-26, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts: []

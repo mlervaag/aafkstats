@@ -15,10 +15,10 @@ away:
   clubId: aalesunds-fk
   score: 8
   halfTimeScore: 2
+venueId: orsta-stadion
 neutralVenue: false
 attendance: 185
 referee: Terje Holvik
-venueId: orsta-stadion
 events:
   - minute: 13
     type: goal
@@ -89,6 +89,12 @@ providers:
       - referee
       - events
     note: Lest i faksimile av Sunnmørsposten 1999-09-13, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3fe97412b1c3fac8ab3c4884b18dcecc?page=18
+    retrievedAt: 2026-12-11
+    fields:
+      - venueId
+    note: Spillestedet «Ørsta stadion» lest i faktaboksen i Sunnmørsposten 1999-09-13, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Ingen avistekst er lagret.
   - providerId: fotball-no
     url: https://www.fotball.no/fotballdata/kamp/?fiksId=4768795
     retrievedAt: 2026-12-11
