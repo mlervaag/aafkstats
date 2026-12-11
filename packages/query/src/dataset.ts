@@ -28,7 +28,9 @@ export interface ViewDoc {
 }
 
 // Versjon 5 eksponerer kampens provider-proveniens som et eget JSON-felt.
-export const DATASET_VERSION = "5";
+// Versjon 6 kobler AaFK-spillerne i kamphendelsene til personer og legger til
+// goalscorers, slik at mål fra før lagoppstillingene teller på personen.
+export const DATASET_VERSION = "6";
 
 export const views: ViewDoc[] = [
   {
@@ -403,6 +405,7 @@ export const views: ViewDoc[] = [
     caveats: [
       "Registeret omfatter personer med eksplisitt personfil. Spillere som bare finnes som et navn i én oppstilling kan derfor finnes i squad uten å finnes her.",
       "appearances er registrerte kamptropper, ikke nødvendigvis innhopp eller spilleminutter.",
+      "goals er talt fra kamphendelsene og kan derfor være over null for en spiller uten registrerte kamptropper: før 1980 finnes målscorerne, men sjelden lagoppstillingen.",
       "role_count gjelder eksplisitte roller i person_roles; spilleraktivitet fra kampoppstillinger telles separat.",
     ],
     columns: [
@@ -419,6 +422,7 @@ export const views: ViewDoc[] = [
       { name: "last_season", type: "integer", description: "Siste sesong med registrert kamptropp." },
       { name: "appearances", type: "integer", description: "Antall registrerte kamptropper." },
       { name: "starts", type: "integer", description: "Antall registrerte starter." },
+      { name: "goals", type: "integer", description: "Mål for AaFK talt fra kamphendelsene, også fra år uten lagoppstilling. Selvmål ikke medregnet." },
       { name: "role_count", type: "integer", description: "Antall eksplisitt kildeførte roller." },
       { name: "first_role_year", type: "text", description: "Første år med eksplisitt rolle." },
       { name: "last_role_year", type: "text", description: "Siste år med eksplisitt rolle." },
@@ -622,7 +626,34 @@ export const views: ViewDoc[] = [
       { name: "player", type: "text", description: "Spiller." },
       { name: "assist", type: "text", description: "Målgivende." },
       { name: "player_off", type: "text", description: "Ved innbytte: spilleren som gikk ut." },
+      { name: "person_key", type: "text", description: "Navnenøkkelen til AaFK-spilleren i player, den samme som i squad. NULL for motstanderens spillere og hendelser uten navn." },
+      { name: "person_id", type: "text", description: "Personfila AaFK-spilleren i player hører til den sesongen. NULL for motstanderens spillere og for navn ingen personfil dekker." },
+      { name: "assist_person_id", type: "text", description: "Personfila til AaFK-målgiveren, når den finnes." },
+      { name: "player_off_person_id", type: "text", description: "Personfila til AaFK-spilleren som gikk ut, når den finnes." },
       { name: "url", type: "text", description: "Lenke til kampsiden." },
+    ],
+  },
+  {
+    name: "goalscorers",
+    summary: "AaFKs målscorere per sesong, talt fra kamphendelsene. Én rad per sesong og spiller. Bruk denne for toppscorerlister over flere tiår.",
+    caveats: [
+      "Talt fra hendelsene, ikke fra lagoppstillingene. Derfor er mål fra 1950- til 1970-tallet med her, selv om squad mangler disse årene.",
+      "Bare navngitte mål telles. Noen eldre kilder oppgir ikke målscorer, og noen gir bare etternavnet; et etternavn alene står som egen rad og er ikke fordelt på en person.",
+      "person_id er NULL når ingen personfil dekker navnet. Grupper på person_key for å samle en spiller uten fil over sesonger, og på person_id når den finnes.",
+      "Selvmål er ikke med. goals omfatter alle konkurranser, også treningskamper: bruk league_goals eller trekk fra friendly_goals ved rekorder.",
+    ],
+    columns: [
+      { name: "season", type: "integer", description: "Sesongår." },
+      { name: "person_key", type: "text", description: "Navnenøkkelen, den samme som i squad og match_events." },
+      { name: "name", type: "text", description: "Navnet slik arkivet viser det." },
+      { name: "person_id", type: "text", description: "Personfila når den finnes. Ellers NULL." },
+      { name: "goals", type: "integer", description: "Mål i alle konkurranser, straffemål medregnet." },
+      { name: "penalty_goals", type: "integer", description: "Av dem: på straffe." },
+      { name: "league_goals", type: "integer", description: "Mål i seriekamper." },
+      { name: "friendly_goals", type: "integer", description: "Mål i treningskamper." },
+      { name: "matches_scored_in", type: "integer", description: "Kamper med minst ett mål." },
+      { name: "first_goal_date", type: "text (YYYY-MM-DD)", description: "Første mål i sesongen." },
+      { name: "last_goal_date", type: "text (YYYY-MM-DD)", description: "Siste mål i sesongen." },
     ],
   },
   {

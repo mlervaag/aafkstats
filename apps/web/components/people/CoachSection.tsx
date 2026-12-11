@@ -102,7 +102,13 @@ export function CoachSection({
     });
   }
 
-  const shownPlayers = players.slice(0, 10);
+  // Troppslista sier noe bare der laguttakene finnes for de fleste kampene.
+  // Før 1982 har arkivet nesten ingen, og da er det målscorerne som står igjen.
+  // Norsk genitiv: «Rekdals», men «Tollås'».
+  const owner = /[sxz]$/i.test(surname) ? `${surname}'` : `${surname}s`;
+  const withLineup = counted.filter((m) => m.hasLineup).length;
+  const squad = withLineup >= counted.length / 2 ? players.filter((p) => p.starts + p.bench > 0) : [];
+  const shownPlayers = squad.slice(0, 10);
   const maxStarts = Math.max(1, ...shownPlayers.map((p) => p.starts));
   const scorers = [...players].filter((p) => p.goals > 0).sort((a, b) => b.goals - a.goals).slice(0, 5);
   const debutants = players.filter((p) => p.debut !== null).sort((a, b) => a.debut!.localeCompare(b.debut!));
@@ -286,11 +292,15 @@ export function CoachSection({
           </div>
         </div>
 
-        {players.length > 0 ? (
+        {squad.length > 0 || scorers.length > 0 ? (
           <div className={styles.block}>
-            <h3>Spillerne i troppen</h3>
-            <p className="small muted">{plural(players.length, "spiller", "spillere")} sto i troppen i {surname}s tellende kamper med laguttak. Flest kamper fra start:</p>
-            <ol className={styles.players}>
+            <h3>{squad.length > 0 ? "Spillerne i troppen" : "Målscorerne"}</h3>
+            {squad.length > 0 ? (
+              <p className="small muted">{plural(squad.length, "spiller", "spillere")} sto i troppen i {withLineup === counted.length ? `${owner} ${counted.length} tellende kamper` : `de ${withLineup} av ${owner} ${counted.length} tellende kamper som har laguttak`}. Flest kamper fra start:</p>
+            ) : (
+              <p className="small muted">Arkivet har laguttak for {withLineup === 0 ? "ingen" : `bare ${withLineup}`} av {owner} {counted.length} tellende kamper, så troppen er ukjent. Målscorerne står i kampreferatene.</p>
+            )}
+            {squad.length > 0 ? <ol className={styles.players}>
               {shownPlayers.map((player) => (
                 <li key={player.id}>
                   <Link href={`/personer/${player.id}`}>{player.name}</Link>
@@ -298,10 +308,10 @@ export function CoachSection({
                   <span className="num">{player.starts}</span>
                 </li>
               ))}
-            </ol>
+            </ol> : null}
             {scorers.length > 0 ? (
               <p className="small"><b>Flest mål:</b> {scorers.map((p, i) => (
-                <span key={p.id}>{i > 0 ? ", " : ""}<Link href={`/personer/${p.id}`}>{p.name}</Link> {p.goals}</span>
+                <span key={p.id}>{i > 0 ? ", " : ""}{p.linked ? <Link href={`/personer/${p.id}`}>{p.name}</Link> : p.name} {p.goals}</span>
               ))}.</p>
             ) : null}
             {debutants.length > 0 ? (

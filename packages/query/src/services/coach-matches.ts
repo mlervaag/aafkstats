@@ -1,5 +1,5 @@
 import { all, open } from "@aafkstats/db";
-import { personKey, slugify } from "@aafkstats/schema";
+import { slugify } from "@aafkstats/schema";
 import type { CoachBasis } from "@aafkstats/schema";
 
 /**
@@ -30,6 +30,8 @@ export interface CoachMatch {
   decidedOnPenalties: boolean;
   wonOnPenalties: boolean;
   basis: Exclude<CoachBasis, "unresolved" | "unknown">;
+  /** Arkivet har laguttaket. Uten det står ingen spillere på kampen. */
+  hasLineup: boolean;
 }
 
 /** Kamper som teller i en treners tall: alt unntatt treningskamper. */
@@ -56,12 +58,14 @@ interface CoachMatchRow {
   decided_on_penalties: number | null;
   won_on_penalties: number | null;
   basis: CoachMatch["basis"];
+  has_lineup: number;
 }
 
 const MATCH_COLUMNS = `
-  m.match_id, m.url, m.date, m.season, m.competition, m.competition_id, m.competition_type,
+  m.match_id, m.url, m.date, mc.coach_season AS season, m.competition, m.competition_id, m.competition_type,
   m.competition_tier, m.stage, m.is_home, m.opponent, m.opponent_club_id, m.aafk_score,
-  m.opponent_score, m.result, m.decided_on_penalties, m.won_on_penalties, mc.basis`;
+  m.opponent_score, m.result, m.decided_on_penalties, m.won_on_penalties, mc.basis,
+  EXISTS (SELECT 1 FROM core_appearances a WHERE a.match_id = m.match_id) AS has_lineup`;
 
 const toMatch = (row: CoachMatchRow): CoachMatch => ({
   matchId: row.match_id,
@@ -82,6 +86,7 @@ const toMatch = (row: CoachMatchRow): CoachMatch => ({
   decidedOnPenalties: row.decided_on_penalties === 1,
   wonOnPenalties: row.won_on_penalties === 1,
   basis: row.basis,
+  hasLineup: row.has_lineup === 1,
 });
 
 /** Alle kampene treneren har fått, eldste først. Treningskamper er med. */
@@ -161,6 +166,8 @@ export function getLeagueSeasons(seasons: number[]): LeagueSeason[] {
 export interface CoachPlayer {
   /** Adressen til spillersiden: personfila der den finnes, ellers den utledede. */
   id: string;
+  /** Har en side å lenke til. En målscorer uten personfil og uten laguttak har ingen. */
+  linked: boolean;
   name: string;
   starts: number;
   bench: number;
@@ -189,49 +196,75 @@ export function getCoachPlayers(personId: string): CoachPlayer[] {
         GROUP BY coalesce(a.person_id, a.person_key)`,
       personId,
     );
-    const goals = new Map<string, number>();
-    for (const event of all<{ player: string }>(
+    // Målene telles fra koblingen mellom hendelse og person, som også dekker
+    // årene før laguttakene. En målscorer uten laguttak blir egen rad.
+    const scorers = all<{ who: string; person_key: string; person_id: string | null; name: string; goals: number }>(
       db,
-      `SELECT e.player
-         FROM match_events e
-         JOIN match_coaches mc ON mc.match_id = e.match_id
-        WHERE mc.person_id = ? AND mc.competition_type <> 'friendly'
-          AND e.team = 'aafk' AND e.event_type IN ('goal', 'penalty_goal') AND e.player IS NOT NULL`,
+      `SELECT coalesce(ep.person_id, ep.person_key) AS who, min(ep.person_key) AS person_key,
+              ep.person_id, min(ep.name) AS name, count(*) AS goals
+         FROM core_event_people ep
+         JOIN match_coaches mc ON mc.match_id = ep.match_id
+         JOIN core_played m ON m.id = ep.match_id
+         JOIN json_each(m.events) e ON CAST(e.key AS INTEGER) = ep.event_index
+        WHERE mc.person_id = ? AND mc.competition_type <> 'friendly' AND ep.field = 'player'
+          AND json_extract(e.value, '$.type') IN ('goal', 'penalty_goal')
+        GROUP BY coalesce(ep.person_id, ep.person_key)`,
       personId,
-    )) {
-      const key = personKey(event.player);
-      goals.set(key, (goals.get(key) ?? 0) + 1);
-    }
+    );
+    const goals = new Map(scorers.map((row) => [row.who, row.goals]));
     // Første kamp for klubben, uansett trener. Talt over alle laguttak, slik at
     // en spiller som debuterte under en annen trener ikke regnes med.
-    const debuts = new Map<string, { match_id: string; date: string }>();
-    for (const row of all<{ who: string; match_id: string; date: string }>(
+    const debuts = new Map<string, { match_id: string; date: string; season: number }>();
+    for (const row of all<{ who: string; match_id: string; date: string; season: number }>(
       db,
-      `SELECT coalesce(a.person_id, a.person_key) AS who, a.match_id, m.match_date AS date
+      `SELECT coalesce(a.person_id, a.person_key) AS who, a.match_id, m.match_date AS date, m.season
          FROM core_appearances a
          JOIN core_played m ON m.id = a.match_id
         ORDER BY m.match_date, m.id`,
     )) {
       if (!debuts.has(row.who)) debuts.set(row.who, row);
     }
+    // En debut kan bare påstås der arkivet har laguttakene fra sesongen før.
+    // Ellers er «første kamp i arkivet» bare første kamp med laguttak.
+    const covered = new Set(all<{ season: number }>(
+      db,
+      `SELECT m.season
+         FROM core_played m
+        GROUP BY m.season
+       HAVING avg(EXISTS (SELECT 1 FROM core_appearances a WHERE a.match_id = m.id)) >= 0.8`,
+    ).map((row) => row.season));
     const ours = new Set(all<{ match_id: string }>(
       db,
       `SELECT match_id FROM match_coaches WHERE person_id = ?`,
       personId,
     ).map((row) => row.match_id));
 
-    return rows
-      .map((row) => {
+    const inSquad = new Set(rows.map((row) => row.person_id ?? row.person_key));
+    return [
+      ...rows.map((row): CoachPlayer => {
         const first = debuts.get(row.person_id ?? row.person_key);
         return {
           id: row.person_id ?? slugify(row.person_key),
+          linked: true,
           name: row.name,
           starts: row.starts,
           bench: row.bench,
-          goals: goals.get(row.person_key) ?? 0,
-          debut: first && ours.has(first.match_id) ? first.date : null,
+          goals: goals.get(row.person_id ?? row.person_key) ?? 0,
+          debut: first && ours.has(first.match_id) && covered.has(first.season - 1) ? first.date : null,
         };
-      })
+      }),
+      ...scorers
+        .filter((row) => !inSquad.has(row.who))
+        .map((row): CoachPlayer => ({
+          id: row.person_id ?? slugify(row.person_key),
+          linked: row.person_id !== null,
+          name: row.name,
+          starts: 0,
+          bench: 0,
+          goals: row.goals,
+          debut: null,
+        })),
+    ]
       .sort((a, b) => b.starts - a.starts || b.goals - a.goals || a.name.localeCompare(b.name, "nb"));
   } finally {
     db.close();

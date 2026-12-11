@@ -492,6 +492,12 @@ treningskamper samme år ligger i samme mappe, men er ikke dekket av `finalPosit
 `teamsInLeague`. `seasons`-viewet i databasen utleder derfor konkurransene fra kampene og
 låner sesongmeta bare til den raden den faktisk gjelder.
 
+`promoted` og `relegated` kontrolleres mot nivået AaFK spilte på året etter
+(`packages/schema/src/division-moves.ts`). Spilte AaFK høyere eller lavere neste år, må
+sesongen være merket, og en sesong kan ikke være merket med opprykk uten at nivået endret
+seg. Nivået for et år er nivået til serien `competitionId` peker på, eller den høyeste
+serien AaFK spilte seriekamper i når fila peker på cupen.
+
 ### Når er en sesong komplett?
 
 `seasons.coverage` svarer per konkurranse, og bare serien får et svar: cup og
@@ -985,14 +991,25 @@ Hvilken personfil et navn hører til, avgjøres i byggesteget og lagres som
 navnebrødre i hver sin epoke får hver sine kamper (se «Navnebrødre» under Person). `squad` og
 `people` leser person_id, og `squad` får derfor én rad per person per sesong, ikke per navn.
 
+**Hendelser kobles på samme måte.** Målscorere, målgivere, kortede og innbyttere på AaFKs
+side får samme `person_key` og samme personoppslag per sesong i `core_event_people`, og
+`match_events` viser `person_key`, `person_id`, `assist_person_id` og
+`player_off_person_id`. Før 1980 finnes nesten ingen oppstillinger, men målscorerne står i
+referatene; uten koblingen telte ikke Arne Finsnes' mål på Arne Finsnes. Viewet
+`goalscorers` teller mål per sesong og spiller fra hendelsene, og `people.goals` gjør det
+samme per personfil. Et selvmål står på laget som fikk målet, så et selvmål ført på
+motstanderen var en av våre. Et etternavn alene («Nedregård») kobles ikke, fordi det kan
+høre til flere. `pnpm data:unlinked-scorers` lister målscorerne ingen personfil dekker,
+flest mål først, med mulige personfiler og beslektede skrivemåter.
+
 **Tre ting tallene ikke sier.** `appearances` teller oppsatte tropper, ikke spilletid, fordi
 kilden ikke skiller mellom en som satt på benken og en som kom inn. «Ny» betyr at spilleren
 ikke var med sesongen før, ikke at han ble hentet: en som var skadet hele fjoråret ser like
 ny ut. Der en overgang er kildeført, sier stallen «hentet fra» i stedet for «ny» — da er det
 ikke lenger en utledning, men noe en kilde faktisk oppgir. Og trenerperiodene starter på første kamp, ikke på dagen avtalen ble skrevet.
 
-Spillerne står i laguttakene fra omtrent 1982, treneren bare fra 2010. Eldre sesonger har tom
-stall, og det er en manglende kilde og ikke et lag uten spillere.
+Oppstillingene finnes i praksis fra 1980, treneren bare fra 2010. Eldre sesonger har tom stall, og det er en manglende kilde
+og ikke et lag uten spillere.
 
 ### Treneren i hver kamp
 

@@ -39,6 +39,7 @@ const match = (over: Partial<CoachMatch>): CoachMatch => ({
   decidedOnPenalties: false,
   wonOnPenalties: false,
   basis: "registered",
+  hasLineup: true,
   ...over,
 });
 

@@ -28,6 +28,7 @@ import type { PublicationExtraction } from "./extraction.js";
 import { flattenSourceResults, flattenWithdrawnSourceResults, sourceResultCollection } from "./source-result.js";
 import type { SourceResult, SourceResultCollection } from "./source-result.js";
 import { auditCommunityCases } from "./community-case-integrity.js";
+import { checkDivisionMoves } from "./division-moves.js";
 import { verificationCaseInput, verificationRevision } from "./verification-case.js";
 import type { VerificationCase, VerificationCaseInput } from "./verification-case.js";
 import {
@@ -980,6 +981,7 @@ export function crossValidate(archive: Archive): LoadIssue[] {
       }
     }
   }
+  issues.push(...checkDivisionMoves(archive));
 
   const sourceById = new Map(archive.sources.map((entry) => [entry.id, entry]));
   for (const source of archive.sources) {
