@@ -8,6 +8,7 @@ import {
   missingFields,
   nameAt,
   ourEventPeople,
+  eventLinkIndex,
   personIndex,
   personKey,
   preferredPersonName,
@@ -437,6 +438,7 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
     );
 
+    const eventLinks = eventLinkIndex(archive.people);
     for (const m of archive.matches) {
       const p = toAafkPerspective(m);
 
@@ -496,7 +498,7 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
         }
       }
 
-      eventPeople.push(...ourEventPeople(m));
+      eventPeople.push(...ourEventPeople(m, eventLinks));
 
       if (m.report?.summary || m.report?.body) {
         insertReport.run(
@@ -570,14 +572,19 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
     // Hendelsene får samme nøkkel og samme personoppslag som oppstillingene. Før
     // 1980 finnes nesten ingen oppstillinger, men målscorerne står i referatene;
     // uten denne koblingen telte ikke de målene på personen. Et navn som bare er
-    // et etternavn får sin egen nøkkel og kobles ikke: «Nedregård» kan være to.
+    // et etternavn får sin egen nøkkel og kobles ikke: «Nedregård» kan være to,
+    // med mindre en personfil har gjort krav på akkurat den hendelsen (`matchEvents`).
+    // Da får raden personens egen nøkkel, så alt som grupperer på nøkkelen,
+    // samler etternavnet og det fulle navnet på samme person.
     const insertEventPerson = db.prepare(
       `INSERT OR IGNORE INTO core_event_people (match_id, event_index, field, season, person_key, person_id, name)
        VALUES (?, ?, ?, ?, ?, ?, ?)`,
     );
+    const personById = new Map(archive.people.map((p) => [p.id, p]));
     for (const e of eventPeople) {
-      const key = personKey(e.name);
-      const person = people.find(e.name, e.season);
+      const explicit = e.personId === undefined ? undefined : personById.get(e.personId);
+      const person = explicit ?? people.find(e.name, e.season);
+      const key = explicit ? personKey(explicit.name) : personKey(e.name);
       insertEventPerson.run(
         e.matchId, e.eventIndex, e.field, e.season, key,
         person?.id ?? null, display.get(key) ?? person?.name ?? e.name,

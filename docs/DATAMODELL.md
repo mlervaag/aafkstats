@@ -847,6 +847,12 @@ position: midtbane                # keeper | forsvar | midtbane | angrep
 wikidata: Q138807730
 squadNumbers:
   - { season: 2025, number: 14 }
+matchEvents:                      # rene etternavn i hendelser som er denne personen, se under
+  - match: 1951-05-20-rollon-aalesunds-fk
+    event: 0                        # plassen i kampens events, fra 0
+    field: player                   # player (standard) | assist | player_off
+    name: Nedregård                 # slik hendelsen skriver det
+    basis: Eneste Nedregård i klubben 1951; kjent med fullt navn 1949, 1950, …
 coachSpells:                      # bare for år kampdataene ikke rekker
   - { fromSeason: 2001, toSeason: 2005 }
 roles:                            # verv og tilknytninger som kilden uttrykkelig oppgir
@@ -882,6 +888,22 @@ Kampene kobles til personer i byggesteget, per sesong, med `personIndex()` i
 `packages/schema`. Det samme oppslaget brukes av debutrapporten. Viewene, nettsidene og
 spørreverktøyet leser resultatet fra `core_appearances.person_id`, slik at alle fire svarer
 likt.
+
+### Etternavn kamp for kamp
+
+Eldre referater skriver ofte bare etternavnet: «Mål: Nedregård 2». Et etternavn kan ikke
+stå i `names`, for da ville det gjelde hver kamp, og klubben har hatt to Nedregård-er
+(Karsten og Steinar). `matchEvents` kobler i stedet én hendelse i én kamp til personen,
+med holdepunktet skrevet ut i `basis`. Kampfila røres ikke; den sier fortsatt det kilden
+skrev.
+
+`pnpm data:surname-links` foreslår koblinger, og `-- --write` fører dem på personfilene.
+Regelen: navnet kobles bare når nøyaktig én kjent spiller med det etternavnet var i
+klubben, sesongen ligger innenfor perioden han er kjent med fullt navn, og han er nevnt
+høyst tre sesonger unna. To kandidater, ingen, eller en kandidat uten personfil gir ingen
+kobling. Valideringen krever at hendelsen finnes og er AaFKs, at navnet står der, at
+ordene passer personens navn, at navneregisteret ikke gir en annen person, og at ingen
+andre har gjort krav på samme hendelse.
 
 ### Roller og organisasjon
 

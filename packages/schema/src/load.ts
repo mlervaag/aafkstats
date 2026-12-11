@@ -9,6 +9,8 @@ import { match } from "./match.js";
 import { canonicalClubKey, personKey } from "./identity.js";
 import { observation, observationPath } from "./observation.js";
 import { coversSeason, disjointSeasons, person } from "./person.js";
+import { personIndex } from "./person-index.js";
+import { isOurEvent } from "./event-people.js";
 import { organization, organizationSnapshot, organizationSnapshotPath } from "./organization.js";
 import { standings, standingsPath } from "./standings.js";
 import type { Club, Competition, Season, Provider, Venue } from "./entities.js";
@@ -937,6 +939,46 @@ export function crossValidate(archive: Archive): LoadIssue[] {
         at(`transfers.${t.id}.clubId`, `ukjent klubb «${t.clubId}» — la feltet stå tomt når klubben ikke finnes i data/clubs/`);
       }
     }
+  }
+
+  // `matchEvents` på en personfil gjør krav på én hendelse i én kamp. Kravet
+  // skal holde også når noen senere endrer kampfila: hendelsen må finnes, være
+  // vår, ha navnet som står i kravet, og navnet må passe personen. Et navn som
+  // navneregisteret allerede gir en annen person den sesongen, kan ikke
+  // overstyres her; da er det navneregisteret som må rettes.
+  const matchesById = new Map(archive.matches.map((m) => [m.id, m]));
+  const eventIndex = personIndex(archive.people);
+  const claimedEvents = new Map<string, string>();
+  const eventField = { player: "player", assist: "assist", player_off: "playerOff" } as const;
+  const nameWords = (name: string) => personKey(name).split(" ").filter(Boolean);
+  for (const p of archive.people) {
+    const file = `people/${p.id}.yaml`;
+    (p.matchEvents ?? []).forEach((link, i) => {
+      const at = (message: string) => issues.push({ file, path: `matchEvents.${i}`, message });
+      const m = matchesById.get(link.match);
+      if (m === undefined) return at(`ukjent kamp «${link.match}»`);
+      const event = m.events[link.event];
+      if (event === undefined) return at(`kampen «${link.match}» har ingen hendelse nr. ${link.event}`);
+      const written = event[eventField[link.field]];
+      if (written !== link.name) {
+        return at(`hendelse ${link.event} i «${link.match}» har «${written ?? "ingen"}» i ${link.field}, ikke «${link.name}»`);
+      }
+      if (!isOurEvent(m, event)) return at(`hendelse ${link.event} i «${link.match}» er ikke AaFKs`);
+      const linkWords = nameWords(link.name);
+      const fits = [p.name, ...p.names].some((full) => {
+        const words = nameWords(full);
+        return words.at(-1) === linkWords.at(-1) && linkWords.every((w) => words.includes(w));
+      });
+      if (!fits) return at(`«${link.name}» passer ikke med navnene til «${p.id}» (samme etternavn, og bare ord fra navnet)`);
+      const registered = eventIndex.find(link.name, m.competition.season);
+      if (registered !== undefined && registered.id !== p.id) {
+        return at(`«${link.name}» er «${registered.id}» i ${m.competition.season} etter navneregisteret`);
+      }
+      const key = `${link.match}|${link.event}|${link.field}`;
+      const owner = claimedEvents.get(key);
+      if (owner !== undefined) return at(`hendelsen er også koblet til «${owner}»`);
+      claimedEvents.set(key, p.id);
+    });
   }
 
   // En periode på en personfil sier at navnet utenfor perioden er en annen
