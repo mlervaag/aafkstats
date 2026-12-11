@@ -490,6 +490,7 @@ export function VerificationExperience({ cases, startCaseId }: { cases: Verifica
           {availabilityChecked ? `Velg blant ${availableCases.length} kontrollsaker` : "Velg en annen kontrollsak"}
         </a>
         <a href="/mangler/oversikt">Se hele arbeidskøen</a>
+        <a href="/etterlyst">Vet du noe fra før? Se Etterlyst</a>
       </nav>
 
       <aside className={styles.aiNote} aria-labelledby="ai-research-title">

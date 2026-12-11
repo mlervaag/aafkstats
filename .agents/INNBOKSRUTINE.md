@@ -99,8 +99,8 @@ Legger endringen til en kamp, klubb, person, kilde eller et stadion, stemmer ikk
 tallene i «Arkivet i tall» i README, og `pnpm test` feiler på det. Kjør
 `pnpm data:readme-stats -- --write` og ta `README.md` med i commiten.
 
-**Kreditering.** Kom saken fra skjemaet på nettstedet (`bidrag` + `rettelse` eller
-`mangler`), og innsenderen oppga et navn (ikke «Anonym»), skal navnet stå med som takk.
+**Kreditering.** Kom saken fra et skjema på nettstedet (`bidrag` + `rettelse` eller
+`mangler`, eller et funn fra kontrollkøen med `verifisering`), og innsenderen oppga et navn (ikke «Anonym»), skal navnet stå med som takk.
 Skjemaet sier at det skjer. Legg til en datakilde på det som endres:
 
 ```yaml

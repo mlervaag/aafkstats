@@ -15,9 +15,11 @@ interface Props {
   prompt?: string;
   /**
    * `inline` er en tekstknapp i løpende tekst eller ved siden av et hull, som
-   * «Vet du hvem?» ved et mål uten målscorer. Standard er den vanlige knappen.
+   * «Vet du hvem?» ved et mål uten målscorer. `primary` er den fylte knappen
+   * som hovedhandling i en seksjon, som på mangellista. Standard er den vanlige
+   * knappen.
    */
-  variant?: "button" | "inline";
+  variant?: "button" | "inline" | "primary";
 }
 
 /** Etiketten når kallstedet ikke oppgir en. Sto som «Bidra om kampen» for alle tre. */
@@ -26,6 +28,12 @@ const DEFAULT_LABEL: Record<ContributionScope, string> = {
   season: "Bidra om sesongen",
   person: "Bidra om personen",
   archive: "Bidra til arkivet",
+};
+
+const VARIANT_CLASS: Record<NonNullable<Props["variant"]>, string> = {
+  button: "contribution-trigger",
+  inline: "contribution-ask",
+  primary: "button-link",
 };
 
 export function ContributionButton({ scope, targetId, title, label, kind = "memory", prompt, variant = "button" }: Props) {
@@ -42,7 +50,7 @@ export function ContributionButton({ scope, targetId, title, label, kind = "memo
       <button
         ref={triggerRef}
         type="button"
-        className={variant === "inline" ? "contribution-ask" : "contribution-trigger"}
+        className={VARIANT_CLASS[variant]}
         onClick={() => {
           trackEvent("contribution-opened", { scope, kind, has_prompt: Boolean(prompt) });
           setIsOpen(true);

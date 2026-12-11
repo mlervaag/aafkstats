@@ -62,8 +62,10 @@ export default function WantedPage() {
           kan vite det, del spørsmålet med dem.
         </p>
         <p className="small muted">
-          Svarene kontrolleres mot kildene før arkivet endres. Den som hjalp, blir nevnt
-          i <Link href="/nytt">Nytt i arkivet</Link> hvis hen vil.
+          Svarene kontrolleres mot kildene før arkivet endres. Oppgir du navnet ditt, takker
+          vi deg på siden det gjelder og i <Link href="/nytt">Nytt i arkivet</Link>. Vil du
+          heller lete i gamle aviser, har <Link href="/mangler">kontrollkøen</Link> konkrete
+          saker med kilden klar.
         </p>
       </header>
 
