@@ -14,5 +14,17 @@ const PUBLIC_NOTES: Record<string, string> = {
 };
 
 export function publicSourceNote(note: string): string {
-  return PUBLIC_NOTES[note.trim()] ?? note;
+  const known = PUBLIC_NOTES[note.trim()];
+  if (known) return known;
+  return note
+    // Registreringen la til hvorfor et navn ikke er koblet til en klubb, med
+    // id-er fra datamodellen. Det er et arbeidsnotat, ikke noe om kampen.
+    .replace(/\s*Ikke koblet til klubb:.*$/s, "")
+    // Notatet ble da sitert i fnutter, som blir stående alene uten forklaringen.
+    .replace(/^'(.*)'$/s, "$1")
+    // «skann 44» er nummeret på bildet i Nasjonalbibliotekets skanning av
+    // medlemsbladet. Pagineringen begynner på nytt i hvert hefte, så det er
+    // det eneste entydige sidetallet, men ordet sier ingenting til en leser.
+    .replace(/\bskann (\d+)/g, "skannet side $1")
+    .trim();
 }
