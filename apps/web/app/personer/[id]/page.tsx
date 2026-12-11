@@ -206,7 +206,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
       </header>
 
       {matches.length > 0 ? (
-        <PlayerCareer name={person.name} matches={matches} squadNumbers={squadNumbers} />
+        <PlayerCareer name={person.name} matches={matches} squadNumbers={squadNumbers} personPath={`/personer/${id}`} />
       ) : null}
       {coach ? <CoachSection name={person.name} alsoPlayer={matches.length > 0} {...coach} /> : null}
 
@@ -609,7 +609,7 @@ function DerivedPlayerPage({ player }: { player: DerivedPlayer }) {
         </div>
       </header>
 
-      <PlayerCareer name={player.name} matches={matches} />
+      <PlayerCareer name={player.name} matches={matches} personPath={`/personer/${player.id}`} />
 
       <div className={styles.derivedNote}>
         <section className={styles.dataGap}>
