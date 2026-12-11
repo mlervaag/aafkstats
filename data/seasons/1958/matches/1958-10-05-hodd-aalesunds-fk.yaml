@@ -16,7 +16,13 @@ away:
   halfTimeScore: 0
 neutralVenue: false
 venueId: hoddvoll-stadion
-events: []
+events:
+  - type: goal
+    team: home
+    player: Peder Gjerde
+  - type: goal
+    team: away
+    player: Kjell Iversen
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/5cc222516930622d8a5417bdc43a09c1?page=1
@@ -36,6 +42,12 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 6.10.1958 s. 2 av en assistent 8. desember 2026. Referatet under Hødd–ÅFK 1–1 sier at kampen ble spilt «på Høddvoll i går», søndag 5. oktober, og at omgangsresultatet var 0–0. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/97fa6348580672a82d5c24ddb1f53fac?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 6.10.1958 s. 2 («ÅFK tok poeng frå Hødd») 11. desember 2026. Begge målene kom i 2. omgang: Peder Gjerde scoret for Hødd «i det 28. minutt» etter corner, og Kjell Iversen utliknet «i det 36. minutt». Det går ikke fram om minuttene gjelder kampen eller omgangen, så de er ikke ført."
 confidence: confirmed
 conflicts: []
 tags: []

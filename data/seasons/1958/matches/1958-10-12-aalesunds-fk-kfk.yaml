@@ -16,7 +16,10 @@ away:
   halfTimeScore: null
 neutralVenue: false
 venueId: norvebana
-events: []
+events:
+  - type: goal
+    team: home
+    player: Sverre Strømsheim
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/d55f8ade0dc7eff5551359c67da9ac5d?page=1
@@ -34,6 +37,12 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 13.10.1958 s. 2 av en assistent 8. desember 2026. Overskriften sier at KFK tapte 1–0 for Ålesund «i går», og referatet sier at kampen «søndag» 12. oktober ble spilt på Nørve idrettsplass fordi Stadion var oversvømt. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/cd41e111782e132c9b8a9a587084a7d3?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 13.10.1958 s. 2 («ÅFK seiler opp blant favorittene») 11. desember 2026. Seiersmålet 1–0 kom midt i 2. omgang på et godt skudd fra ytre venstre Sverre Strømsheim etter gjennomlegg av Kjell Iversen.
 confidence: confirmed
 conflicts: []
 tags: []
