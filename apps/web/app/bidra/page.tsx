@@ -96,6 +96,10 @@ export default function ContributePage() {
           arkivet. Minner vises som observasjoner, mens faktarettelser oppdaterer selve
           arkivdataene og beholder kildesporet.
         </p>
+        <p>
+          Blir en opplysning du sendte tatt inn, takker vi deg med navnet du oppga, på siden
+          det gjelder og i <a href="/nytt">Nytt i arkivet</a>. Uten navn nevnes ingen.
+        </p>
       </section>
 
       <details className="content-section advanced-contribution other-contributions">
@@ -136,7 +140,7 @@ export default function ContributePage() {
         <ul>
           <li>hvilken kamp, person, rolle eller annen del av arkivet det gjelder</li>
           <li>opplysningen som skal legges til eller rettes</li>
-          <li>lenke til en etterprøvbar kilde</li>
+          <li>hvor opplysningen kommer fra: en lenke, en avis med dato, et kampprogram, en bok, eller at du var der</li>
           <li>en kort forklaring hvis kildene er uenige</li>
         </ul>
         <div className="notice">

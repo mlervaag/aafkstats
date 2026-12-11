@@ -1,4 +1,4 @@
-import { contributionIssueUrl } from "@/lib/contribution-links";
+import { ContributionButton } from "@/components/ContributionButton";
 import { loadMissingOverview } from "@/lib/missing";
 import styles from "./Missing.module.css";
 import { SectionIndex } from "@/components/SectionIndex";
@@ -133,9 +133,11 @@ export function MissingOverviewContent() {
               ))}
             </ul>
             <div className={styles.actions}>
-              <a className="button-link" href={contributionIssueUrl("manglende-kamp", "Historisk resultat", {
-                annet: "Funnet via arbeidskøen på /mangler.",
-              })}>Hjelp med et resultat</a>
+              <ContributionButton
+                scope="archive" targetId="arkivet" title="Historisk resultat" kind="missing" variant="primary"
+                prompt="Vet du datoen, banen eller hvem som var hjemmelag i en av disse kampene? Skriv sesongen, motstanderen og det du vet."
+                label="Hjelp med et resultat"
+              />
               <a className="button-link secondary" href="/sesonger">Se alle sesonger</a>
             </div>
           </>
@@ -178,9 +180,11 @@ export function MissingOverviewContent() {
               ))}
             </ul>
             <div className={styles.actions}>
-              <a className="button-link" href={contributionIssueUrl("ny-arkivkilde", "Sesongdekning", {
-                hva: "Kilden kan dekke sesonger arkivet mangler. Funnet via arbeidskøen på /mangler.",
-              })}>Tips om en kilde</a>
+              <ContributionButton
+                scope="archive" targetId="arkivet" title="Sesongdekning" kind="missing" variant="primary"
+                prompt="Kjenner du en kilde som har hele terminlista eller tabellen for en av disse sesongene? Skriv sesongen og hvor kilden finnes."
+                label="Tips om en kilde"
+              />
               <a className="button-link secondary" href="/sesonger">Se alle sesonger</a>
             </div>
           </>
@@ -212,9 +216,11 @@ export function MissingOverviewContent() {
               ))}
             </dl>
             <div className={styles.actions}>
-              <a className="button-link" href={contributionIssueUrl("ny-kilde", "Manglende kampdetaljer", {
-                kamp: "Se arbeidskøen på /mangler",
-              })}>Legg til kampdetaljer</a>
+              <ContributionButton
+                scope="archive" targetId="arkivet" title="Kampdetaljer" kind="missing" variant="primary"
+                prompt="Hvilken kamp gjelder det, og hva vet du: tilskuertall, dommer, bane, lagoppstilling eller målscorere?"
+                label="Legg til kampdetaljer"
+              />
               <a className="button-link secondary" href="/sesonger">Velg en sesong</a>
             </div>
           </>
@@ -250,10 +256,11 @@ export function MissingOverviewContent() {
               ))}
             </ul>
             <div className={styles.actions}>
-              <a className="button-link" href={contributionIssueUrl("datafeil", "Uavklart personverv", {
-                sted: "Uavklart personverv — /mangler",
-                feil: "Kildene er uenige om et verv. Se arbeidskøen på /mangler.",
-              })}>Send en kilde</a>
+              <ContributionButton
+                scope="archive" targetId="arkivet" title="Uavklart verv" kind="correction" variant="primary"
+                prompt="Hvem hadde vervet, og hvilken kilde viser det? Skriv personen, vervet og året."
+                label="Send en kilde"
+              />
               <a className="button-link secondary" href="/organisasjon">Se organisasjonshistorien</a>
             </div>
           </>
@@ -298,7 +305,11 @@ export function MissingOverviewContent() {
               ))}
             </ul>
             <div className={styles.actions}>
-              <a className="button-link" href={contributionIssueUrl("manglende-person")}>Legg til en personfil</a>
+              <ContributionButton
+                scope="archive" targetId="arkivet" title="Spiller uten personfil" kind="missing" variant="primary"
+                prompt="Hva vet du om spilleren: fullt navn, fødselsår, posisjon eller draktnummer? Skriv hvem det gjelder og hvor opplysningen kommer fra."
+                label="Fortell om en spiller"
+              />
               <a className="button-link secondary" href="/personer">Se personregisteret</a>
             </div>
           </>
@@ -373,20 +384,13 @@ export function MissingOverviewContent() {
                       <span>{candidate.personIds.length} av {candidate.names.length} navn koblet til personer</span>
                     </div>
                     <p>{candidate.names.join(" · ")}</p>
-                    <a
-                      className={styles.candidateAction}
-                      href={contributionIssueUrl(
-                        "manglende-kamp",
-                        candidateContext(source.title, candidate.page, candidate.season),
-                        {
-                          ...(candidate.season === null ? {} : { dato: String(candidate.season) }),
-                          kilde: `${source.title}, side ${candidate.page}`,
-                          annet: `Lagoppstillingskandidat fra arbeidskøen: ${candidate.names.join(" · ")}`,
-                        },
-                      )}
-                    >
-                      Jeg kjenner igjen kampen
-                    </a>
+                    <ContributionButton
+                      scope="archive" targetId="arkivet"
+                      title={candidateContext(source.title, candidate.page, candidate.season)}
+                      kind="missing" variant="inline"
+                      prompt={`Hvilken kamp er dette? Oppstillingen på side ${candidate.page} begynner med ${candidate.names.slice(0, 6).join(", ")}${candidate.names.length > 6 ? " …" : ""}`.slice(0, 300)}
+                      label="Jeg kjenner igjen kampen"
+                    />
                   </li>
                 ))}
               </ol>
@@ -398,9 +402,11 @@ export function MissingOverviewContent() {
           derfor si hvilken kamp det gjelder og vise til en kilde som bekrefter koblingen.
         </p>
         <div className={styles.actions}>
-          <a className="button-link" href={contributionIssueUrl("ny-arkivkilde", "Lagoppstilling", {
-            hva: "Kilden kan dekke lagoppstillinger. Funnet via arbeidskøen på /mangler.",
-          })}>Tips om en kilde</a>
+          <ContributionButton
+            scope="archive" targetId="arkivet" title="Lagoppstillinger" kind="missing" variant="primary"
+            prompt="Kjenner du en kilde med lagoppstillinger fra eldre AaFK-kamper? Skriv hva den er og hvor den finnes."
+            label="Tips om en kilde"
+          />
           <a className="button-link secondary" href="/kilder">Se kildearkivet</a>
         </div>
         </>
