@@ -14,7 +14,29 @@ away:
   clubId: aalesunds-fk
   score: 4
   halfTimeScore: null
-events: []
+events:
+  - minute: 10
+    type: goal
+    team: home
+    player: Vik
+  - minute: 15
+    type: goal
+    team: away
+    player: Steinar Nedregård
+  - minute: 53
+    type: goal
+    team: home
+    player: Ingeborgvik
+  - type: goal
+    team: away
+    player: Steinar Nedregård
+  - minute: 88
+    type: goal
+    team: away
+    player: Arnfinn Gjerde
+  - type: goal
+    team: away
+    player: Bror Johansen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/7b09f7ba71f1a3d0a05aa408320917b0?page=1
@@ -33,6 +55,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7b09f7ba71f1a3d0a05aa408320917b0?page=1
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 6.8.1962 s. 2 («ÅFK mangler ett poeng på H-serien») 11. desember 2026. CFKs ytre venstre Vik scoret etter 10 minutter, og Steinar Nedregård utliknet fem minutter senere. Åtte minutter ut i 2. omgang scoret CFKs Ingeborgvik, og Nedregård satte inn returen etter Arnfinn Gjerdes stolpeskudd. To minutter før slutt smalt Gjerde inn et frispark fra 17 meter, og rett etter avspark sendte Bror Johansen inn 4–2 på pasning fra Rutgerson. Dommer Karl Kristiansen, Braatt.
 confidence: confirmed
 conflicts:
   - field: home.score

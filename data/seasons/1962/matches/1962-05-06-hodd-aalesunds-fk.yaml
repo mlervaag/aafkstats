@@ -14,7 +14,11 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: null
-events: []
+events:
+  - minute: 35
+    type: goal
+    team: away
+    player: Bror Johansen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/7042d892bb1b50791f446be4ee84779b?page=7
@@ -25,6 +29,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7042d892bb1b50791f446be4ee84779b?page=8
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 7.5.1962 s. 9 («Over 1000 så Hødd være svakest på egen voll (0–1)») 11. desember 2026. Ti minutter før pause skjøt Bror Johansen et frispark fra 20 meter gjennom muren. Dommer Arthur Johannessen.
 confidence: confirmed
 conflicts: []
 tags: []

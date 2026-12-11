@@ -14,7 +14,28 @@ away:
   clubId: braatt
   score: 1
   halfTimeScore: null
-events: []
+events:
+  - minute: 1
+    type: goal
+    team: home
+    player: Svein Rødland
+    note: Direkte på corner, med hjelp av vinden.
+  - minute: 7
+    type: goal
+    team: away
+    note: Braatts utlikning seks minutter senere; skytteren nevnes ikke.
+  - type: goal
+    team: home
+    player: John Johnsen
+  - type: goal
+    team: home
+    player: Svein Rødland
+  - type: goal
+    team: home
+    player: Arnfinn Gjerde
+  - type: goal
+    team: home
+    player: Kjell Luthentun
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/6db46db382f6c1aed1deb3d303b7cd36?page=7
@@ -25,6 +46,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6db46db382f6c1aed1deb3d303b7cd36?page=8
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 24.9.1962 s. 9 («ÅFK for 3/4 maskin vant lett 5–1 over Braatt») 11. desember 2026. Rødland scoret direkte på corner i 1. minutt, Braatt utliknet seks minutter senere, John Johnsen skjøt 2–1 i vinkelen fra 25 meter, og ti minutter etter gjorde Rødland 3–1 etter framspill fra Rutgerson/Finsnes. I 2. omgang gjorde Gjerde 4–1 på et vriskudd, og Luthentun headet inn nr. 5 etter corner. 1200 tilskuere ifølge referatet.
 confidence: confirmed
 conflicts:
   - field: home.score

@@ -14,9 +14,22 @@ away:
   clubId: molde-fk
   score: 0
   halfTimeScore: null
-events: []
+events:
+  - minute: 57
+    type: goal
+    team: home
+    player: Steinar Nedregård
+  - type: goal
+    team: home
+    player: Kjell Luthentun
 externalReports: []
-providers: []
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4f6a9a80510aa8d860c880e185da14e3?page=1
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 28.5.1962 s. 2 («Over 2000 så AaFK slå fint Molde-lag 2–0») 11. desember 2026. Tolv minutter ut i 2. omgang satte Steinar Nedregård inn returen etter skudd fra Iversen; minuttet etter brente Rutgerson straffe. Etter halvtimen av omgangen smalt Luthentun inn 2–0 fra 14 meter.
 confidence: confirmed
 conflicts: []
 tags: []

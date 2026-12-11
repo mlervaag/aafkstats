@@ -17,7 +17,11 @@ away:
   halfTimeScore: null
 venueId: aksla-stadion
 attendance: 2200
-events: []
+events:
+  - minute: 87
+    type: goal
+    team: home
+    player: Steinar Nedregård
 externalReports: []
 providers:
   - providerId: rsssf
@@ -42,6 +46,12 @@ providers:
       - away.clubId
       - home.score
       - away.score
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d7c499fefceff59e50c1fef58a29a3e8?page=1
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 13.8.1962 s. 2 («Sunnmørslag til 4. runde – 1–0 i nota 3 min. før slutt») 11. desember 2026. Billedteksten forteller at Kjell Iversen lurte da Nidelv-keeperen prøvde å snappe ballen, og at matchvinner Nedregård satte den inn; overskriften plasserer målet tre minutter før slutt.
 confidence: probable
 conflicts: []
 tags: []

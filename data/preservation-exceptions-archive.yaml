@@ -6352,3 +6352,20 @@ exceptions:
     sources:
       - sourceId: sunnmorsposten-19550606-d722a0fd7209e7619b820218ec0cefe8
         page: "2"
+  - entity: match
+    id: 1959-06-14-kvik-trondheim-aalesunds-fk
+    path: attendance
+    change: mutate
+    reason: >
+      Arkivet har 850 tilskuere. Referatet «Kvik heldigst med målsjansene» i Sunnmørsposten
+      15.6.1959 s. 6 (https://www.nb.no/items/7f8be8c06689c6f894bc20145f664542?page=5) skriver
+      «Bare 350 tilskuere». Tallet rettes til 350.
+  - entity: match
+    id: 1962-09-05-aalesunds-fk-sk-brann
+    path: away/score
+    change: mutate
+    reason: >
+      Omkampen i 4. runde av NM står som 1–2 etter ordinær tid. Sunnmørsposten 6.9.1962 s. 8
+      (https://www.nb.no/items/c95cb352395b21ae4609f6c06d04a847?page=7) sier at det stod 1–1 ved
+      full tid og at Rolf Birger «Pesen» Pedersen avgjorde i 1. ekstraomgangs 12. minutt. Bortelagets
+      mål etter 90 minutter rettes til 1, og ekstraomgangene føres som 0–1.
