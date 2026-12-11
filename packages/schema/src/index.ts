@@ -8,6 +8,7 @@ export * from "./historical-observation.js";
 export * from "./person.js";
 export * from "./person-index.js";
 export * from "./new-players.js";
+export * from "./event-people.js";
 export * from "./organization.js";
 export * from "./standings.js";
 export * from "./contribution.js";

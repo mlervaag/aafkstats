@@ -8,6 +8,8 @@ import { loadOpponent, loadOpponents, type OpponentRecordByType } from "@/lib/ar
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbJsonLd } from "@/lib/jsonld";
 import { opponentDescription, opponentTitle, pageMetadata } from "@/lib/metadata";
+import { getOpponentInsights } from "@aafkstats/query";
+import { OpponentHistory } from "./OpponentHistory";
 
 export function generateStaticParams(): { id: string }[] {
   return loadOpponents().map((opponent) => ({ id: opponent.id }));
@@ -78,6 +80,8 @@ export default async function OpponentPage({ params }: Props) {
       </div>
 
       <RecordByType rows={data.byType} />
+
+      <OpponentHistory insights={getOpponentInsights(id)} opponent={summary.opponent} />
 
       {upcoming.length > 0 && (
         <section className="content-section">
