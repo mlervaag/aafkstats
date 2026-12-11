@@ -16,7 +16,17 @@ away:
   halfTimeScore: null
 neutralVenue: false
 venueId: aksla-stadion
-events: []
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Kjell Iversen
+  - type: goal
+    team: home
+    player: Kjell Iversen
+  - type: goal
+    team: home
+    player: Bror Johansen
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/8a3ac74182a8f7da1cdb9be0c234f04c?page=4
@@ -34,6 +44,12 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 11.9.1961 s. 5 av en assistent 8. desember 2026. Referatet omtaler 2. divisjonskampen mellom Ålesund og Braatt «på Aksla stadion i går», søndag 10. september, og sier at seieren ble 3–0. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d1026cf50a0240b9e384205039646cbe?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 11.9.1961 s. 6 («God 1. omgang av ÅFK da Braatt ble slått med 3–0») 11. desember 2026. Kjell Iversen scoret etter 5 minutter på pasning fra Finsnes og satte inn nr. 2 like før halvtimen etter lobb fra Luthentun via Finsnes. Et kvarter før slutt headet Bror Johansen inn frisparket etter at Iversen ble hektet like utenfor feltet. Dommer Rolf O. Larssen.
 confidence: confirmed
 conflicts: []
 tags: []
