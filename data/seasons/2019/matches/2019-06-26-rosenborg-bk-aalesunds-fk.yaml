@@ -19,6 +19,7 @@ away:
 neutralVenue: false
 attendance: 5122
 referee: Ola Hobber Nilsen
+venueId: lerkendal-stadion
 events:
   - minute: 9
     type: yellow_card
@@ -156,6 +157,13 @@ providers:
     fields:
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=7357944
+    retrievedAt: 2026-12-11
+    fields:
+      - venueId
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Spillestedet
+      er NFFs anleggsregister, som bruker dagens navn på anlegget.
 sources: []
 confidence: probable
 conflicts: []

@@ -20,6 +20,8 @@ extraTime:
   home: 1
   away: 3
 neutralVenue: false
+referee: Thomas Solum Lystad
+attendance: 1100
 events:
   - minute: 9
     type: goal
@@ -155,6 +157,13 @@ providers:
       - events
       - lineups
     note: "Kildestatus: AET"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=6830232
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+      - attendance
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt.
 confidence: probable
 conflicts: []
 tags: []

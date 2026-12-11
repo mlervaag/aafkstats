@@ -17,6 +17,7 @@ away:
 neutralVenue: false
 attendance: 1638
 referee: Kjetil Sælen
+venueId: kramyra-stadion
 events:
   - minute: 42
     type: goal
@@ -77,6 +78,13 @@ providers:
       - lineups.home
       - externalReports
     note: "Lest i faktaboksen i Sunnmørsposten 2000-10-02, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket: AaFK–Skjetten 1–0 (1–0), Kråmyra stadion, 1638 tilskuere, mål Nils Ottar Sandø (42), dommer Kjetil Sælen, Bjørnar. Resultatet stemmer med RSSSF. Ingen avistekst er lagret."
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3459061
+    retrievedAt: 2026-12-11
+    fields:
+      - venueId
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Spillestedet
+      er NFFs anleggsregister, som bruker dagens navn på anlegget.
 confidence: probable
 conflicts: []
 tags: []

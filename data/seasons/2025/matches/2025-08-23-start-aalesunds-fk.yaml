@@ -19,6 +19,7 @@ away:
 venueId: sparebanken-norge-arena-kristiansand
 neutralVenue: false
 referee: Eivind Bodding
+attendance: 6702
 events:
   - minute: 33
     type: goal
@@ -176,6 +177,12 @@ providers:
       - stats
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=8710888
+    retrievedAt: 2026-12-11
+    fields:
+      - attendance
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

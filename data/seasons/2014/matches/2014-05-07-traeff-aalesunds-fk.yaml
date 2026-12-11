@@ -33,7 +33,43 @@ events:
     type: goal
     team: away
     player: Jo Nymo Matland
+  - minute: 82
+    type: substitution
+    team: home
+    player: Anders Hagset Stavnesli
+    playerOff: Espen Schøn Outzen
+  - minute: 85
+    type: substitution
+    team: home
+    player: Fredrik Malme Kvalsnes
+    playerOff: Lasse Brandal
+  - minute: 85
+    type: substitution
+    team: home
+    player: Mads Sundbye Ellingseter
+    playerOff: Morten Wenaas
 lineups:
+  home:
+    starters:
+      - Odd Ivar Skaldebø Eide
+      - Fredrik Kosberg
+      - Bjørnar Eltervåg
+      - Magnus Bergum Oltedal
+      - Marius Mokkelbost Neergaard
+      - Tobias Rødseth
+      - Ruben Vågen
+      - Morten Wenaas
+      - Espen Schøn Outzen
+      - Lasse Brandal
+      - Simon Markeng
+    subs:
+      - Andreas Viken Beinset
+      - Anders Hagset Stavnesli
+      - Stian Samdal
+      - Stian Rødal
+      - Fredrik Malme Kvalsnes
+      - Lars Kristian Eckhoff
+      - Mads Sundbye Ellingseter
   away:
     starters:
       - Sten Grytebust
@@ -88,6 +124,15 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2014-05-08, side 42, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=6076883
+    retrievedAt: 2026-12-11
+    fields:
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2014
     page: "39"

@@ -19,20 +19,89 @@ away:
 neutralVenue: false
 attendance: 900
 referee: Even Myrheim
+venueId: havila-stadion
 events:
   - minute: 27
     type: goal
     team: away
     player: Torbjørn Agdestein
+  - minute: 46
+    type: substitution
+    team: home
+    player: Marius Sporstøl
+    playerOff: Magnus Myklebust
   - minute: 53
     type: goal
     team: away
     player: Torbjørn Agdestein
+  - minute: 60
+    type: substitution
+    team: home
+    player: Vegard Håheim Elveseter
+    playerOff: Thomas James Malins
+  - minute: 65
+    type: substitution
+    team: away
+    player: Vetle Fiskerstrand
+    playerOff: Torbjørn Agdestein
+  - minute: 76
+    type: substitution
+    team: home
+    player: Jakob Nerland
+    playerOff: Thomas Sætre Hauge
+  - minute: 76
+    type: substitution
+    team: away
+    player: Ola Aga Ljoså
+    playerOff: Erikson Lima
   - minute: 86
     type: goal
     team: away
     player: Steen Sæthre
 externalReports: []
+lineups:
+  home:
+    starters:
+      - Ruben Bjørlykke Storøy
+      - Benjamin Leine
+      - Espen Langlo Driveklepp
+      - Daniel Jøsok Kvalsvik
+      - Sondre Nygård Olsen
+      - Magnus Myklebust
+      - Andrius Petreikis
+      - Thomas James Malins
+      - Thomas Sætre Hauge
+      - Franjo Tepuric
+      - Roald Andreas Runde
+    subs:
+      - Julius Zahl Jarnes
+      - Markus Kjelsli Ihle
+      - Dani Rønnestad Hansen
+      - Marius Sporstøl
+      - Vegard Håheim Elveseter
+      - Jens Winsnes
+      - Jakob Nerland
+  away:
+    starters:
+      - Tarjei Aase Omenås
+      - Ståle Steen Sæthre
+      - Kristoffer Hay
+      - Håvard Breivik
+      - Erikson Lima
+      - Tega George
+      - Izunna Uzochukwu
+      - Isak Dybvik Määttä
+      - Markus Seehusen Karlsbakk
+      - Pape Habib Gueye
+      - Torbjørn Agdestein
+    subs:
+      - Enock Mwimba
+      - Jonas Grønner
+      - Niklas Castro
+      - Holmbert Aron Fridjonsson
+      - Jørgen Hatlehol
+      - Vetle Fiskerstrand
+      - Ola Aga Ljoså
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/bergsoy-vs-aalesund/1c1d2d#3022793
@@ -56,6 +125,17 @@ providers:
       - referee
       - events
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=7341916
+    retrievedAt: 2026-12-11
+    fields:
+      - venueId
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem. Spillestedet er NFFs anleggsregister, som bruker dagens navn på
+      anlegget.
 sources: []
 confidence: probable
 conflicts: []

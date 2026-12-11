@@ -18,6 +18,8 @@ away:
   halfTimeScore: 1
 venueId: lysekloster-framo-idrettsplass
 neutralVenue: false
+referee: Jørgen Haugen
+attendance: 796
 events:
   - minute: 4
     type: goal
@@ -179,6 +181,13 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=8959198
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+      - attendance
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

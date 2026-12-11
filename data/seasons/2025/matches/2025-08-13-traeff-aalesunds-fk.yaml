@@ -18,11 +18,18 @@ away:
   halfTimeScore: 2
 venueId: reknesbanen
 neutralVenue: false
+referee: Oliver Skaret Barsøe
+attendance: 310
 events:
   - minute: 11
     type: goal
     team: home
     player: Sivert Gussiås
+  - minute: 14
+    type: substitution
+    team: away
+    player: Aleksander Hammer Kjelsen
+    playerOff: Philip Sandvik Aukland
   - minute: 28
     type: penalty_goal
     team: away
@@ -35,11 +42,97 @@ events:
     type: goal
     team: away
     player: Jakob Nyland Ørsahl
+  - minute: 66
+    type: substitution
+    team: home
+    player: Ruben Slutås Toven
+    playerOff: Jesper Marius Skuseth Myklebust
+  - minute: 66
+    type: substitution
+    team: home
+    player: Andreas Eikrem Myklebust
+    playerOff: Kjetil Holand Tøsse
+  - minute: 66
+    type: substitution
+    team: home
+    player: Vegard Forren
+    playerOff: Jonathan Kobbevik Uren
+  - minute: 69
+    type: substitution
+    team: away
+    player: Frederik Heiselberg
+    playerOff: Elias Heggland Myrlid
+  - minute: 69
+    type: substitution
+    team: away
+    player: Kristoffer Nessø
+    playerOff: Marius Andresen
+  - minute: 71
+    type: substitution
+    team: home
+    player: Sander Svorkmo Finnøy
+    playerOff: Adrian Hustad Amdam
+  - minute: 85
+    type: substitution
+    team: away
+    player: Jørgen Bøe
+    playerOff: Jakob Nyland Ørsahl
   - minute: 88
     type: goal
     team: away
     player: Frederik Heiselberg
+  - minute: 89
+    type: substitution
+    team: home
+    player: Leon-Robin Juberg-Hovland
+    playerOff: Sivert Gussiås
 externalReports: []
+lineups:
+  home:
+    starters:
+      - Peder Hoel Lervik
+      - Sindre Heggstad
+      - Jonathan Kobbevik Uren
+      - Iver Flønes
+      - Kjetil Holand Tøsse
+      - Henrik Bøe
+      - Nikolai Eide Ohr
+      - Jesper Marius Skuseth Myklebust
+      - Sivert Gussiås
+      - Markus Hammerbekk Lewis
+      - Adrian Hustad Amdam
+    subs:
+      - Jørgen Sjømæling
+      - Vegard Forren
+      - Andreas Eikrem Myklebust
+      - Ruben Slutås Toven
+      - Sem Russom Fessehaye
+      - Emil Visnes Silseth
+      - Leon-Robin Juberg-Hovland
+      - Mats Alexander Røtvold-Leenaars
+      - Sander Svorkmo Finnøy
+  away:
+    starters:
+      - Tor Erik Valderhaug Larsen
+      - Marius Andresen
+      - Simen Haram
+      - John Kitolano
+      - Philip Sandvik Aukland
+      - Håkon Butli Hammer
+      - Henrik Melland
+      - David Snær Johannsson
+      - Jakob Nyland Ørsahl
+      - Paul Ngongo Iversen
+      - Elias Heggland Myrlid
+    subs:
+      - Sten Michael Grytebust
+      - Olafur Gudmundsson
+      - Aleksander Hammer Kjelsen
+      - Kristoffer Nessø
+      - Frederik Heiselberg
+      - Mathias Christensen
+      - Jørgen Bøe
+      - Tellef Brattberg Ytterland
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/traeff-vs-aalesund/1qrfrs#4834167
@@ -59,6 +152,17 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=8937370
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+      - attendance
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources: []
 confidence: probable
 conflicts: []

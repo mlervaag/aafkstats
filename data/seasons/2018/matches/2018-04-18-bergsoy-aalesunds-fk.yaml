@@ -25,6 +25,16 @@ events:
     type: goal
     team: away
     player: Jernade Meade
+  - minute: 65
+    type: substitution
+    team: home
+    player: Dani Rønnestad Hansen
+    playerOff: Espen Langlo Driveklepp
+  - minute: 74
+    type: substitution
+    team: home
+    player: Håvard Apelseth Hundsnes
+    playerOff: Benjamin Leine
   - minute: 75
     type: goal
     team: home
@@ -33,7 +43,33 @@ events:
     type: goal
     team: home
     player: Rogers
+  - minute: 88
+    type: substitution
+    team: home
+    player: Andrius Petreikis
+    playerOff: Marius Sporstøl
 lineups:
+  home:
+    starters:
+      - Petter Meland Aasen
+      - Benjamin Leine
+      - Frank Sverre Kopperstad Skorpen
+      - Espen Langlo Driveklepp
+      - Craig Stuart Rogers
+      - Daniel Jøsok Kvalsvik
+      - Pijus Marcinkevicius
+      - Eirik Heltne
+      - Marius Sporstøl
+      - Fredrik Muren
+      - Franjo Tepuric
+    subs:
+      - Jakob Nerland
+      - Håvard Apelseth Hundsnes
+      - Samiel King Zemichael
+      - Dani Rønnestad Hansen
+      - Peter Daniel Baade
+      - Andrius Petreikis
+      - Muyumba Ben Buntu
   away:
     starters:
       - Tarjei Aase Omenås
@@ -85,6 +121,15 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2018-04-19, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=7069872
+    retrievedAt: 2026-12-11
+    fields:
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources: []
 confidence: probable
 conflicts: []

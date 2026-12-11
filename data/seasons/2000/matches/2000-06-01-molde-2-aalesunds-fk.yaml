@@ -18,6 +18,7 @@ away:
 neutralVenue: false
 attendance: 150
 referee: Modolf Holm
+venueId: aker-stadion
 events:
   - minute: 1
     type: goal
@@ -93,6 +94,13 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Romsdals Budstikke 2000-06-02, side 14, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=5020963
+    retrievedAt: 2026-12-11
+    fields:
+      - venueId
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Spillestedet
+      er NFFs anleggsregister, som bruker dagens navn på anlegget.
 sources: []
 confidence: confirmed
 conflicts: []
