@@ -108,6 +108,9 @@
 .facts > div:last-child { padding-bottom: 0; }
 .facts dt { color: var(--muted); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
 .facts dd { margin: 0.1rem 0 0; }
+.factHead { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+/* Knappen arver ikke versalene og sperringen fra etiketten. */
+.factShare { font-size: 0.8rem; font-weight: 600; letter-spacing: normal; text-transform: none; }
 .facts dd:first-of-type { font-weight: 650; }
 
 .periods { display: flex; align-items: flex-end; gap: 0.3rem; height: 7rem; margin: 0.8rem 0 0.4rem; padding: 0; list-style: none; }

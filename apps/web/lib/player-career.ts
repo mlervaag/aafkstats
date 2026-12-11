@@ -208,7 +208,22 @@ export function seasonBars(all: PlayerMatch[], shown: PlayerMatch[]): SeasonBar[
   return [...bars.values()];
 }
 
+/**
+ * Faktaene i «Verdt å vite». Id-ene står i delte lenker
+ * (`/personer/<id>/fakta/<fakta>`), så de må ikke endres.
+ */
+export const HIGHLIGHT_IDS = [
+  "forste-kamp",
+  "forste-mal",
+  "flest-mal-i-en-kamp",
+  "flest-mal-mot",
+  "resultater",
+  "siste-kamp",
+] as const;
+export type HighlightId = (typeof HIGHLIGHT_IDS)[number];
+
 export interface Highlight {
+  id: HighlightId;
   label: string;
   value: string;
   detail: string;
@@ -235,14 +250,15 @@ export function highlights(matches: PlayerMatch[], { formatDate }: HighlightInpu
   const last = playedMatches.at(-1);
   const firstGoal = matches.find((match) => match.goals.length > 0);
 
-  if (first) out.push({ label: "Første kamp", value: formatDate(first.date), detail: vs(first), href: first.url });
-  if (firstGoal) out.push({ label: "Første mål", value: formatDate(firstGoal.date), detail: vs(firstGoal), href: firstGoal.url });
+  if (first) out.push({ id: "forste-kamp", label: "Første kamp", value: formatDate(first.date), detail: vs(first), href: first.url });
+  if (firstGoal) out.push({ id: "forste-mal", label: "Første mål", value: formatDate(firstGoal.date), detail: vs(firstGoal), href: firstGoal.url });
 
   const most = Math.max(0, ...matches.map((match) => match.goals.length));
   if (most >= 2) {
     const best = matches.filter((match) => match.goals.length === most);
     const firstBest = best[0]!;
     out.push({
+      id: "flest-mal-i-en-kamp",
       label: "Flest mål i én kamp",
       value: `${most} mål`,
       detail: best.length > 1
@@ -265,6 +281,7 @@ export function highlights(matches: PlayerMatch[], { formatDate }: HighlightInpu
     const top = ranked[0]!;
     const tied = ranked.filter((entry) => entry.goals === top.goals);
     out.push({
+      id: "flest-mal-mot",
       label: "Flest mål mot",
       value: tied.length > 1 ? tied.slice(0, 3).map((entry) => entry.name).join(", ") : top.name,
       detail: `${top.goals} mål${tied.length > 1 ? " hver" : ""}`,
@@ -280,6 +297,7 @@ export function highlights(matches: PlayerMatch[], { formatDate }: HighlightInpu
     const draws = decided.filter((match) => match.result === "U").length;
     const losses = decided.length - wins - draws;
     out.push({
+      id: "resultater",
       label: "Resultater med spilleren på banen",
       value: `${wins} ${wins === 1 ? "seier" : "seire"}, ${draws} uavgjort, ${losses} tap`,
       detail: `${Math.round((100 * wins) / decided.length)} % seire`
@@ -287,7 +305,7 @@ export function highlights(matches: PlayerMatch[], { formatDate }: HighlightInpu
     });
   }
 
-  if (last && last !== first) out.push({ label: "Siste kamp", value: formatDate(last.date), detail: vs(last), href: last.url });
+  if (last && last !== first) out.push({ id: "siste-kamp", label: "Siste kamp", value: formatDate(last.date), detail: vs(last), href: last.url });
   return out;
 }
 

@@ -12,6 +12,8 @@ import OpponentImage from "../app/motstander/[id]/opengraph-image.js";
 import PersonImage, * as personModule from "../app/personer/[id]/opengraph-image.js";
 import RecordImage from "../app/rekorder/[id]/opengraph-image.js";
 import DayImage from "../app/pa-denne-dagen/[dato]/opengraph-image.js";
+import FactImage, * as factModule from "../app/personer/[id]/fakta/[fakta]/opengraph-image.js";
+import { loadPlayerFacts } from "../lib/player-fact.js";
 import { getRecords } from "@aafkstats/query";
 import { RECORD_ENTRIES, recordFacts } from "../lib/record-share.js";
 
@@ -78,6 +80,16 @@ describe("delingsbildene", () => {
     await png(await PersonImage({ params: Promise.resolve({ id: "jan-jonsson" }) }));
     await png(await PersonImage({ params: Promise.resolve({ id: "finnes-ikke" }) }));
     const [meta] = await personModule.generateImageMetadata({ params: { id: "tor-hogne-aaroy" } });
+    expect(meta!.alt).toContain("Tor Hogne Aarøy");
+  });
+
+  it("tegner hvert faktum om en spiller, og et reservebilde", async () => {
+    const facts = loadPlayerFacts("tor-hogne-aaroy");
+    expect(facts?.length).toBeGreaterThan(0);
+    for (const { fact } of facts!) await png(await FactImage({ params: Promise.resolve({ id: "tor-hogne-aaroy", fakta: fact.id }) }));
+    await png(await FactImage({ params: Promise.resolve({ id: "tor-hogne-aaroy", fakta: "finnes-ikke" }) }));
+    await png(await FactImage({ params: Promise.resolve({ id: "finnes-ikke", fakta: "forste-kamp" }) }));
+    const [meta] = await factModule.generateImageMetadata({ params: { id: "tor-hogne-aaroy", fakta: facts![0]!.fact.id } });
     expect(meta!.alt).toContain("Tor Hogne Aarøy");
   });
 
