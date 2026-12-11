@@ -677,7 +677,7 @@ export function VerificationExperience({ cases, startCaseId }: { cases: Verifica
 
       <aside className={styles.trust}>
         <strong>Trygt å bidra anonymt</strong>
-        <p>Ingen konto kreves. Svaret blir en åpen sak på GitHub, gjennomgås av et menneske og kan spores tilbake til dokumentasjonen.</p>
+        <p>Ingen konto kreves. Svaret går til arkivets redaksjon, blir vurdert av et menneske, og konklusjonen vises her med begrunnelse når saken er avgjort.</p>
       </aside>
 
       <section className={styles.completeOverview} aria-labelledby="complete-overview-title">
