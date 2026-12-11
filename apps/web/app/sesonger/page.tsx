@@ -5,6 +5,8 @@ import { collectionJsonLd } from "@/lib/jsonld";
 import { CompetitionSpread, CoverageStrip, CoverageSummary, CoverageTag, SeasonCoverageTag } from "@/components/Coverage";
 import { loadSeasonYears } from "@/lib/archive";
 import type { SeasonSummary, SeasonYear } from "@/lib/archive";
+import { SeasonJourney } from "@/components/SeasonJourney";
+import { getSeasonJourney } from "@aafkstats/query";
 
 export const metadata: Metadata = pageMetadata(
   "Sesonger",
@@ -18,6 +20,7 @@ export default function SeasonsPage() {
   const decades = byDecade(years);
   const oldest = years.at(-1)?.year;
   const newest = years[0]?.year;
+  const journey = getSeasonJourney();
 
   return (
     <>
@@ -34,7 +37,8 @@ export default function SeasonsPage() {
         <h1>Sesonger</h1>
         <p className="lede">
           Velg et år for kamper, tabell, resultater og kilder. Arkivet har materiale fra
-          {" "}{oldest} til {newest}.
+          {" "}{oldest} til {newest}. Nederst ser du <a href="#serieveien">veien opp og ned i
+          seriesystemet</a> i sammenheng.
         </p>
       </header>
 
@@ -55,6 +59,7 @@ export default function SeasonsPage() {
             {decade}
           </a>
         ))}
+        <a href="#serieveien">Opp og ned</a>
       </nav>
 
       {/* Delt i tiår. Uten inndelingen er dette 85 kort på rad, og en leser som
@@ -71,6 +76,8 @@ export default function SeasonsPage() {
           </div>
         </section>
       ))}
+
+      <SeasonJourney journey={journey} />
 
       <CompetitionSpread />
     </>

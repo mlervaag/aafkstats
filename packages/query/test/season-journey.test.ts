@@ -1,0 +1,63 @@
+import { mkdtempSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join, resolve } from "node:path";
+import { describe, expect, it } from "vitest";
+import { buildArchive } from "@aafkstats/db/build";
+import { openForBuild } from "@aafkstats/db";
+import { loadArchive } from "@aafkstats/schema/load";
+import { computeSeasonJourney, continuousRun, spellsOf, type JourneySeason } from "../src/services/season-journey.js";
+
+function season(year: number, tier: number, position = 5, competition = `Nivå ${tier}`): JourneySeason {
+  return {
+    season: year, tier, competition, position, teams: 12,
+    promoted: false, relegated: false, inProgress: false, url: `/sesong/${year}`,
+  };
+}
+
+describe("continuousRun", () => {
+  it("går bakover fra nyeste sesong til første hull eller ubrukelige sesong", () => {
+    const rows = [1948, 1950, 1951, 1952, 1953].map((s) => ({ season: s, ok: s !== 1951 }));
+    expect(continuousRun(rows, (r) => r.ok).map((r) => r.season)).toEqual([1952, 1953]);
+    const gap = [1948, 1950, 1951].map((s) => ({ season: s }));
+    expect(continuousRun(gap, () => true).map((r) => r.season)).toEqual([1950, 1951]);
+  });
+});
+
+describe("spellsOf", () => {
+  it("deler sesongene i perioder per nivå og sier hvordan hver endte", () => {
+    const spells = spellsOf([
+      season(2000, 2, 3), season(2001, 2, 1, "1. divisjon"), season(2002, 1, 13),
+      season(2003, 2, 2), season(2004, 3, 1), season(2005, 3, 1),
+    ]);
+    expect(spells.map((s) => [s.from, s.to, s.tier, s.ended, s.bestPosition])).toEqual([
+      [2000, 2001, 2, "promoted", 1],
+      [2002, 2002, 1, "relegated", 13],
+      [2003, 2003, 2, "relegated", 2],
+      [2004, 2005, 3, "ongoing", 1],
+    ]);
+    expect(spells[0]!.competitions).toEqual(["Nivå 2", "1. divisjon"]);
+  });
+});
+
+describe("computeSeasonJourney", () => {
+  it("gir sammenhengende sesonger og fasit som går opp", async () => {
+    const archive = await loadArchive(resolve(import.meta.dirname, "../../../fixtures/data"));
+    const dbPath = join(mkdtempSync(join(tmpdir(), "aafk-journey-")), "archive.sqlite");
+    buildArchive(archive, dbPath);
+    const db = openForBuild(dbPath);
+    try {
+      const journey = computeSeasonJourney(db);
+      for (let i = 1; i < journey.seasons.length; i += 1) {
+        expect(journey.seasons[i]!.season).toBe(journey.seasons[i - 1]!.season + 1);
+      }
+      const inSpells = journey.spells.reduce((n, s) => n + s.seasons, 0);
+      expect(inSpells).toBe(journey.seasons.length);
+      for (const tier of journey.tiers) {
+        expect(tier.wins + tier.draws + tier.losses).toBe(tier.played);
+        expect(tier.attendanceMatches).toBeLessThanOrEqual(tier.homeMatches);
+      }
+    } finally {
+      db.close();
+    }
+  });
+});
