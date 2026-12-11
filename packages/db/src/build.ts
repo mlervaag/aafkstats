@@ -415,7 +415,7 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
       insertMatch.run(
         m.id, m.date, m.dateConfidence, m.kickoff ?? null, m.status,
         m.competition.id, m.competition.season, m.competition.stage,
-        m.competition.round ?? null, bool(m.competition.roundDerived),
+        m.competition.round ?? null, bool(m.competition.roundDerived ?? false),
         m.competition.leg ?? null, m.competition.groupName ?? null,
         m.home.clubId, m.away.clubId, m.home.score, m.away.score,
         m.home.halfTimeScore, m.away.halfTimeScore,
