@@ -128,6 +128,7 @@ export interface SeasonSummary {
    */
   coverageEvidence:
     | "rounds_and_standings"
+    | "derived_rounds_and_standings"
     | "rounds_and_declared_count"
     | "rounds_only"
     | "isolated_matches_only"

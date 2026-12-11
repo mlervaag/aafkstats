@@ -29,13 +29,25 @@ describe("hva dekningsmerket kan si", () => {
    * Nevneren fantes, den ble bare ikke brukt.
    */
   it("kjenner nevneren for en sesong uten rundetall", () => {
-    const season = loadSeason(1955)!;
+    // 1955 var eksempelet til rundene 1952–1988 ble nummerert etter kamprekkefølgen.
+    // 1949 har fortsatt bare løsrevne kamper, men tabellen sier ti.
+    const season = loadSeason(1949)!;
     const league = season.summaries.find((entry) => entry.competitionId === "forstedivisjon")!;
     expect(league.coverage).toBe("isolated");
-    // Antallet kjente kamper endrer seg når kamper rettes. Poenget er nevneren. Med de fire
-    // seriekampene fra Sunnmørsposten har mappa for 1955 alle fjorten.
     expect(league.played).toBeGreaterThan(0);
-    expect(league.played).toBeLessThanOrEqual(14);
+    expect(league.played).toBeLessThanOrEqual(10);
+    expect(league.expectedMatches).toBe(10);
+  });
+
+  /**
+   * Seriene 1952–1981, 1984 og 1988 har ingen rundenummer i kildene. De er nummerert
+   * etter kamprekkefølgen og merket, og merket skal si hva det hviler på.
+   */
+  it("sier fra når rundene er nummerert etter kamprekkefølgen", () => {
+    const season = loadSeason(1955)!;
+    const league = season.summaries.find((entry) => entry.competitionId === "forstedivisjon")!;
+    expect(league.coverage).toBe("complete");
+    expect(league.coverageEvidence).toBe("derived_rounds_and_standings");
     expect(league.expectedMatches).toBe(14);
   });
 

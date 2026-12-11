@@ -376,7 +376,7 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
     const insertMatch = db.prepare(
       `INSERT INTO core_matches (
          id, match_date, date_confidence, kickoff, status,
-         competition_id, season, stage, round, leg, group_name,
+         competition_id, season, stage, round, round_derived, leg, group_name,
          home_club_id, away_club_id, home_score, away_score,
          home_ht_score, away_ht_score, home_et_score, away_et_score, home_pens, away_pens,
          venue_id, neutral_venue, attendance, referee,
@@ -386,7 +386,7 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
          events, lineups, stats, report_summary, report_body, report_byline,
          external_reports, providers, sources, confidence, conflicts, tags, aliases,
          completeness, missing_fields, note, source_file
-       ) VALUES (${Array.from({ length: 54 }, () => "?").join(", ")})`,
+       ) VALUES (${Array.from({ length: 55 }, () => "?").join(", ")})`,
     );
 
     const insertReport = db.prepare(
@@ -415,7 +415,8 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
       insertMatch.run(
         m.id, m.date, m.dateConfidence, m.kickoff ?? null, m.status,
         m.competition.id, m.competition.season, m.competition.stage,
-        m.competition.round ?? null, m.competition.leg ?? null, m.competition.groupName ?? null,
+        m.competition.round ?? null, bool(m.competition.roundDerived ?? false),
+        m.competition.leg ?? null, m.competition.groupName ?? null,
         m.home.clubId, m.away.clubId, m.home.score, m.away.score,
         m.home.halfTimeScore, m.away.halfTimeScore,
         m.extraTime?.home ?? null, m.extraTime?.away ?? null,
