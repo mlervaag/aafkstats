@@ -17,7 +17,21 @@ away:
   halfTimeScore: null
 venueId: aksla-stadion
 neutralVenue: false
-events: []
+events:
+  - minute: 15
+    type: goal
+    team: home
+    player: Harald Lunde
+  - type: goal
+    team: away
+    player: Arne Finsnes
+    note: Retur etter skudd fra Bror Johansen.
+  - type: goal
+    team: away
+    player: Bror Johansen
+  - type: own_goal
+    team: away
+    note: En Herd-back ga ballen større fart over streken etter forsering av Iversen og Finsnes.
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/b7f7be68d86ebfb26b36ca9183a21c15?page=6
@@ -41,6 +55,12 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Sunnmørsposten lørdag 13.8.1960 s. 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fører Herd–ÅFK 1–3. Dommer var Foss. Resultatlisten i Sunnmørsposten 15.8.1960 s. 6 og Tidens Krav 15.8.1960 s. 4 har samme resultat, men ikke dagen. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b7f7be68d86ebfb26b36ca9183a21c15?page=6
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 13.8.1960 s. 7 («Herd truet ÅFK i 70 minutt: 1–3») 11. desember 2026. Harald Lunde ga Herd ledelsen etter 15 minutter, Finsnes utliknet på retur før pause; i 2. omgang scoret Bror Johansen 2–1, og det tredje målet satte en Herd-back i eget mål etter forsering av Iversen og Finsnes."
 confidence: confirmed
 conflicts: []
 tags: []
