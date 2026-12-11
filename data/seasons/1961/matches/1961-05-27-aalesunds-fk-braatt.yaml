@@ -16,7 +16,19 @@ away:
   halfTimeScore: null
 neutralVenue: false
 referee: Sverre Myklebust
-events: []
+events:
+  - type: goal
+    team: home
+    player: Asbjørn Rutgerson
+  - type: goal
+    team: home
+    note: Braatts reservekeeper sprang til side for ballen som rullet inn; skytteren nevnes ikke.
+  - type: goal
+    team: home
+    player: Kjell Iversen
+  - type: goal
+    team: home
+    player: Rolf Sperre
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/e011d3fa89576337add9781b662e6e51?page=4
@@ -34,6 +46,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Tidens Krav 29.5.1961 s. 5 av en assistent 8. desember 2026. Referatet sier at Ålesund vant 4–0 over Braatt, og at kampen var en «svart dag lørdag» for gjestene, altså lørdag 27. mai. Dommer var Sverre Myklebust. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/42019b0a7b219d66aa27398384e03711?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 29.5.1961 s. 6 («ÅFK–Brått 4–0 i tam «pliktkamp»») 11. desember 2026. Rutgerson scoret på frispark fra 20 meter, det andre målet rullet inn forbi reservekeeperen uten at skytteren nevnes, Iversen satte inn returen etter Finsnes' lobb da det var gått en halvtime, og Sperre headet inn kryssball fra Fladmark i 2. omgang. Braatts Bjørshol brente straffe kort etter tredje mål.
 confidence: confirmed
 conflicts: []
 tags: []

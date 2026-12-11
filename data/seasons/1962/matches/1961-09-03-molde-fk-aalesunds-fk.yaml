@@ -15,7 +15,11 @@ away:
   score: 1
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 1
+    type: goal
+    team: away
+    player: Torbjørn Østrem
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/624975834d9a48983c9501393a5c002e?page=4
@@ -32,6 +36,12 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 4.9.1961 s. 5 av en assistent 8. desember 2026. Referatet sier at Ålesund vant 1–0 over Molde «i går ettermiddag», søndag 3. september. Resultatspalten på samme side fører Molde–Ålesund 0–1. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/85e9489468b9acb3e6fd478642f82456?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 4.9.1961 s. 6 («Molde–ÅFK 0–1») 11. desember 2026. Ytre venstre Østrem scoret kampens eneste mål i det første minutt; like etter fikk Molde et mål annullert for offside.
 confidence: confirmed
 conflicts: []
 tags: []

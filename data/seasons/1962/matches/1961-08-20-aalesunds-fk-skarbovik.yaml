@@ -16,7 +16,23 @@ away:
   halfTimeScore: 0
 neutralVenue: false
 referee: Jacob Foss
-events: []
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Torbjørn Østrem
+  - type: goal
+    team: home
+    player: Kjell Iversen
+  - type: goal
+    team: home
+    player: Asbjørn Rutgerson
+  - type: goal
+    team: home
+    note: Finsnes krysset fra høyre til en lagkamerat som plasserte ballen forbi Skog; skytteren nevnes ikke.
+  - type: goal
+    team: away
+    player: Jarle Skuseth
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/aab091e8242ff3ad9bd7134a3f23c48d?page=6
@@ -48,6 +64,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1961-08-21, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aab091e8242ff3ad9bd7134a3f23c48d?page=6
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 21.8.1961 s. 7 («ÅFK for trekvart maskin vant 4–1 over tamt SIF») 11. desember 2026. Kjell Iversen tvang fram Østrems 1–0 etter 5 minutter, headet selv inn nr. 2 og la opp til Rutgersons 3–0 via stolpen før pause. 2. omgang endte 1–1: en lagkamerat satte inn Finsnes' innlegg fra høyre, og Jarle Skuseth reduserte for SIF fra kort hold."
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "16"

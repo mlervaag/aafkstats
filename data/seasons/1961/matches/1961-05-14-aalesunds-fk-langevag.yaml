@@ -17,7 +17,31 @@ away:
 neutralVenue: false
 venueId: aksla-stadion
 referee: Jacob Foss
-events: []
+events:
+  - type: goal
+    team: home
+    player: Torbjørn Østrem
+  - type: goal
+    team: away
+    player: Karsten Moldværsmyr
+  - type: goal
+    team: away
+    player: Karsten Moldværsmyr
+  - type: goal
+    team: away
+    player: Sandvik
+  - type: goal
+    team: away
+    player: Nils Salen
+  - type: goal
+    team: away
+    player: Karsten Moldværsmyr
+  - type: goal
+    team: away
+    note: Midt i 2. omgang etter innlegg fra Fylling; avisen skriver at Molversmyr smalt til og at Sandvik/Salen nærmest fikk et «parmål», så skytteren er usikker.
+  - type: goal
+    team: away
+    player: Magne Fylling
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/430e1b3e06c1ac4714fad484550e7367?page=4
@@ -38,6 +62,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Tidens Krav 15.5.1961 s. 5 av en assistent 8. desember 2026. Referatet sier at Langevåg vant 7–1 over Ålesund i landsdelsseriekampen «i går», søndag 14. mai, og at stillingen ved pause var 5–1 til Langevåg. Avisa oppgir «to tusen tilskuere» og Jacob Foss fra Spjelkavik som dommer. Medlemsbladet 1961 legger kampen til Aksla stadion. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5f155fe9a686b70402f3ccb5c822cfde?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 15.5.1961 s. 6 («2500 så Langevåg 0–1 til 7–1 mot ÅFK») 11. desember 2026. Østrem gav ÅFK ledelsen på skudd fra 26 meter, Molversmyr (Moldværsmyr) utliknet og headet inn 2–1 på corner fra Sandvik, Sandvik gjorde 3–1 direkte på innlegg, Nils Salen headet 4–1 på frispark og Moldværsmyr 5–1 før pause. Ett mål midt i 2. omgang er uten sikker skytter, og Fylling satte 7–1 på frispark fra 17 meter.
 confidence: confirmed
 conflicts: []
 tags: []

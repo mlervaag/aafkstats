@@ -16,7 +16,11 @@ away:
   halfTimeScore: null
 neutralVenue: false
 venueId: aksla-stadion
-events: []
+events:
+  - type: own_goal
+    team: home
+    player: Per Arne Holen
+    note: "Selvmål i 2. omgang: Langevågs Holen mistet fotfestet og headet ballen i vinkelen."
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/896aeed9fa2bf9d43483a2946faf8276?page=7
@@ -34,6 +38,12 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 28.8.1961 s. 8 av en assistent 8. desember 2026. Referatet sier at Ålesund vant 1–0 over Langevåg på Aksla stadion «i går», søndag 27. august. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c4b5a2cf688ce3a9ab930d408e1dcb11?page=6
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 28.8.1961 s. 7 («ÅFK hamlet lett opp med Langevåg: 1–0») 11. desember 2026. Kampens eneste mål kom i 2. omgang da Langevågs Per Arne Holen mistet fotfestet og headet ballen i eget mål. I 1. omgang gikk et skudd fra Kjell Iversen inn bakveien gjennom et hull i nettet, og Langevåg fikk et mål annullert for offside. Dommer Arthur Johannessen."
 confidence: confirmed
 conflicts: []
 tags: []

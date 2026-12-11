@@ -15,7 +15,22 @@ away:
   score: 1
   halfTimeScore: 1
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: home
+    player: Strand
+  - type: goal
+    team: away
+    player: Kjell Iversen
+  - type: goal
+    team: home
+    player: Bakken
+  - type: goal
+    team: home
+    player: Bakken
+  - type: goal
+    team: home
+    player: Wiik
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/02f426220f484397cca5f71041ad0a06?page=5
@@ -34,6 +49,12 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Tidens Krav 31.7.1961 s. 6 av en assistent 8. desember 2026. Referatet sier at CFK vant 4–1 over Ålesund på Atlanten stadion «i går», søndag 30. juli, og at CFK ledet 2–1 ved pause. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9cc2f9af2bdb67dbf1f61a3957cf735e?page=1
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 31.7.1961 s. 2 og 6 («ÅFK tapte i starten mot fornyet, kjapt CFK») 11. desember 2026. CFKs indre venstre Strand scoret midtveis i 1. omgang, Kjell Iversen utliknet seks minutter senere på en soloprestasjon, og senterløper Bakken satte 2–1 sekunder før pause. Etter pause satte senterløperen ballen i mål via tverrliggeren, og ytre venstre Wiik scoret direkte på corner.
 confidence: confirmed
 conflicts: []
 tags: []
