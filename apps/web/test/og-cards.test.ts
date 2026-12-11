@@ -156,7 +156,7 @@ describe("spillerkortet", () => {
       seasons: [{ season: 1982, played: 20, goals: 2 }],
       knownSeasons: [1979, 1980, 1981, 1982],
     }));
-    expect(card.stats[0]!.note).toBe("med kjent oppstilling");
+    expect(card.stats[0]!.note).toBe("ikke komplett");
     // Årene uten oppstillinger er ukjente, ikke null.
     expect(card.bars.map((b) => b.value)).toEqual([null, null, null, 20]);
   });

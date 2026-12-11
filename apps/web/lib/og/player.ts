@@ -1,5 +1,7 @@
 import { all, open } from "@aafkstats/db";
+import { getPlayerMatches, type PlayerIdentity } from "@aafkstats/query/services/player-matches";
 import { getDerivedPlayerById } from "@/lib/derived-players";
+import { played as hasPlayed } from "@/lib/player-career";
 import { getPersonById, getPersonRoles, getPersonSeasons, mergeRoleSpells } from "@/lib/people";
 import type { CareerBar, OgStat } from "./card";
 
@@ -118,14 +120,16 @@ export function playerCard(input: PlayerCardInput): PlayerCard {
   if (first !== null && last !== null) {
     const bySeason = new Map(playedSeasons.map((s) => [s.season, s.played]));
     for (let season = first; season <= last; season += 1) {
+      // Et år uten fullstendige oppstillinger er stiplet også når noen kamper er
+      // kjent, for eksempel fra målene: en søyle der ville sett ut som hele året.
       const covered = (input.lineupCoverage.get(season) ?? 0) >= LINEUP_COVERAGE;
-      bars.push({ season, value: bySeason.get(season) ?? (covered ? 0 : null) });
+      bars.push({ season, value: covered ? bySeason.get(season) ?? 0 : null });
     }
   }
 
   const stats: OgStat[] = [
-    { label: "Kamper", value: played, note: partial ? "med kjent oppstilling" : null },
-    { label: "Mål", value: goals, note: partial ? "i de samme kampene" : null },
+    { label: "Kamper", value: played, note: partial ? "ikke komplett" : null },
+    { label: "Mål", value: goals },
     { label: playedSeasons.length === 1 ? "Sesong" : "Sesonger", value: playedSeasons.length },
   ];
 
@@ -135,10 +139,11 @@ export function playerCard(input: PlayerCardInput): PlayerCard {
     kind: "SPILLER",
     eyebrow,
     lines,
-    bars: bars.length >= 2 ? bars : [],
-    barsCaption: bars.length >= 2 ? (bars.some((b) => b.value === null) ? "Kamper per sesong · stiplet: oppstillinger mangler" : "Kamper per sesong") : null,
+    // Er alle årene ukjente, sier søylene ingenting tallene ikke sier bedre.
+    bars: bars.length >= 2 && bars.some((b) => b.value !== null) ? bars : [],
+    barsCaption: bars.length >= 2 && bars.some((b) => b.value !== null) ? (bars.some((b) => b.value === null) ? "Kamper per sesong · stiplet: oppstillinger mangler" : "Kamper per sesong") : null,
     stats,
-    alt: `${input.name}: ${plural(played, "kamp", "kamper")} og ${plural(goals, "mål", "mål")} for AaFK${span ? ` ${span}` : ""}${partial ? ", talt i kamper med kjent lagoppstilling" : ""}.`,
+    alt: `${input.name}: ${plural(played, "kamp", "kamper")} og ${plural(goals, "mål", "mål")} for AaFK${span ? ` ${span}` : ""}${partial ? " (kamptallet er ikke komplett)" : ""}.`,
   };
 }
 
@@ -169,40 +174,19 @@ export function loadLineupCoverage(): Map<number, number> {
 /**
  * Kamper spilt og mål per sesong for én spiller.
  *
- * Spilt = startet, eller sto på benken og kom inn (bytte i hendelsene). Mål er
- * AaFK-mål i kampene spilleren spilte.
+ * Samme spørring og samme regel for «spilt» som spillersiden (`getPlayerMatches`
+ * og `played` i `lib/player-career.ts`), og målene telles som i `totals`. Bildet
+ * og siden kan da ikke vise hvert sitt tall.
  */
-export function loadPlayerSeasons(where: { personId: string } | { personKey: string }): PlayerCardInput["seasons"] {
-  const db = open();
-  try {
-    const [column, value] = "personId" in where ? ["person_id", where.personId] : ["person_key", where.personKey];
-    const extra = "personKey" in where ? " AND a.person_id IS NULL" : "";
-    return all<{ season: number; played: number; goals: number }>(
-      db,
-      `WITH mine AS (
-         SELECT a.match_id, a.season, a.name, a.role, m.is_home, m.events
-           FROM core_appearances a JOIN core_played m ON m.id = a.match_id
-          WHERE a.${column} = ?${extra}
-       ),
-       played AS (
-         SELECT * FROM mine
-          WHERE role = 'start'
-             OR EXISTS (SELECT 1 FROM json_each(mine.events) e
-                         WHERE json_extract(e.value, '$.type') = 'substitution'
-                           AND json_extract(e.value, '$.player') = mine.name
-                           AND (json_extract(e.value, '$.team') = 'home') = (mine.is_home = 1))
-       )
-       SELECT season, count(*) AS played,
-              sum((SELECT count(*) FROM json_each(played.events) e
-                    WHERE json_extract(e.value, '$.type') IN ('goal', 'penalty_goal')
-                      AND json_extract(e.value, '$.player') = played.name
-                      AND (json_extract(e.value, '$.team') = 'home') = (played.is_home = 1))) AS goals
-         FROM played GROUP BY season ORDER BY season`,
-      value,
-    );
-  } finally {
-    db.close();
+export function loadPlayerSeasons(who: PlayerIdentity): PlayerCardInput["seasons"] {
+  const bySeason = new Map<number, { season: number; played: number; goals: number }>();
+  for (const match of getPlayerMatches(who)) {
+    const row = bySeason.get(match.season) ?? { season: match.season, played: 0, goals: 0 };
+    if (hasPlayed(match)) row.played += 1;
+    row.goals += match.goals.length;
+    bySeason.set(match.season, row);
   }
+  return [...bySeason.values()].sort((a, b) => a.season - b.season);
 }
 
 /** Kortet for en person med fil eller en spiller kjent fra lagoppstillingene, eller null. */
