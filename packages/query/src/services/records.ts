@@ -464,14 +464,39 @@ export function computeRecords(db: Db): Records {
     `SELECT sum(aafk_score) AS goals FROM matches WHERE ${PLAYED_SQL} AND ${COUNTING_SQL}`,
   )!;
 
+  // Kamper spilt, med samme regel som kamplista på spillersiden: startet, eller
+  // sto på benken og har en egen hendelse i kampen (byttet inn, mål, kort ...).
+  // Kamper der spilleren bare står i en hendelse, telles i sesonger der
+  // spilleren også står i en oppstilling, så navnebrødre i hver sin epoke ikke
+  // slås sammen. En innbytter uten hendelse telles ikke: kilden skiller ofte
+  // ikke mellom brukt og ubrukt innbytter.
   const appearanceRows = all<{ person_id: string | null; person_key: string; name: string; apps: number; f: number; l: number }>(
     db,
-    `SELECT a.person_id, a.person_key,
-            coalesce((SELECT p.name FROM people p WHERE p.id = a.person_id), min(a.name)) AS name, count(*) AS apps,
-            min(a.season) AS f, max(a.season) AS l
-       FROM core_appearances a JOIN matches m ON m.match_id = a.match_id
+    `WITH app AS (
+       SELECT coalesce(a.person_id, 'key:' || a.person_key) AS who, a.person_id, a.person_key, a.name,
+              a.match_id, a.season, a.role
+         FROM core_appearances a
+     ),
+     ev AS (
+       SELECT DISTINCT coalesce(person_id, 'key:' || person_key) AS who, person_id, person_key, name,
+              match_id, season
+         FROM core_event_people
+     ),
+     lineup_seasons AS (SELECT DISTINCT who, season FROM app),
+     played AS (
+       SELECT who, person_id, person_key, name, match_id, season FROM app
+        WHERE role = 'start' OR EXISTS (SELECT 1 FROM ev WHERE ev.who = app.who AND ev.match_id = app.match_id)
+       UNION
+       SELECT ev.who, ev.person_id, ev.person_key, ev.name, ev.match_id, ev.season FROM ev
+         JOIN lineup_seasons s ON s.who = ev.who AND s.season = ev.season
+        WHERE NOT EXISTS (SELECT 1 FROM app WHERE app.who = ev.who AND app.match_id = ev.match_id)
+     )
+     SELECT p.person_id, min(p.person_key) AS person_key,
+            coalesce((SELECT x.name FROM people x WHERE x.id = p.person_id), min(p.name)) AS name,
+            count(DISTINCT p.match_id) AS apps, min(p.season) AS f, max(p.season) AS l
+       FROM played p JOIN matches m ON m.match_id = p.match_id
       WHERE ${PLAYED_SQL.replace("status", "m.status")} AND m.${COUNTING_SQL}
-      GROUP BY coalesce(a.person_id, a.person_key)
+      GROUP BY p.who
       ORDER BY apps DESC, name`,
   );
   const mostAppearances = topWithTies(appearanceRows, (r) => r.apps, TOP).map((r) => ({
@@ -525,7 +550,7 @@ export function computeRecords(db: Db): Records {
     },
     mostAppearances,
     appearanceScope: {
-      label: "Kamptropper i tellende kamper, start og benk"
+      label: "Spilte tellende kamper: i startoppstillingen eller byttet inn. En innbytter uten registrert bytte eller hendelse telles ikke"
         + (lineupFrom === null ? "" : `. Lagoppstillinger finnes for de fleste kampene fra ${lineupFrom}, så spillere fra før det står med for få kamper`),
       fromSeason: lineupFrom ?? matchSpan.t,
       toSeason: matchSpan.t,
