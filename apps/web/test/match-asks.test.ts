@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { isPlaceholderName, joinNorwegian, missingFacts, missingScorersPrompt, scorerGap, scorerPrompt } from "../lib/match-asks.js";
+import { hasKnownAafkGoal, isPlaceholderName, joinNorwegian, missingFacts, missingScorersPrompt, scorerGap, scorerPrompt } from "../lib/match-asks.js";
 
 const none = () => false;
 
@@ -9,6 +9,15 @@ describe("spørsmålene ved hull på kampsiden", () => {
       expect(isPlaceholderName(name)).toBe(true);
     }
     expect(isPlaceholderName("Hansen")).toBe(false);
+  });
+
+  it("regner et selvmål av motstanderen som et kjent AaFK-mål", () => {
+    // KFK–AaFK 2–1 i 1964: AaFK-målet var et KFK-selvmål, ført på AaFK, som fikk målet.
+    expect(hasKnownAafkGoal([{ type: "own_goal", team: "away" }], "away")).toBe(true);
+    // Et selvmål ført på motstanderen er AaFKs eget, og forklarer ikke et AaFK-mål.
+    expect(hasKnownAafkGoal([{ type: "own_goal", team: "home" }], "away")).toBe(false);
+    expect(hasKnownAafkGoal([{ type: "goal", team: "home", player: "Hansen" }], "away")).toBe(false);
+    expect(hasKnownAafkGoal([{ type: "penalty_goal", team: "away", player: "Hansen" }], "away")).toBe(true);
   });
 
   it("spør bare om AaFKs egne mål", () => {

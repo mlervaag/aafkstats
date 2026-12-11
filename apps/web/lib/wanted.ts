@@ -2,7 +2,7 @@ import { PLAYED_SQL, all, open } from "@aafkstats/db";
 import { getCoachOverview } from "@aafkstats/query/services/coach-matches";
 import { loadMatchPlayerLinks } from "./archive";
 import { formatDate, formatDateShort } from "./date";
-import { isPlaceholderName, missingScorersPrompt, scorerGap, scorerPrompt, type GoalEventLike } from "./match-asks";
+import { hasKnownAafkGoal, isPlaceholderName, missingScorersPrompt, scorerGap, scorerPrompt, type GoalEventLike } from "./match-asks";
 
 /**
  * «Etterlyst»: spørsmålene arkivet kan stille, samlet på ett sted.
@@ -138,7 +138,7 @@ function scorerAsks(): { asks: WantedAsk[]; withoutScorers: MatchWithoutScorers[
     const context = `${row.home_name}–${row.away_name}${score}, ${formatDate(row.match_date)}`;
     const scoring = events.filter((event) => event.team === side && (event.type === "goal" || event.type === "penalty_goal"));
 
-    if (aafkGoals !== null && aafkGoals > 0 && scoring.length === 0) {
+    if (aafkGoals !== null && aafkGoals > 0 && !hasKnownAafkGoal(events, side)) {
       withoutScorers.push({ matchId: row.id, context, date: row.match_date, goals: aafkGoals });
       continue;
     }

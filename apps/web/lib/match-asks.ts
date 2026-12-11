@@ -69,6 +69,20 @@ export function scorerPrompt(event: GoalEventLike, gap: ScorerGap): string {
 }
 
 /**
+ * Sant når arkivet vet hvem som sto bak minst ett av AaFKs mål: en AaFK-scorer,
+ * eller et selvmål av motstanderen. Et selvmål står på laget som fikk målet
+ * (DATAMODELL.md), så et selvmål ført på AaFK er motstanderens.
+ *
+ * Uten selvmålene sa kampsiden «Arkivet vet ikke hvem som scoret for AaFK» om
+ * kamper der det eneste AaFK-målet var et kjent selvmål, og Etterlyst spurte om
+ * dem.
+ */
+export function hasKnownAafkGoal(events: GoalEventLike[], aafkSide: "home" | "away"): boolean {
+  return events.some((event) =>
+    event.team === aafkSide && (event.type === "own_goal" || SCORING_TYPES.has(event.type)));
+}
+
+/**
  * Spørsmålet når AaFK scoret, men ingen av målene har en målscorer i arkivet.
  * Tusenvis av eldre kamper står slik, med resultat og ingenting mer.
  */
