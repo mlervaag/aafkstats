@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useMemo, useRef, useState } from "react";
-import { contributionIssueUrl } from "@/lib/contribution-links";
+import { contributionIssueUrl, isPublicGithubUrl } from "@/lib/contribution-links";
 import { trackEvent } from "@/lib/analytics";
 import {
   EMPTY_VERIFICATION_DRAFT,
@@ -657,7 +657,7 @@ export function VerificationExperience({ cases, startCaseId }: { cases: Verifica
             {successUrl ? (
               <div className={styles.success} role="status">
                 <div><strong>Takk — funnet er sendt til vurdering.</strong><span>Arkivet endres først når dokumentasjonen er kontrollert.</span></div>
-                {successUrl !== "sendt" && <a href={successUrl} target="_blank" rel="noreferrer">Se saken på GitHub</a>}
+                {successUrl !== "sendt" && isPublicGithubUrl(successUrl) && <a href={successUrl} target="_blank" rel="noreferrer">Se saken på GitHub</a>}
                 <button type="button" onClick={() => moveNext("completed")}>Ta neste sak <span aria-hidden="true">→</span></button>
               </div>
             ) : (

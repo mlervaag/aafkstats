@@ -1,6 +1,7 @@
 import React from "react";
 import type { VerificationCaseView } from "@/lib/verifications";
 import { formatDate } from "@/lib/date";
+import { isPublicGithubUrl } from "@/lib/contribution-links";
 import styles from "./VerificationCaseOutcome.module.css";
 
 const STATUS_COPY = {
@@ -60,7 +61,7 @@ export function VerificationCaseOutcome({ item }: { item: VerificationCaseView }
             <p>{item.resolution.reason}</p>
             <p className={styles.date}>Avgjort {formatDate(item.resolution.resolvedAt)}</p>
             <div className={styles.links}>
-              {item.resolution.issueUrl && <a href={item.resolution.issueUrl}>Se vurderingen på GitHub</a>}
+              {item.resolution.issueUrl && isPublicGithubUrl(item.resolution.issueUrl) && <a href={item.resolution.issueUrl}>Se vurderingen på GitHub</a>}
               {item.resolution.pullRequestUrl && <a href={item.resolution.pullRequestUrl}>Se dataendringen</a>}
             </div>
           </div>
