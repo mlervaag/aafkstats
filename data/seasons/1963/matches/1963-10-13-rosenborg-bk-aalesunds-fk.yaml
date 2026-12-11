@@ -15,7 +15,27 @@ away:
   score: 1
   halfTimeScore: 1
 neutralVenue: false
-events: []
+events:
+  - minute: 35
+    type: goal
+    team: away
+    player: Leif Bugge Aarøe
+  - type: goal
+    team: home
+    player: John Krogh
+  - type: goal
+    team: home
+    player: John Krogh
+  - type: goal
+    team: home
+    player: Paul Fornes
+  - type: goal
+    team: home
+    player: Øystein Sæther
+  - minute: 84
+    type: goal
+    team: home
+    player: Birger Tingstad
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/9e1139de45809b6c377e66668df99988?page=0
@@ -39,6 +59,12 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Tidens Krav 14.10.1963 s. 1 og s. 10 av en assistent 8. desember 2026. Referatet på s. 1 sier at Ålesund ledet 1–0 ved pause «mot Rosenborg i Trondheim», og at Rosenborg etter pause scoret fem mål. Tippelista på s. 1 og resultatspalten på s. 10 fører Rosenborg–Ålesund 5–1. Dommer var Erling Bolsø fra Træff. Referatet oppgir ikke dagen; datoen kommer fra terminlisten. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a8382ccef36281106c8f6637b2a61dc5?page=1
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 14.10.1963 s. 2 («Sesongens siste strid ga 1–5 og 3. div. for ÅFK») 11. desember 2026. Junioren Leif Aarøe skjøt ÅFK i ledelsen etter 35 minutter. I andre omgang utliknet landslagssenteren John Krogh, som også bredsidet inn 2–1 etter corner; Paul Fornes laget 3–1, Rosenborg-junioren Sæther (Øystein i laguttaket) 4–1, og seks minutter før full tid satte Birger Tingstad 5–1.
 confidence: confirmed
 conflicts: []
 tags: []
