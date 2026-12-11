@@ -233,6 +233,13 @@ export function ContributionDialog({ isOpen, onClose, scope, targetId, title }: 
               />
             </div>
 
+            {/* Kildeoppføringen for bidrag sier at innsenderen har godtatt at teksten
+                publiseres. Skjemaet sa det aldri, så det står her, der valget tas. */}
+            <p className="small muted form-help">
+              Blir innspillet tatt inn i arkivet, vises teksten og navnet du oppgir her på
+              siden, under <a href="https://github.com/mlervaag/aafkstats/blob/main/DATA_LICENSE.md">CC BY 4.0</a>. Uten navn står det «Anonym bidragsyter».
+            </p>
+
             {/* `role="alert"` fordi meldingen dukker opp etter at brukeren har
                 trykket send. Uten den er avslaget usynlig for en skjermleser, og
                 skjemaet ser ut til å ikke ha gjort noenting. */}

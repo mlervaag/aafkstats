@@ -51,8 +51,8 @@ Skjemaet i `packages/schema/src/contribution.ts` er fasit for form. Dette er fas
 | Felt | Slik settes det |
 |---|---|
 | `id` | `gh-<saksnummer>` når bidraget kom via en sak |
-| `scope` | `match` eller `season`, fra `Kontekst` |
-| `targetId` | Kamp-ID eller årstall, kontrollert mot `data/` |
+| `scope` | `match`, `season` eller `person`, fra `Kontekst` |
+| `targetId` | Kamp-ID, årstall eller person-ID, kontrollert mot `data/` |
 | `category` | `event_detail` for noe som skjedde i kampen, `memory` for opplevelsen rundt den, `context` for bakgrunn, `trivia` for kuriosa |
 | `text` | Ordrett slik det ble sendt inn. Beskjær bare hvis noe må ut, og skriv i så fall hvorfor |
 | `contributor` | Navnet innsenderen oppga, eller utelat feltet ved «Anonym» |
