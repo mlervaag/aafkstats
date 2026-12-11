@@ -6,7 +6,7 @@ import { notFound, permanentRedirect } from "next/navigation";
 import { cache } from "react";
 import { formatDate, formatDateShort } from "@/lib/date";
 import { ContributionButton } from "@/components/ContributionButton";
-import { hasKnownAafkGoal, isPlaceholderName, joinNorwegian, missingFacts, missingScorersPrompt, scorerGap, scorerPrompt } from "@/lib/match-asks";
+import { isPlaceholderName, joinNorwegian, missingFacts, missingScorersPrompt, scorerGap, scorerPrompt, unknownAafkGoals } from "@/lib/match-asks";
 import { Contributions } from "@/components/Contributions";
 import { loadContributions, loadMatchIndex, loadMatchPlayerLinks } from "@/lib/archive";
 import { JsonLd } from "@/components/JsonLd";
@@ -346,7 +346,9 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
   const formTitle = `${match.home_name} mot ${match.away_name} ${formatDateShort(match.match_date)}`;
   const aafkGoals = match.is_home ? match.home_score : match.away_score;
   const linkedScorer = (name: string) => playerLinks.has(name);
-  const hasAafkScorers = hasKnownAafkGoal(events, aafkSide);
+  // Med ekstraomganger, slik hendelsene teller målene.
+  const aafkGoalsTotal = aafkGoals === null ? null : aafkGoals + ((match.is_home ? match.home_et_score : match.away_et_score) ?? 0);
+  const missingGoals = unknownAafkGoals(aafkGoalsTotal, events, aafkSide);
   // Bare spilte kamper har hull. En kamp på terminlista mangler ikke stadion, den
   // har bare ikke fått det ennå.
   const factsMissing = played ? missingFacts(match) : [];
@@ -495,16 +497,18 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         <h2>Kamphendelser</h2>
         {/* Scoret AaFK uten at et eneste mål har en målscorer, er det hullet tusenvis
             av eldre kamper har. Spørsmålet står der leseren ser at det mangler. */}
-        {aafkGoals !== null && aafkGoals > 0 && !hasAafkScorers && (
+        {missingGoals > 0 && (
           <p className="small muted match-gap">
-            Arkivet vet ikke hvem som scoret for AaFK.{" "}
+            {missingGoals === aafkGoalsTotal
+              ? "Arkivet vet ikke hvem som scoret for AaFK."
+              : `Arkivet vet ikke hvem som scoret ${missingGoals === 1 ? "ett" : missingGoals} av AaFKs ${aafkGoalsTotal} mål.`}{" "}
             <ContributionButton
               scope="match"
               targetId={match.id}
               title={formTitle}
               kind="missing"
               variant="inline"
-              prompt={missingScorersPrompt(aafkGoals)}
+              prompt={missingScorersPrompt(aafkGoalsTotal!, missingGoals)}
               label="Vet du det?"
             />
           </p>

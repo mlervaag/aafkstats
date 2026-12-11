@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { hasKnownAafkGoal, isPlaceholderName, joinNorwegian, missingFacts, missingScorersPrompt, scorerGap, scorerPrompt } from "../lib/match-asks.js";
+import { isPlaceholderName, joinNorwegian, unknownAafkGoals, missingFacts, missingScorersPrompt, scorerGap, scorerPrompt } from "../lib/match-asks.js";
 
 const none = () => false;
 
@@ -11,13 +11,23 @@ describe("spørsmålene ved hull på kampsiden", () => {
     expect(isPlaceholderName("Hansen")).toBe(false);
   });
 
-  it("regner et selvmål av motstanderen som et kjent AaFK-mål", () => {
+  it("teller hvor mange AaFK-mål som mangler målscorer, med selvmål som kjente", () => {
     // KFK–AaFK 2–1 i 1964: AaFK-målet var et KFK-selvmål, ført på AaFK, som fikk målet.
-    expect(hasKnownAafkGoal([{ type: "own_goal", team: "away" }], "away")).toBe(true);
+    expect(unknownAafkGoals(1, [{ type: "own_goal", team: "away" }], "away")).toBe(0);
     // Et selvmål ført på motstanderen er AaFKs eget, og forklarer ikke et AaFK-mål.
-    expect(hasKnownAafkGoal([{ type: "own_goal", team: "home" }], "away")).toBe(false);
-    expect(hasKnownAafkGoal([{ type: "goal", team: "home", player: "Hansen" }], "away")).toBe(false);
-    expect(hasKnownAafkGoal([{ type: "penalty_goal", team: "away", player: "Hansen" }], "away")).toBe(true);
+    expect(unknownAafkGoals(1, [{ type: "own_goal", team: "home" }], "away")).toBe(1);
+    // Tre mål, én kjent målscorer: to mangler.
+    expect(unknownAafkGoals(3, [{ type: "goal", team: "away", player: "Hansen" }], "away")).toBe(2);
+    // En plassholder har sitt eget spørsmål ved hendelsen og telles ikke to ganger.
+    expect(unknownAafkGoals(1, [{ type: "goal", team: "away", player: "<TBD>" }], "away")).toBe(0);
+    expect(unknownAafkGoals(0, [], "away")).toBe(0);
+    expect(unknownAafkGoals(null, [], "away")).toBe(0);
+  });
+
+  it("spør om resten når noen av målscorerne er kjent", () => {
+    expect(missingScorersPrompt(3, 2)).toBe("Arkivet kjenner 1 av de 3 AaFK-målene i denne kampen. Hvem scoret de 2 andre?");
+    expect(missingScorersPrompt(3, 1)).toBe("Arkivet kjenner 2 av de 3 AaFK-målene i denne kampen. Hvem scoret det siste?");
+    expect(missingScorersPrompt(2)).toBe("Hvem scoret de 2 AaFK-målene i denne kampen?");
   });
 
   it("spør bare om AaFKs egne mål", () => {
