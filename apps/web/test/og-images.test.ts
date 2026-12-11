@@ -11,6 +11,7 @@ import * as matchTwitter from "../app/kamp/[id]/twitter-image.js";
 import OpponentImage from "../app/motstander/[id]/opengraph-image.js";
 import PersonImage, * as personModule from "../app/personer/[id]/opengraph-image.js";
 import RecordImage from "../app/rekorder/[id]/opengraph-image.js";
+import DayImage from "../app/pa-denne-dagen/[dato]/opengraph-image.js";
 import { getRecords } from "@aafkstats/query";
 import { RECORD_ENTRIES, recordFacts } from "../lib/record-share.js";
 
@@ -85,6 +86,12 @@ describe("delingsbildene", () => {
     expect(facts.length).toBeGreaterThan(0);
     for (const fact of facts) await png(await RecordImage({ params: Promise.resolve({ id: fact.id }) }));
     await png(await RecordImage({ params: Promise.resolve({ id: "finnes-ikke" }) }));
+  });
+
+  it("tegner «På denne dagen» for en dato med og uten kamper, og et reservebilde", async () => {
+    await png(await DayImage({ params: Promise.resolve({ dato: "16-august" }) }));
+    await png(await DayImage({ params: Promise.resolve({ dato: "1-januar" }) }));
+    await png(await DayImage({ params: Promise.resolve({ dato: "31-april" }) }));
   });
 
   it("har unike rekord-ID-er som kan stå i en adresse", () => {
