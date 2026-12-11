@@ -32,6 +32,7 @@ import { MatchFlow } from "@/components/MatchFlow";
 import { getSeasonMatchFlow } from "@aafkstats/query";
 import { getSeasonObservations, getSeasonSources } from "@/lib/historical-observations";
 import { getSourceTitles } from "@/lib/people";
+import { ShareButton } from "@/components/ShareButton";
 
 export function generateStaticParams(): { year: string }[] {
   return loadSeasonYears().map((entry) => ({ year: String(entry.year) }));
@@ -94,6 +95,7 @@ export default async function SeasonPage({ params }: Props) {
             sier hva den ene konkurransen har. */}
         <SeasonCoverageTag coverage={seasonCoverage} />
         <SeasonCoaches coaches={coaches} declared={declaredCoaches} season={year} />
+        <div className="share-row"><ShareButton path={`/sesong/${year}`} title={`AaFK ${year}`} /></div>
       </header>
 
       {/* Én seksjon per konkurranse, hver med sine egne tall over sine egne kamper.

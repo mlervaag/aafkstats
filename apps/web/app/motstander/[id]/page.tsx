@@ -10,6 +10,7 @@ import { breadcrumbJsonLd } from "@/lib/jsonld";
 import { opponentDescription, opponentTitle, pageMetadata } from "@/lib/metadata";
 import { getOpponentInsights } from "@aafkstats/query";
 import { OpponentHistory } from "./OpponentHistory";
+import { ShareButton } from "@/components/ShareButton";
 
 export function generateStaticParams(): { id: string }[] {
   return loadOpponents().map((opponent) => ({ id: opponent.id }));
@@ -70,6 +71,7 @@ export default async function OpponentPage({ params }: Props) {
             </p>
           );
         })()}
+        <div className="share-row"><ShareButton path={`/motstander/${id}`} title={`AaFK mot ${summary.opponent}`} /></div>
       </header>
       <div className="stat-strip" role="group" aria-label="Innbyrdes statistikk">
         <Stat value={summary.played} label="Kamper" />

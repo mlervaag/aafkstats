@@ -77,7 +77,11 @@ export function playerCard(input: PlayerCardInput): PlayerCard {
   const played = playedSeasons.reduce((sum, s) => sum + s.played, 0);
   const goals = playedSeasons.reduce((sum, s) => sum + s.goals, 0);
 
-  const careerYears = [...new Set([...playedSeasons.map((s) => s.season), ...input.knownSeasons])].sort((a, b) => a - b);
+  // Spennet er årene på banen, som på spillersiden («Kamper 2001–2014»). År
+  // spilleren bare sto i stallen, tas med bare når ingen kamper er kjent.
+  const careerYears = played > 0
+    ? playedSeasons.map((s) => s.season).sort((a, b) => a - b)
+    : [...new Set(input.knownSeasons)].sort((a, b) => a - b);
   const first = careerYears[0] ?? null;
   const last = careerYears.at(-1) ?? null;
   const span = first === null ? null : first === last ? String(first) : `${first}–${last}`;

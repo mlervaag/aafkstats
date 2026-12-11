@@ -34,6 +34,7 @@ import {
   getSharedSeasons,
   isCurrentCoach,
 } from "@aafkstats/query/services/coach-matches";
+import { ShareButton } from "@/components/ShareButton";
 
 const POSITION_LABELS: Record<string, string> = { keeper: "Keeper", forsvar: "Forsvar", midtbane: "Midtbane", angrep: "Angrep" };
 
@@ -200,6 +201,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
             {matchSpan ? <span>Kamper {matchSpan.first === matchSpan.last ? matchSpan.first : `${matchSpan.first}–${matchSpan.last}`}</span> : null}
             {person.first_role_year ? <span>Roller {person.first_role_year}–{person.last_role_year}</span> : null}
           </div>
+          <div className="share-row"><ShareButton path={`/personer/${id}`} title={person.name} /></div>
         </div>
       </header>
 
@@ -603,6 +605,7 @@ function DerivedPlayerPage({ player }: { player: DerivedPlayer }) {
             <span>Kamper {player.lastSeason !== player.firstSeason ? `${player.firstSeason}–${player.lastSeason}` : player.firstSeason}</span>
             {career.goals > 0 ? <span>{career.goals} mål</span> : null}
           </div>
+          <div className="share-row"><ShareButton path={`/personer/${player.id}`} title={player.name} /></div>
         </div>
       </header>
 
