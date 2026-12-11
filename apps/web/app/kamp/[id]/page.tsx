@@ -88,6 +88,7 @@ interface MatchDetail {
   status: string;
   competition_name: string;
   round: number | null;
+  round_derived: number;
   home_name: string;
   away_name: string;
   home_score: number | null;
@@ -134,7 +135,7 @@ function loadMatch(id: string): MatchDetail | undefined {
     return one<MatchDetail>(
       db,
       `SELECT m.id, m.season, m.opponent_club_id, m.opponent_name, m.is_home,
-              m.match_date, m.kickoff, m.status, m.competition_name, m.round, m.stage,
+              m.match_date, m.kickoff, m.status, m.competition_name, m.round, m.round_derived, m.stage,
               h.name AS home_name, a.name AS away_name, m.home_score, m.away_score,
               m.home_ht_score, m.away_ht_score, m.home_et_score, m.away_et_score,
               m.home_pens, m.away_pens,
@@ -377,7 +378,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
       <header className="match-header">
         <p className="small muted num">
           {formatDate(match.match_date)}{match.kickoff ? ` kl. ${match.kickoff}` : ""} · {match.competition_name}
-          {stageLabel ? ` · ${stageLabel}` : match.round ? ` · Runde ${match.round}` : ""}
+          {stageLabel ? ` · ${stageLabel}` : match.round ? ` · Runde ${match.round}${match.round_derived ? " (etter kamprekkefølgen)" : ""}` : ""}
         </p>
         <h1 className="scoreboard">
           <span className="scoreboard-team">{match.home_name}</span>
