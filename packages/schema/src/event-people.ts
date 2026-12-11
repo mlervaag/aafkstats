@@ -33,6 +33,19 @@ export interface EventPerson {
   field: EventPersonField;
   type: MatchEvent["type"];
   name: string;
+  /** Personfila som har gjort krav på akkurat denne hendelsen (`matchEvents`). Går foran navneoppslaget. */
+  personId?: string;
+}
+
+const linkKey = (matchId: string, eventIndex: number, field: EventPersonField) => `${matchId}|${eventIndex}|${field}`;
+
+/** Hendelse → personfil, fra personfilenes `matchEvents`. */
+export function eventLinkIndex(people: Pick<Person, "id" | "matchEvents">[]): Map<string, string> {
+  const links = new Map<string, string>();
+  for (const person of people) {
+    for (const link of person.matchEvents ?? []) links.set(linkKey(link.match, link.event, link.field), person.id);
+  }
+  return links;
 }
 
 export function isOurEvent(match: Match, event: MatchEvent): boolean {
@@ -40,15 +53,24 @@ export function isOurEvent(match: Match, event: MatchEvent): boolean {
   return event.type === "own_goal" ? event.team !== ourSide : event.team === ourSide;
 }
 
-/** Alle navngitte AaFK-spillere i kampens hendelser, i hendelsesrekkefølge. */
-export function ourEventPeople(match: Match): EventPerson[] {
+/**
+ * Alle navngitte AaFK-spillere i kampens hendelser, i hendelsesrekkefølge.
+ * Med `links` (fra {@link eventLinkIndex}) får hendelser en personfil har
+ * gjort krav på, `personId`.
+ */
+export function ourEventPeople(match: Match, links?: Map<string, string>): EventPerson[] {
   const out: EventPerson[] = [];
   match.events.forEach((event, eventIndex) => {
     if (!isOurEvent(match, event)) return;
     const base = { matchId: match.id, season: match.competition.season, date: match.date, eventIndex, type: event.type };
-    if (event.player) out.push({ ...base, field: "player", name: event.player });
-    if (event.assist) out.push({ ...base, field: "assist", name: event.assist });
-    if (event.playerOff) out.push({ ...base, field: "player_off", name: event.playerOff });
+    const push = (field: EventPersonField, name: string | undefined) => {
+      if (!name) return;
+      const personId = links?.get(linkKey(match.id, eventIndex, field));
+      out.push({ ...base, field, name, ...(personId === undefined ? {} : { personId }) });
+    };
+    push("player", event.player);
+    push("assist", event.assist);
+    push("player_off", event.playerOff);
   });
   return out;
 }
@@ -117,6 +139,7 @@ function candidatesFor(key: string, people: Person[]): { id: string; name: strin
 /** AaFK-målscorere som ikke er koblet til noen personfil, flest mål først. */
 export function unlinkedScorers(archive: Pick<Archive, "matches" | "people">): UnlinkedScorerReport {
   const index = personIndex(archive.people);
+  const links = eventLinkIndex(archive.people);
   const played = archive.matches.filter((m) => m.status === "played" || m.status === "awarded");
 
   let namedGoals = 0;
@@ -133,10 +156,10 @@ export function unlinkedScorers(archive: Pick<Archive, "matches" | "people">): U
         continue;
       }
     }
-    for (const person of ourEventPeople(match)) {
+    for (const person of ourEventPeople(match, links)) {
       if (person.field !== "player" || !SCORING.has(person.type)) continue;
       namedGoals += 1;
-      if (index.find(person.name, person.season)) {
+      if (person.personId !== undefined || index.find(person.name, person.season)) {
         linkedGoals += 1;
         continue;
       }

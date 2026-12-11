@@ -254,6 +254,35 @@ export const matchSeasons = z
 
 export type MatchSeasons = z.infer<typeof matchSeasons>;
 
+/**
+ * Én hendelse i én kamp der navnet kilden skrev, er denne personen.
+ *
+ * ## Hvorfor
+ *
+ * Eldre referater skriver ofte bare etternavnet («Mål: Nedregård 2»), og
+ * etternavnet kan høre til flere i klubbens historie. Derfor kobles det ikke
+ * via `names`, som gjelder hver kamp. Her står koblingen kamp for kamp, med
+ * begrunnelsen ved siden av, og kampfila står urørt med det kilden skrev.
+ *
+ * Valideringen krever at hendelsen finnes, at navnet står der, at ordene i
+ * navnet finnes i personens navn, og at ingen andre har gjort krav på samme
+ * hendelse.
+ */
+export const matchEventLink = z
+  .object({
+    match: slug,
+    /** Plassen i kampens `events`, fra 0. */
+    event: z.number().int().min(0),
+    field: z.enum(["player", "assist", "player_off"]).default("player"),
+    /** Navnet slik det står i hendelsen. Fanger opp at hendelsene er flyttet om. */
+    name: z.string().min(1),
+    /** Holdepunktet for koblingen, med ord. */
+    basis: z.string().min(10),
+  })
+  .strict();
+
+export type MatchEventLink = z.infer<typeof matchEventLink>;
+
 /** Om navnene i fila gjelder for kampene i en sesong. */
 export function coversSeason(entry: { matchSeasons?: MatchSeasons | undefined }, season: number): boolean {
   const window = entry.matchSeasons;
@@ -290,6 +319,8 @@ export const person = z
     names: z.array(z.string().min(1)).default([]),
     /** Sesongene navnene gjelder for i kampdataene. Bare for navnebrødre; se `matchSeasons`. */
     matchSeasons: matchSeasons.optional(),
+    /** Enkelthendelser der et ufullstendig navn er denne personen; se `matchEventLink`. */
+    matchEvents: z.array(matchEventLink).optional(),
     /** Nasjonalitet slik kilden skrev den. Norsk Wikipedia skriver «Danmark». */
     nationality: z.string().min(1).optional(),
     position: playingPosition.optional(),

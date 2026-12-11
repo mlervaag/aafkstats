@@ -70,7 +70,6 @@
     "research:source-results-ocr-check": "pnpm --filter @aafkstats/ingest run source-results-ocr-check",
     "data:nb-dateless-canonical-review": "pnpm --filter @aafkstats/ingest run nb-dateless-canonical-review",
     "ingest:sfk-annual-reports": "pnpm --filter @aafkstats/ingest run sfk-annual-reports",
-
     "ingest:sfk-annual-report-analysis": "pnpm --filter @aafkstats/ingest run sfk-annual-report-analysis",
     "ingest:sfk-annual-report-candidates": "pnpm --filter @aafkstats/ingest run sfk-annual-report-candidates",
     "ingest:sfk-annual-report-ocr": "pnpm --filter @aafkstats/ingest run sfk-annual-report-ocr",
@@ -80,7 +79,8 @@
     "lint": "eslint .",
     "dev": "pnpm --filter @aafkstats/web run dev",
     "build": "pnpm --filter @aafkstats/web run build",
-    "smoke": "pnpm --filter @aafkstats/web run smoke"
+    "smoke": "pnpm --filter @aafkstats/web run smoke",
+    "data:surname-links": "pnpm --filter @aafkstats/schema run surname-links"
   },
   "devDependencies": {
     "@eslint/js": "^9.17.0",
