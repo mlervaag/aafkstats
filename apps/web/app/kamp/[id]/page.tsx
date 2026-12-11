@@ -570,7 +570,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
                     <li key={`provider-${p.providerId}-${i}`}>
                       {p.url ? <a href={p.url} rel="noreferrer">{providerInfos.get(p.providerId) || p.providerId}</a> : (providerInfos.get(p.providerId) || p.providerId)}
                       {p.retrievedAt ? ` · hentet ${formatDate(p.retrievedAt)}` : ""}
-                      <span className="muted"> · {p.fields.length} dokumenterte felt</span>
+                      <span className="muted"> · {p.fields.length} {p.fields.length === 1 ? "dokumentert felt" : "dokumenterte felt"}</span>
                     </li>
                   ))}
                 </ul>

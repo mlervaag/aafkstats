@@ -5,6 +5,9 @@ import { TYPE_WORDS } from "@/components/Coverage";
 import { loadCoverage } from "@/lib/archive";
 import type { ArchiveCoverage } from "@/lib/archive";
 
+/** Tusenskille som i resten av arkivet: «2 342», ikke «2342». */
+const n = (value: number) => value.toLocaleString("nb-NO");
+
 /**
  * Setningen som beskriver hva arkivet inneholder, regnet ut fra arkivet selv.
  *
@@ -19,7 +22,7 @@ export function coverageSentence(c: ArchiveCoverage): string {
         ? ` fra ${c.firstSeason}`
         : ` fra ${c.firstSeason} til ${c.lastSeason}`
       : "";
-  return `${c.matches} ${c.matches === 1 ? "kamp" : "kamper"}${span}`;
+  return `${n(c.matches)} ${c.matches === 1 ? "kamp" : "kamper"}${span}`;
 }
 
 /**
@@ -44,7 +47,7 @@ export function CompetitionTable() {
           <span className="breakdown-bar" aria-hidden="true">
             <span style={{ width: `${Math.round((row.matches / total) * 100)}%` }} />
           </span>
-          <strong className="num">{row.matches}</strong>
+          <strong className="num">{n(row.matches)}</strong>
         </li>
       ))}
     </ul>
@@ -118,7 +121,7 @@ export function CoverageNote({ heading = true }: { heading?: boolean }) {
       {heading && <strong>Slik ser arkivet ut nå: </strong>}
       {coverageSentence(c)}.{" "}
       {c.withEvents > 0
-        ? `${c.withEvents} av dem (${detailShare} %) har hendelser som mål og kort, og ${c.withAttendance} har tilskuertall.`
+        ? `${n(c.withEvents)} av dem (${detailShare} %) har hendelser som mål og kort, og ${n(c.withAttendance)} har tilskuertall.`
         : "Ingen av dem har hendelsesdata ennå."}{" "}
       {c.withReport === 0 ? (
         <>
@@ -126,7 +129,7 @@ export function CoverageNote({ heading = true }: { heading?: boolean }) {
           <a href="/bidra">minner og observasjoner fra leserne</a> gjør størst nytte.
         </>
       ) : (
-        <>{c.withReport} har kampreferat.</>
+        <>{n(c.withReport)} har kampreferat.</>
       )}
     </div>
   );
@@ -184,7 +187,7 @@ export function DatasetHighlights() {
     <>
       <ul className="prose" style={{ paddingLeft: "1.1rem" }}>
         <li>
-          <strong>{c.played} spilte kamper</strong> {span}, fordelt på {c.years} år.
+          <strong>{n(c.played)} spilte kamper</strong> {span}, fordelt på {c.years} år.
         </li>
         <li>
           <strong>
@@ -193,8 +196,8 @@ export function DatasetHighlights() {
           har komplett dekning fra første til siste runde.
         </li>
         <li>
-          Detaljgraden varierer fra kamp til kamp: {c.withEvents} har hendelser som mål og
-          kort, {c.withLineups} har lagoppstilling og {c.withAttendance} har tilskuertall.
+          Detaljgraden varierer fra kamp til kamp: {n(c.withEvents)} har hendelser som mål og
+          kort, {n(c.withLineups)} har lagoppstilling og {n(c.withAttendance)} har tilskuertall.
         </li>
         <li>
           <strong>{c.people} personer</strong> er registrert med {c.personRoles} kontrollerte

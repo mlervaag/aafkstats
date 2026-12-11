@@ -33,7 +33,7 @@ If you add a field to the data model, it must be updated in **four** places:
     Run `pnpm data:readme-stats -- --write` to correct the numbers instead of counting by hand, and
     commit `README.md` with the data. `pnpm etter-kamp -- --write` already does this.
   - `packages/db/README.md` (database stats)
-  - `apps/web/app/om/page.tsx` (if data sources or legal permission statuses change)
+  - `apps/web/app/kilder/page.tsx` (the «Datakilder, metode og rettigheter» section, if data sources or legal permission statuses change; the rights table itself is generated from `data/sources/`)
 - If you update the data model or change how data is structured, you MUST ensure that `docs/DATAMODELL.md` exactly matches the new schema changes.
 - Read `docs/ARKITEKTUR.md` before making any structural changes or adding dependencies.
 
