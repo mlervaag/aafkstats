@@ -4,6 +4,9 @@ import { TYPE_WORDS } from "@/components/Coverage";
 import { CoverageNote } from "@/components/CoverageNote";
 import { MatchList } from "@/components/MatchList";
 import { NextMatch } from "@/components/NextMatch";
+import { OnThisDay } from "@/components/OnThisDay";
+import { nowInOslo } from "@/lib/date";
+import { getOnThisDay } from "@aafkstats/query";
 import { loadCoverage, loadNextMatch, loadOverview } from "@/lib/archive";
 import type { Metadata } from "next";
 
@@ -70,6 +73,9 @@ const count = (value: number) => value.toLocaleString("nb-NO");
 export default function Home() {
   const { recent, totals } = loadOverview();
   const next = loadNextMatch();
+  // Siden bygges på nytt hver time, så «i dag» er aldri mer enn en time gammel.
+  const today = nowInOslo().date;
+  const onThisDay = getOnThisDay(today);
   return (
     <>
       <section className="hero">
@@ -134,6 +140,8 @@ export default function Home() {
           <a href="/bidra"><strong>Bidra</strong><span>Del minner, rett feil og tips oss om kilder</span></a>
         </aside>
       </section>
+
+      {onThisDay && <OnThisDay day={onThisDay} today={today} />}
 
       <section className="public-access content-section" aria-labelledby="public-access-title">
         <div className="section-heading">
