@@ -82,8 +82,20 @@ export const providerRef = z
     retrievedAt: isoDate.optional(),
     fields: z.array(z.string().min(1)).default([]),
     note: z.string().optional(),
+    /**
+     * Navnet til den som meldte inn opplysningen, for `providerId: contribution`.
+     *
+     * Står på siden som en takk. Bare når innsenderen oppga et navn i skjemaet;
+     * et anonymt bidrag får ikke feltet. Valideringen avviser det på andre
+     * datakilder, der det ikke er noen å takke.
+     */
+    contributor: z.string().trim().min(2).max(100).optional(),
   })
-  .strict();
+  .strict()
+  .refine((ref) => ref.contributor === undefined || ref.providerId === "contribution", {
+    message: "contributor brukes bare med providerId: contribution.",
+    path: ["contributor"],
+  });
 
 export type ProviderRef = z.infer<typeof providerRef>;
 

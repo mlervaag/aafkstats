@@ -33,6 +33,10 @@ export default function ContributePage() {
           kampen, sesongen eller personen det gjelder. Har du litt mer tid, kan du
           kontrollere en konkret sak i en historisk kilde.
         </p>
+        <p>
+          <a href="/etterlyst">Se hva arkivet etterlyser</a>: målscorere vi bare kjenner
+          etternavnet til, og trenerbytter uten dato.
+        </p>
       </header>
 
       <ContributeVerificationCard
