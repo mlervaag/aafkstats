@@ -21,10 +21,20 @@ neutralVenue: false
 attendance: 1100
 referee: Jon Ophuus
 events:
+  - minute: 46
+    type: substitution
+    team: home
+    player: Anders Bøe Sørensen
+    playerOff: Simen Hamre
   - minute: 52
     type: goal
     team: away
     player: Leke James
+  - minute: 60
+    type: substitution
+    team: home
+    player: Kristoffer Myklebust Sigdestad
+    playerOff: Aksel Espeseth Bauge
   - minute: 65
     type: penalty_goal
     team: away
@@ -33,6 +43,11 @@ events:
     type: goal
     team: away
     player: Leke James
+  - minute: 80
+    type: substitution
+    team: home
+    player: Fredrik Wicksell Avsnes
+    playerOff: Kristoffer Book
   - minute: 84
     type: goal
     team: away
@@ -42,6 +57,27 @@ events:
     team: away
     player: Abderrazak Hamdallah
 lineups:
+  home:
+    starters:
+      - Knut-Marius Navelsaker Kvammen
+      - Aksel Nygård Knapstad
+      - Christer Husa
+      - Runar Hove
+      - André Frøyen Reksten
+      - Aksel Espeseth Bauge
+      - Simen Hamre
+      - Stefan Aase
+      - Kim Ødegård Vik
+      - Kristoffer Book
+      - Kristoffer Ryland
+    subs:
+      - Joachim Bendixen Husevåg
+      - Kristoffer Myklebust Sigdestad
+      - Anders Bøe Sørensen
+      - Simen Zerehun Halvorsen
+      - Fredrik Wicksell Avsnes
+      - Dino Omerovic
+      - Emil Fredrik Sjekirica Aadland
   away:
     starters:
       - Lasse Staw
@@ -96,6 +132,15 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2013-05-02, side 46, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=5844649
+    retrievedAt: 2026-12-11
+    fields:
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2013
     page: "34"

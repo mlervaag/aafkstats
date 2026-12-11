@@ -33,15 +33,51 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
+  - minute: 56
+    type: substitution
+    team: home
+    player: Kestutis Deueika
+    playerOff: Frank Sverre Kopperstad Skorpen
   - minute: 66
     type: goal
     team: away
     player: Henrik Bjørdal
+  - minute: 73
+    type: substitution
+    team: home
+    player: Ola Leine Goksøyr
+    playerOff: Daniel Christian Sandvik
   - minute: 76
     type: goal
     team: away
     player: Tor Hogne Aarøy
+  - minute: 83
+    type: substitution
+    team: home
+    player: Martin Søvik Røren
+    playerOff: Andreas Helvig
 lineups:
+  home:
+    starters:
+      - Nerijus Marcinkevicius
+      - Harald Magne Haugen
+      - Andreas Helvig
+      - Fredrik Muren
+      - Darius Zutautas
+      - Isak Husøy
+      - Andreas Kurseth
+      - Raymond Badr Rachid
+      - Frank Sverre Kopperstad Skorpen
+      - Jose Pablo Perez Peralta
+      - Daniel Christian Sandvik
+    subs:
+      - Jake Francis David Knight
+      - Kestutis Deueika
+      - Andreas Torgersen Nærø
+      - Ola Leine Goksøyr
+      - Samiel King Zemichael
+      - Erik Leinebø Ulfstein
+      - Martin Søvik Røren
   away:
     starters:
       - Sten Grytebust
@@ -96,6 +132,15 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2014-04-25, side 46, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=6055463
+    retrievedAt: 2026-12-11
+    fields:
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2014
     page: "39"

@@ -21,6 +21,11 @@ neutralVenue: false
 attendance: 3415
 referee: Brage Sandmoen
 events:
+  - minute: 57
+    type: substitution
+    team: home
+    player: Peter Orry Larsen
+    playerOff: Fredrik Carlsen
   - minute: 59
     type: goal
     team: home
@@ -29,11 +34,42 @@ events:
     type: goal
     team: home
     player: Daniel Arnefjord
+  - minute: 76
+    type: substitution
+    team: home
+    player: Amund Robertsen Skiri
+    playerOff: Magnus Sylling Olsen
   - minute: 84
     type: goal
     team: home
     player: Michael Barrantes
+  - minute: 87
+    type: substitution
+    team: home
+    player: Adam Sellami Honningsvåg
+    playerOff: Michael Barrantes
 lineups:
+  home:
+    starters:
+      - Sten Michael Grytebust
+      - Edvard Skagestad
+      - Jonatan Tollås Nation
+      - Per Erik Daniel Arnefjord
+      - Enar Jaager
+      - Fredrik Carlsen
+      - Fredrik Ulvestad
+      - Michael Barrantes
+      - Magnus Sylling Olsen
+      - Jonathan Parr
+      - Kjell Rune Sellin
+    subs:
+      - Jonas Sandqvist
+      - Amund Robertsen Skiri
+      - Ville Jalasto
+      - Peter Orry Larsen
+      - Didrik Fløtre
+      - Adam Sellami Honningsvåg
+      - Trond Fredriksen
   away:
     formation: 4-3-1-2
     starters:
@@ -89,6 +125,15 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2011-06-23, side 30, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=5424096
+    retrievedAt: 2026-12-11
+    fields:
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2011
     page: "36"

@@ -24,10 +24,6 @@ events:
     type: penalty_goal
     team: home
     player: Fredrik Winsnes
-  - minute: 64
-    type: goal
-    team: home
-    player: Steffen Nystrøm
   - minute: 46
     type: substitution
     team: away
@@ -38,12 +34,46 @@ events:
     team: away
     player: Peter Orry Larsen
     playerOff: Jonathan Parr
+  - minute: 64
+    type: goal
+    team: home
+    player: Steffen Nystrøm
   - minute: 70
     type: substitution
     team: away
     player: Didrik Fløtre
     playerOff: Alexander Mathisen
+  - minute: 73
+    type: substitution
+    team: home
+    player: Stian Ohr
+    playerOff: Ola Kamara
+  - minute: 90
+    type: substitution
+    team: home
+    player: Marius Boldt
+    playerOff: Marcus Pedersen
 lineups:
+  home:
+    starters:
+      - Lars Ivar Moldskred
+      - Glenn Andersen
+      - Steinar Pedersen
+      - Hendrik Alexander van Es Aas
+      - Ousman Nyan
+      - Ola Kamara
+      - Marcus Pedersen
+      - Fredrik Winsnes
+      - Steffen Nystrøm
+      - Muhamed Keita
+      - Joel Riddez
+    subs:
+      - Samir Fazlagic
+      - Komlan Amewou
+      - Stian Ohr
+      - Adam Larsen Kwarasey
+      - Marius Boldt
+      - Mergim Hereqi
   away:
     starters:
       - Anders Lindegaard
@@ -102,6 +132,15 @@ providers:
     fields:
       - events
     note: Bare innbyttere med minutt er fylt. Navnene på ESPN står med forbokstav og er koblet til laguttaket som arkivet har fra før.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=1492490
+    retrievedAt: 2026-12-11
+    fields:
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources: []
 confidence: probable
 conflicts: []

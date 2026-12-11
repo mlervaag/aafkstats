@@ -18,6 +18,8 @@ away:
   halfTimeScore: 0
 venueId: color-line-stadion
 neutralVenue: false
+referee: Marius Waskaas Lien
+attendance: 3008
 events:
   - minute: 15
     type: yellow_card
@@ -159,6 +161,13 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=8903184
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+      - attendance
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2025
     page: "43"

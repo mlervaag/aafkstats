@@ -18,6 +18,8 @@ away:
   halfTimeScore: 5
 venueId: langevag-kunstgras-1
 neutralVenue: false
+referee: Torgeir Halsen
+attendance: 1004
 events:
   - minute: 2
     type: goal
@@ -48,10 +50,30 @@ events:
     type: goal
     team: away
     player: Elias Heggland Myrlid
+  - minute: 54
+    type: substitution
+    team: away
+    player: Storm Karlsson Knutsen
+    playerOff: Kristoffer Nessø
+  - minute: 56
+    type: substitution
+    team: away
+    player: Jakob Rønningen
+    playerOff: Håkon Butli Hammer
   - minute: 64
     type: goal
     team: away
     player: Ulrik Valderhaug Syversen
+  - minute: 65
+    type: substitution
+    team: home
+    player: Iver Standal
+    playerOff: Andreas Ashenafi Skotheimsvik
+  - minute: 65
+    type: substitution
+    team: home
+    player: Fredrik Digernes Nossen
+    playerOff: Jan-Erik Larsen Dybvikstrand
   - minute: 70
     type: penalty_goal
     team: away
@@ -72,7 +94,64 @@ events:
     type: goal
     team: away
     player: Theodor Pederson
+  - minute: 84
+    type: substitution
+    team: away
+    player: Philip Storås
+    playerOff: Tor Erik Valderhaug Larsen
+  - minute: 89
+    type: substitution
+    team: home
+    player: Jonas Hjelle
+    playerOff: Kristian Robert Kirkpatrick
 externalReports: []
+lineups:
+  home:
+    starters:
+      - Johan Salen Nymark
+      - Andreas Ashenafi Skotheimsvik
+      - Lars Marcus Tynes Sunde
+      - Julian Tios Soewandi
+      - Endre Lorentz Sandvik Hough
+      - Kristian Robert Kirkpatrick
+      - Anders Dahle Thorsen
+      - Mathias Petersen Solevåg
+      - Marco Slyngstad Sandvik
+      - Jan-Erik Larsen Dybvikstrand
+      - Vinjar Fiskerstrand
+    subs:
+      - Mathias Skinnes Høybakk
+      - Iver Standal
+      - Fredrik Digernes Nossen
+      - Vetle Fiskerstrand
+      - Ivar Vågnes Schjelderup
+      - Albert Andreas Hundvebakke Devold
+      - Jonas Hjelle
+      - Eirik Molvær Nilsen
+      - William Lunden
+  away:
+    starters:
+      - Tor Erik Valderhaug Larsen
+      - Marius Andresen
+      - Emil Engqvist
+      - Ulrik Valderhaug Syversen
+      - Håkon Butli Hammer
+      - Kristoffer Nessø
+      - Mathias Kristensen
+      - David Snær Johannsson
+      - Jakob Nyland Ørsahl
+      - Elias Heggland Myrlid
+      - Ivan Djantou
+    subs:
+      - Philip Storås
+      - Olafur Gudmundsson
+      - Simen Haram
+      - Endre Osenbroch
+      - Elias Hagen
+      - Storm Karlsson Knutsen
+      - Theodor Kvalsund Pedersen
+      - Jakob Rønningen
+      - Tobias Leikanger
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/langevag-vs-aalesund/y5s08#5835862
@@ -92,6 +171,17 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=9176889
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+      - attendance
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources: []
 confidence: probable
 conflicts: []

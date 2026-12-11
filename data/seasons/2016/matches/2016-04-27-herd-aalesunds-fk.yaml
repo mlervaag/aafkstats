@@ -20,6 +20,7 @@ extraTime:
   home: 0
   away: 1
 neutralVenue: false
+referee: Mathias Smehus Kringstad
 events:
   - minute: 6
     type: goal
@@ -149,6 +150,12 @@ providers:
       - events
       - lineups
     note: "Kildestatus: AET"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=6586877
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt.
 confidence: probable
 conflicts: []
 tags: []

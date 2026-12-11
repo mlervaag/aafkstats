@@ -64,6 +64,27 @@ events:
     player: Daniel Gretarsson
     playerOff: Mostafa Abdellaoue
 lineups:
+  home:
+    starters:
+      - Erik Ekstrøm-Sivertsen
+      - Glenn Håberg
+      - Jesper Taaje
+      - Mithilan Ahilan
+      - Sigurd Tinius Tveter Martinussen
+      - Martin Fasting
+      - Nicholas Kristiansen
+      - Viktor Mendonca Wikheim
+      - Sebastian Jarl
+      - Jens Bonde Aslaksrud
+      - Walid Idrissi
+    subs:
+      - Pål-Anders Skaug
+      - Lars Brotangen
+      - Jesper Solli
+      - Magnus Aasarød
+      - Håkon Snorresønn Wæhler
+      - Axel Pedersen
+      - Ola Bjørnland
   away:
     starters:
       - Pål Vestly Heigre
@@ -118,6 +139,14 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2017-06-01, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=6845516
+    retrievedAt: 2026-12-11
+    fields:
+      - lineups
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2017
     page: "38"

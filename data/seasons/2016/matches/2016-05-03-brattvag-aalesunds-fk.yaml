@@ -23,6 +23,9 @@ penaltyShootout:
   home: 5
   away: 4
 neutralVenue: false
+venueId: brattvag-kunstgress
+referee: Steinar Hauge
+attendance: 1203
 events:
   - minute: 27
     type: substitution
@@ -135,6 +138,15 @@ providers:
       - events
       - lineups
     note: "Kildestatus: Pen"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=6595437
+    retrievedAt: 2026-12-11
+    fields:
+      - venueId
+      - referee
+      - attendance
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Spillestedet
+      er NFFs anleggsregister, som bruker dagens navn på anlegget.
 confidence: probable
 conflicts: []
 tags: []

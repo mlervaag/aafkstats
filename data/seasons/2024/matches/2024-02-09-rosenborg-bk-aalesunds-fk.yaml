@@ -16,6 +16,7 @@ away:
   score: 1
   halfTimeScore: 1
 neutralVenue: false
+referee: Mats Thorsø Hansen
 events:
   - minute: 45
     type: goal
@@ -47,6 +48,12 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=8459970
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

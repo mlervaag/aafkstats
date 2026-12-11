@@ -18,20 +18,114 @@ away:
   halfTimeScore: 1
 venueId: tmt-stadion-sandskogan
 neutralVenue: false
+referee: Per Oscar Grov Heiberg
+attendance: 571
 events:
   - minute: 42
     type: goal
     team: away
     player: Jakob Nyland Ørsahl
+  - minute: 46
+    type: substitution
+    team: away
+    player: Frederik Heiselberg
+    playerOff: Paul Ngongo Iversen
+  - minute: 46
+    type: substitution
+    team: away
+    player: Simen Haram
+    playerOff: Erik Frøysa
   - minute: 50
     type: goal
     team: home
     player: Karl Martin Rolstad
+  - minute: 62
+    type: substitution
+    team: away
+    player: Kristoffer Nessø
+    playerOff: Marius Andresen
+  - minute: 62
+    type: substitution
+    team: away
+    player: Elias Heggland Myrlid
+    playerOff: Kristian Hemmingsen Lonebu
+  - minute: 62
+    type: substitution
+    team: away
+    player: Henrik Melland
+    playerOff: David Snær Johannsson
   - minute: 68
     type: goal
     team: away
     player: Frederik Heiselberg
+  - minute: 72
+    type: substitution
+    team: home
+    player: Sondre Kvikstad Stuen
+    playerOff: Awet Ermias Alemseged
+  - minute: 72
+    type: substitution
+    team: home
+    player: Jonas André Strand
+    playerOff: Karl Martin Rolstad
+  - minute: 72
+    type: substitution
+    team: home
+    player: Andreas Solstrand Fossli
+    playerOff: Noah Solskjær
+  - minute: 87
+    type: substitution
+    team: home
+    player: Leo Haug Utkilen
+    playerOff: Petter Nilssen Einarson
 externalReports: []
+lineups:
+  home:
+    starters:
+      - Sondre Olaus Nøttingnes Solås
+      - Karl Martin Rolstad
+      - Jørgen Sønstebø
+      - Thomas Pedersen
+      - Adrian Bartel
+      - Jørgen Havig
+      - Awet Ermias Alemseged
+      - Petter Nilssen Einarson
+      - Magnus Tomren Solheim
+      - Noah Solskjær
+      - Robin Johansen Hermanstad
+    subs:
+      - Sondre Kvikstad Stuen
+      - Andreas Solstrand Fossli
+      - Magnus Opgård
+      - Adrian Viken
+      - Leo Haug Utkilen
+      - Gustav Støbakk
+      - Jonas André Strand
+      - Alexander Kvalvik
+      - Eskil Forren-Vik
+  away:
+    starters:
+      - Tor Erik Valderhaug Larsen
+      - Marius Andresen
+      - Olafur Gudmundsson
+      - Aleksander Hammer Kjelsen
+      - Erik Frøysa
+      - Håkon Butli Hammer
+      - David Snær Johannsson
+      - Jakob Nyland Ørsahl
+      - Mathias Christensen
+      - Paul Ngongo Iversen
+      - Kristian Hemmingsen Lonebu
+    subs:
+      - Sten Michael Grytebust
+      - Simen Haram
+      - Kristoffer Nessø
+      - Henrik Melland
+      - Mathias Kristensen
+      - Elias Heggland Myrlid
+      - Frederik Heiselberg
+      - John Kitolano
+      - Jørgen Bøe
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/stjordals-blink-vs-aalesund/1crbo7#4930339
@@ -51,6 +145,17 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=8955842
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+      - attendance
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources: []
 confidence: probable
 conflicts: []

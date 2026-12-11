@@ -40,14 +40,84 @@ events:
     type: goal
     team: home
     player: Morten Moldskred
+  - minute: 46
+    type: substitution
+    team: away
+    player: Eirik Lamøy
+    playerOff: Lars Nymo Trulsen
   - minute: 54
     type: penalty_goal
     team: home
     player: Rune Johansen
+  - minute: 64
+    type: substitution
+    team: home
+    player: Eirik Hoseth
+    playerOff: Joakim Austnes
+  - minute: 74
+    type: substitution
+    team: home
+    player: Nils Ottar Sandø
+    playerOff: Tor Hogne Aarøy
+  - minute: 74
+    type: substitution
+    team: home
+    player: Adam Skumawitz
+    playerOff: Herman Ekeberg
+  - minute: 81
+    type: substitution
+    team: away
+    player: Rudi Thomassen
+    playerOff: Gaute Helstrup
+  - minute: 86
+    type: substitution
+    team: away
+    player: David Lundblad
+    playerOff: Bjørn Vidar Stenersen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/2d0c3a96419fd243b10918683b8b3c03?page=3
     date: 2004-05-21
+lineups:
+  home:
+    starters:
+      - Kim Deinoff
+      - Marius Aam
+      - Herman Ekeberg
+      - Bjørn Erik Melland
+      - Christian Steen
+      - Erlend Holm
+      - Trond Fredriksen
+      - Tor Hogne Aarøy
+      - Morten Moldskred
+      - Rune Berger
+      - Joakim Austnes
+    subs:
+      - Andreas Lie
+      - Adam Skumawitz
+      - Frode Fagermo
+      - Nils Ottar Sandø
+      - Paulo dos Santos
+      - Jonny Hansen
+      - Eirik Hoseth
+  away:
+    starters:
+      - Eirik Sørensen
+      - Lars Nymo Trulsen
+      - Tony-Aleksander Haugan
+      - Tom Erik Richardsen
+      - Eirik Bertheussen
+      - Gaute Helstrup
+      - Aslak Sokki
+      - Bjørn Strøm
+      - Bård Karlsen
+      - Bjørn Vidar Stenersen
+      - Håvard Ottesen
+    subs:
+      - Hans Henrik Johansen
+      - Rudi Thomassen
+      - Eirik Lamøy
+      - David Lundblad
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/2004/First.html
@@ -73,6 +143,15 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2004-05-21, side 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3483973
+    retrievedAt: 2026-12-11
+    fields:
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

@@ -30,12 +30,47 @@ events:
     team: away
     player: Lasse Olsen
     playerOff: Abdoulaye M'Baye
+  - minute: 65
+    type: substitution
+    team: home
+    player: Tom Sanne
+    playerOff: Charles David Copeland Miller
+  - minute: 65
+    type: substitution
+    team: home
+    player: Arve Walde
+    playerOff: Martin Knutsen
   - minute: 76
     type: substitution
     team: away
     player: Joakim Austnes
     playerOff: Herman Ekeberg
+  - minute: 80
+    type: substitution
+    team: home
+    player: Dylan Macallister
+    playerOff: Helge Haugen
 lineups:
+  home:
+    starters:
+      - Håkon Eikemo Opdal
+      - Ragnvald Soma
+      - Erlend Hanstveit
+      - Kristjan Örn Sigurdsson
+      - Fredrik Klock
+      - Helge Haugen
+      - Paul Scharner
+      - Martin Knudsen
+      - Robert Winters
+      - Bengt Sæternes
+      - Charles David Copeland Miller
+    subs:
+      - Johan Thorbjørnsen
+      - Dylan Jacob Macallister
+      - Arve Walde
+      - Tom Sanne
+      - Michael Helgebe
+      - Thor Jørgen Spurkeland
   away:
     starters:
       - Adin Brown
@@ -91,6 +126,15 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2005-08-08, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484843
+    retrievedAt: 2026-12-11
+    fields:
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources: []
 confidence: probable
 conflicts:

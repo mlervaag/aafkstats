@@ -18,11 +18,18 @@ away:
   halfTimeScore: 3
 venueId: jessheim-stadion
 neutralVenue: false
+referee: Johan William Grundt
+attendance: 606
 events:
   - minute: 9
     type: goal
     team: away
     player: Janus Seehusen
+  - minute: 10
+    type: substitution
+    team: home
+    player: Albert Aleksanjan
+    playerOff: Filip Fjeldheim Da Silva
   - minute: 28
     type: goal
     team: away
@@ -39,7 +46,87 @@ events:
     type: penalty_goal
     team: home
     player: Jakob Rømo Skille
+  - minute: 46
+    type: substitution
+    team: away
+    player: Kristoffer Nessø
+    playerOff: Jørgen Bøe
+  - minute: 46
+    type: substitution
+    team: away
+    player: David Snær Johannsson
+    playerOff: Henrik Melland
+  - minute: 66
+    type: substitution
+    team: home
+    player: Herman Øen Paulsrud
+    playerOff: Osama Housni
+  - minute: 66
+    type: substitution
+    team: home
+    player: Patrick Alfei Sæbø
+    playerOff: Edvard Vestby
+  - minute: 66
+    type: substitution
+    team: away
+    player: Kristian Hemmingsen Lonebu
+    playerOff: Frederik Heiselberg
+  - minute: 82
+    type: substitution
+    team: away
+    player: Magnus Vestre Døving
+    playerOff: Janus Seehusen
+  - minute: 88
+    type: substitution
+    team: home
+    player: Soran Ostadi
+    playerOff: Albert Aleksanjan
 externalReports: []
+lineups:
+  home:
+    starters:
+      - Clement Twizere
+      - Osama Housni
+      - Edvard Vestby
+      - Sverre Bjørkkjær
+      - Sebastian Gjelsvik
+      - Martin Bergum
+      - Brage Naustdal
+      - Christopher Kjensteberg
+      - Jakob Rømo Skille
+      - Markus Flores
+      - Filip Fjeldheim Da Silva
+    subs:
+      - Kevin Andersen Christensen
+      - Enok Naustdal
+      - Eirik Wøllo Bjørnsengen
+      - Soran Ostadi
+      - Kristoffer Skarpsno
+      - Albert Aleksanjan
+      - Patrick Alfei Sæbø
+      - Jesse Yaw Boateng-Gyamfi
+      - Herman Øen Paulsrud
+  away:
+    starters:
+      - Tor Erik Valderhaug Larsen
+      - Olafur Gudmundsson
+      - Simen Haram
+      - Aleksander Hammer Kjelsen
+      - Marius Andresen
+      - Håkon Butli Hammer
+      - Henrik Melland
+      - Jørgen Bøe
+      - Janus Seehusen
+      - Claudio Braga
+      - Frederik Heiselberg
+    subs:
+      - Sten Michael Grytebust
+      - Kristoffer Nessø
+      - Paul Ngongo Iversen
+      - David Snær Johannsson
+      - Magnus Vestre Døving
+      - Thomas Gulbrandsen
+      - Kristian Hemmingsen Lonebu
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/matches/aalesund-vs-ullkisa/2veb2a#4773456
@@ -59,6 +146,17 @@ providers:
       - away.halfTimeScore
       - events
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=8899335
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+      - attendance
+      - lineups
+      - events
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
+      er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
+      skrevet slik arkivet skriver dem.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2025
     page: "43"

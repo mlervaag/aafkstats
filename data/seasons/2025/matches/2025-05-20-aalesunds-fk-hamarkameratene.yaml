@@ -19,6 +19,7 @@ away:
 venueId: color-line-stadion
 neutralVenue: false
 attendance: 1923
+referee: Marius Hansen Grøtta
 events:
   - minute: 15
     type: yellow_card
@@ -185,6 +186,12 @@ providers:
       - stats
       - lineups
     note: "Kildestatus: Pen"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=8904446
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt.
 confidence: probable
 conflicts: []
 tags: []

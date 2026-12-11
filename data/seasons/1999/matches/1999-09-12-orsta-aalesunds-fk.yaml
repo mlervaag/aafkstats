@@ -95,6 +95,13 @@ providers:
     fields:
       - venueId
     note: Spillestedet «Ørsta stadion» lest i faktaboksen i Sunnmørsposten 1999-09-13, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=4768795
+    retrievedAt: 2026-12-11
+    fields:
+      - venueId
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Spillestedet
+      er NFFs anleggsregister, som bruker dagens navn på anlegget.
 sources:
   - sourceId: sunnmorsposten-19990913-3fe97412b1c3fac8ab3c4884b18dcecc
     page: "19"

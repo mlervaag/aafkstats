@@ -19,6 +19,7 @@ away:
 venueId: bislett-stadion
 neutralVenue: false
 referee: Johan William Grundt
+attendance: 3269
 events:
   - minute: 5
     type: goal
@@ -166,6 +167,12 @@ providers:
       - stats
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=8710844
+    retrievedAt: 2026-12-11
+    fields:
+      - attendance
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

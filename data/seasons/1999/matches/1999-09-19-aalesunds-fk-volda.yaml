@@ -81,6 +81,13 @@ providers:
     fields:
       - venueId
     note: Spillestedet lest i referatet i Sunnmørsposten 1999-09-20, side 24 («på Kråmyra i går»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=4768801
+    retrievedAt: 2026-12-11
+    fields:
+      - venueId
+    note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Spillestedet
+      er NFFs anleggsregister, som bruker dagens navn på anlegget.
 sources:
   - sourceId: sunnmorsposten-19990920-81cd5ae813c8084b82277761675caea1
     page: "24"
