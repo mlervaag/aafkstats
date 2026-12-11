@@ -15,6 +15,7 @@ away:
   clubId: volda
   score: 0
   halfTimeScore: 0
+venueId: kramyra-stadion
 neutralVenue: false
 referee: Stig Gule
 events:
@@ -74,6 +75,12 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1999-09-20, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/81cd5ae813c8084b82277761675caea1?page=23
+    retrievedAt: 2026-12-11
+    fields:
+      - venueId
+    note: Spillestedet lest i referatet i Sunnmørsposten 1999-09-20, side 24 («på Kråmyra i går»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19990920-81cd5ae813c8084b82277761675caea1
     page: "24"
