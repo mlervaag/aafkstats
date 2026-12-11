@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ContributionButton } from "@/components/ContributionButton";
 import { getCoachOverview } from "@aafkstats/query/services/coach-matches";
 import type { CoachSpell } from "@aafkstats/query/services/coach-matches";
 import { ArchiveTabs } from "@/components/ArchiveTabs";
@@ -21,6 +22,10 @@ const nf = new Intl.NumberFormat("nb-NO");
  * til vår, og sesongen 1955 er 1954/55. Står det «1955» alene, leser alle det
  * som kalenderåret.
  */
+function joinNames(names: string[]): string {
+  return names.length <= 1 ? (names[0] ?? "") : `${names.slice(0, -1).join(", ")} og ${names.at(-1)}`;
+}
+
 function seasonLabel(season: number): string {
   return season <= 1962 && season >= 1949 ? `${season - 1}/${String(season).slice(2)}` : String(season);
 }
@@ -52,7 +57,15 @@ export default function CoachesPage() {
   const total = basis.registered + basis.adjacent + basis.period + basis.unresolved + basis.unknown;
   const share = (n: number) => `${(100 * n) / Math.max(1, total)}%`;
   const shared = spells.filter((spell) => spell.candidates.length > 0);
-  const sharedSeasons = [...new Set(shared.map((spell) => seasonLabel(spell.fromSeason)))];
+  // Én knapp per sesong, med navnene arkivet nøler mellom. Knappen åpner
+  // skjemaet med spørsmålet ferdig stilt, så svaret havner på riktig år.
+  const namesBySeason = new Map<number, Set<string>>();
+  for (const spell of shared) {
+    const names = namesBySeason.get(spell.fromSeason) ?? new Set<string>();
+    for (const candidate of spell.candidates) names.add(candidate.name);
+    namesBySeason.set(spell.fromSeason, names);
+  }
+  const askSeasons = [...namesBySeason].map(([season, names]) => ({ season, label: seasonLabel(season), names: [...names] }));
   const coaches = new Set(spells.flatMap((spell) => (spell.personId ? [spell.personId] : [])));
 
   return (
@@ -149,15 +162,30 @@ export default function CoachesPage() {
         av nivåer, så nivået står ved siden av. Før 1962 gikk serien fra høst til vår.
       </p>
 
-      {sharedSeasons.length > 0 ? (
+      {askSeasons.length > 0 ? (
         <section className={styles.ask}>
           <h2>Vet du når trenerne byttet?</h2>
           <p>
-            I {sharedSeasons.length === 1 ? "sesongen" : `${sharedSeasons.length} sesonger`} har arkivet to eller tre trenere
-            samme år uten dato for skiftet: {sharedSeasons.join(", ")}. Kampene der står ikke på noen. En dato fra en
-            avis, et kampprogram eller et medlemsblad er nok til å fordele dem.
+            I {askSeasons.length === 1 ? "sesongen" : `${askSeasons.length} sesonger`} har arkivet to eller tre trenere
+            samme år uten dato for skiftet. Kampene der står ikke på noen. En dato fra en avis, et kampprogram eller et
+            medlemsblad er nok til å fordele dem. Trykk på sesongen du vet noe om.
           </p>
-          <Link href="/bidra" className={styles.askLink}>Bidra med en dato</Link>
+          <ul className={styles.askSeasons}>
+            {askSeasons.map((ask) => (
+              <li key={ask.season}>
+                <ContributionButton
+                  scope="season"
+                  targetId={String(ask.season)}
+                  title={`Sesongen ${ask.label}`}
+                  kind="missing"
+                  variant="inline"
+                  prompt={`Når byttet AaFK trener i ${ask.label}? Arkivet har ${joinNames(ask.names)} samme år, uten dato for skiftet.`}
+                  label={ask.label}
+                />
+                <span className="small muted"> {joinNames(ask.names)}</span>
+              </li>
+            ))}
+          </ul>
         </section>
       ) : null}
     </article>

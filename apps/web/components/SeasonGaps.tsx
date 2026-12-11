@@ -1,6 +1,5 @@
 import { ContributionButton } from "@/components/ContributionButton";
 import type { SeasonGaps as SeasonGapsData } from "@/lib/archive";
-import { contributionIssueUrl } from "@/lib/contribution-links";
 
 /**
  * Feltnavnene fra `missing_fields`, slik en leser sier dem.
@@ -48,22 +47,31 @@ export function SeasonGaps({ year, gaps }: { year: number; gaps: SeasonGapsData 
   const contribute = (label: string) => (
     <ContributionButton scope="season" targetId={String(year)} title={`Sesongen ${year}`} label={label} />
   );
+  // Alle tre går til samme skjema uten konto. «Meld manglende kamp» og «Legg til
+  // kampdetaljer» åpnet GitHub-maler som krevde konto, og ingen utenfor
+  // prosjektet brukte dem.
   const dataLinks = (includeMissingMatch: boolean) => (
     <div className="season-contribution-actions">
       {contribute("Del et sesongminne")}
       {includeMissingMatch && (
-        <a href={contributionIssueUrl("manglende-kamp", `Sesongen ${year}`, {
-          dato: String(year),
-          annet: `Gjelder sesongen ${year}, /sesong/${year}`,
-        })}>
-          Meld manglende kamp
-        </a>
+        <ContributionButton
+          scope="season"
+          targetId={String(year)}
+          title={`Sesongen ${year}`}
+          kind="missing"
+          variant="inline"
+          prompt={`Hvilken kamp fra ${year} mangler i arkivet? Dato, motstander og resultat er nok.`}
+          label="Meld manglende kamp"
+        />
       )}
-      <a href={contributionIssueUrl("ny-kilde", `Sesongen ${year}`, {
-        kamp: `Sesongen ${year} — /sesong/${year}`,
-      })}>
-        Legg til kampdetaljer
-      </a>
+      <ContributionButton
+        scope="season"
+        targetId={String(year)}
+        title={`Sesongen ${year}`}
+        kind="missing"
+        variant="inline"
+        label="Legg til kampdetaljer"
+      />
     </div>
   );
 

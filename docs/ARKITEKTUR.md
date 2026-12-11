@@ -380,9 +380,9 @@ Tre ruter gjør noe mer enn å lese:
   samme uansett; det er bare selve kallet som er to. En kort samtale lever bare i
   nettleserkomponenten. Modellen kan registrere ett strukturert oppfølgingsforslag, som ruta
   sender som en egen SSE-hendelse først etter et vellykket hovedsvar.
-- **`/api/contributions`** — tar imot minner og observasjoner om kamper, sesonger og personer uten innlogging og oppretter
-  en sak i en separat GitHub-innboks. Den skriver aldri i arkivet. Datafeil, manglende
-  kamper og kildetips går til egne issue-maler i hovedrepoet i stedet.
+- **`/api/contributions`** — tar imot minner, rettelser og manglende opplysninger om kamper, sesonger, personer og
+  arkivet som helhet uten innlogging, og oppretter en sak i en separat GitHub-innboks. Den skriver aldri i arkivet.
+  Issue-malene i hovedrepoet er et alternativ for den som har GitHub-konto.
 
 **`/nytt`** («Nytt i arkivet») er den ene siden som ikke leser arkivfilen. Den viser én
 håndskrevet linje per endring i arkivinnholdet, fra YAML-filer i
@@ -437,7 +437,7 @@ avgjør hvem som svarer når begge er satt, `AAFK_CHAT_MODEL` hvilken modell.
 - **Ingen migrasjoner.** Databasen bygges fra bunnen hver gang. En migrasjon er noe man
   trenger når tilstanden ikke kan gjenskapes.
 - **Ingen brukerkontoer.** Arkivet er offentlig, og bidrag går gjennom pull request.
-- **Ingen API som skriver i arkivet.** Minneskjemaet oppretter bare en innboks-sak. Den
+- **Ingen API som skriver i arkivet.** Bidragsskjemaet oppretter bare en innboks-sak. Den
   eneste veien inn i selve arkivet er en PR-diff et menneske har sett.
 - **Ingen egen loggtjeneste.** Strukturert JSON til stdout dekker volum, SQL-form, modell,
   tokenbruk og kjøretid. Spørsmålstekst, IP-adresse og SQL-strenger logges ikke.

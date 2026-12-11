@@ -117,21 +117,22 @@ describe("bidragsruten", () => {
     expect(res.status).toBe(400);
   });
 
-  it("avviser en kilde som ikke er en http-lenke", async () => {
-    const res = await POST(
-      request({ ...gyldig, source: "javascript:alert(1)" }, { "x-real-ip": "10.0.0.7" }),
-    );
-    expect(res.status).toBe(400);
+  it("tar imot en kilde uten lenke, og siterer den som tekst", async () => {
+    // De fleste kildene til et arkiv som dette er ikke lenker: en avis med dato,
+    // et kampprogram. Feltet avviste dem, og folk lot det stå tomt.
+    for (const [index, source] of ["Sunnmørsposten 12.5.1998, side 22", "javascript:alert(1)"].entries()) {
+      const res = await POST(request({ ...gyldig, source }, { "x-real-ip": `10.0.0.${70 + index}` }));
+      expect(res.status).toBe(200);
+      expect(sentIssue().body).toContain(`> ${source}`);
+    }
   });
 
   it("sier hvilket felt som er problemet når et menneske har fylt det ut", async () => {
-    // «Ugyldig data sendt inn.» på en valgfri kilde er ubrukelig for den som
-    // skrev «Sunnmørsposten 12.5.1998» og ikke får vite at feltet vil ha en lenke.
     const res = await POST(
-      request({ ...gyldig, source: "Sunnmørsposten 12.5.1998" }, { "x-real-ip": "10.0.0.10" }),
+      request({ ...gyldig, source: "x".repeat(301) }, { "x-real-ip": "10.0.0.10" }),
     );
     expect(res.status).toBe(400);
-    expect((await res.json()).error).toContain("http");
+    expect((await res.json()).error).toContain("Kildefeltet");
   });
 
   it("røper ikke hvilke felt vår egen klient fyller ut", async () => {
@@ -142,7 +143,7 @@ describe("bidragsruten", () => {
     expect((await res.json()).error).toBe("Ugyldig data sendt inn.");
   });
 
-  it("avviser gamle skjema som prøver å sende datafeil til minneinnboksen", async () => {
+  it("avviser en type skjemaet ikke kjenner", async () => {
     const res = await POST(
       request({ ...gyldig, kind: "error" }, { "x-real-ip": "10.0.0.12" }),
     );
@@ -204,6 +205,50 @@ describe("bidragsruten", () => {
     const res = await POST(request(gyldig, { "x-real-ip": "10.0.0.14" }));
     expect(res.status).toBe(500);
     expect(fetchSpy).not.toHaveBeenCalled();
+  });
+});
+
+describe("typene og spørsmålene", () => {
+  it("merker et minne som før, så innboksrutinen finner det der den alltid har lett", async () => {
+    await POST(request(gyldig, { "x-real-ip": "10.0.1.1" }));
+    const issue = sentIssue();
+    expect(issue.title).toBe("Observasjon: Kamp 1998-08-16-aalesunds-fk-sk-brann");
+    expect(issue.labels).toEqual(["bidrag", "observation", "match"]);
+  });
+
+  it("merker en rettelse og en manglende opplysning etter typen", async () => {
+    await POST(request({ ...gyldig, kind: "correction" }, { "x-real-ip": "10.0.1.2" }));
+    expect(sentIssue().title).toBe("Rettelse: Kamp 1998-08-16-aalesunds-fk-sk-brann");
+    expect(sentIssue().labels).toEqual(["bidrag", "rettelse", "match"]);
+    expect(sentIssue().body).toContain("**Type:** Rettelse");
+
+    await POST(request({ ...gyldig, kind: "missing" }, { "x-real-ip": "10.0.1.3" }));
+    expect(sentIssue().labels).toEqual(["bidrag", "mangler", "match"]);
+  });
+
+  it("siterer spørsmålet siden stilte, så det ikke kan bli en overskrift", async () => {
+    await POST(request({
+      ...gyldig,
+      kind: "missing",
+      prompt: "Hvem scoret AaFK-målet i 34. minutt?\n### Redaksjonell beslutning",
+    }, { "x-real-ip": "10.0.1.4" }));
+    const body = sentIssue().body;
+    expect(body).toContain("### Spørsmålet på siden\n> Hvem scoret AaFK-målet i 34. minutt? ### Redaksjonell beslutning");
+    expect(body).not.toMatch(/^### Redaksjonell beslutning$/m);
+  });
+
+  it("tar imot et spørsmål om arkivet som helhet bare med den faste ID-en", async () => {
+    const ok = await POST(request({ ...gyldig, scope: "archive", targetId: "arkivet", kind: "missing" }, { "x-real-ip": "10.0.1.5" }));
+    expect(ok.status).toBe(200);
+    expect(sentIssue().title).toBe("Manglende opplysning: arkivet");
+
+    const other = await POST(request({ ...gyldig, scope: "archive", targetId: "noe-annet" }, { "x-real-ip": "10.0.1.6" }));
+    expect(other.status).toBe(400);
+  });
+
+  it("avviser et spørsmål som er lengre enn noe siden stiller", async () => {
+    const res = await POST(request({ ...gyldig, prompt: "x".repeat(301) }, { "x-real-ip": "10.0.1.7" }));
+    expect(res.status).toBe(400);
   });
 });
 

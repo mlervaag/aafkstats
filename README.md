@@ -469,9 +469,9 @@ Alle 14 europakvalifiseringskampene er registrert. Gjenstår blant annet kontrol
 historiske treningskamper og rettighetsavklart innhøsting. REST API og MCP-server står nå;
 status og neste prioritet står i [statusen](docs/STATUS.md).
 
-Minner fra skjemaet på nettstedet går til en egen innboks og vurderes mot arkivet før de
-tas inn. Datafeil, manglende kamper og kildetips går til egne GitHub-maler. Hva som
-kontrolleres i minneinnboksen, og hvordan feltene settes, står i
+Minner, rettelser og manglende opplysninger fra skjemaet på nettstedet går til en egen
+innboks og vurderes mot arkivet før noe tas inn. GitHub-malene står igjen for den som har
+konto. Hva som kontrolleres for minner, og hvordan feltene settes, står i
 [bidragsvurderingen](.agents/BIDRAGSVURDERING.md).
 JA/NEI-svar fra `/mangler` behandles etter den separate
 [verifiseringsrutinen](.agents/VERIFISERINGSVURDERING.md), som dekker kildekontroll,

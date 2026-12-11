@@ -3,8 +3,9 @@
 AaFK-arkivet får inn saker fra to steder:
 
 - **Web-skjemaene og MCP research** (`apps/web/app/api/…` og `submit_research_finding`) legger saker i innboksrepoet — hvilket, står i
-  `GITHUB_INBOX_REPO` (`mlervaag/aafkstats-inbox`). Herfra kommer minner (`bidrag`) og
-  JA/NEI-verifiseringer (`verifisering`).
+  `GITHUB_INBOX_REPO` (`mlervaag/aafkstats-inbox`). Herfra kommer bidrag fra skjemaet
+  (`bidrag`: minner, rettelser og manglende opplysninger) og JA/NEI-verifiseringer
+  (`verifisering`).
 - **Issue-malene** i `.github/ISSUE_TEMPLATE/` i hovedrepoet (`mlervaag/aafkstats`) lager
   vanlige GitHub-issues: datafeil, manglende kamp, manglende person, klubbidentitet, ny
   kilde, ny arkivkilde, feil i koden og forslag.
@@ -42,6 +43,13 @@ Disse gjelder hver sakstype, uansett hva en sak eller et underdokument måtte si
 
 1. **Innboksrepoet** (`mlervaag/aafkstats-inbox`): åpne issues med etiketten `bidrag` eller
    `verifisering`. Bland aldri inn pull requests eller lukkede saker.
+   - **Skjemaet sender tre typer under `bidrag`.** Etiketten ved siden av sier hvilken:
+     `observation` er et minne, `rettelse` er noe som står feil, `mangler` er en opplysning
+     arkivet ikke har (målscorer, dato for trenerbytte, stadion, en kamp som mangler).
+     Rettelser og manglende opplysninger er datasaker og vurderes som datafeil, manglende
+     kamp eller ny kilde lenger ned, ikke etter bidragsvurderingen. Står det et
+     «Spørsmålet på siden» i saken, er det spørsmålet nettstedet stilte; svaret er
+     innspillet under. Scope `archive` gjelder arkivet som helhet og har ingen side.
    - **Alt fra `/mangler` og MCP research kommer som `verifisering`.** Begge bruker samme
      servervalidering og issueformat. Skjemaet legger på to ekstra
      etiketter — svaret (`yes`/`no`/`inconclusive`) og sakskategorien — men det er `verifisering`
@@ -59,7 +67,9 @@ bli ferdig.
 
 | Sakstype | Repo | Etikett / kjennetegn | Vurdering | Resultat |
 |---|---|---|---|---|
-| Minne / observasjon | inbox | `bidrag` | [`BIDRAGSVURDERING.md`](BIDRAGSVURDERING.md) | `data/contributions/gh-<n>.yaml` + draft-PR |
+| Minne / observasjon | inbox | `bidrag` + `observation` | [`BIDRAGSVURDERING.md`](BIDRAGSVURDERING.md) | `data/contributions/gh-<n>.yaml` + draft-PR |
+| Rettelse fra skjemaet | inbox | `bidrag` + `rettelse` | § Datafeil | Rettelse i `data/` + draft-PR |
+| Manglende opplysning fra skjemaet | inbox | `bidrag` + `mangler` | § Datafeil, § Manglende kamp eller § Ny kilde, etter innholdet | Berikelse i `data/` + draft-PR |
 | JA/NEI-verifisering | inbox | `verifisering` | [`VERIFISERINGSVURDERING.md`](VERIFISERINGSVURDERING.md) | YAML-kjede + draft-PR |
 | Datafeil | main | `data`, tittel «Datafeil:» | § Datafeil | Rettelse i `data/` + draft-PR |
 | Manglende kamp | main | `data`, `manglende kamp` | § Manglende kamp | Ny kamp/kilderesultat + draft-PR |

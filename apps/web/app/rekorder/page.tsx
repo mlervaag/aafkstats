@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ContributionButton } from "@/components/ContributionButton";
 import type { ReactNode } from "react";
 import {
   getMatchFlow,
@@ -272,7 +273,16 @@ export default function RecordsPage() {
         <p className={styles.footnote}>
           {number(r.scorerScope.unnamedGoals)} mål står uten navngitt målscorer, fordi kilden ikke oppgir det.
           Noen eldre referater gir bare etternavnet, og de målene er ikke fordelt på noen. Kjenner du en
-          målscorer vi mangler, <a href="/bidra">si fra</a>.
+          målscorer vi mangler,{" "}
+          <ContributionButton
+            scope="archive"
+            targetId="arkivet"
+            title="Målscorere arkivet mangler"
+            kind="missing"
+            variant="inline"
+            prompt="Hvilken målscorer mangler arkivet? Skriv kampen, minuttet om du vet det, og hvem som scoret."
+            label="si fra"
+          />.
         </p>
       </Section>
 
