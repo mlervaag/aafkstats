@@ -3,6 +3,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { crossValidate, loadArchive } from "@aafkstats/schema/load";
 import {
+  attributeCoaches,
   completeness,
   missingFields,
   nameAt,
@@ -14,6 +15,7 @@ import {
   flattenSourceResults,
 } from "@aafkstats/schema";
 import type { Archive } from "@aafkstats/schema/load";
+import type { DeclaredSpell, RegisteredCoach } from "@aafkstats/schema";
 import { openForBuild } from "./index.js";
 
 const schemaSql = () =>
@@ -524,12 +526,38 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
     }
 
     const insertCoachMatch = db.prepare(
-      `INSERT OR IGNORE INTO core_coach_matches (match_id, season, match_date, person_key, name)
-       VALUES (?, ?, ?, ?, ?)`,
+      `INSERT OR IGNORE INTO core_coach_matches (match_id, season, match_date, person_key, person_id, name)
+       VALUES (?, ?, ?, ?, ?, ?)`,
     );
+    const registeredCoaches = new Map<string, RegisteredCoach>();
     for (const c of coachMatches) {
       const key = personKey(c.name);
-      insertCoachMatch.run(c.matchId, c.season, c.date, key, display.get(key) ?? c.name);
+      const personId = people.find(c.name, c.season)?.id ?? null;
+      const name = display.get(key) ?? c.name;
+      insertCoachMatch.run(c.matchId, c.season, c.date, key, personId, name);
+      if (!registeredCoaches.has(c.matchId)) registeredCoaches.set(c.matchId, { key, personId, name });
+    }
+
+    // Treneren i hver spilte kamp, også de uten laguttak. Reglene står i
+    // attributeCoaches(); her hentes bare kampene og periodene fram.
+    const played = db
+      .prepare(`SELECT id, match_date AS date, season FROM core_played`)
+      .all() as { id: string; date: string; season: number }[];
+    const spells: DeclaredSpell[] = archive.people.flatMap((person) =>
+      person.coachSpells.map((spell) => ({
+        personId: person.id,
+        fromSeason: spell.fromSeason,
+        toSeason: spell.toSeason,
+        fromDate: spell.fromDate ?? null,
+        toDate: spell.toDate ?? null,
+      })),
+    );
+    const insertMatchCoach = db.prepare(
+      `INSERT INTO core_match_coaches (match_id, basis, person_id, person_key, name, candidates)
+       VALUES (?, ?, ?, ?, ?, ?)`,
+    );
+    for (const a of attributeCoaches(played, registeredCoaches, spells)) {
+      insertMatchCoach.run(a.matchId, a.basis, a.personId, a.personKey, a.name, json(a.candidates));
     }
 
     db.exec("COMMIT");

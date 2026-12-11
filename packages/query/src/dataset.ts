@@ -549,6 +549,7 @@ export const views: ViewDoc[] = [
     ],
     columns: [
       { name: "person_key", type: "text", description: "Trenerens identitet, normalisert." },
+      { name: "person_id", type: "text", description: "Personfila treneren hører til. NULL for en vikar uten fil." },
       { name: "name", type: "text", description: "Navnet slik det vises." },
       { name: "from_date", type: "text (YYYY-MM-DD)", description: "Første kamp i perioden." },
       { name: "to_date", type: "text (YYYY-MM-DD)", description: "Siste kamp i perioden." },
@@ -564,7 +565,7 @@ export const views: ViewDoc[] = [
       "Bruk coach_spells når spørsmålet gjelder 2010 eller senere.",
     caveats: [
       "Oppgitt, ikke utledet: som regel bare årstall, og vikarene mangler. Christian Johnsen står som 2023 til 2024; at Marius Boee og Sindre Eid hadde laget imellom, vet bare kampene.",
-      "Rekker til 2001. Eldre trenere finnes ikke i noen kilde vi har.",
+      "Rekker tilbake til 1951. Flere år har to eller tre trenere uten dato for skiftet, som 1975, 1978, 1983–1985 og 1993.",
       "Overlapper med coach_spells for 2010 og senere. De to erstatter ikke hverandre; coach_spells er den nøyaktige.",
     ],
     columns: [
@@ -574,6 +575,29 @@ export const views: ViewDoc[] = [
       { name: "to_season", type: "integer", description: "Siste sesong. NULL når perioden ikke er avsluttet i kilden." },
       { name: "from_date", type: "text", description: "Dagen perioden begynte, der kilden oppgir den. NULL når bare året er kjent." },
       { name: "to_date", type: "text", description: "Dagen perioden sluttet, der kilden oppgir den. NULL når bare året er kjent." },
+    ],
+  },
+  {
+    name: "match_coaches",
+    summary:
+      "Hovedtreneren i hver spilte kamp, og hvor arkivet vet det fra. Bruk denne " +
+      "for kamper, seire og tap per trener, også før 2010.",
+    caveats: [
+      "basis sier hvordan treneren er funnet: 'registered' (står i laguttaket), 'adjacent' (samme trener på kampen før og etter), 'period' (bare én trener hadde en periode som dekker kampen), 'unresolved' (flere mulige, se candidates) eller 'unknown'.",
+      "Før 2010 er nesten alt 'period': utregnet fra årstallene treneren hadde jobben, ikke registrert på kampen. Si det i svaret.",
+      "'unresolved'-kamper hører ikke til noen trener. Ikke fordel dem.",
+      "Treningskamper er med; filtrer på competition_type <> 'friendly' for tellende kamper.",
+    ],
+    columns: [
+      { name: "match_id", type: "text", description: "Kampen." },
+      { name: "date", type: "text (YYYY-MM-DD)", description: "Kampdato." },
+      { name: "season", type: "integer", description: "Sesongen." },
+      { name: "competition_id", type: "text", description: "Turneringen." },
+      { name: "competition_type", type: "text", description: "'league', 'national_cup', 'european' eller 'friendly'." },
+      { name: "basis", type: "text", description: "'registered', 'adjacent', 'period', 'unresolved' eller 'unknown'." },
+      { name: "person_id", type: "text", description: "Treneren i personregisteret. NULL når ukjent, uavklart eller vikar uten fil." },
+      { name: "name", type: "text", description: "Trenerens navn. NULL når ukjent eller uavklart." },
+      { name: "candidates", type: "text (JSON)", description: "Personene det kan ha vært når basis er 'unresolved'." },
     ],
   },
   {

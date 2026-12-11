@@ -991,8 +991,32 @@ ikke var med sesongen før, ikke at han ble hentet: en som var skadet hele fjor�
 ny ut. Der en overgang er kildeført, sier stallen «hentet fra» i stedet for «ny» — da er det
 ikke lenger en utledning, men noe en kilde faktisk oppgir. Og trenerperiodene starter på første kamp, ikke på dagen avtalen ble skrevet.
 
-Oppstillingene finnes fra 2010. Eldre sesonger har tom stall, og det er en manglende kilde
-og ikke et lag uten spillere.
+Spillerne står i laguttakene fra omtrent 1982, treneren bare fra 2010. Eldre sesonger har tom
+stall, og det er en manglende kilde og ikke et lag uten spillere.
+
+### Treneren i hver kamp
+
+`match_coaches` har én rad per spilt kamp: hvem som var hovedtrener, og hvor arkivet vet det
+fra. Før 2010 står ingen trener på kampene, så tallene for eldre trenere må regnes ut fra
+`coachSpells` på personfilene. `attributeCoaches()` i skjemapakka prøver fem regler i
+rekkefølge, og `basis` sier hvilken som svarte:
+
+| basis | Regel |
+|---|---|
+| `registered` | Treneren står i laguttaket |
+| `adjacent` | Kampen mangler trener, men samme trener står på kampen før og kampen etter |
+| `period` | Bare én trener har en periode som dekker kampen. En periode med dato slår en med bare årstall |
+| `unresolved` | Flere trenere har perioder som dekker kampen, og ingen dato skiller dem. `candidates` lister dem |
+| `unknown` | Ingen trener er kjent |
+
+| Regel | Hvorfor |
+|---|---|
+| Laguttaket går foran perioden | Det er en observasjon av akkurat den kampen; perioden er en utregning |
+| Naboregelen krever samme trener på begge sider | Ett trenerskifte mellom dem, og kampen kunne tilhørt hvem som helst av dem |
+| En uavklart kamp telles ikke på noen | Å dele den eller gi den til den første ville vært å gjette, og gjetningen ville sett ut som et tall |
+| Et årstall i et datofelt regnes som årstall | «2008» som sluttdato ville ellers utelukket alle kamper i 2008 |
+
+Sidene som viser trenertall skal alltid vise grunnlaget sammen med tallet.
 
 ## Brukerbidrag (Contributions)
 
