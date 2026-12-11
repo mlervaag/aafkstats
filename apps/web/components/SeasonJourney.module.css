@@ -1,0 +1,133 @@
+.section { display: flex; flex-direction: column; gap: 1rem; }
+.lede { margin: -0.4rem 0 0; color: var(--muted); max-width: 48rem; }
+.scope { margin: -0.4rem 0 0; color: var(--muted); font-size: 0.88rem; }
+
+/* ── Grafen ─────────────────────────────────────────────────────────── */
+.figure { margin: 0; }
+.chart {
+  display: grid;
+  grid-template-columns: 7rem minmax(0, 1fr);
+  grid-template-rows: auto auto;
+}
+.tierLabels {
+  display: grid;
+  grid-template-rows: repeat(var(--tiers), 1fr);
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 600;
+}
+.tierLabels span { display: flex; align-items: center; padding-right: 0.75rem; }
+.plot { position: relative; touch-action: pan-y; }
+.plot svg {
+  display: block;
+  width: 100%;
+  height: calc(var(--tiers) * 4.5rem);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+}
+.bandA { fill: var(--surface); }
+.bandB { fill: var(--surface-2); }
+.grid { stroke: var(--border); stroke-width: 1; }
+.guide { stroke: var(--muted); stroke-width: 1; stroke-dasharray: 3 3; }
+.line { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; }
+.dot {
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  margin: -5px 0 0 -5px;
+  background: var(--accent);
+  border: 2px solid var(--surface);
+  border-radius: 50%;
+  pointer-events: none;
+}
+.tooltip {
+  position: absolute;
+  top: 0.4rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 9rem;
+  margin: 0 0.5rem;
+  padding: 0.5rem 0.65rem;
+  background: var(--text);
+  color: var(--bg);
+  border-radius: var(--radius-lg);
+  font-size: 0.8rem;
+  line-height: 1.3;
+  pointer-events: none;
+  box-shadow: 0 4px 14px rgb(0 0 0 / 0.18);
+}
+.tooltip strong { font-size: 0.95rem; }
+.up, .down { font-weight: 700; }
+.axis {
+  grid-column: 2;
+  position: relative;
+  height: 1.4rem;
+  color: var(--muted);
+  font-size: 0.75rem;
+  font-variant-numeric: tabular-nums;
+}
+.axis span { position: absolute; top: 0.3rem; transform: translateX(-50%); }
+.figure figcaption { margin-top: 0.5rem; }
+
+/* ── Periodene ──────────────────────────────────────────────────────── */
+.spells {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 22rem), 1fr));
+  gap: 0.5rem;
+}
+.spell {
+  display: grid;
+  grid-template-columns: 5.5rem minmax(0, 1fr) auto;
+  gap: 0.75rem;
+  align-items: center;
+  padding: 0.6rem 0.8rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left-width: 4px;
+  border-radius: var(--radius-lg);
+  color: inherit;
+  text-decoration: none;
+}
+.spell:hover, .spell:focus-visible { background: var(--surface-2); }
+.tier1 .spell { border-left-color: var(--accent); }
+.tier2 .spell { border-left-color: var(--accent-2); }
+.tier3 .spell { border-left-color: var(--muted); }
+.spellYears { font-family: var(--font-display); font-size: 1.05rem; font-variant-numeric: tabular-nums; }
+.spellBody { display: flex; flex-direction: column; min-width: 0; }
+.spellBody strong { font-weight: 600; }
+.spellMeta { color: var(--muted); font-size: 0.8rem; }
+.ended { font-size: 0.75rem; font-weight: 700; color: var(--muted); white-space: nowrap; }
+.promoted { color: var(--win); }
+.relegated { color: var(--loss); }
+
+/* ── Nivå for nivå ─────────────────────────────────────────────────── */
+.tiers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: 1rem;
+}
+.tierCard {
+  padding: 1rem 1.1rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+.tierHeading { margin: 0; font-size: 1.05rem; }
+.tierNames { margin: 0.15rem 0 0.8rem; color: var(--muted); font-size: 0.82rem; }
+.tierFacts { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem 1rem; margin: 0; }
+.tierFacts dt { color: var(--muted); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
+.tierFacts dd { margin: 0.1rem 0 0; font-variant-numeric: tabular-nums; font-weight: 600; }
+.tierFacts dd span { display: block; color: var(--muted); font-size: 0.78rem; font-weight: 400; }
+
+@media (max-width: 40rem) {
+  .chart { grid-template-columns: 3.6rem minmax(0, 1fr); }
+  .tierLabels { font-size: 0.7rem; }
+  .plot svg { height: calc(var(--tiers) * 3.6rem); }
+  .spell { grid-template-columns: 5.3rem minmax(0, 1fr) auto; gap: 0.6rem; }
+  .spellYears { font-size: 0.95rem; white-space: nowrap; }
+}
