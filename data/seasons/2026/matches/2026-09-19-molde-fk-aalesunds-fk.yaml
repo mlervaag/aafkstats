@@ -18,6 +18,7 @@ away:
   halfTimeScore: 2
 venueId: aker-stadion
 neutralVenue: false
+attendance: 6706
 referee: Rohit Saggi
 events:
   - minute: 7
@@ -204,6 +205,12 @@ providers:
       - stats
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotmob
+    url: https://www.fotmob.com/matches/aalesund-vs-molde/2rxkt2#5105016
+    retrievedAt: 2026-12-11
+    fields:
+      - attendance
+    note: Tilskuertallet (6 706) lest fra FotMobs kampside i nettleser. NFFs kampside (fiksId 8986299) har ikke tallet. Bare tomt felt er fylt.
 sources: []
 confidence: probable
 conflicts: []
