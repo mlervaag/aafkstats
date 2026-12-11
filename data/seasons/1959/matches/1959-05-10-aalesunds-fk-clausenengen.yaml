@@ -15,7 +15,22 @@ away:
   score: 2
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 1
+    type: goal
+    team: away
+    player: Stavrum
+  - type: goal
+    team: home
+    player: Tori Fladmark
+  - minute: 57
+    type: goal
+    team: home
+    player: Jarle Kristoffersen
+  - minute: 75
+    type: goal
+    team: away
+    player: Stavrum
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/c36a6a59caa72339fa5572cdd39da2aa?page=1
@@ -26,6 +41,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c36a6a59caa72339fa5572cdd39da2aa?page=1
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 11.5.1959 s. 2 («ÅFK og Clausenengen delte poengene broderlig») 11. desember 2026. Indre høyre Stavrum (fornavn ikke gitt) scoret for CFK etter 15 sekunder; etter pause utliknet Tori Fladmark etter få minutter, Jarle Kristoffersen ga ÅFK ledelsen etter 12 minutter av omgangen, og Stavrum utliknet et kvarter før slutt.
 confidence: confirmed
 conflicts: []
 tags: []

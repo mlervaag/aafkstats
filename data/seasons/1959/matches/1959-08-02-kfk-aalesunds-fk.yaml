@@ -15,7 +15,18 @@ away:
   score: 2
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 49
+    type: goal
+    team: home
+    player: Lyngvær
+  - type: goal
+    team: away
+    note: Langskudd fra en ÅFK-løper som ikke er navngitt; ballen traff en motspiller på veien.
+  - minute: 86
+    type: goal
+    team: away
+    player: Kjell Iversen
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/c7b43abe18108fd416bf5e1d3d9743f1?page=1
@@ -32,6 +43,12 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 3.8.1959 s. 2 og s. 6. Referatet sier at Ålesund vant 2–1 over KFK på gressbanen i Kristiansund «i går», søndag 2. august. Resultatspalten på s. 6 fører KFK–Ålesund 1–2. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d8bc98b86487ffa44867907700d9edef?page=1
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 3.8.1959 s. 2 11. desember 2026. KFKs ytre høyre Lyngvær (fornavn ikke gitt) scoret fire minutter ut i 2. omgang. Utlikningen kom etter en halvtimes spill på et langskudd fra en ikke navngitt ÅFK-løper som traff en motspiller, og indre venstre Kjell Iversen avgjorde da det gjensto fire minutter.
 confidence: confirmed
 conflicts: []
 tags: []

@@ -15,7 +15,10 @@ away:
   score: 0
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: home
+    player: Tori Fladmark
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/2a8cb49b3fa0824c446cfd726d9387f7?page=4
@@ -32,6 +35,12 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Tidens Krav 12.8.1959 s. 5. Notisen «Ålesund–Langevåg 1–0» sier at hjemmelaget vant annendivisjonskampen i Ålesund «i går», tirsdag 11. august. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/efbd2b8ca309abc280ca090c9deea047?page=4
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 12.8.1959 s. 5 («da ÅFK slo Langevåg 1–0») 11. desember 2026. Seiersmålet kom ved «Tori» Fladmark «etter 25 minutter». Det står i avsnittet om 2. omgang, men det går ikke klart fram om minuttene regnes fra avspark eller fra pause, så minuttet er ikke ført."
 confidence: confirmed
 conflicts: []
 tags: []
