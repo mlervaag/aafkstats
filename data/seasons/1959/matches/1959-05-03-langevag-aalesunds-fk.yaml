@@ -15,7 +15,20 @@ away:
   score: 0
   halfTimeScore: null
 neutralVenue: false
-events: []
+events:
+  - minute: 2
+    type: goal
+    team: home
+    player: Karsten Moldværsmyr
+  - type: goal
+    team: home
+    player: Nils Salen
+  - type: goal
+    team: home
+    player: Nils Salen
+  - type: goal
+    team: home
+    player: Nils Salen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/12efee99acb4d0850ab51f32b8fe6fa9?page=5
@@ -26,6 +39,12 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/12efee99acb4d0850ab51f32b8fe6fa9?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 4.5.1959 s. 6 11. desember 2026. 1–0 ved Karsten Moldværsmyr etter to minutter, 2–0 ved Nils Salen på heading før pause, og «Langevågs scoringer etter pause kom begge ved Nils Salen».
 confidence: confirmed
 conflicts: []
 tags: []
