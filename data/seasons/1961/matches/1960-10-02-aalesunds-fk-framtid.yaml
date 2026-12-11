@@ -17,7 +17,26 @@ away:
   halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
-events: []
+events:
+  - minute: 45
+    type: goal
+    team: home
+    player: Kjell Iversen
+  - type: goal
+    team: home
+    player: Kjell Iversen
+  - type: goal
+    team: home
+    player: Kjell Iversen
+  - type: goal
+    team: away
+    note: Ikke navngitt.
+  - type: goal
+    team: home
+    player: Sverre Strømsheim
+  - type: penalty_goal
+    team: home
+    player: Karsten Vadseth
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/100d8364807df6350846131d208c9745?page=5
@@ -57,6 +76,12 @@ providers:
     fields:
       - externalReports
     note: Lest i faksimile av Sunnmøre Arbeideravis 1960-10-03, side 4, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/100d8364807df6350846131d208c9745?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 3.10.1960 s. 6 («Kjell Iversen i storform») 11. desember 2026. Kjell Iversen scoret i 1. omgangs siste minutt og to ganger etter pause («ekte hat trick»); Framtid reduserte (skytter ikke navngitt), før Strømsheim og Vadseth på straffe la på til 5–1.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
     page: "60"

@@ -16,7 +16,14 @@ away:
   halfTimeScore: null
 neutralVenue: false
 venueId: aksla-stadion
-events: []
+events:
+  - minute: 22
+    type: goal
+    team: home
+    player: Bror Johansen
+  - type: goal
+    team: away
+    player: Eivind Marsten
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/8fa5f82945718c02d464f5f158fb3c32?page=3
@@ -34,6 +41,12 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Tidens Krav 30.5.1960 s. 4 og s. 5. Referatet sier at «gårsdagens seriekamp» mot C.F.K. på Aksla stadion endte 1–1. Resultatspalten på s. 5 fører Ålesund–Clausenengen 1–1. Tidens Krav er åpen for alle hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e73b6ac545b4a28d8cfbbd697768e70f?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 30.5.1960 s. 6 («ÅFK greidde bare 1–1 mot CFK») 11. desember 2026. «Bror» Johansen ga ÅFK ledelsen i det 22. minutt, og Clausenengens ytre høyre Eivind Marsten utliknet etter møljespill i 1. omgang. Omkring 500 tilskuere.
 confidence: confirmed
 conflicts: []
 tags: []

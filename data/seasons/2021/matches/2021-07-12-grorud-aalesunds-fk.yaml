@@ -19,6 +19,7 @@ away:
 venueId: grorud-stadion
 neutralVenue: false
 attendance: 360
+referee: Mischa Huru Kellerhals
 events:
   - minute: 8
     type: goal
@@ -158,9 +159,25 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=7814069
+    retrievedAt: 2026-12-11
+    fields:
+      - referee
+    note: Lest fra NFFs kampside på fotball.no (Kampdetaljer og Dommere) i nettleser, etter beslutning fra prosjekteier 2026-12-11. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 360
+        providerId: fotmob
+      - value: 320
+        providerId: fotball-no
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotmob: "3517485"

@@ -17,7 +17,22 @@ away:
 venueId: aksla-stadion
 neutralVenue: false
 referee: Arthur Johannessen
-events: []
+events:
+  - type: penalty_goal
+    team: away
+    player: Tor Inge Skuseth
+  - type: goal
+    team: home
+    player: Jarle Kristoffersen
+  - type: goal
+    team: home
+    player: Bror Johansen
+  - type: goal
+    team: away
+    player: Arne Walderhaug
+  - type: goal
+    team: home
+    player: Jarle Kristoffersen
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/c9c9ccff86afae036c46b0664c53454f?page=7
@@ -56,6 +71,12 @@ providers:
     fields:
       - externalReports
     note: Lest i faksimile av Sunnmøre Arbeideravis 1960-05-20, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0550c1c68e4f60619052f3e07207782f?page=9
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 20.5.1960 s. 10 («ÅFK–SIF 3–2») 11. desember 2026. Alle fem målene kom i 2. omgang: Tor Inge Skuseth på straffe for SIF etter hands av Vadseth, Jarle Kristoffersen 1–1, Bror Johansen 2–1 på lobb, Arne Walderhaug 2–2 og Jarle Kristoffersen seiersmålet på markkryper."
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
     page: "60"

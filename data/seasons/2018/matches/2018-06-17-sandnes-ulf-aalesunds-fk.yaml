@@ -18,6 +18,8 @@ away:
   halfTimeScore: 0
 venueId: sandnes-stadion
 neutralVenue: false
+attendance: 1449
+referee: Sivert Øksnes Amland
 events:
   - minute: 33
     type: yellow_card
@@ -141,6 +143,13 @@ providers:
       - events
       - lineups
     note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=6901697
+    retrievedAt: 2026-12-11
+    fields:
+      - attendance
+      - referee
+    note: Lest fra NFFs kampside på fotball.no (Kampdetaljer og Dommere) i nettleser, etter beslutning fra prosjekteier 2026-12-11. Bare felt som sto tomme er fylt.
 sources: []
 confidence: probable
 conflicts: []

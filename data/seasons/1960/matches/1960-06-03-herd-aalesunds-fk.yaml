@@ -20,7 +20,23 @@ extraTime:
   away: 0
 venueId: aksla-stadion
 neutralVenue: false
-events: []
+events:
+  - type: goal
+    team: home
+    note: Etter misforståelse i ÅFK-forsvaret i 1. omgang; skytteren er ikke navngitt.
+  - type: goal
+    team: away
+    player: Arne Finsnes
+  - type: goal
+    team: away
+    player: Holand
+  - type: goal
+    team: home
+    player: Skulstad
+  - type: goal
+    team: home
+    player: Kåre Willy
+    note: Midt i 1. ekstraomgang.
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/c09280d5a67ceb768621cd65aa9eccbf?page=4
@@ -44,6 +60,12 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Sunnmørsposten lørdag 4.6.1960 s. 5, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet sier at Herd gikk videre til 2. runde med 3–2 over ÅFK etter ekstraomganger på Aksla. Det sto 2–2 etter ordinær tid, og Herd scoret 3–2 midt i første ekstraomgang. Resultatlisten i Sunnmørsposten 7.6.1960 s. 6 fører også Herd–ÅFK 3–2 etter ekstraomganger. Tidens Krav 7.6.1960 s. 4 fører 3–2 uten ekstraomganger, og det er feil. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c09280d5a67ceb768621cd65aa9eccbf?page=4
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: Lest i faksimile av Sunnmørsposten 4.6.1960 s. 5 («Overtids-seier 3–2 mot AaFK») 11. desember 2026. Herd scoret i 1. omgang etter en misforståelse i ÅFK-forsvaret; i 2. omgang satte Finsnes ballen i tomt mål og Holand ga ÅFK 2–1 på retur, før Skulstad utliknet. Midt i 1. ekstraomgang scoret «frispilte Kåre Willy» 3–2. Fornavn er ikke gitt for Holand og Skulstad, og etternavn ikke for Kåre Willy.
 confidence: confirmed
 conflicts: []
 tags: []

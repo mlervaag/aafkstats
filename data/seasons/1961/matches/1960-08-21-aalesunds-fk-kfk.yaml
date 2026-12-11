@@ -17,7 +17,19 @@ away:
   halfTimeScore: null
 venueId: aksla-stadion
 neutralVenue: false
-events: []
+events:
+  - minute: 43
+    type: goal
+    team: home
+    player: Arne Finsnes
+  - minute: 44
+    type: goal
+    team: home
+    player: Bror Johansen
+  - minute: 80
+    type: goal
+    team: away
+    player: Wirum
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/e0c377e9e3b4ac84a4dcde21b528d32e?page=5
@@ -41,6 +53,12 @@ providers:
       - away.score
       - externalReports
     note: Lest i faksimile av Sunnmørsposten mandag 22.8.1960 s. 6, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fører ÅFK–KFK 2–1 på Aksla og anslår publikum til 1200–1400. Tilskuertallet er ikke ført, fordi avisa bare gir et spenn. Tidens Krav 22.8.1960 s. 1 og s. 2 har resultatet, men ikke dagen. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e0c377e9e3b4ac84a4dcde21b528d32e?page=5
+    retrievedAt: 2026-12-11
+    fields:
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 22.8.1960 s. 6 11. desember 2026. Etter 43 minutter la Rutgerson til Finsnes, som scoret 1–0; minuttet etter stakk Iversen til Bror Johansen: 2–0. KFKs Wirum (fornavn ikke gitt) reduserte ti minutter før slutt."
 confidence: confirmed
 conflicts: []
 tags: []
