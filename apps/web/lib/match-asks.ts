@@ -54,7 +54,14 @@ function minuteText(event: GoalEventLike): string | null {
   return `${event.minute}${event.stoppage ? `+${event.stoppage}` : ""}. minutt`;
 }
 
-/** Spørsmålet ved et mål med ukjent eller ufullstendig målscorer. */
+/**
+ * Spørsmålet ved et mål med ukjent eller ufullstendig målscorer.
+ *
+ * Spørsmålet foreslår ingen kandidat. Et etternavn som arkivet kan knytte til
+ * én spiller, er allerede koblet etter regelen i `surname-links.ts`. Det som
+ * står igjen, har enten flere mulige spillere eller ingen spiller med fullt navn
+ * i nærheten. Da ville «Var det …?» gjette der arkivet med vilje lar være.
+ */
 export function scorerPrompt(event: GoalEventLike, gap: ScorerGap): string {
   const minute = minuteText(event);
   if (gap === "unknown") {
@@ -69,24 +76,36 @@ export function scorerPrompt(event: GoalEventLike, gap: ScorerGap): string {
 }
 
 /**
- * Sant når arkivet vet hvem som sto bak minst ett av AaFKs mål: en AaFK-scorer,
- * eller et selvmål av motstanderen. Et selvmål står på laget som fikk målet
- * (DATAMODELL.md), så et selvmål ført på AaFK er motstanderens.
+ * Hvor mange av AaFKs mål kampen ikke har en hendelse for.
  *
- * Uten selvmålene sa kampsiden «Arkivet vet ikke hvem som scoret for AaFK» om
- * kamper der det eneste AaFK-målet var et kjent selvmål, og Etterlyst spurte om
- * dem.
+ * Et mål er kjent når det står som en hendelse: en AaFK-scorer, med eller uten
+ * navn, eller et selvmål av motstanderen. Et selvmål står på laget som fikk
+ * målet (DATAMODELL.md), så et selvmål ført på AaFK er motstanderens. Et mål
+ * med plassholder i stedet for navn telles som kjent her, fordi det har sitt
+ * eget spørsmål ved hendelsen.
+ *
+ * `aafkGoals` er AaFKs mål med ekstraomganger, slik hendelsene teller dem.
+ * Tidligere spurte kampsiden bare når ingen mål var kjent, og 60 kamper med
+ * noen av målscorerne manglet ble stående uten spørsmål.
  */
-export function hasKnownAafkGoal(events: GoalEventLike[], aafkSide: "home" | "away"): boolean {
-  return events.some((event) =>
-    event.team === aafkSide && (event.type === "own_goal" || SCORING_TYPES.has(event.type)));
+export function unknownAafkGoals(aafkGoals: number | null, events: GoalEventLike[], aafkSide: "home" | "away"): number {
+  if (aafkGoals === null || aafkGoals <= 0) return 0;
+  const known = events.filter((event) =>
+    event.team === aafkSide && (event.type === "own_goal" || SCORING_TYPES.has(event.type))).length;
+  return Math.max(0, aafkGoals - known);
 }
 
 /**
- * Spørsmålet når AaFK scoret, men ingen av målene har en målscorer i arkivet.
- * Tusenvis av eldre kamper står slik, med resultat og ingenting mer.
+ * Spørsmålet når AaFK scoret mål arkivet ikke har målscorer for. `missing` er
+ * hvor mange av dem; er det alle, spørres det om kampen som helhet.
  */
-export function missingScorersPrompt(aafkGoals: number): string {
+export function missingScorersPrompt(aafkGoals: number, missing: number = aafkGoals): string {
+  if (missing < aafkGoals) {
+    const known = aafkGoals - missing;
+    return missing === 1
+      ? `Arkivet kjenner ${known} av de ${aafkGoals} AaFK-målene i denne kampen. Hvem scoret det siste?`
+      : `Arkivet kjenner ${known} av de ${aafkGoals} AaFK-målene i denne kampen. Hvem scoret de ${missing} andre?`;
+  }
   return aafkGoals === 1
     ? "Hvem scoret AaFK-målet i denne kampen?"
     : `Hvem scoret de ${aafkGoals} AaFK-målene i denne kampen?`;

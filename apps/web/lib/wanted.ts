@@ -2,7 +2,7 @@ import { PLAYED_SQL, all, open } from "@aafkstats/db";
 import { getCoachOverview } from "@aafkstats/query/services/coach-matches";
 import { loadMatchPlayerLinks } from "./archive";
 import { formatDate, formatDateShort } from "./date";
-import { hasKnownAafkGoal, isPlaceholderName, missingScorersPrompt, scorerGap, scorerPrompt, type GoalEventLike } from "./match-asks";
+import { isPlaceholderName, missingScorersPrompt, scorerGap, scorerPrompt, unknownAafkGoals, type GoalEventLike } from "./match-asks";
 
 /**
  * «Etterlyst»: spørsmålene arkivet kan stille, samlet på ett sted.
@@ -37,12 +37,18 @@ export interface WantedAsk {
   year: number;
 }
 
-/** Kamper der AaFK scoret, men ingen målscorer er kjent. Står i lista, uten egen side. */
+/**
+ * Kamper der AaFK scoret mål arkivet ikke har målscorer for: alle målene, eller
+ * noen av dem. Står i lista, uten egen side.
+ */
 export interface MatchWithoutScorers {
   matchId: string;
   context: string;
   date: string;
+  /** AaFKs mål, med ekstraomganger. */
   goals: number;
+  /** Av dem: uten målscorer i arkivet. */
+  missing: number;
 }
 
 export interface WantedOverview {
@@ -59,6 +65,8 @@ interface MatchRow {
   away_name: string;
   home_score: number | null;
   away_score: number | null;
+  home_et_score: number | null;
+  away_et_score: number | null;
   events: string;
 }
 
@@ -118,7 +126,7 @@ function scorerAsks(): { asks: WantedAsk[]; withoutScorers: MatchWithoutScorers[
     rows = all<MatchRow>(
       db,
       `SELECT m.id, m.season, m.match_date, m.is_home, h.name AS home_name, a.name AS away_name,
-              m.home_score, m.away_score, m.events
+              m.home_score, m.away_score, m.home_et_score, m.away_et_score, m.events
          FROM core_matches m
          JOIN core_clubs h ON h.id = m.home_club_id
          JOIN core_clubs a ON a.id = m.away_club_id
@@ -133,15 +141,15 @@ function scorerAsks(): { asks: WantedAsk[]; withoutScorers: MatchWithoutScorers[
   for (const row of rows) {
     const side = row.is_home ? "home" : "away";
     const events = parseEvents(row.events);
-    const aafkGoals = row.is_home ? row.home_score : row.away_score;
+    // Med ekstraomganger, slik hendelsene teller målene.
+    const regular = row.is_home ? row.home_score : row.away_score;
+    const aafkGoals = regular === null ? null : regular + ((row.is_home ? row.home_et_score : row.away_et_score) ?? 0);
     const score = row.home_score === null || row.away_score === null ? "" : ` ${row.home_score}–${row.away_score}`;
     const context = `${row.home_name}–${row.away_name}${score}, ${formatDate(row.match_date)}`;
     const scoring = events.filter((event) => event.team === side && (event.type === "goal" || event.type === "penalty_goal"));
 
-    if (aafkGoals !== null && aafkGoals > 0 && !hasKnownAafkGoal(events, side)) {
-      withoutScorers.push({ matchId: row.id, context, date: row.match_date, goals: aafkGoals });
-      continue;
-    }
+    const missing = unknownAafkGoals(aafkGoals, events, side);
+    if (missing > 0) withoutScorers.push({ matchId: row.id, context, date: row.match_date, goals: aafkGoals!, missing });
 
     const candidates = scoring.filter((event) => isPlaceholderName(event.player) || !/\s/.test(event.player!.trim()));
     if (candidates.length === 0) continue;
@@ -193,6 +201,6 @@ export function loadWantedAsk(id: string): WantedAsk | undefined {
 }
 
 /** Spørsmålet ved en kamp uten målscorere, til knappen i lista. */
-export function withoutScorersPrompt(goals: number): string {
-  return missingScorersPrompt(goals);
+export function withoutScorersPrompt(goals: number, missing: number): string {
+  return missingScorersPrompt(goals, missing);
 }

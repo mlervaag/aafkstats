@@ -58,9 +58,13 @@ describe("etterlyst", () => {
     const asked = new Set(asks.map((a) => a.targetId));
     for (const match of withoutScorers) {
       expect(match.goals).toBeGreaterThan(0);
-      expect(asked.has(match.matchId)).toBe(false);
+      expect(match.missing).toBeGreaterThan(0);
+      expect(match.missing).toBeLessThanOrEqual(match.goals);
+      // En kamp uten en eneste kjent målscorer har ingen hendelse å spørre ved.
+      if (match.missing === match.goals) expect(asked.has(match.matchId)).toBe(false);
     }
   });
+
 });
 
 describe("takk til bidragsyteren", () => {

@@ -103,12 +103,12 @@ export default function WantedPage() {
       {withoutScorers.length > 0 && (
         <section aria-labelledby="uten-malscorere">
           <div className={styles.groupHeading}>
-            <h2 id="uten-malscorere">Kamper uten målscorere</h2>
+            <h2 id="uten-malscorere">Kamper med ukjente målscorere</h2>
             <span>{nf.format(withoutScorers.length)} kamper</span>
           </div>
           <p className={styles.groupIntro}>
-            AaFK scoret, men arkivet vet ikke hvem. Svaret står oftest i et avisreferat fra
-            dagen etter.
+            AaFK scoret, men arkivet vet ikke hvem, eller kjenner bare noen av målscorerne.
+            Svaret står oftest i et avisreferat fra dagen etter.
           </p>
           <div className={styles.decades}>
             {[...byDecade].map(([decade, matches], index) => (
@@ -117,14 +117,17 @@ export default function WantedPage() {
                 <ul className={styles.compact}>
                   {matches.map((match) => (
                     <li key={match.matchId}>
-                      <Link href={`/kamp/${match.matchId}`}>{match.context}</Link>{" "}
+                      <Link href={`/kamp/${match.matchId}`}>{match.context}</Link>
+                      {match.missing < match.goals && (
+                        <span className={styles.partial}> {match.missing} av {match.goals} mål mangler</span>
+                      )}{" "}
                       <ContributionButton
                         scope="match"
                         targetId={match.matchId}
                         title={match.context}
                         kind="missing"
                         variant="inline"
-                        prompt={withoutScorersPrompt(match.goals)}
+                        prompt={withoutScorersPrompt(match.goals, match.missing)}
                         label="Vet du?"
                       />
                     </li>
