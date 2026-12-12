@@ -170,10 +170,32 @@ export function sourceDescription(s: SourceMetaInput): string {
 /**
  * Metadata-objektet Next forventer, med kanonisk adresse og delingskort.
  *
- * Bildet settes ikke her. Kamp-, sesong-, motstander- og personsidene har egne
- * `opengraph-image.tsx` som tegner kortet av sidens egne data, og Next legger
- * dem foran det som står i dette objektet. De andre sidene arver forsidebildet.
+ * Sider med egen `opengraph-image.tsx` (kamp, sesong, motstander, person og
+ * flere) tegner kortet av sidens egne data, og får ikke noe bilde herfra (se
+ * OWN_SHARE_IMAGE). De andre sidene får forsidebildet. De arver det ikke av
+ * seg selv: når en side setter sitt eget `openGraph`-objekt, erstatter Next
+ * hele objektet fra rotoppsettet, og /om, /rekorder, /trenere og kildesidene
+ * ble delt uten bilde.
  */
+/** Forsidebildet (app/opengraph-image.tsx), for sider uten eget kort. */
+const DEFAULT_SHARE_IMAGE = {
+  url: "/opengraph-image",
+  // Samme mål som OG_SIZE i lib/og/card.tsx. Importeres ikke derfra, så
+  // metadata for hver side slipper å dra med seg tegnekoden for kortene.
+  width: 1200,
+  height: 630,
+  alt: "AaFK-arkivet: Aalesunds Fotballklubbs kamper, sesonger og personer i et åpent, kildeført arkiv",
+};
+
+/**
+ * Adresser som har sitt eget delingskort (en `opengraph-image.tsx` i mappa).
+ *
+ * Et bilde satt i metadata-objektet vinner over fila, så forsidebildet må
+ * holdes unna disse, ellers ville hver kamp blitt delt med forsidebildet.
+ * `metadata.test.ts` kontrollerer lista mot mappene i app/.
+ */
+export const OWN_SHARE_IMAGE = /^\/(kamp|sesong|personer|motstander|rekorder|pa-denne-dagen|etterlyst|mangler)\/[^/]+/;
+
 export function pageMetadata(
   title: string,
   description: string,
@@ -185,11 +207,12 @@ export function pageMetadata(
    */
   type: "article" | "website" = "article",
 ) {
+  const images = OWN_SHARE_IMAGE.test(path) ? undefined : [DEFAULT_SHARE_IMAGE];
   return {
     title,
     description,
     alternates: { canonical: path },
-    openGraph: { title, description, url: path, type, locale: "nb_NO", siteName: "AaFK-arkivet" },
-    twitter: { card: "summary_large_image" as const, title, description },
+    openGraph: { title, description, url: path, type, locale: "nb_NO", siteName: "AaFK-arkivet", ...(images ? { images } : {}) },
+    twitter: { card: "summary_large_image" as const, title, description, ...(images ? { images } : {}) },
   };
 }

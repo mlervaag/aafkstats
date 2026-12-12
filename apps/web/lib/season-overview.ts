@@ -1,5 +1,6 @@
 import { all, open, type Db } from "@aafkstats/db";
 import { slugify } from "@aafkstats/schema";
+import { getDerivedPlayers } from "@aafkstats/query/services/derived-players";
 
 /**
  * Det sesongsida sier om året som helhet: hvordan det endte, nøkkeltallene,
@@ -203,12 +204,27 @@ function isSurnameOnly(name: string): boolean {
   return !/\s/.test(name.trim());
 }
 
+/**
+ * Adressene til de utledede spillersidene, regnet ut én gang per bygg.
+ *
+ * En utledet side finnes bare for spillere arkivet kjenner fra
+ * lagoppstillingene. En målscorer fra før oppstillingene (som «Larsen» i 1954)
+ * har ingen, og fikk tidligere en lenke som endte på 404.
+ */
+let derivedPlayerIds: Set<string> | null = null;
+function derivedIds(): Set<string> {
+  derivedPlayerIds ??= new Set(getDerivedPlayers().map((player) => player.id));
+  return derivedPlayerIds;
+}
+
 function playerUrl(personId: string | null, personKey: string, personIds: Set<string>): string | null {
   // Samme regel som stallen: personfila når navnet er koblet, ellers den
-  // utledede spillersiden, men aldri en adresse som tilhører noen andre.
+  // utledede spillersiden, men aldri en adresse som tilhører noen andre, og
+  // aldri en adresse som ikke finnes.
   if (personId) return personIds.has(personId) ? `/personer/${personId}` : null;
   const derived = slugify(personKey);
-  return derived === "" || personIds.has(derived) ? null : `/personer/${derived}`;
+  if (derived === "" || personIds.has(derived) || !derivedIds().has(derived)) return null;
+  return `/personer/${derived}`;
 }
 
 export function loadSeasonOverview(year: number): SeasonOverview {
@@ -344,7 +360,10 @@ function build(db: Db, year: number): SeasonOverview {
         const last = played.at(-1);
         if (last) {
           const stage = roundLabel(last, group.kind) ?? "Siste kjente kamp";
-          if (last.stage === "final" && last.result === "S") { ended = "Vant finalen"; tone = "good"; }
+          // En finale vunnet på straffer står som uavgjort i resultatet, men er
+          // like fullt en tittel (NM 2009 mot Molde).
+          const wonFinal = last.result === "S" || (last.decided_on_penalties === 1 && last.won_on_penalties === 1);
+          if (last.stage === "final" && wonFinal) { ended = "Vant finalen"; tone = "good"; }
           else if (last.result === "T" || (last.decided_on_penalties === 1 && last.won_on_penalties === 0)) ended = `${stage}, ${last.opponent} ${aafkScore(last)}`;
           else ended = `${stage}: ${last.opponent} ${aafkScore(last)}`;
         }
@@ -558,6 +577,19 @@ function describeOutcome(
     short = playoff.label === "Opprykkskvalifisering" ? "tapte kvalik" : "berget plassen";
   } else {
     sentence = lead.final_position ? `${position}.` : "";
+  }
+  // En cuptittel er det sesongen huskes for, også når serien gikk middels.
+  // Uten dette sto NM-gullet i 2009 og 2011 bare nede i turneringstabellen.
+  const titles = groups
+    .filter((g) => g.kind === "cup" && g.ended === "Vant finalen")
+    .map((g) => (g.competitionId === "nm" ? "norgesmester" : `vant ${g.label}`));
+  if (titles.length > 0) {
+    const won = titles.join(" og ");
+    // «Nummer 13 i Tippeligaen, og norgesmester.» Står setningen tom, blir
+    // tittelen hele setningen.
+    sentence = sentence
+      ? `${sentence.replace(/\.$/, "")}, og ${won}.`
+      : `${won.charAt(0).toUpperCase()}${won.slice(1)}.`;
   }
   return { sentence: sentence || null, move: moved, short, nextLeague, previousLeague };
 }

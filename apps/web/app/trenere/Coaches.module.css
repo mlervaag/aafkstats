@@ -24,15 +24,20 @@
 .unknown { background: var(--border); }
 
 .tableWrap { margin-top: 1.5rem; }
+/* Grunnlaget kan være «118 per kamp, 46 fra kampene rundt»: det må få bryte,
+   ellers går merket ut over kanten på vanlige skjermer. */
+.table td:last-child { white-space: normal; }
 .table { width: 100%; border-collapse: collapse; font-size: 0.92rem; }
 .table th, .table td { padding: 0.55rem 0.6rem; border-bottom: 1px solid var(--border); text-align: left; vertical-align: top; }
 .table thead th { color: var(--muted); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
-.table tbody th { font-weight: 600; }
+/* Navnet får bryte linjen. Den globale tabellregelen holder alt på én linje,
+   og «Uavklart: X eller Y» gjorde da navnekolonnen bredere enn en mobilskjerm. */
+.table tbody th { font-weight: 600; white-space: normal; min-width: 9rem; }
 .table tbody th a { text-decoration: none; }
 .table :global(.num) { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
 .unresolvedRow th { font-weight: 400; font-style: italic; color: var(--muted); }
 .unresolvedRow td { color: var(--muted); }
-.tag, .tagPeriod, .tagUnresolved { display: inline-block; padding: 0.05rem 0.45rem; border-radius: var(--radius); font-size: 0.76rem; white-space: nowrap; }
+.tag, .tagPeriod, .tagUnresolved { display: inline-block; padding: 0.05rem 0.45rem; border-radius: var(--radius); font-size: 0.76rem; }
 .tag { color: var(--accent-2); background: color-mix(in srgb, var(--accent-2) 10%, var(--surface)); }
 .tagPeriod { color: var(--text); border: 1px dashed var(--muted); }
 .tagUnresolved { color: var(--accent-ink); background: var(--accent-soft); }
