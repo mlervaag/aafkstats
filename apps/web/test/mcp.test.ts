@@ -51,6 +51,12 @@ async function rpcBody(response: Response) {
 }
 
 describe("offentlig stateless MCP", () => {
+  it("åpner ingen hendelsesstrøm på GET, så kallet ikke henger til tidsavbrudd", async () => {
+    const response = GET(new Request("https://aafkarkivet.no/mcp", { headers: { accept: "text/event-stream" } }));
+    expect(response.status).toBe(405);
+    expect(response.headers.get("allow")).toBe("POST, DELETE");
+  });
+
   it("forhandler dagens 2026-07-28-revisjon med den offisielle klienten", async () => {
     const localFetch = async (input: string | URL | Request, init?: RequestInit) => {
       const request = input instanceof Request ? new Request(input, init) : new Request(input, init);

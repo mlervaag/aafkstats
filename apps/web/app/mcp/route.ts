@@ -43,6 +43,18 @@ async function handle(request: Request) {
   return mcpHandler.fetch(forwarded);
 }
 
-export const GET = handle;
+/**
+ * Ingen hendelsesstrøm på GET.
+ *
+ * Serveren er tilstandsløs og har aldri noe å sende uoppfordret. En åpen
+ * GET-strøm ble likevel holdt i live til Vercel kuttet den etter 300 sekunder,
+ * hundrevis av ganger (feilloggen sept.–des. 2026), og hver gang var det fem
+ * minutter funksjonstid for ingenting. MCP-spesifikasjonen lar serveren svare
+ * 405 her, og klientene går da videre med vanlige POST-kall.
+ */
+// Next gir alltid forespørselen med; testene kaller GET på samme måte.
+export function GET(_request: Request) {
+  return new Response(null, { status: 405, headers: { Allow: "POST, DELETE" } });
+}
 export const POST = handle;
 export const DELETE = handle;
