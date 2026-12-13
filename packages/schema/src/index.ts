@@ -16,6 +16,7 @@ export * from "./contribution.js";
 export * from "./source.js";
 export * from "./extraction.js";
 export * from "./source-pages.js";
+export * from "./declared-squads.js";
 export * from "./source-result.js";
 export * from "./verification-case.js";
 export * from "./newspaper-verification-candidates.js";

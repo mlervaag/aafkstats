@@ -487,6 +487,32 @@ export const views: ViewDoc[] = [
     ],
   },
   {
+    name: "declared_squads",
+    summary:
+      "Stallister slik en samtidig publikasjon oppgir dem, f.eks. «AaFKs spillerstall pr. 1. april 2006» i NFFs adressebok. " +
+      "Én rad per spiller per liste. Bruk denne på spørsmål om hvem som var i stallen et år, også spillere som aldri spilte.",
+    caveats: [
+      "Et navn på lista er ikke bevis for at spilleren spilte. Kampene står i matches og squad.",
+      "Et år kan ha flere lister fra ulike kilder og datoer. Filtrer på squad_id, eller tell distinkte person_id.",
+      "name er kildens skrivemåte. person_id er NULL når spilleren ikke er identifisert mot personregisteret.",
+    ],
+    columns: [
+      { name: "squad_id", type: "text", description: "Listens ID, begynner med sesongen." },
+      { name: "season", type: "integer", description: "Sesongen lista gjelder." },
+      { name: "squad_date", type: "text", description: "Datoen lista gjelder, ÅÅÅÅ-MM-DD eller ÅÅÅÅ. NULL når kilden ikke oppgir den." },
+      { name: "title", type: "text", description: "Kildens overskrift for lista." },
+      { name: "player_no", type: "integer", description: "Plassen i kildens rekkefølge, fra 0." },
+      { name: "name", type: "text", description: "Spillerens navn slik kilden skriver det." },
+      { name: "person_id", type: "text", description: "Personens ID når spilleren er identifisert. NULL ellers." },
+      { name: "number", type: "integer", description: "Draktnummer på lista. NULL når kilden ikke oppgir det." },
+      { name: "position", type: "text", description: "'keeper', 'forsvar', 'midtbane' eller 'angrep' slik lista grupperer. NULL når ukjent." },
+      { name: "player_note", type: "text", description: "Forbehold om akkurat denne spilleren." },
+      { name: "sources", type: "JSON", description: "Publikasjon og side lista står på." },
+      { name: "note", type: "text", description: "Forbehold om lista som helhet." },
+      { name: "url", type: "text", description: "Lenke til personsiden når spilleren er identifisert." },
+    ],
+  },
+  {
     name: "person_reported_totals",
     summary:
       "Summer en publikasjon oppgir for en person, som «flest mål for AaFK 1965–2012» i jubileumsboka, med arkivets egen telling for samme periode ved siden av. " +

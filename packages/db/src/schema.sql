@@ -339,6 +339,26 @@ CREATE TABLE core_organization_snapshot_people (
   PRIMARY KEY (snapshot_date, organization_id, person_id, observed_title)
 );
 
+-- Stallister slik en publikasjon oppgir dem (data/squads/). En samtidig liste,
+-- ikke en utledning av kampene: et navn her er ikke bevis for at spilleren spilte.
+CREATE TABLE core_declared_squad_players (
+  squad_id    TEXT NOT NULL,
+  season      INTEGER NOT NULL,
+  squad_date  TEXT,
+  title       TEXT,
+  player_no   INTEGER NOT NULL,
+  name        TEXT NOT NULL,
+  person_id   TEXT REFERENCES core_people(id),
+  number      INTEGER,
+  position    TEXT CHECK (position IN ('keeper','forsvar','midtbane','angrep')),
+  player_note TEXT,
+  sources     TEXT NOT NULL,
+  note        TEXT,
+  PRIMARY KEY (squad_id, player_no)
+);
+CREATE INDEX declared_squad_season_idx ON core_declared_squad_players (season);
+CREATE INDEX declared_squad_person_idx ON core_declared_squad_players (person_id);
+
 -- Én rad per spiller per kamp. Utledet av lineups ved bygging, ikke lagret i
 -- data/ — oppstillingen ligger allerede på kampen, og en egen fil per opptreden
 -- ville vært samme opplysning to steder.
@@ -1836,3 +1856,22 @@ SELECT
 FROM core_person_reported_totals t
 JOIN core_people p ON p.id = t.person_id
 ORDER BY p.name, t.total_no;
+
+-- Stallister fra kildene, én rad per spiller per liste. Rekkefølgen er kildens.
+CREATE VIEW declared_squads AS
+SELECT
+  d.squad_id,
+  d.season,
+  d.squad_date,
+  d.title,
+  d.player_no,
+  d.name,
+  d.person_id,
+  d.number,
+  d.position,
+  d.player_note,
+  d.sources,
+  d.note,
+  CASE WHEN d.person_id IS NOT NULL THEN '/personer/' || d.person_id END AS url
+FROM core_declared_squad_players d
+ORDER BY d.season, d.squad_id, d.player_no;

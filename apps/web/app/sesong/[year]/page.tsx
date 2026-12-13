@@ -30,6 +30,9 @@ import { HistoricalObservations } from "@/components/HistoricalObservations";
 import { UnlinkedResults } from "@/components/UnlinkedResults";
 import { getSeasonObservations, getSeasonSources } from "@/lib/historical-observations";
 import { getSourceTitles } from "@/lib/people";
+import { getDeclaredSquads, getReportedAverageAttendance } from "@/lib/declared-squads";
+import type { DeclaredSquad } from "@/lib/declared-squads";
+import { SourceChips, shortTitle } from "@/components/SourceChips";
 import { MatchFlow } from "@/components/MatchFlow";
 import { getSeasonMatchFlow } from "@aafkstats/query";
 import { ShareButton } from "@/components/ShareButton";
@@ -145,7 +148,12 @@ export default async function SeasonPage({ params }: Props) {
         </nav>
       ) : null}
 
-      <Facts facts={facts} scorers={scorers} />
+      {(() => {
+        const reported = getReportedAverageAttendance(year);
+        const sourceId = reported?.sources[0]?.sourceId;
+        const label = sourceId ? shortTitle(sourceTitles.get(sourceId) ?? sourceId) : "kilden";
+        return <Facts facts={facts} scorers={scorers} reportedAttendance={reported ? { value: reported.value, label } : null} />;
+      })()}
 
       <section className="content-section">
         <h2 className="sr-only">Sesongen i tall</h2>
@@ -223,6 +231,11 @@ export default async function SeasonPage({ params }: Props) {
         </div>
       ) : null}
 
+      {(() => {
+        const declared = getDeclaredSquads(year);
+        return declared.length > 0 ? <DeclaredSquads squads={declared} titles={sourceTitles} /> : null;
+      })()}
+
       <div id="kilder">
         {seasonSources.length > 0 ? (
           <section className="content-section">
@@ -294,7 +307,11 @@ function keepScores(text: string): string {
  * får to fliser, ikke åtte med streker i: en tom flis sier «vi vet ikke», men
  * leseren må lese den for å finne det ut.
  */
-function Facts({ facts, scorers }: { facts: KeyFacts; scorers: { name: string; goals: number; surnameOnly: boolean }[] }) {
+function Facts({ facts, scorers, reportedAttendance }: {
+  facts: KeyFacts;
+  scorers: { name: string; goals: number; surnameOnly: boolean }[];
+  reportedAttendance: { value: number; label: string } | null;
+}) {
   const tiles: { label: string; value: string; note?: string }[] = [];
   // Plasseringen bærer seriens tall i notatet. Som egen flis ble de en sjuende
   // som brøt rekka, og «14–10–6» sier lite uten plassen ved siden av.
@@ -319,10 +336,27 @@ function Facts({ facts, scorers }: { facts: KeyFacts; scorers: { name: string; g
   }
   if (facts.attendance) {
     const a = facts.attendance;
+    // Når arkivet mangler tall for mange kamper, er kildens snitt bedre enn
+    // arkivets eget. Begge vises, og det står hvem som sier hva.
+    const partial = a.counted < a.homeMatches;
+    const reported = reportedAttendance;
     tiles.push({
       label: "Tilskuere i snitt",
-      value: nb.format(a.average),
-      note: `Flest: ${nb.format(a.best.value)} mot ${a.best.opponent}${a.counted < a.homeMatches ? ` · ${a.counted} av ${a.homeMatches} hjemmekamper har tall` : ""}`,
+      value: nb.format(partial && reported ? reported.value : a.average),
+      note: [
+        partial && reported
+          ? `Ifølge ${reported.label} · arkivets ${a.counted} av ${a.homeMatches} hjemmekamper gir ${nb.format(a.average)}`
+          : reported && reported.value !== a.average
+            ? `${reported.label} oppgir ${nb.format(reported.value)}`
+            : partial ? `${a.counted} av ${a.homeMatches} hjemmekamper har tall` : null,
+        `Flest: ${nb.format(a.best.value)} mot ${a.best.opponent}`,
+      ].filter(Boolean).join(" · "),
+    });
+  } else if (reportedAttendance) {
+    tiles.push({
+      label: "Tilskuere i snitt",
+      value: nb.format(reportedAttendance.value),
+      note: `Ifølge ${reportedAttendance.label} · arkivet har ingen tall for hjemmekampene`,
     });
   }
   if (facts.biggestWin) {
@@ -638,4 +672,44 @@ function scorerLabel(s: { goals: number; league: number; cup: number; playoff: n
   if (s.cup) parts.push(`${s.cup} i cupen`);
   if (s.playoff) parts.push(`${s.playoff} i kvalifiseringen`);
   return `${s.goals} mål: ${parts.join(", ")}`;
+}
+
+const POSITION_ORDER = ["keeper", "forsvar", "midtbane", "angrep"];
+const POSITION_NAMES: Record<string, string> = { keeper: "Keepere", forsvar: "Forsvar", midtbane: "Midtbane", angrep: "Angrep" };
+
+/** Stallister slik samtidige kilder oppga dem. Ikke bevis for at noen spilte. */
+function DeclaredSquads({ squads, titles }: { squads: DeclaredSquad[]; titles: Map<string, string> }) {
+  return (
+    <section className="content-section" id="stallister">
+      {squads.map((squad) => {
+        const groups = POSITION_ORDER.map((position) => ({
+          position, players: squad.players.filter((player) => player.position === position),
+        })).filter((group) => group.players.length > 0);
+        const rest = squad.players.filter((player) => !player.position || !POSITION_ORDER.includes(player.position));
+        if (rest.length > 0) groups.push({ position: "", players: rest });
+        return (
+          <div key={squad.squad_id}>
+            <h2 className="section-heading">
+              <span className="section-heading-title">{squad.title ?? "Stallen ifølge kilden"}</span>
+              <span className="muted section-count">{squad.players.length}</span>
+            </h2>
+            {groups.map((group) => (
+              <p key={group.position} className="prose">
+                {group.position ? <strong>{POSITION_NAMES[group.position]}: </strong> : null}
+                {group.players.map((player, index) => (
+                  <span key={`${player.name}-${index}`}>
+                    {index > 0 ? ", " : ""}
+                    {player.number !== null ? `${player.number} ` : ""}
+                    {player.person_id ? <a href={`/personer/${player.person_id}`}>{player.name}</a> : player.name}
+                  </span>
+                ))}
+              </p>
+            ))}
+            {squad.note ? <p className="small muted">{squad.note}</p> : null}
+            <SourceChips refs={squad.sources} titles={titles} />
+          </div>
+        );
+      })}
+    </section>
+  );
 }

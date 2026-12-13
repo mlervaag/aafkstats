@@ -391,6 +391,21 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
       }
     }
 
+    const insertDeclaredSquadPlayer = db.prepare(
+      `INSERT INTO core_declared_squad_players
+         (squad_id, season, squad_date, title, player_no, name, person_id, number, position, player_note, sources, note)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+    );
+    for (const squad of archive.declaredSquads) {
+      squad.players.forEach((player, index) => {
+        insertDeclaredSquadPlayer.run(
+          squad.id, squad.season, squad.date ?? null, squad.title ?? null, index, player.name,
+          player.personId ?? null, player.number ?? null, player.position ?? null, player.note ?? null,
+          json(squad.sources), squad.note ?? null,
+        );
+      });
+    }
+
     const insertOrganizationSnapshotPerson = db.prepare(
       `INSERT INTO core_organization_snapshot_people
          (snapshot_date, organization_id, person_id, observed_title, category, body, sources, note)

@@ -20,6 +20,8 @@ import { historicalObservation } from "./historical-observation.js";
 import type { HistoricalObservation } from "./historical-observation.js";
 import type { Person } from "./person.js";
 import type { Organization, OrganizationSnapshot } from "./organization.js";
+import { declaredSquad } from "./declared-squads.js";
+import type { DeclaredSquad } from "./declared-squads.js";
 import type { Standings } from "./standings.js";
 import { contribution } from "./contribution.js";
 import type { Contribution } from "./contribution.js";
@@ -97,6 +99,7 @@ export interface Archive {
   extractions: (PublicationExtraction & { file: string })[];
   /** Sideregistre: hva som står på hver side i en publikasjon, og hva den er lest for. */
   sourcePages: (SourcePageMap & { file: string })[];
+  declaredSquads: (DeclaredSquad & { file: string })[];
   sourceResults: (SourceResultCollection & { file: string })[];
   harvests: (HarvestBatchManifest & { file: string })[];
   /** Konkrete JA/NEI-saker som er redaksjonelt klare for community-kontroll. */
@@ -447,6 +450,11 @@ async function readArchive(root: string): Promise<Archive> {
     map.file = relative(root, join(root, "source-pages", `${map.sourceId}.yaml`)).replace(/\\/g, "/");
   }
 
+  const declaredSquads = (await readAll("squads", declaredSquad)) as (DeclaredSquad & { file: string })[];
+  for (const squad of declaredSquads) {
+    squad.file = relative(root, join(root, "squads", `${squad.id}.yaml`)).replace(/\\/g, "/");
+  }
+
   const sourceResults = (await readAll("source-results", sourceResultCollection)) as (SourceResultCollection & { file: string })[];
   for (const collection of sourceResults) {
     collection.file = relative(root, join(root, "source-results", `${collection.sourceId}.yaml`)).replace(/\\/g, "/");
@@ -491,7 +499,7 @@ async function readArchive(root: string): Promise<Archive> {
         : `discovery/community-candidate-queue.yaml#${entry.newspaper?.candidateId ?? entry.id}`,
   }));
 
-  return { clubs, venues, competitions, providers, seasons, matches, observations, historicalObservations, standings: tables, people, organizations, organizationSnapshots, contributions, sources, extractions, sourcePages, sourceResults, harvests, verificationCases, issues };
+  return { clubs, venues, competitions, providers, seasons, matches, observations, historicalObservations, standings: tables, people, organizations, organizationSnapshots, contributions, sources, extractions, sourcePages, declaredSquads, sourceResults, harvests, verificationCases, issues };
 }
 
 /**
@@ -656,6 +664,24 @@ export function crossValidate(archive: Archive): LoadIssue[] {
         issues.push({ file: map.file, path: `pages.${index}.page`, message: `side ${page.page} står to ganger` });
       }
       seenPages.add(page.page);
+    }
+  }
+
+  const seenSquadIds = new Set<string>();
+  for (const squad of archive.declaredSquads) {
+    if (seenSquadIds.has(squad.id)) {
+      issues.push({ file: squad.file, path: "id", message: `stallista «${squad.id}» står to ganger` });
+    }
+    seenSquadIds.add(squad.id);
+    for (const ref of squad.sources) {
+      if (!sourceIds.has(ref.sourceId)) {
+        issues.push({ file: squad.file, path: "sources", message: `ukjent historisk kilde «${ref.sourceId}»` });
+      }
+    }
+    for (const [index, player] of squad.players.entries()) {
+      if (player.personId && !personIds.has(player.personId)) {
+        issues.push({ file: squad.file, path: `players.${index}.personId`, message: `ukjent person «${player.personId}»` });
+      }
     }
   }
 
