@@ -1,5 +1,6 @@
 import { PLAYED_SQL, all, one, open, type Db } from "@aafkstats/db";
 import { slugify } from "@aafkstats/schema";
+import { computePlayerIndex } from "./player-index.js";
 
 /**
  * Klubbens rekorder, regnet ut av arkivet.
@@ -464,47 +465,19 @@ export function computeRecords(db: Db): Records {
     `SELECT sum(aafk_score) AS goals FROM matches WHERE ${PLAYED_SQL} AND ${COUNTING_SQL}`,
   )!;
 
-  // Kamper spilt, med samme regel som kamplista på spillersiden: startet, eller
-  // sto på benken og har en egen hendelse i kampen (byttet inn, mål, kort ...).
-  // Kamper der spilleren bare står i en hendelse, telles i sesonger der
-  // spilleren også står i en oppstilling, så navnebrødre i hver sin epoke ikke
-  // slås sammen. En innbytter uten hendelse telles ikke: kilden skiller ofte
-  // ikke mellom brukt og ubrukt innbytter.
-  const appearanceRows = all<{ person_id: string | null; person_key: string; name: string; apps: number; f: number; l: number }>(
-    db,
-    `WITH app AS (
-       SELECT coalesce(a.person_id, 'key:' || a.person_key) AS who, a.person_id, a.person_key, a.name,
-              a.match_id, a.season, a.role
-         FROM core_appearances a
-     ),
-     ev AS (
-       SELECT DISTINCT coalesce(person_id, 'key:' || person_key) AS who, person_id, person_key, name,
-              match_id, season
-         FROM core_event_people
-     ),
-     lineup_seasons AS (SELECT DISTINCT who, season FROM app),
-     played AS (
-       SELECT who, person_id, person_key, name, match_id, season FROM app
-        WHERE role = 'start' OR EXISTS (SELECT 1 FROM ev WHERE ev.who = app.who AND ev.match_id = app.match_id)
-       UNION
-       SELECT ev.who, ev.person_id, ev.person_key, ev.name, ev.match_id, ev.season FROM ev
-         JOIN lineup_seasons s ON s.who = ev.who AND s.season = ev.season
-        WHERE NOT EXISTS (SELECT 1 FROM app WHERE app.who = ev.who AND app.match_id = ev.match_id)
-     )
-     SELECT p.person_id, min(p.person_key) AS person_key,
-            coalesce((SELECT x.name FROM people x WHERE x.id = p.person_id), min(p.name)) AS name,
-            count(DISTINCT p.match_id) AS apps, min(p.season) AS f, max(p.season) AS l
-       FROM played p JOIN matches m ON m.match_id = p.match_id
-      WHERE ${PLAYED_SQL.replace("status", "m.status")} AND m.${COUNTING_SQL}
-      GROUP BY p.who
-      ORDER BY apps DESC, name`,
-  );
-  const mostAppearances = topWithTies(appearanceRows, (r) => r.apps, TOP).map((r) => ({
-    name: r.name,
-    url: toUrl(r.person_id, r.person_key),
-    value: r.apps,
-    firstSeason: r.f,
-    lastSeason: r.l,
+  // Kamper spilt, talt av spillerindeksen: samme regel og samme tall som
+  // kamplista på spillersiden og /spillere. Her sto det før en egen SQL-regel
+  // som ga Eivind Syversen 200 kamper på rekordsiden og 211 på hans egen side.
+  // Bare tellende kamper, som resten av rekordene.
+  const appearanceRows = computePlayerIndex(db)
+    .filter((entry) => entry.playedCounting > 0)
+    .sort((a, b) => b.playedCounting - a.playedCounting || a.name.localeCompare(b.name, "nb"));
+  const mostAppearances = topWithTies(appearanceRows, (entry) => entry.playedCounting, TOP).map((entry) => ({
+    name: entry.name,
+    url: toUrl(entry.personId, entry.personKey),
+    value: entry.playedCounting,
+    firstSeason: entry.firstSeason ?? 0,
+    lastSeason: entry.lastSeason ?? 0,
   }));
   const lineupShares = all<{ season: number; share: number }>(
     db,

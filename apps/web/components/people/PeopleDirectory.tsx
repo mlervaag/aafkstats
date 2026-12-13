@@ -3,6 +3,9 @@
 import Link from "next/link";
 import { useDeferredValue, useMemo, useState } from "react";
 import type { PersonSummary } from "@/lib/people";
+
+/** En person i registeret, med kamptallene slik spillersiden teller dem. */
+export type DirectoryPerson = PersonSummary & { played: number; goals: number; firstPlayed: number | null; lastPlayed: number | null };
 import styles from "./PeopleDirectory.module.css";
 
 const FILTERS = [
@@ -36,9 +39,9 @@ function searchable(value: string): string {
   return value.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLocaleLowerCase("nb");
 }
 
-function belongsTo(person: PersonSummary, filter: FilterId): boolean {
+function belongsTo(person: DirectoryPerson, filter: FilterId): boolean {
   if (filter === "all") return true;
-  if (filter === "player") return person.appearances > 0 || person.position !== null || person.role_categories.includes("player");
+  if (filter === "player") return person.played > 0 || person.appearances > 0 || person.position !== null || person.role_categories.includes("player");
   if (filter === "coach") return person.role_categories.includes("coach");
   if (filter === "honorary") return person.role_categories.includes("honorary");
   return person.role_categories.some((role) => ["board", "administration", "sporting_staff", "founder", "project"].includes(role));
@@ -59,30 +62,50 @@ function surname(name: string): string {
   return [parts.at(-1) ?? name, ...parts.slice(0, -1)].join(" ");
 }
 
-/** Hvor mange kort som vises før «vis flere». */
-const PAGE = 60;
+/** Bokstaven en person sorteres under: etternavnets første. */
+function initial(name: string): string {
+  return surname(name).charAt(0).toLocaleUpperCase("nb");
+}
+
+/** Lista delt på forbokstav, i den rekkefølgen den allerede står. */
+function groups(people: DirectoryPerson[]): [string, DirectoryPerson[]][] {
+  const result: [string, DirectoryPerson[]][] = [];
+  for (const person of people) {
+    const letter = initial(person.name);
+    const last = result.at(-1);
+    if (last && last[0] === letter) last[1].push(person);
+    else result.push([letter, [person]]);
+  }
+  return result;
+}
+
+/** Hvor mange personer som vises før «vis flere». */
+const PAGE = 100;
 
 /**
  * Én linje om hva arkivet faktisk har på personen.
  *
- * «0 kildeførte roller» sto på hvert kort for en spiller uten registrerte
- * kamper — et tall som bare forteller at feltet var tomt. Da er det bedre å si
- * hva som mangler.
+ * Sto som «116 registrerte kamptropper» mens spillersiden sa 86 kamper spilt:
+ * to tall for det samme, og leseren så det ene bli til det andre ved et klikk.
+ * Nå står kampene spilt, talt likt med spillersiden (spillerindeksen).
  */
-function summary(person: PersonSummary): string {
-  if (person.appearances > 0) return `${person.appearances} ${person.appearances === 1 ? "registrert kamptropp" : "registrerte kamptropper"} · ${person.starts} ${person.starts === 1 ? "start" : "starter"}`;
+function summary(person: DirectoryPerson): string {
+  if (person.played > 0) return `${person.played} ${person.played === 1 ? "kamp" : "kamper"}${person.goals > 0 ? ` · ${person.goals} mål` : ""}`;
+  if (person.appearances > 0) return "I kamptroppen, uten spilte kamper";
   if (person.role_count > 0) return `${person.role_count} ${person.role_count === 1 ? "kildeført rolle" : "kildeførte roller"}`;
-  return "Registrert i stallen, uten kamper i arkivet";
+  return "Ingen kamper i arkivet";
 }
 
-function period(person: PersonSummary): string | null {
-  const from = person.first_season ?? (person.first_role_year ? Number(person.first_role_year) : null);
-  const to = person.last_season ?? (person.last_role_year ? Number(person.last_role_year) : null);
+function period(person: DirectoryPerson): string | null {
+  // Kampene først: en målscorer fra 1950-tallet står ikke i noen kamptropp,
+  // men har spilt. Indeksen kjenner ham; people-viewet gjør det ikke.
+  const from = person.firstPlayed ?? person.first_season ?? (person.first_role_year ? Number(person.first_role_year) : null);
+  const to = person.lastPlayed ?? person.last_season ?? (person.last_role_year ? Number(person.last_role_year) : null);
   if (from === null) return null;
   return to !== null && to !== from ? `${from}–${to}` : String(from);
 }
 
-export function PeopleDirectory({ people }: { people: PersonSummary[] }) {
+export function PeopleDirectory({ people }: { people: DirectoryPerson[] }) {
   const [query, setQuery] = useState("");
   const [filter, setFilter] = useState<FilterId>("all");
   const [limit, setLimit] = useState(PAGE);
@@ -141,32 +164,32 @@ export function PeopleDirectory({ people }: { people: PersonSummary[] }) {
       </p>
 
       {visible.length > 0 ? (
-        <ol className={styles.grid}>
-          {shown.map((person) => {
-            const labels = new Set(person.role_categories.map((role) => ROLE_LABELS[role] ?? role));
-            if (person.appearances > 0 || person.position) labels.add(POSITION_LABELS[person.position ?? ""] ?? "Spiller");
-            return (
-              <li key={person.id}>
-                <Link href={`/personer/${person.id}`}>
-                  <div className={styles.monogram} aria-hidden="true">
-                    {person.name.split(/\s+/).slice(0, 2).map((part) => part[0]).join("")}
-                  </div>
-                  <div className={styles.cardBody}>
-                    <div className={styles.cardHeading}>
-                      <h2>{person.name}</h2>
-                      {period(person) ? <span className="num">{period(person)}</span> : null}
-                    </div>
-                    <div className={styles.tags}>
-                      {[...labels].slice(0, 3).map((label) => <span key={label}>{label}</span>)}
-                    </div>
-                    <p>{summary(person)}</p>
-                  </div>
-                  <span className={styles.arrow} aria-hidden="true">→</span>
-                </Link>
-              </li>
-            );
-          })}
-        </ol>
+        // Et register i bokstavrekkefølge, som bakerst i en årbok: én linje per
+        // person under hver bokstav. Kortene som sto her før, ga 17 000 piksler
+        // med like bokser, og navnet druknet i merkelapper.
+        <div className={styles.register}>
+          {groups(shown).map(([letter, group]) => (
+            <section key={letter} className={styles.letter} aria-label={letter}>
+              <h2 aria-hidden="true">{letter}</h2>
+              <ol>
+                {group.map((person) => {
+                  const labels = new Set(person.role_categories.map((role) => ROLE_LABELS[role] ?? role));
+                  if (person.played > 0 || person.appearances > 0 || person.position) labels.add(POSITION_LABELS[person.position ?? ""] ?? "Spiller");
+                  return (
+                    <li key={person.id}>
+                      <Link href={`/personer/${person.id}`} className={styles.row}>
+                        <span className={styles.rowName}>{person.name}</span>
+                        <span className={styles.rowRoles}>{[...labels].slice(0, 3).join(" · ")}</span>
+                        <span className={styles.rowPeriod}>{period(person) ?? ""}</span>
+                        <span className={styles.rowFigure}>{summary(person)}</span>
+                      </Link>
+                    </li>
+                  );
+                })}
+              </ol>
+            </section>
+          ))}
+        </div>
       ) : (
         <div className={styles.empty}>
           <h2>Ingen treff</h2>

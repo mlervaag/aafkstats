@@ -7,6 +7,8 @@ import { PeopleDirectory } from "@/components/people/PeopleDirectory";
 import { getPeople, getPersonRoles } from "@/lib/people";
 import { derivedAsSummaries } from "@/lib/derived-players";
 import { contributionIssueUrl } from "@/lib/contribution-links";
+import { getPlayerIndex } from "@/lib/player-register";
+import Link from "next/link";
 import styles from "./People.module.css";
 
 export const metadata: Metadata = pageMetadata(
@@ -21,10 +23,23 @@ export default function PeoplePage() {
   // arkivet vet. Klubbens toppscorer gjennom 2010-tallet sto derfor ikke i
   // lista i det hele tatt, mens over halvparten av oppføringene var folk uten
   // en eneste kamp. Begge slag hører hjemme her.
+  // Kamptallene fra spillerindeksen, så registeret sier det samme som
+  // spillersiden personen lenker til.
+  const stats = new Map(getPlayerIndex().map((entry) => [entry.id, entry]));
   const people = [...getPeople(), ...derivedAsSummaries()]
+    .map((person) => {
+      const entry = stats.get(person.id);
+      return {
+        ...person,
+        played: entry?.played ?? 0,
+        goals: entry?.goals ?? 0,
+        firstPlayed: entry?.firstSeason ?? null,
+        lastPlayed: entry?.lastSeason ?? null,
+      };
+    })
     .sort((a, b) => a.name.localeCompare(b.name, "nb"));
   const roles = getPersonRoles();
-  const players = people.filter((person) => person.appearances > 0 || person.position !== null).length;
+  const players = people.filter((person) => person.played > 0).length;
   const organization = new Set(roles.filter((role) => role.category !== "player").map((role) => role.person_id)).size;
 
   return (
@@ -47,10 +62,14 @@ export default function PeoplePage() {
             arkivet bare kjenner fra lagoppstillingene, står også her, med det
             kampene viser.
           </p>
+          <p className={styles.toPlayers}>
+            Leter du etter en spiller? <Link href="/spillere">Spillerne</Link> har sin egen
+            side, med hvem som spilte når og hvem som har flest kamper og mål.
+          </p>
         </div>
         <dl className={styles.summary}>
           <div><dt>Personer</dt><dd>{people.length}</dd></div>
-          <div><dt>Med kampdata</dt><dd>{players}</dd></div>
+          <div><dt>Har spilt</dt><dd>{players}</dd></div>
           <div><dt>I organisasjonen</dt><dd>{organization}</dd></div>
         </dl>
       </header>

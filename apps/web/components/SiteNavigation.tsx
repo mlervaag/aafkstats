@@ -12,9 +12,13 @@ type NavigationLink = {
 
 const primary: NavigationLink[] = [
   { href: "/sesonger", label: "Sesonger", active: (path) => path === "/sesonger" || path.startsWith("/sesong/") },
+  // Spillerne sto bare under «Klubben», bak en fane. De er det folk leter
+  // mest etter i et klubbarkiv, så de har fått sin egen plass i menyen.
+  // Personsidene hører hit: nesten alle er spillere.
+  { href: "/spillere", label: "Spillere", active: (path) => path === "/spillere" || path.startsWith("/personer/") },
   { href: "/motstandere", label: "Motstandere", active: (path) => path === "/motstandere" || path.startsWith("/motstander/") },
   { href: "/rekorder", label: "Rekorder", active: (path) => path === "/rekorder" },
-  { href: "/klubben", label: "Klubben", active: (path) => ["/klubben", "/personer", "/organisasjon", "/hjemmebaner"].some((root) => path === root || path.startsWith(`${root}/`)) },
+  { href: "/klubben", label: "Klubben", active: (path) => path === "/personer" || ["/klubben", "/trenere", "/organisasjon", "/hjemmebaner"].some((root) => path === root || path.startsWith(`${root}/`)) },
   { href: "/kilder", label: "Kilder", active: (path) => path === "/kilder" || path.startsWith("/kilder/") },
   { href: "/bidra", label: "Bidra", active: (path) => path === "/bidra", className: "nav-cta" },
 ];
