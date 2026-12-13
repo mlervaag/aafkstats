@@ -50,3 +50,24 @@ transfers:
         note: Myrlid signerer for AaFK!
     note: "Kilden fotnoten peker på: Myrlid signerer for AaFK! (Aalesunds FK, 2025-07-14)
       https://www.aafk.no/nyheter/myrlid-signerer-for-aafk"
+opponentSpells:
+  - clubId: sk-brann
+    from: 2023
+    to: 2024
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Elias_Myrlid&oldid=25237180
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: hodd
+    from: 2024
+    to: 2025
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Elias_Myrlid&oldid=25237180
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

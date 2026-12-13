@@ -69,3 +69,24 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Bekrefter interesse fra AaFK (Sunnmørsposten, 2026-01-09)
       https://www.smp.no/sport/n/wrPwbM/bekrefter-interesse-fra-aafk"
+opponentSpells:
+  - clubId: ranheim
+    from: 2023
+    to: 2024
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Nikolai_Skuseth&oldid=25791670
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: kristiansund
+    from: 2026
+    to: 2026
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Nikolai_Skuseth&oldid=25791670
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

@@ -63,3 +63,14 @@ transfers:
       Skandinavia (Lillestrøm SK, 2026-08-10)
       https://www.lsk.no/nyheter/henrik-melland-klar-for-lsk-en-av-de-desidert-feteste-klubbene-i-s\
       kandinavia"
+opponentSpells:
+  - clubId: lillestrom
+    from: 2026
+    to: 2026
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Henrik_Melland&oldid=25904299
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

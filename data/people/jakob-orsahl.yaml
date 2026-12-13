@@ -50,3 +50,14 @@ transfers:
         note: AaFK har signert Jakob Nyland Ørsahl
     note: "Kilden fotnoten peker på: AaFK har signert Jakob Nyland Ørsahl (Aalesunds FK, 2025-06-24)
       https://www.aafk.no/nyheter/aafk-har-signert-jakob-nyland-orsahl"
+opponentSpells:
+  - clubId: raufoss-il
+    from: 2021
+    to: 2025
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Jakob_%C3%98rsahl&oldid=25316199
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

@@ -64,3 +64,14 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Iver Hagen klar for Hødd
       https://www.vikebladet.no/sport/i/15KgyB/iver-hagen-klar-for-hoedd"
+opponentSpells:
+  - clubId: hodd
+    from: 2024
+    to: 2025
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Iver_Hagen&oldid=25329404
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

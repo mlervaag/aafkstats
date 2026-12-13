@@ -114,3 +114,12 @@
 
 .reportedTotals { margin: 0.9rem 0 0; padding: 0; list-style: none; display: grid; gap: 0.75rem; }
 .reportedTotals p { margin: 0.2rem 0 0; }
+
+/* Kampene mot AaFK: dato og kamp på samme linje også på telefon, ellers blir
+   lista dobbelt så lang som den trenger. */
+.againstList > li { grid-template-columns: 6.9rem minmax(0, 1fr); gap: 0.6rem; padding: 0.5rem 0; }
+.againstList time { white-space: nowrap; }
+@media (max-width: 720px) {
+  .againstList > li { grid-template-columns: 6.9rem minmax(0, 1fr); gap: 0.6rem; }
+  .againstList time { padding-top: 0.12rem; }
+}

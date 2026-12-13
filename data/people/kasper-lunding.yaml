@@ -39,3 +39,14 @@ transfers:
       (Eurosport, 2022-12-22)
       https://www.eurosport.no/fotball/eliteserien/2021/fikk-15-kamper-for-odd-na-returnerer-han-ti\
       l-eliteserien_sto9285295/story.shtml"
+opponentSpells:
+  - clubId: odds-ballklubb
+    from: 2020
+    to: 2020
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Kasper_Lunding&oldid=24797929
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

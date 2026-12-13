@@ -183,3 +183,24 @@ transfers:
     note: "Kilden fotnoten peker på: Ny Sunnmørsball: Bekrefter at to spillere er ferdige i AaFK
       (Sunnmørsposten, 2022-12-09)
       https://www.smp.no/sport/i/y6z6Ba/ny-sunnmoersball-bekrefter-at-to-spillere-er-ferdige-i-aafk"
+opponentSpells:
+  - clubId: raufoss-il
+    from: 2021
+    to: 2022
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Markus_Seehusen_Karlsbakk&oldid=25898973
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: lillestrom
+    from: 2024
+    to: 2026
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Markus_Seehusen_Karlsbakk&oldid=25898973
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

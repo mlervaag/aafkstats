@@ -99,3 +99,14 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Bekrefter at AaFK-spillere er ferdige i klubben
       https://www.smp.no/sport/aafk/i/wOVxyn/bekrefter-at-aafk-spillere-er-ferdige-i-klubben"
+opponentSpells:
+  - clubId: brattvag
+    from: 2021
+    to: 2021
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=H%C3%A5vard_Mork_Breivik&oldid=23340024
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

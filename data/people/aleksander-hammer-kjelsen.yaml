@@ -40,3 +40,14 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: – Vålerenga-spiller klar for ny klubb (Sportsbibelen, 2025-03-04)
       https://sportsbibelen.no/valerenga-spiller-klar-for-ny-klubb-3/"
+opponentSpells:
+  - clubId: valerenga
+    from: 2022
+    to: 2024
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Aleksander_Hammer_Kjelsen&oldid=25057629
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
