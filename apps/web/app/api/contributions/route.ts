@@ -65,13 +65,15 @@ const sourceText = z.string().max(300).optional();
  * faktanotater som «Eirik hoseth scora». Nå sier avsenderen selv hva det er,
  * og saken får en etikett innboksrutinen fordeler etter.
  */
-const KINDS = ["memory", "correction", "missing"] as const;
+const KINDS = ["memory", "correction", "missing", "story"] as const;
 type Kind = typeof KINDS[number];
 
 const KIND_LABEL: Record<Kind, { title: string; label: string }> = {
   memory: { title: "Observasjon", label: "minne" },
   correction: { title: "Rettelse", label: "rettelse" },
   missing: { title: "Manglende opplysning", label: "mangler" },
+  // Forslag til historiesidene (/historier): opplysninger som henger sammen.
+  story: { title: "Historieforslag", label: "historie" },
 };
 
 /**

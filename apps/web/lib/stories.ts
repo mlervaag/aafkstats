@@ -1,0 +1,378 @@
+import { existsSync, readdirSync, readFileSync } from "node:fs";
+import { join, resolve } from "node:path";
+import type { DatabaseSync } from "node:sqlite";
+import { z } from "zod";
+import { parseArchiveYaml } from "@aafkstats/schema/yaml";
+
+/**
+ * Historiene fra arkivet: sammensatte fortellinger der kampdata,
+ * spillerhistorikk og kildene peker på noe mer enn hver opplysning for seg.
+ *
+ * Teksten skrives for hånd i `content/historier/`, én fil per historie. Alt
+ * som kan regnes ut (resultater, målforskjell, kamptall, tilskuere) hentes fra
+ * arkivet når siden bygges, og hver påstand med tall i løpende tekst har en
+ * kontroll i `checks` som testen kjører mot hele arkivet. Endres dataene så en
+ * påstand ikke lenger holder, feiler testen i stedet for at siden står med feil.
+ *
+ * Reglene for hvordan en historie skrives står i `content/historier/README.md`.
+ */
+
+/** En kilde med side, slik observasjonene og kampene viser dem. */
+const sourceRef = z.object({ sourceId: z.string().min(1), page: z.string().optional() }).strict();
+
+const citations = {
+  /** Historiske observasjoner (data/observations) teksten bygger på. Kildene deres vises under avsnittet. */
+  observations: z.array(z.string().min(1)).optional(),
+  /** Kilder som ikke går gjennom en observasjon. */
+  sources: z.array(sourceRef).optional(),
+};
+
+const blockSchema = z.discriminatedUnion("type", [
+  z.object({ type: z.literal("heading"), text: z.string().min(1) }).strict(),
+  /** Fakta. Lenker skrives som [tekst](/kamp/…). */
+  z.object({ type: z.literal("text"), text: z.string().min(1), ...citations }).strict(),
+  /**
+   * En tolkning. Står som spørsmål og vises adskilt fra faktaavsnittene, så
+   * leseren alltid ser hva som er belagt og hva som er en lesning av det.
+   */
+  z.object({ type: z.literal("question"), text: z.string().trim().endsWith("?"), body: z.string().optional(), ...citations }).strict(),
+  /** Kamper i rekkefølge, med samlet resultat regnet ut av arkivet. */
+  z.object({
+    type: z.literal("matches"),
+    caption: z.string().min(1),
+    matchIds: z.array(z.string().min(1)).min(1),
+    attendance: z.boolean().optional(),
+  }).strict(),
+  /** To eller flere rekker kamper side om side: kamper, S–U–T, mål. */
+  z.object({
+    type: z.literal("compare"),
+    caption: z.string().min(1),
+    rows: z.array(z.object({ label: z.string().min(1), matchIds: z.array(z.string().min(1)).min(1) }).strict()).min(2),
+  }).strict(),
+  /** En spiller med tallene fra spillersiden. */
+  z.object({ type: z.literal("player"), personId: z.string().min(1), note: z.string().optional() }).strict(),
+  /**
+   * Tilskuere: snitt per sesong (seriekampene hjemme) eller per hjemmekamp i
+   * én sesong. `highlight` er sesongene eller kampene teksten handler om.
+   */
+  z.object({
+    type: z.literal("attendance"),
+    caption: z.string().min(1),
+    seasons: z.object({ from: z.number().int(), to: z.number().int() }).strict().optional(),
+    season: z.number().int().optional(),
+    highlight: z.array(z.union([z.string(), z.number()])).optional(),
+  }).strict(),
+]);
+
+/**
+ * Kontroller av påstandene i teksten.
+ *
+ * `claim` er påstanden slik den står på siden, så den som leser en feilet test
+ * vet hvilken setning som må endres.
+ */
+const checkSchema = z.discriminatedUnion("kind", [
+  z.object({
+    kind: z.literal("match"), claim: z.string(), match: z.string(),
+    score: z.string().optional(), attendance: z.number().int().nullable().optional(),
+  }).strict(),
+  z.object({
+    kind: z.literal("matches"), claim: z.string(), matchIds: z.array(z.string()).min(1),
+    record: z.string().regex(/^\d+-\d+-\d+$/).optional(), goals: z.string().regex(/^\d+-\d+$/).optional(),
+  }).strict(),
+  z.object({
+    kind: z.literal("event"), claim: z.string(), match: z.string(), personId: z.string(), minute: z.number().int(),
+    /** Standard er mål (også straffemål). */
+    event: z.enum(["goal", "red_card", "yellow_card", "substitution"]).default("goal"),
+  }).strict(),
+  z.object({
+    kind: z.literal("scorer"), claim: z.string(), personId: z.string(), matchIds: z.array(z.string()).min(1), goals: z.number().int(),
+  }).strict(),
+  z.object({
+    kind: z.literal("appearance"), claim: z.string(), personId: z.string(), match: z.string(),
+    role: z.enum(["start", "sub", "bench", "absent"]),
+  }).strict(),
+  z.object({
+    kind: z.literal("player"), claim: z.string(), personId: z.string(),
+    played: z.number().int().optional(), goals: z.number().int().optional(),
+    first: z.number().int().optional(), last: z.number().int().optional(), seasons: z.number().int().optional(),
+  }).strict(),
+  z.object({
+    kind: z.literal("standing"), claim: z.string(), season: z.number().int(), club: z.string(),
+    position: z.number().int().optional(), points: z.number().int().optional(),
+  }).strict(),
+  z.object({
+    kind: z.literal("seasonAttendance"), claim: z.string(), season: z.number().int(), average: z.number().int(),
+  }).strict(),
+  z.object({
+    kind: z.literal("averageAttendance"), claim: z.string(), matchIds: z.array(z.string()).min(1),
+    min: z.number().optional(), max: z.number().optional(),
+  }).strict(),
+  z.object({
+    kind: z.literal("noLossAfter"), claim: z.string(), season: z.number().int(), after: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
+  }).strict(),
+]);
+
+const storySchema = z.object({
+  /** Adressen: /historier/<slug>. */
+  slug: z.string().regex(/^[a-z0-9-]+$/),
+  title: z.string().min(1),
+  /** Tidsrommet historien gjelder, som det står over overskriften. */
+  period: z.string().min(1),
+  /** Datoen historien sorteres etter. */
+  date: z.string().regex(/^\d{4}(-\d{2}(-\d{2})?)?$/),
+  lede: z.string().min(1).max(400),
+  blocks: z.array(blockSchema).min(1),
+  checks: z.array(checkSchema).default([]),
+  /** Det arkivet ikke vet, eller der kildene og dataene spriker. */
+  limits: z.array(z.string().min(1)).default([]),
+}).strict();
+
+export type Story = z.infer<typeof storySchema>;
+export type StoryBlock = z.infer<typeof blockSchema>;
+export type StoryCheck = z.infer<typeof checkSchema>;
+
+/** `content/historier/`, enten bygget kjører fra apps/web eller fra roten. */
+export function storiesDir(): string {
+  const candidates = [resolve(process.cwd(), "content/historier"), resolve(process.cwd(), "apps/web/content/historier")];
+  return candidates.find((dir) => existsSync(dir)) ?? candidates[0]!;
+}
+
+export function loadStories(dir = storiesDir()): Story[] {
+  if (!existsSync(dir)) return [];
+  return readdirSync(dir)
+    .filter((file) => file.endsWith(".yaml"))
+    .map((file) => {
+      const parsed = storySchema.safeParse(parseArchiveYaml(readFileSync(join(dir, file), "utf8")));
+      if (!parsed.success) throw new Error(`${file}: ${parsed.error.issues.map((i) => `${i.path.join(".")}: ${i.message}`).join("; ")}`);
+      if (`${parsed.data.slug}.yaml` !== file) throw new Error(`${file}: filnavnet skal være slug + .yaml.`);
+      for (const block of parsed.data.blocks) {
+        if (block.type === "attendance" && Boolean(block.seasons) === (block.season !== undefined)) {
+          throw new Error(`${file}: tilskuerblokken «${block.caption}» skal ha enten seasons eller season.`);
+        }
+      }
+      return parsed.data;
+    })
+    .sort((a, b) => b.date.localeCompare(a.date));
+}
+
+export function getStory(slug: string): Story | undefined {
+  return loadStories().find((story) => story.slug === slug);
+}
+
+/** En bit løpende tekst: vanlig tekst eller en lenke inn i arkivet. */
+export type InlinePart = { text: string; href?: string };
+
+/** «[1–6 mot Skarbøvik](/kamp/…)» blir lenker, resten står som tekst. */
+export function parseInline(text: string): InlinePart[] {
+  const parts: InlinePart[] = [];
+  const pattern = /\[([^\]]+)\]\((\/[^)\s]*)\)/g;
+  let last = 0;
+  for (const match of text.matchAll(pattern)) {
+    if (match.index > last) parts.push({ text: text.slice(last, match.index) });
+    parts.push({ text: match[1]!, href: match[2]! });
+    last = match.index + match[0].length;
+  }
+  if (last < text.length) parts.push({ text: text.slice(last) });
+  return parts;
+}
+
+/** Alle arkivlenker i en historie, for testen. */
+export function storyLinks(story: Story): string[] {
+  const texts = [story.lede, ...story.limits, ...story.blocks.flatMap((block) =>
+    "text" in block ? [block.text, ...("body" in block && block.body ? [block.body] : [])] : [])];
+  return texts.flatMap((text) => parseInline(text).flatMap((part) => (part.href ? [part.href] : [])));
+}
+
+/** Alle ID-er en historie peker på, gruppert, for testen. */
+export function storyReferences(story: Story) {
+  const matches = new Set<string>();
+  const people = new Set<string>();
+  const observations = new Set<string>();
+  const sources = new Set<string>();
+  for (const block of story.blocks) {
+    if (block.type === "matches") block.matchIds.forEach((id) => matches.add(id));
+    if (block.type === "compare") block.rows.forEach((row) => row.matchIds.forEach((id) => matches.add(id)));
+    if (block.type === "player") people.add(block.personId);
+    if (block.type === "attendance") block.highlight?.forEach((h) => { if (typeof h === "string") matches.add(h); });
+    if ("observations" in block) block.observations?.forEach((id) => observations.add(id));
+    if ("sources" in block) block.sources?.forEach((ref) => sources.add(ref.sourceId));
+  }
+  for (const check of story.checks) {
+    if ("match" in check) matches.add(check.match);
+    if ("matchIds" in check) check.matchIds.forEach((id) => matches.add(id));
+    if ("personId" in check) people.add(check.personId);
+  }
+  return { matches: [...matches], people: [...people], observations: [...observations], sources: [...sources] };
+}
+
+// ---------------------------------------------------------------------------
+// Data fra arkivet
+
+export interface StoryMatch {
+  id: string;
+  date: string;
+  season: number;
+  competition: string;
+  stage: string | null;
+  round: number | null;
+  isHome: boolean;
+  opponent: string;
+  aafkScore: number | null;
+  opponentScore: number | null;
+  result: string | null;
+  decidedOnPenalties: boolean;
+  wonOnPenalties: boolean | null;
+  attendance: number | null;
+}
+
+interface MatchRow {
+  match_id: string; date: string; season: number; competition: string; stage: string | null; round: number | null;
+  is_home: number; opponent: string; aafk_score: number | null; opponent_score: number | null; result: string | null;
+  decided_on_penalties: number; won_on_penalties: number | null; attendance: number | null;
+}
+
+export function loadStoryMatches(db: DatabaseSync, ids: string[]): StoryMatch[] {
+  if (ids.length === 0) return [];
+  const rows = db.prepare(
+    `SELECT match_id, date, season, competition, stage, round, is_home, opponent, aafk_score, opponent_score, result,
+            decided_on_penalties, won_on_penalties, attendance
+       FROM matches WHERE match_id IN (${ids.map(() => "?").join(",")})`,
+  ).all(...ids) as unknown as MatchRow[];
+  const byId = new Map(rows.map((row) => [row.match_id, row]));
+  // Rekkefølgen i fila er rekkefølgen på siden; kamper som mangler, faller ut her og fanges av testen.
+  return ids.flatMap((id) => {
+    const row = byId.get(id);
+    return row ? [{
+      id, date: row.date, season: row.season, competition: row.competition, stage: row.stage, round: row.round,
+      isHome: row.is_home === 1, opponent: row.opponent, aafkScore: row.aafk_score, opponentScore: row.opponent_score,
+      result: row.result, decidedOnPenalties: row.decided_on_penalties === 1,
+      wonOnPenalties: row.won_on_penalties === null ? null : row.won_on_penalties === 1, attendance: row.attendance,
+    }] : [];
+  });
+}
+
+export interface MatchTotals { played: number; wins: number; draws: number; losses: number; goalsFor: number; goalsAgainst: number }
+
+export function matchTotals(matches: StoryMatch[]): MatchTotals {
+  const totals: MatchTotals = { played: 0, wins: 0, draws: 0, losses: 0, goalsFor: 0, goalsAgainst: 0 };
+  for (const match of matches) {
+    if (match.aafkScore === null || match.opponentScore === null) continue;
+    totals.played += 1;
+    if (match.result === "S") totals.wins += 1;
+    else if (match.result === "U") totals.draws += 1;
+    else if (match.result === "T") totals.losses += 1;
+    totals.goalsFor += match.aafkScore;
+    totals.goalsAgainst += match.opponentScore;
+  }
+  return totals;
+}
+
+export interface SeasonAttendance { season: number; average: number | null; tier: number | null; competition: string | null }
+
+/** Snittet på seriekampene hjemme, slik sesongsidene viser det. */
+export function loadSeasonAttendance(db: DatabaseSync, from: number, to: number): SeasonAttendance[] {
+  const rows = db.prepare(
+    `SELECT season, avg_home_attendance AS average, competition_tier AS tier, competition
+       FROM seasons WHERE competition_type = 'league' AND season BETWEEN ? AND ? ORDER BY season`,
+  ).all(from, to) as unknown as SeasonAttendance[];
+  return rows.map((row) => ({ ...row, average: row.average === null ? null : Math.round(row.average) }));
+}
+
+export function loadHomeMatches(db: DatabaseSync, season: number): StoryMatch[] {
+  const ids = (db.prepare("SELECT match_id FROM matches WHERE season = ? AND is_home = 1 AND neutral_venue = 0 ORDER BY date")
+    .all(season) as { match_id: string }[]).map((row) => row.match_id);
+  return loadStoryMatches(db, ids);
+}
+
+// ---------------------------------------------------------------------------
+// Kontrollene
+
+/** Spillertallene fra spillersiden, gitt utenfra så testen og siden regner likt. */
+export type PlayerTotalsFor = (personId: string) => { played: number; goals: number; first: number | null; last: number | null; seasons: number };
+
+const dash = (s: string) => s.replace(/[–-]/g, "-");
+
+/** Kjører kontrollene og returnerer påstandene som ikke holder, med hva arkivet sier. */
+export function runChecks(db: DatabaseSync, story: Story, playerTotals: PlayerTotalsFor): string[] {
+  const failures: string[] = [];
+  const fail = (check: StoryCheck, actual: string) => failures.push(`${story.slug}: «${check.claim}» – arkivet sier ${actual}`);
+  for (const check of story.checks) {
+    switch (check.kind) {
+      case "match": {
+        const [m] = loadStoryMatches(db, [check.match]);
+        if (!m) { fail(check, "at kampen ikke finnes"); break; }
+        if (check.score !== undefined && dash(check.score) !== `${m.aafkScore}-${m.opponentScore}`) fail(check, `${m.aafkScore}–${m.opponentScore}`);
+        if (check.attendance !== undefined && check.attendance !== m.attendance) fail(check, `${m.attendance ?? "ingen"} tilskuere`);
+        break;
+      }
+      case "matches": {
+        const matches = loadStoryMatches(db, check.matchIds);
+        const t = matchTotals(matches);
+        if (matches.length !== check.matchIds.length) fail(check, `${matches.length} av ${check.matchIds.length} kamper`);
+        if (check.record && check.record !== `${t.wins}-${t.draws}-${t.losses}`) fail(check, `${t.wins}-${t.draws}-${t.losses}`);
+        if (check.goals && check.goals !== `${t.goalsFor}-${t.goalsAgainst}`) fail(check, `${t.goalsFor}-${t.goalsAgainst}`);
+        break;
+      }
+      case "event": {
+        const types = check.event === "goal" ? ["goal", "penalty_goal"] : [check.event];
+        const row = db.prepare(
+          `SELECT 1 FROM match_events WHERE match_id = ? AND person_id = ? AND minute = ? AND team = 'aafk'
+             AND event_type IN (${types.map(() => "?").join(",")})`,
+        ).get(check.match, check.personId, check.minute, ...types);
+        if (!row) fail(check, "at hendelsen ikke står slik");
+        break;
+      }
+      case "scorer": {
+        const row = db.prepare(
+          `SELECT count(*) AS n FROM match_events WHERE person_id = ? AND team = 'aafk' AND event_type IN ('goal','penalty_goal')
+             AND match_id IN (${check.matchIds.map(() => "?").join(",")})`,
+        ).get(check.personId, ...check.matchIds) as { n: number };
+        if (row.n !== check.goals) fail(check, `${row.n} mål`);
+        break;
+      }
+      case "appearance": {
+        const row = db.prepare("SELECT role FROM core_appearances WHERE match_id = ? AND person_id = ?")
+          .get(check.match, check.personId) as { role: string } | undefined;
+        const role = row?.role ?? "absent";
+        if (role !== check.role) fail(check, `rollen ${role}`);
+        break;
+      }
+      case "player": {
+        const t = playerTotals(check.personId);
+        if (check.played !== undefined && t.played !== check.played) fail(check, `${t.played} kamper`);
+        if (check.goals !== undefined && t.goals !== check.goals) fail(check, `${t.goals} mål`);
+        if (check.first !== undefined && t.first !== check.first) fail(check, `første sesong ${t.first}`);
+        if (check.last !== undefined && t.last !== check.last) fail(check, `siste sesong ${t.last}`);
+        if (check.seasons !== undefined && t.seasons !== check.seasons) fail(check, `${t.seasons} sesonger`);
+        break;
+      }
+      case "standing": {
+        const row = db.prepare("SELECT position, points FROM standings WHERE season = ? AND club_id = ?")
+          .get(check.season, check.club) as { position: number; points: number } | undefined;
+        if (!row) { fail(check, "ingen tabellplass"); break; }
+        if (check.position !== undefined && row.position !== check.position) fail(check, `${row.position}. plass`);
+        if (check.points !== undefined && row.points !== check.points) fail(check, `${row.points} poeng`);
+        break;
+      }
+      case "seasonAttendance": {
+        const [row] = loadSeasonAttendance(db, check.season, check.season);
+        if (row?.average !== check.average) fail(check, `snitt ${row?.average ?? "ukjent"}`);
+        break;
+      }
+      case "averageAttendance": {
+        const matches = loadStoryMatches(db, check.matchIds).filter((m) => m.attendance !== null);
+        if (matches.length !== check.matchIds.length) { fail(check, "at noen av kampene mangler tilskuertall"); break; }
+        const average = matches.reduce((sum, m) => sum + m.attendance!, 0) / matches.length;
+        if ((check.min !== undefined && average < check.min) || (check.max !== undefined && average > check.max)) fail(check, `snitt ${Math.round(average)}`);
+        break;
+      }
+      case "noLossAfter": {
+        const row = db.prepare("SELECT match_id FROM matches WHERE season = ? AND date > ? AND result = 'T' AND decided_on_penalties = 0 LIMIT 1")
+          .get(check.season, check.after) as { match_id: string } | undefined;
+        if (row) fail(check, `tap i ${row.match_id}`);
+        break;
+      }
+    }
+  }
+  return failures;
+}
