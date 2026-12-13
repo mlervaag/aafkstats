@@ -1,0 +1,62 @@
+id: 1978-08-10-aalesunds-fk-west-ham-united
+date: 1978-08-10
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1978
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: west-ham-united
+  score: 4
+  halfTimeScore: 2
+venueId: kramyra-stadion
+neutralVenue: false
+attendance: 2500
+events:
+  - type: goal
+    team: away
+    player: Bryan Robson
+  - minute: 40
+    type: goal
+    team: away
+    player: Alan Taylor
+  - minute: 71
+    type: goal
+    team: away
+    player: David Cross
+  - minute: 76
+    type: goal
+    team: away
+    player: David Cross
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/12f15182608b092b20b3f1a9bdc8d11f?page=0
+    date: 1978-08-11
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/12f15182608b092b20b3f1a9bdc8d11f?page=0
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - events
+      - externalReports
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+    note: "Lest i faksimile av Sunnmørsposten 11.8.1978 s. 1 og 7 (skann 1 og 6) hos Nasjonalbiblioteket 13. desember 2026. West Ham slo AaFK 4–0 på Kråmyra torsdag 10. august foran 2500. «Pop» Robson scoret 1–0 på innlegg fra Trevor Brooking, Alan Taylor gjorde 2–0 fem minutter før pause, og David Cross scoret etter 71 og 76 minutter. Bobby Gould spilte for AaFK. Dommertrioen var Terje, Bjørn og Dagfinn Ruud Olsen; hvem som dømte står ikke klart. Ingen avistekst er lagret."
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
