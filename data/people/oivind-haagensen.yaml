@@ -39,7 +39,7 @@ roles:
         note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year)."
       - sourceId: vi-er-75-ar-1989-aff6
         page: "8"
-        fields: &a1
+        fields: &id001
           - title
           - from
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
@@ -50,8 +50,13 @@ roles:
           - from
           - to
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+        fields:
+          - title
+          - from
+        note: Lista «Klubbens oppmenn», skann 5. Kontrollert mot faksimile 13.12.2026.
+    note: "Kontrollert på nytt 13.12.2026 mot sida i kilden. 80-årsboka: oppmann 1940/45/49/51."
   - id: oppmann-1945
     category: sporting_staff
     title: Oppmann
@@ -66,13 +71,13 @@ roles:
         note: "Lest maskinelt fra fulltekstsøkets kontekst (regel: name_then_role)."
       - sourceId: medlemsblad-for-aalesunds-fotb-1954-cd1c
         page: "74"
-        fields: &a2
+        fields: &id002
           - title
           - from
         note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year)."
       - sourceId: vi-er-75-ar-1989-aff6
         page: "8"
-        fields: *a1
+        fields: *id001
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
       - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
         page: "27"
@@ -81,8 +86,13 @@ roles:
           - from
           - to
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+        fields:
+          - title
+          - from
+        note: Lista «Klubbens oppmenn», skann 5. Kontrollert mot faksimile 13.12.2026.
+    note: "Kontrollert på nytt 13.12.2026 mot sida i kilden. 80-årsboka: oppmann 1940/45/49/51."
   - id: a-lagsspiller-1930-1949
     category: player
     title: A-lagsspiller
@@ -98,7 +108,6 @@ roles:
   - id: oppmann-1951
     category: sporting_staff
     title: Oppmann
-    body: Sportsutvalget
     from: "1951"
     to: null
     sources:
@@ -110,11 +119,11 @@ roles:
         note: "Lest maskinelt fra spalte 2 på siden (regel: name_then_role)."
       - sourceId: medlemsblad-for-aalesunds-fotb-1954-cd1c
         page: "74"
-        fields: *a2
+        fields: *id002
         note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year)."
       - sourceId: vi-er-75-ar-1989-aff6
         page: "8"
-        fields: *a1
+        fields: *id001
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
       - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
         page: "27"
@@ -125,9 +134,13 @@ roles:
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
       - sourceId: medlemsblad-for-aalesunds-fotb-1951-b0e6
         page: "45"
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden. Trakk seg som oppmann våren 1951 (nr. 3 s. 35), men er oppført som
-      oppmann igjen i styreoversikten sommeren 1951 (nr. 4 s. 45).
+      - sourceId: medlemsblad-for-aalesunds-fotb-1951-b0e6
+        page: "48"
+        fields:
+          - title
+          - from
+        note: Styrelista 1951 og notisen om at han fortsetter som oppmann. Lest fra OCR 13.12.2026.
+    note: Kontrollert på nytt 13.12.2026 mot sida i kilden. Oppmann i hovedstyret 1951, ikke i sportsutvalget. Trakk seg som oppmann våren 1951 (nr. 3 s. 35), men er oppført som oppmann igjen i styreoversikten sommeren 1951 (nr. 4 s. 45).
   - id: trener-1955
     category: coach
     title: Trener
@@ -139,8 +152,7 @@ roles:
         fields:
           - title
           - from
-        note: "Lest maskinelt fra spalte 1 på siden (regel: year_row). Manuelt
-          verifisert."
+        note: "Lest maskinelt fra spalte 1 på siden (regel: year_row). Manuelt verifisert."
       - sourceId: medlemsblad-for-aalesunds-fotb-1955-8ccc
         page: "64"
         fields:
@@ -185,8 +197,7 @@ roles:
         fields:
           - title
           - from
-        note: "Lest maskinelt fra spalte 2 på siden (regel: name_then_year). Manuelt
-          verifisert."
+        note: "Lest maskinelt fra spalte 2 på siden (regel: name_then_year). Manuelt verifisert."
   - id: oppmann-1949
     category: sporting_staff
     title: Oppmann
@@ -195,11 +206,11 @@ roles:
     sources:
       - sourceId: medlemsblad-for-aalesunds-fotb-1954-cd1c
         page: "74"
-        fields: *a2
+        fields: *id002
         note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year)."
       - sourceId: vi-er-75-ar-1989-aff6
         page: "8"
-        fields: *a1
+        fields: *id001
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
       - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
         page: "27"
@@ -230,8 +241,7 @@ sources:
   - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
     page: "27"
     fields: []
-    note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
-      Manuelt verifisert.
+    note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret. Manuelt verifisert.
   - sourceId: medlemsblad-for-aalesunds-fotb-1950-37d9
     page: "12"
     fields: []
@@ -368,13 +378,13 @@ coachSpells:
 matchEvents:
   - match: 1945-09-02-kfk-aalesunds-fk
     event: 2
-    name: "Hågensen"
-    basis: "Eneste Hågensen i klubben 1945; kjent med fullt navn 1943, 1944, 1945, 1946 og 1947"
+    name: Hågensen
+    basis: Eneste Hågensen i klubben 1945; kjent med fullt navn 1943, 1944, 1945, 1946 og 1947
   - match: 1947-08-24-aalesunds-fk-nordlandet
     event: 2
-    name: "Hågensen"
-    basis: "Eneste Hågensen i klubben 1948; kjent med fullt navn 1945, 1946, 1947, 1948 og 1949"
+    name: Hågensen
+    basis: Eneste Hågensen i klubben 1948; kjent med fullt navn 1945, 1946, 1947, 1948 og 1949
   - match: 1948-10-17-herd-aalesunds-fk
     event: 1
-    name: "Hågensen"
-    basis: "Eneste Hågensen i klubben 1949; kjent med fullt navn 1945, 1946, 1947, 1948 og 1949"
+    name: Hågensen
+    basis: Eneste Hågensen i klubben 1949; kjent med fullt navn 1945, 1946, 1947, 1948 og 1949

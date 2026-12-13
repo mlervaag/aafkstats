@@ -1,45 +1,6 @@
 id: einar-with
 name: Einar With
 roles:
-  - id: nestformann-1949
-    category: board
-    title: Nestformann
-    from: "1949"
-    to: null
-    sources:
-      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
-        page: "13"
-        fields:
-          - title
-          - from
-        note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year)."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte siden.
-  - id: oppmann-1949
-    category: sporting_staff
-    title: Oppmann
-    from: "1949"
-    to: null
-    sources:
-      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
-        page: "13"
-        fields:
-          - title
-          - from
-        note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year)."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte siden.
-  - id: trener-1949
-    category: coach
-    title: Trener
-    from: "1949"
-    to: null
-    sources:
-      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
-        page: "13"
-        fields:
-          - title
-          - from
-        note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year)."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte siden.
   - id: trener-1978
     category: coach
     title: Trener
@@ -52,7 +13,13 @@ roles:
           - title
           - from
         note: "Lest maskinelt fra spalte 1 på siden (regel: year_row). Manuelt verifisert."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte siden.
+      - sourceId: tango-siden-1914-2013-806b
+        page: "349"
+        fields:
+          - title
+          - from
+        note: Trenerlista 1955–2013, skann 349 (trykt s. 351). Kontrollert mot faksimile 13.12.2026.
+    note: "Kontrollert på nytt 13.12.2026 mot sida i kilden. Trenerlista: 1978 Einar With/Bobby Gould."
   - id: formann-1985-1987
     category: board
     title: Formann
@@ -98,6 +65,18 @@ roles:
       - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
         page: "79"
     note: AaFKs første juniorlandslagsspiller. Debuterte mot Danmark i 1961.
+  - id: trener-1979
+    category: coach
+    title: Trener
+    from: "1979"
+    to: "1979"
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "349"
+        fields:
+          - title
+          - from
+        note: Trenerlista 1955–2013, skann 349 (trykt s. 351). Kontrollert mot faksimile 13.12.2026.
 sources:
   - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
     page: "27"
@@ -152,5 +131,5 @@ coachSpells:
 matchEvents:
   - match: 1962-04-17-aalesunds-fk-aksla
     event: 6
-    name: "With"
-    basis: "Eneste With i klubben 1962; kjent med fullt navn 1961, 1962, 1963, 1964 og 1968"
+    name: With
+    basis: Eneste With i klubben 1962; kjent med fullt navn 1961, 1962, 1963, 1964 og 1968

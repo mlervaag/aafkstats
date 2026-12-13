@@ -19,20 +19,6 @@ roles:
           - title
           - to
     note: Ledet banekomiteen og dugnadsarbeidet for Kråmyra klubbhus.
-  - id: sekretaer-1962
-    category: administration
-    title: Sekretær
-    body: Guttegruppen
-    from: "1962"
-    to: null
-    sources:
-      - sourceId: medlemsblad-for-aalesunds-fotb-1963-400c
-        page: "24"
-        fields:
-          - title
-          - from
-        note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name)."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte siden.
   - id: formann-1965-1966
     category: board
     title: Formann
@@ -70,16 +56,13 @@ roles:
         fields:
           - title
           - from
-        note: Samtidig bekreftelse for 1965. Formannen åpnet det ordinære årsmøtet
-          21. november 1965 i Klubbhuset på Kråmyra.
+        note: Samtidig bekreftelse for 1965. Formannen åpnet det ordinære årsmøtet 21. november 1965 i Klubbhuset på Kråmyra.
       - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
         page: "43"
         fields:
           - title
           - to
-        note: >-
-          Samtidig bekreftelse for 1966. Valglista fra samme årsmøte fører
-          «Formann: Rolf Annaniassen» for arbeidsåret 1966.
+        note: "Samtidig bekreftelse for 1966. Valglista fra samme årsmøte fører «Formann: Rolf Annaniassen» for arbeidsåret 1966."
   - id: gullmerkeinnehaver-1976
     category: honorary
     title: Gullmerkeinnehaver
@@ -108,6 +91,19 @@ roles:
       - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
         page: "5"
     note: Valgt til sekretær i Hovedstyret på årsmøtet 26. november 1961 for sesongen 1962.
+  - id: sekretaer-hovedstyret-1963
+    category: board
+    title: Sekretær
+    body: Hovedstyret
+    from: "1963"
+    to: "1963"
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1963-400c
+        page: "24"
+        fields:
+          - title
+          - from
+        note: "Styrelista: sekretær Rolf Annaniassen. Lest fra OCR 13.12.2026."
 sources:
   - sourceId: aalesunds-fotballklubb-1914-50-1964-3815
     page: "3"

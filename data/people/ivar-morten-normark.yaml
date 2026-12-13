@@ -19,10 +19,14 @@ roles:
         fields:
           - title
           - from
-        note: "Lest maskinelt fra fulltekstsøkets kontekst (regel: year_row). Manuelt
-          verifisert."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
+        note: "Lest maskinelt fra fulltekstsøkets kontekst (regel: year_row). Manuelt verifisert."
+      - sourceId: tango-siden-1914-2013-806b
+        page: "349"
+        fields:
+          - title
+          - from
+        note: Trenerlista 1955–2013, skann 349 (trykt s. 351). Kontrollert mot faksimile 13.12.2026.
+    note: "Kontrollert på nytt 13.12.2026 mot sida i kilden. Trenerlista: 2001–2005 Ivar Morten Normark."
   - id: trener-2003
     category: coach
     title: Trener
@@ -34,10 +38,14 @@ roles:
         fields:
           - title
           - from
-        note: "Lest maskinelt fra fulltekstsøkets kontekst (regel: year_row). Manuelt
-          verifisert."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
+        note: "Lest maskinelt fra fulltekstsøkets kontekst (regel: year_row). Manuelt verifisert."
+      - sourceId: tango-siden-1914-2013-806b
+        page: "349"
+        fields:
+          - title
+          - from
+        note: Trenerlista 1955–2013, skann 349 (trykt s. 351). Kontrollert mot faksimile 13.12.2026.
+    note: Kontrollert på nytt 13.12.2026 mot sida i kilden. Trenerlista.
   - id: trener-2004
     category: coach
     title: Trener
@@ -49,10 +57,14 @@ roles:
         fields:
           - title
           - from
-        note: "Lest maskinelt fra fulltekstsøkets kontekst (regel: year_row). Manuelt
-          verifisert."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
+        note: "Lest maskinelt fra fulltekstsøkets kontekst (regel: year_row). Manuelt verifisert."
+      - sourceId: tango-siden-1914-2013-806b
+        page: "349"
+        fields:
+          - title
+          - from
+        note: Trenerlista 1955–2013, skann 349 (trykt s. 351). Kontrollert mot faksimile 13.12.2026.
+    note: Kontrollert på nytt 13.12.2026 mot sida i kilden. Trenerlista.
   - id: trener-2005
     category: coach
     title: Trener
@@ -64,10 +76,14 @@ roles:
         fields:
           - title
           - from
-        note: "Lest maskinelt fra fulltekstsøkets kontekst (regel: year_row). Manuelt
-          verifisert."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
+        note: "Lest maskinelt fra fulltekstsøkets kontekst (regel: year_row). Manuelt verifisert."
+      - sourceId: tango-siden-1914-2013-806b
+        page: "349"
+        fields:
+          - title
+          - from
+        note: Trenerlista 1955–2013, skann 349 (trykt s. 351). Kontrollert mot faksimile 13.12.2026.
+    note: Kontrollert på nytt 13.12.2026 mot sida i kilden. Trenerlista.
   - id: sportslig-leder-2004
     category: sporting_staff
     title: Sportslig leder
@@ -80,6 +96,18 @@ roles:
           - title
           - from
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
+  - id: trener-2002
+    category: coach
+    title: Trener
+    from: "2002"
+    to: "2002"
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "349"
+        fields:
+          - title
+          - from
+        note: Trenerlista 1955–2013, skann 349 (trykt s. 351). Kontrollert mot faksimile 13.12.2026.
 providers:
   - providerId: wikipedia
     url: https://no.wikipedia.org/w/index.php?title=Aalesunds%20Fotballklubb&oldid=25869346
