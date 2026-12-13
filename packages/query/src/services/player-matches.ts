@@ -1,4 +1,5 @@
 import { all, open } from "@aafkstats/db";
+import { shootoutOf, type Shootout } from "./shootout.js";
 
 /**
  * Hva spilleren gjorde i kampen, så langt kildene sier det.
@@ -40,6 +41,8 @@ export interface PlayerMatch {
   aafkScore: number | null;
   opponentScore: number | null;
   result: string | null;
+  /** Avgjort på straffer: resultatet står som uavgjort, men AaFK vant eller tapte konkurransen. */
+  shootout: Shootout;
   role: PlayerMatchRole;
   /** Kampen har en kjent AaFK-oppstilling. Før 1982 har de fleste ikke det. */
   lineupKnown: boolean;
@@ -82,6 +85,8 @@ interface MatchRow {
   opponent_score: number | null;
   result: string | null;
   url: string;
+  decided_on_penalties: number | null;
+  won_on_penalties: number | null;
 }
 
 interface EventRow {
@@ -179,7 +184,8 @@ export function getPlayerMatches(who: PlayerIdentity): PlayerMatch[] {
     const matches = all<MatchRow>(
       db,
       `SELECT match_id, date, season, competition, competition_id, competition_type, is_home,
-              opponent, opponent_club_id, aafk_score, opponent_score, result, url
+              opponent, opponent_club_id, aafk_score, opponent_score, result, url,
+              decided_on_penalties, won_on_penalties
          FROM matches
         WHERE match_id IN (SELECT value FROM json_each(?))
         ORDER BY date, match_id`,
@@ -224,6 +230,7 @@ export function getPlayerMatches(who: PlayerIdentity): PlayerMatch[] {
         aafkScore: match.aafk_score,
         opponentScore: match.opponent_score,
         result: match.result,
+        shootout: shootoutOf(match.decided_on_penalties, match.won_on_penalties),
         role,
         lineupKnown: withLineup.has(match.match_id),
         subOn: on?.minute ?? null,

@@ -29,6 +29,7 @@ import {
 } from "@/lib/player-career";
 import { ShareButton } from "@/components/ShareButton";
 import styles from "./PlayerCareer.module.css";
+import { ResultBadge } from "@/components/ResultBadge";
 
 /**
  * Kampene til en spiller: nøkkeltall, sesongstripe, filtre og kamplista.
@@ -440,8 +441,8 @@ function MatchRow({ match }: { match: PlayerMatch }) {
           <span className={`small muted ${styles.competition}`}>{match.competition}</span>
         </span>
         <span className={styles.score}>
-          {match.result ? <span className={`result-badge result-${match.result}`}>{match.result}</span> : null}
-          <span className="score num">{score}</span>
+          <ResultBadge result={match.result} shootout={match.shootout} />
+          <span className="score num">{score}{match.shootout ? <span className="score-qualifier"> str.</span> : null}</span>
         </span>
         <span className={styles.role}>
           <span>{roleText(match)}</span>

@@ -72,8 +72,10 @@ export function longestUnbeaten(matches: CoachMatch[]): UnbeatenRun | null {
   let best: UnbeatenRun | null = null;
   let current = null as UnbeatenRun | null;
   for (const match of matches) {
-    // En kamp avgjort på straffer står som uavgjort, slik serietabellene teller den.
-    if (match.result === "T") {
+    // Samme regel som rekkene på motstandersidene: en straffekamp står som
+    // uavgjort i tellingen, men et straffetap avbryter en rekke uten tap. AaFK
+    // røk ut av cupen, og «ubeseiret» ville sagt noe annet.
+    if (match.result === "T" || (match.decidedOnPenalties && !match.wonOnPenalties)) {
       current = null;
       continue;
     }

@@ -18,6 +18,8 @@ import {
   type CoachMatch,
 } from "@/lib/coach-career";
 import styles from "./CoachCareer.module.css";
+import { ResultBadge } from "@/components/ResultBadge";
+import { shootoutFrom } from "@/lib/score";
 
 /**
  * Kampene til en trener: sesongstripe, filtre og kamplista.
@@ -163,7 +165,7 @@ export function CoachMatchLog({ matches, prefix = "" }: { matches: CoachMatch[];
                       <span className="small muted">{match.competition}{match.decidedOnPenalties ? ` · ${match.wonOnPenalties ? "vant" : "tapte"} på straffer` : ""}</span>
                     </span>
                     <span className={styles.score}>
-                      {match.result ? <span className={`result-badge result-${match.result}`}>{match.result}</span> : null}
+                      <ResultBadge result={match.result} shootout={shootoutFrom(match)} />
                       <span className="score num">{scoreText(match)}</span>
                     </span>
                     <span className={match.basis === "period" ? styles.tagPeriod : styles.tag}>{BASIS_LABELS[match.basis]}</span>

@@ -1,5 +1,6 @@
 import { PLAYED_SQL, all, open, type Db } from "@aafkstats/db";
 import { RECORD_COMPETITION_TYPES, longestRun, playerUrls, type RecordMatch } from "./records.js";
+import { shootoutOf, type Shootout } from "./shootout.js";
 
 /**
  * Historien mot én motstander, utover totalen.
@@ -81,6 +82,8 @@ interface Row {
   result: "S" | "U" | "T";
   competition: string;
   url: string;
+  decided_on_penalties: number | null;
+  won_on_penalties: number | null;
 }
 
 const MIN_STREAK = 3;
@@ -96,6 +99,7 @@ function toMatch(row: Row): RecordMatch {
     opponentScore: row.opponent_score,
     competition: row.competition,
     url: row.url,
+    shootout: shootoutOf(row.decided_on_penalties, row.won_on_penalties),
   };
 }
 
@@ -112,18 +116,40 @@ function add(tally: Tally, row: Pick<Row, "result" | "aafk_score" | "opponent_sc
   tally.goalsAgainst += row.opponent_score;
 }
 
+/**
+ * Kampens resultat slik rekkene leser det. «SP» og «TP» er uavgjort avgjort på
+ * straffer, vunnet og tapt.
+ *
+ * I tellingen (seire, uavgjort, tap) står en straffekamp som uavgjort. I en
+ * rekke kan den ikke det: AaFK slo Brann ut av NM på straffer i 2002, og da er
+ * «17 kamper på rad uten seier» fra 1917 til 2007 feil i alt annet enn
+ * teknisk forstand. Regelen er derfor at en straffeseier avbryter en rekke uten
+ * seier og en straffetap en rekke uten tap. Den forlenger ingen rekke med
+ * seire eller tap på rad, for den var ikke en seier eller et tap på banen.
+ */
+export type StreakResult = "S" | "U" | "T" | "SP" | "TP";
+
+export const STREAK_HOLDS: Record<OpponentStreak["kind"], (r: string) => boolean> = {
+  wins: (r) => r === "S",
+  losses: (r) => r === "T",
+  unbeaten: (r) => r !== "T" && r !== "TP",
+  winless: (r) => r !== "S" && r !== "SP",
+};
+
+export function streakResult(result: "S" | "U" | "T", shootout: Shootout): StreakResult {
+  if (result === "U" && shootout === "won") return "SP";
+  if (result === "U" && shootout === "lost") return "TP";
+  return result;
+}
+
 /** Rekka som pågår ved slutten av lista: lengste av «uten tap», «uten seier» som holder på siste kamp. */
 export function currentRunOf(results: string[]): { kind: OpponentStreak["kind"]; length: number } | null {
   if (results.length === 0) return null;
-  const tests: [OpponentStreak["kind"], (r: string) => boolean][] = [
-    ["wins", (r) => r === "S"],
-    ["losses", (r) => r === "T"],
-    ["unbeaten", (r) => r !== "T"],
-    ["winless", (r) => r !== "S"],
-  ];
   // Det mest presise vilkåret som gir en rekke på minst tre vinner: tre strake
   // seire sier mer enn tre kamper uten tap.
-  for (const [kind, holds] of tests) {
+  const kinds: OpponentStreak["kind"][] = ["wins", "losses", "unbeaten", "winless"];
+  for (const kind of kinds) {
+    const holds = STREAK_HOLDS[kind];
     let length = 0;
     for (let i = results.length - 1; i >= 0 && holds(results[i]!); i--) length += 1;
     if (length >= MIN_STREAK) return { kind, length };
@@ -135,7 +161,8 @@ export function computeOpponentInsights(db: Db, clubId: string): OpponentInsight
   const rows = all<Row>(
     db,
     `SELECT m.match_id, m.date, m.season, m.opponent, m.is_home, m.neutral_venue,
-            m.aafk_score, m.opponent_score, m.result, m.competition, m.url
+            m.aafk_score, m.opponent_score, m.result, m.competition, m.url,
+            m.decided_on_penalties, m.won_on_penalties
        FROM matches m
       WHERE m.opponent_club_id = ? AND ${PLAYED_M} AND ${COUNTING_SQL} AND m.result IS NOT NULL
       ORDER BY m.date, m.match_id`,
@@ -161,7 +188,7 @@ export function computeOpponentInsights(db: Db, clubId: string): OpponentInsight
   const biggestWin = pick((a, b) => margin(a) > margin(b) || (margin(a) === margin(b) && a.aafk_score > b.aafk_score), (r) => margin(r) > 0);
   const biggestDefeat = pick((a, b) => margin(a) < margin(b) || (margin(a) === margin(b) && a.opponent_score > b.opponent_score), (r) => margin(r) < 0);
 
-  const results = rows.map((r) => r.result);
+  const results = rows.map((r) => streakResult(r.result, shootoutOf(r.decided_on_penalties, r.won_on_penalties)));
   const streak = (kind: OpponentStreak["kind"], holds: (r: string) => boolean): OpponentStreak | null => {
     const found = longestRun(results, holds);
     if (found === null || found.to - found.from + 1 < MIN_STREAK) return null;
@@ -212,8 +239,8 @@ export function computeOpponentInsights(db: Db, clubId: string): OpponentInsight
     neutral,
     biggestWin: biggestWin ? toMatch(biggestWin) : null,
     biggestDefeat: biggestDefeat ? toMatch(biggestDefeat) : null,
-    longestUnbeaten: streak("unbeaten", (r) => r !== "T"),
-    longestWinless: streak("winless", (r) => r !== "S"),
+    longestUnbeaten: streak("unbeaten", STREAK_HOLDS.unbeaten),
+    longestWinless: streak("winless", STREAK_HOLDS.winless),
     currentRun,
     topScorers: scorers
       // Én scoring er ingen toppliste.

@@ -49,10 +49,13 @@ export default async function Image({ params }: { params: ParamsArg }) {
           {matches.map((m) => (
             <div key={m.matchId} style={{ display: "flex", alignItems: "center", gap: 20, padding: "10px 0", borderBottom: `1px solid ${OG.line}` }}>
               <span style={{ width: 84, fontFamily: SERIF, fontWeight: 700, fontSize: 34 }}>{m.date.slice(0, 4)}</span>
-              <div style={{ width: 14, height: 30, borderRadius: 2, background: m.result ? RESULT_COLOR[m.result] : OG.line }} />
+              {/* Avgjort på straffer: åpen stolpe i vinnerens farge, som merket på sidene. */}
+              <div style={m.shootout
+                ? { width: 14, height: 30, borderRadius: 2, border: `3px solid ${m.shootout === "won" ? OG.win : OG.loss}` }
+                : { width: 14, height: 30, borderRadius: 2, background: m.result ? RESULT_COLOR[m.result] : OG.line }} />
               <span style={{ width: 110, fontSize: 32, fontWeight: 700 }}>{`${m.aafkScore}–${m.opponentScore}`}</span>
               <span style={{ fontSize: 27, color: OG.ink }}>{`${m.isHome ? "hjemme mot" : "borte mot"} ${m.opponent}`}</span>
-              <span style={{ fontSize: 22, color: OG.muted }}>{m.stage ? `${m.competition} · ${m.stage}` : m.competition}</span>
+              <span style={{ fontSize: 22, color: OG.muted }}>{[m.competition, m.stage, m.shootout ? `${m.shootout === "won" ? "vant" : "tapte"} på straffer` : null].filter(Boolean).join(" · ")}</span>
             </div>
           ))}
         </div>

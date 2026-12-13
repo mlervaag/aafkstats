@@ -1,7 +1,8 @@
 import type { ArchiveMatch } from "@/lib/archive";
 import { formatDateShort } from "@/lib/date";
-import { readableScore } from "@/lib/score";
+import { readableScore, shootoutFrom } from "@/lib/score";
 import { NewspaperArticleBadge } from "./NewspaperArticleBadge";
+import { ResultBadge } from "./ResultBadge";
 
 export function MatchList({ matches }: { matches: ArchiveMatch[] }) {
   return (
@@ -18,7 +19,7 @@ export function MatchList({ matches }: { matches: ArchiveMatch[] }) {
                     spilt får ikke et tomt merke i stedet — da ville raden sett ut
                     som en kamp vi mangler noe om. */}
                 {match.result
-                  ? <span className={`result-badge result-${match.result}`}>{match.result}</span>
+                  ? <ResultBadge result={match.result} shootout={shootoutFrom(match)} />
                   : upcoming
                     ? <span className="result-badge result-upcoming" aria-hidden="true">·</span>
                     : null}

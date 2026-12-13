@@ -122,7 +122,7 @@ function match(overrides: Partial<PlayerMatch>): PlayerMatch {
   return {
     matchId: "m", url: "/kamp/m", date: "2008-05-01", season: 2008, competition: "Tippeligaen",
     competitionId: "eliteserien", competitionType: "league", isHome: true, opponent: "Molde",
-    opponentClubId: "molde-fk", aafkScore: 1, opponentScore: 0, result: "S", role: "start", lineupKnown: true,
+    opponentClubId: "molde-fk", aafkScore: 1, opponentScore: 0, result: "S", shootout: null, role: "start", lineupKnown: true,
     subOn: null, subOff: null, goals: [], ownGoals: [], assists: [], yellowCards: [], redCards: [],
     ...overrides,
   };
