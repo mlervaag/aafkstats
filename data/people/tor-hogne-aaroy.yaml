@@ -1,6 +1,7 @@
 id: tor-hogne-aaroy
 name: Tor Hogne Aarøy
 birthDate: "1977-03-20"
+birthPlace: "Ålesund"
 names: []
 nationality: Norge
 wikidata: Q167167
@@ -25,6 +26,12 @@ providers:
     fields:
       - wikidata
     note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Tor_Hogne_Aarøy
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
 sources:
   - sourceId: nff-fotballboka-2007
     page: "66"

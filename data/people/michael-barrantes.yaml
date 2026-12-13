@@ -1,5 +1,7 @@
 id: michael-barrantes
 name: Michael Barrantes
+birthDate: "1983-10-04"
+birthPlace: "San José, Costa Rica"
 names: []
 nationality: Costa Rica
 position: midtbane
@@ -23,6 +25,12 @@ providers:
     fields:
       - wikidata
     note: Bare ID-en. Dataene bak den er CC0, men de hentes ikke hit.
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Michael_Barrantes
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
 wikidata: Q2725258
 sources: []
 conflicts: []

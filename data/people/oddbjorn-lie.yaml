@@ -1,5 +1,7 @@
 id: oddbjorn-lie
 name: Oddbjørn Lie
+birthDate: "1987-08-31"
+birthPlace: "Ålesund"
 names: []
 nationality: Norge
 position: forsvar
@@ -57,6 +59,12 @@ providers:
     fields:
       - wikidata
     note: Bare ID-en. Dataene bak den er CC0, men de hentes ikke hit.
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Oddbjørn_Lie
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
 sources:
   - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
     page: "30"

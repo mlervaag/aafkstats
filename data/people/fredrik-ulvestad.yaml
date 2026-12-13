@@ -1,5 +1,7 @@
 id: fredrik-ulvestad
 name: Fredrik Ulvestad
+birthDate: "1992-06-17"
+birthPlace: "Ålesund"
 names: []
 nationality: Norge
 position: midtbane
@@ -17,6 +19,12 @@ providers:
       - nationality
       - wikidata
     note: Fakta fra spillerprofilens infoboks og sideegenskaper. Artikkelteksten er ikke gjengitt.
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Fredrik_Ulvestad
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
 sources: []
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.

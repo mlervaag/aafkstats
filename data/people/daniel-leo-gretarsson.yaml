@@ -1,5 +1,7 @@
 id: daniel-leo-gretarsson
 name: Daníel Leó Grétarsson
+birthDate: "1995-10-02"
+birthPlace: "Keflavík, Island"
 names:
   - Daniel Gretarsson
 nationality: Island
@@ -31,6 +33,12 @@ providers:
     fields:
       - wikidata
     note: Bare ID-en. Dataene bak den er CC0, men de hentes ikke hit.
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Daníel_Leó_Grétarsson
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
 transfers:
   - id: ut-blackpool-2020
     direction: out

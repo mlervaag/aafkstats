@@ -1,6 +1,7 @@
 id: enar-jaager
 name: Enar Jääger
 birthDate: "1984-11-18"
+birthPlace: "Kohila, Estland"
 names: []
 nationality: Estland
 position: forsvar
@@ -20,6 +21,12 @@ providers:
       - nationality
       - wikidata
     note: Fakta fra spillerprofilens infoboks og sideegenskaper. Artikkelteksten er ikke gjengitt.
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Enar_Jääger
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
 sources:
   - sourceId: nff-fotballboka-2007
     page: "66"

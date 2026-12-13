@@ -1,5 +1,7 @@
 id: erikson-spinola-lima
 name: Erikson Spinola Lima
+birthDate: "1995-07-05"
+birthPlace: "Kapp Verde"
 names:
   - Nenass
   - Erikson Lima
@@ -27,6 +29,12 @@ providers:
       - nationality
       - squadNumbers
     note: Fakta fra stallmalen. Artikkelteksten er CC BY-SA og er ikke gjengitt.
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Erikson_Lima
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
 transfers:
   - id: inn-sarpsborg-08-2018
     direction: in

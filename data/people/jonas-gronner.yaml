@@ -1,5 +1,7 @@
 id: jonas-gronner
 name: Jonas Grønner
+birthDate: "1994-04-11"
+birthPlace: "Bergen"
 names: []
 nationality: Norge
 position: forsvar
@@ -23,6 +25,12 @@ providers:
       - nationality
       - squadNumbers
     note: Fakta fra stallmalen. Artikkelteksten er CC BY-SA og er ikke gjengitt.
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Jonas_Grønner
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
 transfers:
   - id: inn-brann-2018
     direction: in

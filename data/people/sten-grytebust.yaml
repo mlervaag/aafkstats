@@ -1,5 +1,7 @@
 id: sten-grytebust
 name: Sten Grytebust
+birthDate: "1989-10-25"
+birthPlace: "Ålesund"
 names:
   - Sten Michael Grytebust
 nationality: Norge
@@ -31,6 +33,12 @@ providers:
     fields:
       - wikidata
     note: Bare ID-en. Dataene bak den er CC0, men de hentes ikke hit.
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Sten_Grytebust
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
 transfers:
   - id: ut-released-2016
     direction: out

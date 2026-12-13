@@ -1,5 +1,7 @@
 id: jo-nymo-matland
 name: Jo Nymo Matland
+birthDate: "1987-04-21"
+birthPlace: "Tromsø"
 names: []
 nationality: Norge
 position: forsvar
@@ -17,6 +19,12 @@ providers:
       - nationality
       - wikidata
     note: Fakta fra spillerprofilens infoboks og sideegenskaper. Artikkelteksten er ikke gjengitt.
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Jo_Nymo_Matland
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
 sources: []
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.

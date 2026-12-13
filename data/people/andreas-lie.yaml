@@ -1,6 +1,7 @@
 id: andreas-lie
 name: Andreas Lie
 birthDate: "1987-08-31"
+birthPlace: "Ålesund"
 names: []
 nationality: Norge
 position: keeper
@@ -38,6 +39,12 @@ providers:
     fields:
       - wikidata
     note: Bare ID-en. Dataene bak den er CC0, men de hentes ikke hit.
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Andreas_Lie
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
 sources:
   - sourceId: nff-fotballboka-2007
     page: "66"

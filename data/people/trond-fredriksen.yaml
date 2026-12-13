@@ -1,6 +1,7 @@
 id: trond-fredriksen
 name: Trond Fredriksen
 birthDate: "1977-05-21"
+birthPlace: "Ålesund"
 names: []
 wikidata: Q3999679
 squadNumbers:
@@ -25,6 +26,12 @@ providers:
     fields:
       - wikidata
     note: Bare ID-en. Dataene bak den er CC0, men de hentes ikke hit.
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Trond_Fredriksen
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
 sources:
   - sourceId: nff-fotballboka-2007
     page: "66"

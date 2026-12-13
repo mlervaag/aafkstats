@@ -1,5 +1,6 @@
 id: henrik-melland
 name: Henrik Melland
+birthDate: "2005-03-29"
 names: []
 nationality: Norge
 position: midtbane
@@ -34,6 +35,11 @@ providers:
     fields:
       - wikidata
     note: Bare ID-en. Dataene bak den er CC0, men de hentes ikke hit.
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Henrik_Melland
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
 transfers:
   - id: ut-lillestrom-2026
     direction: out

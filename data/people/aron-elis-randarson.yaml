@@ -1,5 +1,7 @@
 id: aron-elis-randarson
 name: Aron Elís Þrándarson
+birthDate: "1994-11-10"
+birthPlace: "Reykjavík, Island"
 names: []
 nationality: Island
 position: midtbane
@@ -28,6 +30,12 @@ providers:
     fields:
       - wikidata
     note: Bare ID-en. Dataene bak den er CC0, men de hentes ikke hit.
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Aron_Elís_Þrándarson
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
 transfers:
   - id: inn-vikingur-2015
     direction: in

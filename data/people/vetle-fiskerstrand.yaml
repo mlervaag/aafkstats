@@ -1,5 +1,6 @@
 id: vetle-fiskerstrand
 name: Vetle Fiskerstrand
+birthDate: "2000-03-14"
 names: []
 nationality: Norge
 position: angrep
@@ -19,6 +20,11 @@ providers:
       - nationality
       - squadNumbers
     note: Fakta fra stallmalen. Artikkelteksten er CC BY-SA og er ikke gjengitt.
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Vetle_Fiskerstrand
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
 transfers:
   - id: inn-academy-2019
     direction: in

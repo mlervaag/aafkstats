@@ -1,6 +1,7 @@
 id: jonathan-parr
 name: Jonathan Parr
 birthDate: "1988-10-21"
+birthPlace: "Oslo"
 names: []
 nationality: Norge
 position: forsvar
@@ -25,6 +26,12 @@ providers:
     fields:
       - wikidata
     note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Jonathan_Parr
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
 sources:
   - sourceId: nff-fotballboka-2007
     page: "66"

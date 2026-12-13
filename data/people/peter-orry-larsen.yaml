@@ -1,6 +1,7 @@
 id: peter-orry-larsen
 name: Peter Orry Larsen
 birthDate: "1989-02-25"
+birthPlace: "Aveiro, Portugal"
 names: []
 nationality: Norge
 position: midtbane
@@ -30,6 +31,12 @@ providers:
     fields:
       - wikidata
     note: Bare ID-en. Dataene bak den er CC0, men de hentes ikke hit.
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Peter_Orry_Larsen
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
 sources:
   - sourceId: nff-fotballboka-2007
     page: "66"

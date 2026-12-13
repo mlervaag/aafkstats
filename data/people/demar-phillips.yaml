@@ -1,5 +1,7 @@
 id: demar-phillips
 name: Demar Phillips
+birthDate: "1983-09-23"
+birthPlace: "Kingston, Jamaica"
 names:
   - Demar Philips
   - Demar Phillip
@@ -17,6 +19,12 @@ providers:
       - position
       - wikidata
     note: Fakta fra spillerprofilens infoboks og sideegenskaper. Artikkelteksten er ikke gjengitt.
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Demar_Phillips
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
 sources: []
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.

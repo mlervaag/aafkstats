@@ -1,5 +1,7 @@
 id: ville-jalasto
 name: Ville Jalasto
+birthDate: "1986-04-19"
+birthPlace: "Espoo, Finland"
 names: []
 nationality: Finland
 position: forsvar
@@ -22,6 +24,12 @@ providers:
     fields:
       - wikidata
     note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Ville_Jalasto
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
 sources: []
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
