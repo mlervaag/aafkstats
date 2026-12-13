@@ -22,6 +22,8 @@ roles:
           ]
       }
   ]
-coachSpells: [ { fromSeason: 1983, toSeason: 1985 } ]
+coachSpells: [ { fromSeason: 1983, toSeason: 1985, note: "Tango (2013) har ham som trener de fire siste kampene i 1983 etter Frank Sourza, i 1984 sammen med Terje Eriksen og i 1985 sammen med Arnfinn Espeseth." } ]
 reportedTotals:
   - { metric: appearances, value: 100, scope: all_matches, to: 1978, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1978-0c91, page: "4", fields: [reportedTotals] }], note: "Hedret for 100 kamper på årsmøtet 22. november 1978." }
+sources:
+  - { sourceId: tango-siden-1914-2013-806b, page: "349", fields: [coachSpells] }
