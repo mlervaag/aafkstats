@@ -69,7 +69,7 @@ roles:
         note: "Lest maskinelt fra spalte 3 på siden (regel: name_then_year). Manuelt verifisert."
       - sourceId: medlemsblad-for-aalesunds-fotb-1954-cd1c
         page: "74"
-        fields: &a1
+        fields: &id001
           - title
           - from
         note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year)."
@@ -81,19 +81,6 @@ roles:
           - to
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
     note: Årslisten fra 1939 oppgir 1920–1924. Beretningen fra 1950 bruker formuleringen «fra 1920 til 1925».
-  - id: oppmann-1920
-    category: sporting_staff
-    title: Oppmann
-    from: "1920"
-    to: null
-    sources:
-      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
-        page: "7"
-        fields:
-          - title
-          - from
-        note: "Lest maskinelt fra spalte 2 på siden (regel: name_then_year)."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte siden.
   - id: formann-1928
     category: board
     title: Formann
@@ -117,7 +104,7 @@ roles:
         note: "Lest maskinelt fra spalte 3 på siden (regel: name_then_year). Manuelt verifisert."
       - sourceId: medlemsblad-for-aalesunds-fotb-1954-cd1c
         page: "74"
-        fields: *a1
+        fields: *id001
         note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year)."
       - sourceId: vi-er-75-ar-1989-aff6
         page: "8"
@@ -224,9 +211,9 @@ roles:
           - from
           - to
         note: Manuelt lest av representantlisten for forbundstinget i Bergen 14. oktober 1922.
-    note: >
-      Kilden dokumenterer at han møtte for klubben på forbundstinget. Den sier
-      ikke at han hadde et bestemt verv i AaFK.
+    note: 'Kilden dokumenterer at han møtte for klubben på forbundstinget. Den sier ikke at han hadde et bestemt verv i AaFK.
+
+      '
   - id: forbundstingsrepresentant-1926
     category: administration
     title: Representant på forbundstinget
@@ -234,7 +221,12 @@ roles:
     from: "1926"
     to: "1926"
     sources:
-      - { sourceId: nff-arbok-1926, page: "64", fields: [title, from, to] }
+      - sourceId: nff-arbok-1926
+        page: "64"
+        fields:
+          - title
+          - from
+          - to
     note: Representasjon dokumenterer ikke et bestemt klubbverv.
   - id: forbundstingsrepresentant-1928
     category: administration
@@ -243,7 +235,12 @@ roles:
     from: "1928"
     to: "1928"
     sources:
-      - { sourceId: nff-arbok-1928, page: "102", fields: [title, from, to] }
+      - sourceId: nff-arbok-1928
+        page: "102"
+        fields:
+          - title
+          - from
+          - to
     note: Representasjon dokumenterer ikke et bestemt klubbverv.
   - id: forbundstingsrepresentant-1930
     category: administration
@@ -252,7 +249,12 @@ roles:
     from: "1930"
     to: "1930"
     sources:
-      - { sourceId: nff-arbok-1930, page: "126", fields: [title, from, to] }
+      - sourceId: nff-arbok-1930
+        page: "126"
+        fields:
+          - title
+          - from
+          - to
     note: Representasjon dokumenterer ikke et bestemt klubbverv.
 sources:
   - sourceId: nff-arbok-1926

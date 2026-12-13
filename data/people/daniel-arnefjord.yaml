@@ -1,5 +1,7 @@
 id: daniel-arnefjord
 name: Daniel Arnefjord
+birthDate: "1979-03-21"
+birthPlace: "Stockholm, Sverige"
 names:
   - Per Erik Daniel Arnefjord
 nationality: Sverige
@@ -9,6 +11,12 @@ squadNumbers: []
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Daniel_Arnefjord
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: wikipedia
     url: https://no.wikipedia.org/w/index.php?title=Daniel+Arnefjord&oldid=22563846
     retrievedAt: 2022-05-06

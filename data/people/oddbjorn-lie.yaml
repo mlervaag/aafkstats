@@ -1,5 +1,7 @@
 id: oddbjorn-lie
 name: Oddbjørn Lie
+birthDate: "1987-08-31"
+birthPlace: "Ålesund"
 names: []
 nationality: Norge
 position: forsvar
@@ -42,6 +44,12 @@ roles:
       - { sourceId: aafk-lie-sportssjef, fields: [title, from] }
       - { sourceId: aafk-ansatte-2026, fields: [title] }
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Oddbjørn_Lie
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: wikipedia
     url: https://no.wikipedia.org/w/index.php?title=Aalesunds%20Fotballklubb&oldid=20031605
     retrievedAt: 2019-12-31

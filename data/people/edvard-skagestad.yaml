@@ -1,5 +1,7 @@
 id: edvard-skagestad
 name: Edvard Skagestad
+birthDate: "1988-07-06"
+birthPlace: "Ås"
 names: []
 nationality: Norge
 position: forsvar
@@ -10,6 +12,12 @@ squadNumbers:
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Edvard_Skagestad
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: wikipedia
     url: https://no.wikipedia.org/w/index.php?title=Aalesunds%20Fotballklubb&oldid=17007875
     retrievedAt: 2016-12-21
