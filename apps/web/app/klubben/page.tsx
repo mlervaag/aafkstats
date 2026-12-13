@@ -34,6 +34,16 @@ export default function ClubPage() {
         </p>
       </header>
 
+      {/* Historien står over registrene: den er inngangen for den som ikke vet hva hen leter etter. */}
+      <Link className={styles.story} href="/historie">
+        <span className={styles.storyYears}>1914–i dag</span>
+        <span className={styles.storyTitle}>Klubbens historie</span>
+        <span className={styles.storyText}>
+          Fra kretsfotball på Nørvebana til to norgesmesterskap, i fem kapitler og én linje over hundre år.
+        </span>
+        <span className={styles.storyArrow} aria-hidden="true">→</span>
+      </Link>
+
       <nav className={styles.grid} aria-label="Utforsk klubben">
         <Link className={styles.entry} href="/personer">
           <span className={styles.index}>01</span>
