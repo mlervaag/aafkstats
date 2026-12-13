@@ -75,6 +75,12 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1946-08-26, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2ffab381c3eeeb980689adba79b8dde4?page=2
+    retrievedAt: 2026-12-13
+    fields:
+      - attendance
+    note: Lest i faksimile av Sunnmørsposten 1946-08-26, side 2. Overskriften melder ny publikumsrekord på Nørve med «nærmere 6000»; den forrige var ca. 4 500. Ingen avistekst er lagret.
 sources:
   - sourceId: tango-siden-1914-2013-806b
     page: "233"
@@ -92,7 +98,7 @@ sources:
     page: "345"
     fields:
       - attendance
-    note: "Faktasiden i Tango (s. 347) fører kampen som publikumsrekorden på Nørvebana, 6 000 tilskuere. Sunnmørsposten 26.8.1946 s. 2 skriver «nærmere 6000» og kaller det ny publikumsrekord; den forrige var ca. 4 500."
+    note: "Faktasiden i Tango (s. 347) fører kampen som publikumsrekorden på Nørvebana, 6 000 tilskuere."
 confidence: probable
 conflicts: []
 tags: []
