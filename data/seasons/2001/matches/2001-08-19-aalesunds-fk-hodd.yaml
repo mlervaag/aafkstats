@@ -121,7 +121,13 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Vikebladet Vestposten 2001-08-21, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
-sources: []
+sources:
+  - sourceId: heia-hodd-1995-2009
+    page: "0051"
+    fields:
+      - home.score
+      - away.score
+    note: Boka oppgir 1194 tilskuere; arkivet har 1941.
 confidence: probable
 conflicts: []
 tags: []

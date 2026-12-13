@@ -10,6 +10,8 @@ import { dayPath } from "@/lib/day-path";
 import { nowInOslo } from "@/lib/date";
 import { getOnThisDay } from "@aafkstats/query";
 import { loadCoverage, loadNextMatch, loadOverview } from "@/lib/archive";
+import { getPlayerIndex } from "@/lib/player-register";
+import { getSources } from "@/lib/sources";
 import type { Metadata } from "next";
 
 /**
@@ -78,6 +80,10 @@ export default function Home() {
   // Siden bygges på nytt hver time, så «i dag» er aldri mer enn en time gammel.
   const today = nowInOslo().date;
   const onThisDay = getOnThisDay(today);
+  // Samme utvalg som sidene tallene peker videre til, slik at forsida og
+  // /spillere og /kilder aldri viser to ulike tall for det samme.
+  const players = getPlayerIndex().filter((entry) => entry.played > 0).length;
+  const sources = getSources().length;
   return (
     <>
       <section className="hero">
@@ -104,6 +110,11 @@ export default function Home() {
                 med minst én registrert kamp. Ordet er byttet, ikke tallet. */}
             <div><dt>År</dt><dd>{totals.seasons}</dd></div>
             <div><dt>Motstandere</dt><dd>{totals.opponents}</dd></div>
+            <div><dt>Spillere</dt><dd>{count(players)}</dd></div>
+            {/* AaFKs mål i spilte og tildelte kamper, samme utvalg som
+                målsummene på /motstandere. */}
+            <div><dt>Mål scoret</dt><dd>{count(totals.goalsFor)}</dd></div>
+            <div><dt>Kilder</dt><dd>{count(sources)}</dd></div>
           </dl>
           {/* «Registrert» teller alt som er registrert, dekningsnotisen lenger
               nede teller bare det som er spilt. To tall om det samme uten noe

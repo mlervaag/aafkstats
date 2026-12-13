@@ -130,7 +130,14 @@ providers:
     fields:
       - events
     note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
-sources: []
+sources:
+  - sourceId: heia-hodd-1995-2009
+    page: "0061"
+    fields:
+      - home.score
+      - away.score
+      - attendance
+    note: Boka daterer kampen 22.8.2004; arkivet har 28.8 fra NFF og avisene.
 confidence: probable
 conflicts:
   - field: events[0].minute
