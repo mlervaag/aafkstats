@@ -303,6 +303,27 @@ export function disjointSeasons(
   return before(x, y) || before(y, x);
 }
 
+/**
+ * En samlet tallstørrelse for en person slik en publikasjon oppgir den, for eksempel
+ * «flest mål for AaFK 1965–2012: 170» i jubileumsboka. Tallet er kildens og regnes
+ * ikke ut av arkivet. Det vises ved siden av arkivets egen telling, slik at hullet
+ * mellom dem blir synlig i stedet for skjult.
+ */
+export const personReportedTotal = z
+  .object({
+    metric: z.enum(["goals", "appearances"]),
+    value: z.number().int().nonnegative(),
+    /** all_matches: alle A-lagskamper kilden teller. eliteserien: bare toppdivisjonen. */
+    scope: z.enum(["all_matches", "eliteserien"]),
+    from: seasonYear.optional(),
+    to: seasonYear.optional(),
+    sources: z.array(sourceRef).min(1),
+    note: z.string().optional(),
+  })
+  .strict();
+
+export type PersonReportedTotal = z.infer<typeof personReportedTotal>;
+
 export const person = z
   .object({
     /** Slug av navnet. `mathias-kristensen` og `mathias-christensen` er to. */
@@ -321,6 +342,13 @@ export const person = z
     matchSeasons: matchSeasons.optional(),
     /** Enkelthendelser der et ufullstendig navn er denne personen; se `matchEventLink`. */
     matchEvents: z.array(matchEventLink).optional(),
+    /**
+     * Fødselsdato, ÅÅÅÅ-MM-DD, eller bare ÅÅÅÅ når kilden bare oppgir året.
+     * Må ha en kilde eller leverandør med `birthDate` i `fields`.
+     */
+    birthDate: z.string().regex(/^\d{4}(-\d{2}-\d{2})?$/, "må være ÅÅÅÅ eller ÅÅÅÅ-MM-DD").optional(),
+    /** Fødested slik kilden skriver det. Samme krav til kilde som `birthDate`. */
+    birthPlace: z.string().min(1).optional(),
     /** Nasjonalitet slik kilden skrev den. Norsk Wikipedia skriver «Danmark». */
     nationality: z.string().min(1).optional(),
     position: playingPosition.optional(),
@@ -339,6 +367,8 @@ export const person = z
      * overgang er en sterkere grunn til en fil enn et draktnummer er.
      */
     transfers: z.array(transfer).default([]),
+    /** Kildens egne summer for personen; se `personReportedTotal`. */
+    reportedTotals: z.array(personReportedTotal).optional(),
     providers: z.array(providerRef).default([]),
     sources: z.array(sourceRef).default([]),
     /**
@@ -419,6 +449,19 @@ export const person = z
           code: z.ZodIssueCode.custom,
           path: ["roles", role.id, "to"],
           message: `rollen slutter (${role.to}) før den begynner (${role.from})`,
+        });
+      }
+    }
+
+    for (const field of ["birthDate", "birthPlace"] as const) {
+      if (value[field] === undefined) continue;
+      const sourced = value.sources.some((ref) => ref.fields.includes(field))
+        || value.providers.some((ref) => ref.fields.includes(field));
+      if (!sourced) {
+        ctx.addIssue({
+          code: z.ZodIssueCode.custom,
+          path: [field],
+          message: `${field} krever en kilde eller leverandør med feltet i fields`,
         });
       }
     }

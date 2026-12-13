@@ -27,15 +27,18 @@ homePeriods:
       - sourceId: aafk-historie-kramyra-stadion
         fields: [from, to]
 attendanceRecords:
-  - attendance: 11000
-    approximate: true
+  - attendance: 9667
     opponent: Molde
     year: 2003
     sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "345"
+        fields: [attendance, opponent, year]
       - sourceId: aafk-historie-hjemmebaner
-        fields: [attendance, approximate, opponent, year]
+        fields: [opponent, year]
       - sourceId: aafk-historie-kramyra-stadion
-        fields: [attendance, approximate, opponent, year]
+        fields: [opponent, year]
+        note: Siden oppgir cirka 11 000. Sunnmørsposten 20.10.2003 s. 17 og Tango s. 347 har begge 9 667.
 events:
   - id: anleggsarbeid-1946
     date: "1946"

@@ -198,6 +198,8 @@ CREATE TABLE core_people (
   person_key   TEXT NOT NULL,
   name         TEXT NOT NULL,
   nationality  TEXT,
+  birth_date   TEXT,
+  birth_place  TEXT,
   position     TEXT CHECK (position IN ('keeper','forsvar','midtbane','angrep')),
   wikidata     TEXT,
   sources      TEXT NOT NULL DEFAULT '[]',
@@ -271,6 +273,21 @@ CREATE TABLE core_transfers (
 );
 
 CREATE INDEX idx_transfers_season ON core_transfers(season);
+
+-- Summer en publikasjon oppgir for en person (mål, kamper), med periode og omfang.
+-- Kildens tall, ikke arkivets telling; se person_reported_totals.
+CREATE TABLE core_person_reported_totals (
+  person_id  TEXT NOT NULL REFERENCES core_people(id),
+  total_no   INTEGER NOT NULL,
+  metric     TEXT NOT NULL CHECK (metric IN ('goals','appearances')),
+  value      INTEGER NOT NULL,
+  scope      TEXT NOT NULL CHECK (scope IN ('all_matches','eliteserien')),
+  year_from  INTEGER,
+  year_to    INTEGER,
+  sources    TEXT NOT NULL,
+  note       TEXT,
+  PRIMARY KEY (person_id, total_no)
+);
 
 -- Trenerperioder oppgitt av en kilde, ikke utledet av kampene. Se coach_spells.
 CREATE TABLE core_declared_coach_spells (
@@ -1176,6 +1193,8 @@ SELECT
   p.id,
   p.name,
   p.nationality,
+  p.birth_date,
+  p.birth_place,
   p.position,
   p.wikidata,
   p.sources,
@@ -1771,3 +1790,49 @@ SELECT l.source_id, s.title AS source_title, l.id, l.page, l.column_no,
 FROM core_resolved_lineups l
 JOIN core_sources s ON s.id = l.source_id
 ORDER BY l.source_id, CAST(l.page AS INTEGER), l.id;
+
+-- Kildens egne summer for en person. archive_value er arkivets egen telling for
+-- samme omfang og periode: bare kamper arkivet har, og bare bytter det kjenner,
+-- så forskjellen er et mål på hullene, ikke en feil i kilden.
+CREATE VIEW person_reported_totals AS
+SELECT
+  t.person_id,
+  p.name,
+  t.metric,
+  t.value,
+  t.scope,
+  t.year_from,
+  t.year_to,
+  CASE t.metric
+    WHEN 'goals' THEN (
+      SELECT count(*) FROM core_event_people e
+        JOIN core_matches m ON m.id = e.match_id
+       WHERE e.person_id = t.person_id AND e.field = 'player'
+         AND json_extract(m.events, '$[' || e.event_index || '].type') IN ('goal','penalty_goal')
+         AND m.status IN ('played','awarded')
+         AND (t.year_from IS NULL OR m.season >= t.year_from)
+         AND (t.year_to IS NULL OR m.season <= t.year_to)
+         AND (t.scope = 'all_matches' OR m.competition_id = 'eliteserien'))
+    WHEN 'appearances' THEN (
+      (SELECT count(*) FROM core_appearances a
+         JOIN core_matches m ON m.id = a.match_id
+        WHERE a.person_id = t.person_id AND a.role = 'start'
+          AND m.status IN ('played','awarded')
+          AND (t.year_from IS NULL OR m.season >= t.year_from)
+          AND (t.year_to IS NULL OR m.season <= t.year_to)
+          AND (t.scope = 'all_matches' OR m.competition_id = 'eliteserien'))
+      + (SELECT count(*) FROM core_event_people e
+           JOIN core_matches m ON m.id = e.match_id
+          WHERE e.person_id = t.person_id AND e.field = 'player'
+            AND json_extract(m.events, '$[' || e.event_index || '].type') = 'substitution'
+            AND m.status IN ('played','awarded')
+            AND (t.year_from IS NULL OR m.season >= t.year_from)
+            AND (t.year_to IS NULL OR m.season <= t.year_to)
+            AND (t.scope = 'all_matches' OR m.competition_id = 'eliteserien')))
+  END                                  AS archive_value,
+  t.sources,
+  t.note,
+  '/personer/' || p.id                 AS url
+FROM core_person_reported_totals t
+JOIN core_people p ON p.id = t.person_id
+ORDER BY p.name, t.total_no;

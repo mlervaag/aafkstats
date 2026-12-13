@@ -78,6 +78,8 @@ export interface PersonConflict {
 }
 
 export interface PersonDetail extends PersonSummary {
+  birth_date: string | null;
+  birth_place: string | null;
   wikidata: string | null;
   note: string | null;
   mentions: PersonMention[];
@@ -166,13 +168,15 @@ export const getPersonById = cache(function getPersonById(id: string): PersonDet
   const db = open();
   try {
     const row = one<PersonSummaryRow & {
+      birth_date: string | null;
+      birth_place: string | null;
       wikidata: string | null;
       note: string | null;
       sources: string;
       conflicts: string;
     }>(
       db,
-      `SELECT id, name, nationality, position, wikidata, note, sources, conflicts,
+      `SELECT id, name, nationality, birth_date, birth_place, position, wikidata, note, sources, conflicts,
               first_season, last_season, appearances, starts, role_count,
               first_role_year, last_role_year, role_categories
          FROM people WHERE id = ?`,
@@ -203,6 +207,33 @@ export const getPersonById = cache(function getPersonById(id: string): PersonDet
     db.close();
   }
 });
+
+export interface PersonReportedTotal {
+  metric: "goals" | "appearances";
+  value: number;
+  scope: "all_matches" | "eliteserien";
+  year_from: number | null;
+  year_to: number | null;
+  archive_value: number;
+  sources: PersonRoleSource[];
+  note: string | null;
+}
+
+/** Summer en publikasjon oppgir for personen, med arkivets egen telling ved siden av. */
+export function getPersonReportedTotals(personId: string): PersonReportedTotal[] {
+  const db = open();
+  try {
+    const rows = all<Omit<PersonReportedTotal, "sources"> & { sources: string }>(
+      db,
+      `SELECT metric, value, scope, year_from, year_to, archive_value, sources, note
+         FROM person_reported_totals WHERE person_id = ?`,
+      personId,
+    );
+    return rows.map((row) => ({ ...row, sources: parseRoleSources(row.sources) }));
+  } finally {
+    db.close();
+  }
+}
 
 export function getPersonRoles(personId?: string): PersonRole[] {
   const db = open();
