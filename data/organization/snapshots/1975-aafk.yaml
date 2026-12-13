@@ -1,13 +1,16 @@
+# Styret for 1975 slik medlemsbladet trykket det i en egen boks. Lest visuelt
+# fra bildet hos Nasjonalbiblioteket.
 date: "1975"
 organizationId: aafk
 sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1975-0ee3
+    page: "7"
   - sourceId: nff-adressebok-1975
     page: "0160"
 people:
-  - personId: bjorn-drablos
-    observedTitle: Formann
-    category: board
-  - personId: petter-birkevold
-    observedTitle: Oppmann
-    category: sporting_staff
-note: Klubboppføringen i NFFs adressebok for 1975, under Sunnmøre Fotballkrets med A-laget i 2. divisjon. Drakt oppgitt som oransje trøye, blå bukse. Adresseboka trykkes tidlig i året og viser vervene etter årsmøtet høsten før. Junioroppmann er ikke tatt inn.
+  - { personId: bjorn-drablos, observedTitle: Formann, category: board, body: Hovedstyret }
+  - { personId: jan-with, observedTitle: Nestformann, category: board, body: Hovedstyret }
+  - { personId: terje-olsen, observedTitle: Sekretær, category: board, body: Hovedstyret }
+  - { personId: dagfinn-ruud-olsen, observedTitle: Kasserer, category: board, body: Hovedstyret }
+  - { personId: petter-birkevold, observedTitle: Oppmann, category: sporting_staff, body: Hovedstyret }
+note: Bladet skriver «Jahn With». Boksen lister også oppmenn for B-laget og ungdomslagene og dameavdelingens styre. De er ikke tatt inn. NFFs adressebok 1975 (klubboppføringen under Sunnmøre Fotballkrets) har samme formann og oppmann.

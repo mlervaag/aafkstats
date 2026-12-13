@@ -35,9 +35,9 @@ AaFKs klubboppføring under Sunnmøre Fotballkrets er lest visuelt hos Nasjonalb
 
 ## Ført i arkivet
 
-- Nye snapshot for 1940, 1948, 1949, 1963–1965, 1967–1970 og 1972–1975 med formann, oppmann og sekretær der boka har det.
-- Adresseboka 1966 er lagt til som kilde på det eksisterende snapshotet fra medlemsbladet; formann og oppmann stemmer.
-- Nye personfiler: Arne Finnsnes (oppmann 1969) og Per-Stein Bjørkedal (sekretær 1974; også kretsdommer).
+- Nye snapshot for 1940, 1948, 1949 og 1963–1965 med formann, oppmann og sekretær der boka har det.
+- Adressebøkene 1966–1975 er lagt til som kilde på de eksisterende snapshotene fra medlemsbladene; formann og oppmann stemmer hvert år.
+- Nye personfiler: ingen; Arne Finsnes har fått navneformen «Arne Finnsnes».
 
 ## Merknader
 
