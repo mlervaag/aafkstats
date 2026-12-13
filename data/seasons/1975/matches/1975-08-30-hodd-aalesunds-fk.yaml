@@ -18,6 +18,7 @@ away:
   halfTimeScore: 0
 venueId: hoddvoll-stadion
 neutralVenue: false
+attendance: 1500
 events:
   - minute: 11
     type: goal
@@ -61,7 +62,13 @@ providers:
     fields:
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1975-09-01, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
-sources: []
+sources:
+  - sourceId: heia-hodd-1919-1994
+    page: "0241"
+    fields:
+      - home.score
+      - away.score
+      - attendance
 confidence: confirmed
 conflicts: []
 tags: []

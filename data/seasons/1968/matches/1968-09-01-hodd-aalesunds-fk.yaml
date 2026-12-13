@@ -18,6 +18,7 @@ away:
   halfTimeScore: 0
 venueId: hoddvoll-stadion
 neutralVenue: false
+attendance: 7000
 referee: Rolf Bjerkvoll
 events:
   - minute: 63
@@ -71,7 +72,13 @@ providers:
     fields:
       - externalReports
     note: Lest i faksimile av Arbeiderbladet 1968-09-02, side 11, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
-sources: []
+sources:
+  - sourceId: heia-hodd-1919-1994
+    page: "0240"
+    fields:
+      - home.score
+      - away.score
+      - attendance
 confidence: confirmed
 conflicts: []
 tags: []
