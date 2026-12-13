@@ -24,6 +24,11 @@ events:
     type: goal
     team: home
     player: Amund Skiri
+  - minute: 46
+    type: substitution
+    team: home
+    player: Kristoffer Tollås
+    playerOff: Jonny Hansen
   - minute: 56
     type: goal
     team: home
@@ -32,6 +37,16 @@ events:
     type: goal
     team: away
     player: Espen Nystuen
+  - minute: 63
+    type: substitution
+    team: home
+    player: Rune Johansen
+    playerOff: Trond Fredriksen
+  - minute: 82
+    type: substitution
+    team: home
+    player: Lasse Olsen
+    playerOff: Frode Fagermo
   - minute: 90
     stoppage: 3
     type: goal
@@ -106,6 +121,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2004-10-25, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484155
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: aafk-historie-kramyra-stadion
     fields:

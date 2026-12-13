@@ -34,15 +34,30 @@ events:
     type: goal
     team: home
     player: Amund Skiri
+  - minute: 77
+    type: substitution
+    team: home
+    player: Bjørn Erik Melland
+    playerOff: Gustave Bahoken
   - minute: 78
     type: goal
     team: home
     player: Erlend Holm
+  - minute: 78
+    type: substitution
+    team: home
+    player: Erlend Holm
+    playerOff: Karl Oskar Fjørtoft
   - minute: 89
     type: substitution
     team: away
     player: Aleksander Forsberg
     playerOff: Jon André Fredriksen
+  - minute: 89
+    type: substitution
+    team: home
+    player: Stian Johnsen
+    playerOff: Joakim Austnes
 lineups:
   home:
     starters:
@@ -114,6 +129,12 @@ providers:
     fields:
       - lineups.home
     note: Lest i faksimile av Sunnmørsposten 2006-08-21, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3486966
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

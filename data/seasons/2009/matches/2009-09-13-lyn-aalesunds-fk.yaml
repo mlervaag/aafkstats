@@ -28,6 +28,21 @@ events:
     type: goal
     team: away
     player: Glenn Roberts
+  - minute: 60
+    type: substitution
+    team: away
+    player: Peter Orry Larsen
+    playerOff: Khari Stephenson
+  - minute: 66
+    type: substitution
+    team: away
+    player: Jonathan Parr
+    playerOff: Glenn Roberts
+  - minute: 84
+    type: substitution
+    team: away
+    player: Peter Kopteff
+    playerOff: Fredrik Carlsen
 lineups:
   home:
     formation: 4-4-2
@@ -100,6 +115,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2009-09-14, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=1492581
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

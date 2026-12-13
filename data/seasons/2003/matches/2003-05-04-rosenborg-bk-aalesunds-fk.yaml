@@ -24,6 +24,21 @@ events:
     type: goal
     team: home
     player: Frode Johnsen
+  - minute: 86
+    type: substitution
+    team: away
+    player: Marius Aam
+    playerOff: Morten Moldskred
+  - minute: 86
+    type: substitution
+    team: away
+    player: Jonny Hansen
+    playerOff: Erlend Holm
+  - minute: 86
+    type: substitution
+    team: away
+    player: Eirik Hoseth
+    playerOff: Joakim Austnes
 lineups:
   home:
     formation: 4-3-3
@@ -95,6 +110,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2003-05-05, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3481021
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

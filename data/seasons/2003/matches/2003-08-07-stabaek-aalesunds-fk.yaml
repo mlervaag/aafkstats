@@ -28,6 +28,11 @@ events:
     type: goal
     team: home
     player: Tommy Stenersen
+  - minute: 38
+    type: substitution
+    team: away
+    player: Eirik Hoseth
+    playerOff: Erlend Holm
   - minute: 45
     type: goal
     team: away
@@ -36,6 +41,11 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
+  - minute: 77
+    type: substitution
+    team: away
+    player: Frode Fagermo
+    playerOff: Rune Johansen
   - minute: 81
     type: goal
     team: home
@@ -44,6 +54,11 @@ events:
     type: goal
     team: away
     player: Morten Moldskred
+  - minute: 90
+    type: substitution
+    team: away
+    player: Fredrik Klock
+    playerOff: Paulo dos Santos
 lineups:
   home:
     formation: 4-4-2
@@ -117,6 +132,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2003-08-08, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3482729
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

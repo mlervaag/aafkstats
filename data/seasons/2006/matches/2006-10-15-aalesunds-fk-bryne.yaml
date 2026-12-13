@@ -33,11 +33,26 @@ events:
     type: goal
     team: away
     player: Kai Ove Stokkeland
+  - minute: 60
+    type: substitution
+    team: home
+    player: Dag Roar Ørsal
+    playerOff: Gustave Bahoken
   - minute: 73
     type: substitution
     team: away
     player: Bjørn Ingvar Kydland
     playerOff: Håvard Sakariassen
+  - minute: 73
+    type: substitution
+    team: home
+    player: Kabba Samura
+    playerOff: Dedé Anderson
+  - minute: 85
+    type: substitution
+    team: home
+    player: Erlend Holm
+    playerOff: Joakim Austnes
 lineups:
   home:
     starters:
@@ -109,6 +124,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2006-10-16, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3487034
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

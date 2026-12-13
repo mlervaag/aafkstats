@@ -28,10 +28,25 @@ events:
     type: goal
     team: home
     player: Tom Sanne
+  - minute: 70
+    type: substitution
+    team: away
+    player: Nils Ottar Sandø
+    playerOff: Morten Moldskred
   - minute: 77
     type: goal
     team: home
     player: Erik Nevland
+  - minute: 80
+    type: substitution
+    team: away
+    player: Fredrik Klock
+    playerOff: Herman Ekeberg
+  - minute: 82
+    type: substitution
+    team: away
+    player: Frode Fagermo
+    playerOff: Jonny Hansen
   - minute: 90
     type: goal
     team: home
@@ -113,6 +128,12 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2003-09-01, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3481126
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: aalesunds-fk-quiz-2008-fd43
     page: "21"

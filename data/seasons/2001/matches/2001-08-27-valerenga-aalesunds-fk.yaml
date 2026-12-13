@@ -32,6 +32,16 @@ events:
     type: goal
     team: home
     player: Aasmund Bjørkan
+  - minute: 90
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Erling Ytterland
+  - minute: 90
+    type: substitution
+    team: away
+    player: Nils Ottar Sandø
+    playerOff: Hans Jørgen Andersen
 lineups:
   home:
     formation: 4-3-3
@@ -112,6 +122,12 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Aftenposten 2001-08-28, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3459451
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

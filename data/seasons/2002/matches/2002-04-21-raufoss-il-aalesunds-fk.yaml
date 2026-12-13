@@ -32,10 +32,25 @@ events:
     type: goal
     team: home
     player: Arild Rebne
+  - minute: 38
+    type: substitution
+    team: away
+    player: Marius Aam
+    playerOff: Bjørn Erik Melland
   - minute: 43
     type: penalty_goal
     team: away
     player: Trond Fredriksen
+  - minute: 61
+    type: substitution
+    team: away
+    player: Frode Fagermo
+    playerOff: Trond Fredriksen
+  - minute: 84
+    type: substitution
+    team: away
+    player: Hans Jørgen Andersen
+    playerOff: Joakim Austnes
   - minute: 88
     type: goal
     team: away
@@ -125,6 +140,12 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2002-04-22, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3461110
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "90"

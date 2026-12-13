@@ -28,6 +28,16 @@ events:
     type: goal
     team: away
     player: Peter Kovacs
+  - minute: 36
+    type: substitution
+    team: home
+    player: Enar Jääger
+    playerOff: Diego Silva
+  - minute: 37
+    type: substitution
+    team: home
+    player: Karl Oskar Fjørtoft
+    playerOff: Amund Skiri
   - minute: 56
     type: goal
     team: away
@@ -36,6 +46,11 @@ events:
     type: goal
     team: home
     player: Benjamin Kibebe
+  - minute: 78
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Magnus Kihlberg
   - minute: 90
     type: goal
     team: home
@@ -112,6 +127,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2007-09-18, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3488532
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

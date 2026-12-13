@@ -42,10 +42,25 @@ events:
     team: home
     player: Robin Straumbotn
     playerOff: Dag Raabe
+  - minute: 52
+    type: substitution
+    team: away
+    player: Fredrik Klock
+    playerOff: Amund Skiri
   - minute: 59
     type: goal
     team: home
     player: Jørn Karlsrud
+  - minute: 67
+    type: substitution
+    team: away
+    player: Tor Hogne Aarøy
+    playerOff: Paulo dos Santos
+  - minute: 73
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Erlend Holm
   - minute: 74
     type: substitution
     team: home
@@ -134,6 +149,12 @@ providers:
     note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
       er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
       skrevet slik arkivet skriver dem.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3459356
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

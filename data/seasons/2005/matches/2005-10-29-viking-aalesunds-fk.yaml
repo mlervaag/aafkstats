@@ -28,6 +28,21 @@ events:
     type: goal
     team: home
     player: Robert Mambo Mumba
+  - minute: 36
+    type: substitution
+    team: away
+    player: Morten Moldskred
+    playerOff: Herman Ekeberg
+  - minute: 61
+    type: substitution
+    team: away
+    player: Frode Fagermo
+    playerOff: Bechara Oliveira
+  - minute: 78
+    type: substitution
+    team: away
+    player: Karl Oskar Fjørtoft
+    playerOff: Erlend Holm
   - minute: 90
     stoppage: 1
     type: goal
@@ -110,6 +125,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2005-10-31, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484905
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

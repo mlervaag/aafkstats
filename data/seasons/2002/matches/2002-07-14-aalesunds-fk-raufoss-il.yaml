@@ -36,6 +36,21 @@ events:
     type: goal
     team: home
     player: Eirik Hoseth
+  - minute: 46
+    type: substitution
+    team: home
+    player: Joakim Austnes
+    playerOff: Jonny Hansen
+  - minute: 70
+    type: substitution
+    team: home
+    player: Marius Aam
+    playerOff: Paulo dos Santos
+  - minute: 76
+    type: substitution
+    team: home
+    player: Øystein Esjeholm
+    playerOff: Eirik Hoseth
   - minute: 90
     stoppage: 3
     type: goal
@@ -118,6 +133,12 @@ providers:
     retrievedAt: 2026-12-07
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3461230
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "92"

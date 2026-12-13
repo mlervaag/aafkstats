@@ -24,6 +24,16 @@ events:
     type: goal
     team: home
     player: Paul Oyuga
+  - minute: 59
+    type: substitution
+    team: away
+    player: Morten Moldskred
+    playerOff: Jonny Hansen
+  - minute: 59
+    type: substitution
+    team: away
+    player: Eirik Hoseth
+    playerOff: Erlend Holm
   - minute: 65
     type: goal
     team: away
@@ -40,6 +50,11 @@ events:
     type: goal
     team: away
     player: Joakim Austnes
+  - minute: 88
+    type: substitution
+    team: away
+    player: Christian Simonsen
+    playerOff: Paulo dos Santos
 lineups:
   home:
     formation: 4-5-1
@@ -124,6 +139,12 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Rogalands Avis 2004-10-04, side 27, som fjerde kilde for målminuttene der Dagsavisen, Sunnmørsposten og Jærbladet er uenige. Den har også 65. og 88. minutt og Austnes som scorer av 1–4-målet, som arkivet. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484125
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts:

@@ -28,6 +28,16 @@ events:
     type: goal
     team: away
     player: Peter Werni
+  - minute: 45
+    type: substitution
+    team: away
+    player: Joakim Alexandersson
+    playerOff: Gustave Bahoken
+  - minute: 69
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Erlend Holm
 lineups:
   home:
     formation: 4-4-2
@@ -104,6 +114,12 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Nordstrands Blad 2006-06-01, side 18, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om minuttet for Hagens mål. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3486897
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts:

@@ -24,10 +24,25 @@ events:
     type: goal
     team: home
     player: André Nevstad
+  - minute: 46
+    type: substitution
+    team: away
+    player: Eirik Hoseth
+    playerOff: Paulo dos Santos
   - minute: 60
     type: goal
     team: away
     player: Eirik Hoseth
+  - minute: 70
+    type: substitution
+    team: away
+    player: Adam Skumawitz
+    playerOff: Herman Ekeberg
+  - minute: 87
+    type: substitution
+    team: away
+    player: Rune Johansen
+    playerOff: Joakim Austnes
 lineups:
   home:
     starters:
@@ -102,6 +117,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Vikebladet Vestposten 2004-05-19, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3483967
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

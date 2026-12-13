@@ -36,6 +36,16 @@ events:
     type: goal
     team: home
     player: Joakim Austnes
+  - minute: 58
+    type: substitution
+    team: home
+    player: Nils Ottar Sandø
+    playerOff: Hans Jørgen Andersen
+  - minute: 69
+    type: substitution
+    team: home
+    player: Erling Ytterland
+    playerOff: Paulo dos Santos
 lineups:
   home:
     starters:
@@ -118,6 +128,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Adresseavisen 2001-10-22, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3459513
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

@@ -40,6 +40,21 @@ events:
     type: goal
     team: home
     player: Tor Hogne Aarøy
+  - minute: 79
+    type: substitution
+    team: home
+    player: Paulo dos Santos
+    playerOff: Joakim Austnes
+  - minute: 84
+    type: substitution
+    team: home
+    player: Rune Johansen
+    playerOff: Eirik Hoseth
+  - minute: 90
+    type: substitution
+    team: home
+    player: Christian Steen
+    playerOff: Morten Moldskred
 lineups:
   home:
     starters:
@@ -116,6 +131,12 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Haugesunds Avis 2004-04-13, side 29, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3483925
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts:

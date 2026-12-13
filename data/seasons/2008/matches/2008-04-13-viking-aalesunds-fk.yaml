@@ -20,6 +20,11 @@ neutralVenue: false
 attendance: 15652
 referee: Svein-Erik Edvartsen
 events:
+  - minute: 28
+    type: substitution
+    team: away
+    player: Razak Pimpong
+    playerOff: Tor Hogne Aarøy
   - minute: 43
     type: goal
     team: away
@@ -28,6 +33,16 @@ events:
     type: penalty_goal
     team: home
     player: Nikolai Stokholm
+  - minute: 62
+    type: substitution
+    team: away
+    player: Pat Noonan
+    playerOff: Jonathan Parr
+  - minute: 67
+    type: substitution
+    team: away
+    player: Denis Selimovic
+    playerOff: Karl Oskar Fjørtoft
   - minute: 71
     type: goal
     team: home
@@ -104,6 +119,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2008-04-14, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3490565
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

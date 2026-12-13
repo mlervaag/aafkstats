@@ -36,6 +36,11 @@ events:
     type: goal
     team: home
     player: Trond Fredriksen
+  - minute: 61
+    type: substitution
+    team: home
+    player: Tor Hogne Aarøy
+    playerOff: Nils Ottar Sandø
   - minute: 76
     type: goal
     team: home
@@ -122,6 +127,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sandefjords Blad 2001-07-30, side 14, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3459411
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

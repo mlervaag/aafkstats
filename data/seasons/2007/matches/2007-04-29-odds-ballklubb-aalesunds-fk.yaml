@@ -20,6 +20,16 @@ neutralVenue: false
 attendance: 5125
 referee: Kjetil Sælen
 events:
+  - minute: 62
+    type: substitution
+    team: away
+    player: Thomas Pedersen
+    playerOff: Jonathan Parr
+  - minute: 73
+    type: substitution
+    team: away
+    player: Trond Fredriksen
+    playerOff: Dag Roar Ørsal
   - minute: 78
     type: penalty_goal
     team: home
@@ -28,6 +38,11 @@ events:
     type: goal
     team: home
     player: Fredrik Gulsvik
+  - minute: 85
+    type: substitution
+    team: away
+    player: Joakim Alexandersson
+    playerOff: Lasse Olsen
   - minute: 88
     type: goal
     team: home
@@ -114,6 +129,12 @@ providers:
     retrievedAt: 2026-12-07
     fields: []
     note: Lest med nb-result-box@1 som tredje kilde for å avgjøre konflikt om dommer; se conflicts.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3488418
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts:
