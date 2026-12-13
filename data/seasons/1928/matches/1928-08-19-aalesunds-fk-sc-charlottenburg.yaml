@@ -1,0 +1,63 @@
+id: 1928-08-19-aalesunds-fk-sc-charlottenburg
+date: 1928-08-19
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1928
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 2
+away:
+  clubId: sc-charlottenburg
+  score: 0
+  halfTimeScore: 0
+neutralVenue: false
+attendance: 1000
+referee: Rob. Johannessen
+events:
+  - minute: 6
+    type: goal
+    team: home
+    player: Konrad Korsnes
+  - type: goal
+    team: home
+    player: Konrad Korsnes
+  - type: goal
+    team: home
+    player: Hanne
+  - type: goal
+    team: home
+    player: Jørgen Hollevik
+  - type: penalty_goal
+    team: home
+    player: Hanne
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a3cc0b0ea014fc9e02bc1e8cd12f93f7?page=4
+    date: 1928-08-20
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a3cc0b0ea014fc9e02bc1e8cd12f93f7?page=4
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - events
+      - externalReports
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+    note: "Lest i Sunnmørsposten 20.8.1928 s. 5 hos Nasjonalbiblioteket 13. desember 2026 (overskrift kontrollert i faksimile, referatet i NBs tekstlag). AaFK slo Charlottenburg 5–0 søndag 19. august foran ca. 1000. «Konna» Korsnes scoret etter 6 minutter og igjen etter oppspill fra Jørgen (2–0 ved pause). I andre omgang scoret Hanne, så Jørgen etter at Korsnes sparket ballen ut av hendene på keeperen, og til slutt Hanne på straffe. Dommer Rob. Johannessen. Ingen avistekst er lagret."
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
