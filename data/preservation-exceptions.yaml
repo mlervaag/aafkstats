@@ -16,4 +16,13 @@
 # `pnpm data:historical-preservation -- --base origin/main --consume`.
 # Fila skal derfor være tom når ingen endring venter. Står et unntak her, er det
 # en dør som står åpen.
-exceptions: []
+exceptions:
+  - entity: match
+    id: 2003-10-18-aalesunds-fk-molde-fk
+    path: attendance
+    change: mutate
+    reason: >
+      Tilskuertallet 11 000 er et rundt tall («cirka 11 000») fra klubbens stadionside.
+      Faktasiden i jubileumsboka Tango (2014, s. 347) fører kampen som publikumsrekorden på
+      Kråmyra med 9 667 tilskuere. Det eksakte tallet erstatter det runde. Da blir
+      arkivets publikumssnitt for 2003 6 629, mot bokas 6 626 (i dag 6 732).

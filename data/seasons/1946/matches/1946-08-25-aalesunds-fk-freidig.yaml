@@ -17,6 +17,7 @@ away:
   halfTimeScore: 3
 venueId: norvebana
 neutralVenue: false
+attendance: 6000
 referee: Alf Moen
 events: []
 externalReports:
@@ -87,6 +88,11 @@ sources:
     page: "3"
     fields: []
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - sourceId: tango-siden-1914-2013-806b
+    page: "345"
+    fields:
+      - attendance
+    note: "Faktasiden i Tango (s. 347) fører kampen som publikumsrekorden på Nørvebana, 6 000 tilskuere."
 confidence: probable
 conflicts: []
 tags: []
