@@ -1,5 +1,7 @@
 id: thomas-skog-martinussen
 name: Thomas Skog Martinussen
+birthDate: "1995-02-05"
+birthPlace: "Ålesund"
 names:
   - Thomas Martinussen
 nationality: Norge
@@ -11,6 +13,12 @@ squadNumbers:
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Thomas_Martinussen
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: wikipedia
     url: https://no.wikipedia.org/w/index.php?title=Aalesunds%20Fotballklubb&oldid=17007875
     retrievedAt: 2016-12-21

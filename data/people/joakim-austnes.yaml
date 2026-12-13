@@ -1,6 +1,7 @@
 id: joakim-austnes
 name: Joakim Austnes
 birthDate: "1983-02-20"
+birthPlace: "Ålesund"
 squadNumbers:
   - season: 2006
     number: 10
@@ -11,6 +12,12 @@ names:
   - Joakim R. Austnes
 wikidata: Q3808537
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Joakim_Austnes
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: wikidata
     url: https://www.wikidata.org/wiki/Q3808537
     retrievedAt: 2026-12-08

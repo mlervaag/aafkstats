@@ -1,6 +1,7 @@
 id: jonathan-parr
 name: Jonathan Parr
 birthDate: "1988-10-21"
+birthPlace: "Oslo"
 names: []
 nationality: Norge
 position: forsvar
@@ -11,6 +12,12 @@ squadNumbers:
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Jonathan_Parr
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: fotmob
     url: https://www.fotmob.com/players/25830/jonathan-parr
     retrievedAt: 2026-08-12

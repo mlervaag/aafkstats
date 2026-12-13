@@ -1270,6 +1270,10 @@ SELECT
   json_extract(e.value, '$.player')       AS player,
   json_extract(e.value, '$.assist')       AS assist,
   json_extract(e.value, '$.playerOff')    AS player_off,
+  -- 'coach', 'assistant_coach' eller 'team_official' når player er i
+  -- støtteapparatet og ikke spiller (kort til treneren). Da er raden ikke koblet
+  -- til noen person og gir ingen spilt kamp. NULL for spillere.
+  json_extract(e.value, '$.staff')        AS staff,
   -- Personkoblingen fra byggesteget. Bare AaFKs spillere kobles; NULL betyr
   -- motstanderens spiller eller et navn uten personfil. person_key er satt også
   -- uten personfil, og er den samme nøkkelen som i squad.

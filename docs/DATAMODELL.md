@@ -286,6 +286,23 @@ events:
 `type` er én av `goal`, `own_goal`, `penalty_goal`, `missed_penalty`, `yellow_card`,
 `second_yellow_card`, `red_card`, `substitution`, `var_decision`.
 
+**Kort til treneren.** Dommeren kan gi kort til treneren og andre på benken som ikke er i
+kamptroppen. Kortet føres som andre kort, med personens navn i `player`, og `staff` sier
+hvem det gjaldt: `coach`, `assistant_coach` eller `team_official` (lagleder o.l.). Slike
+hendelser kobles ikke til noen person og gir ingen spilt kamp. Byggesteget setter `coach`
+selv når navnet er lagets `coach` i oppstillingen og ikke står blant de elleve, på benken
+eller som innbytter (`eventStaffRole` i `packages/schema/src/event-people.ts`), så feltet
+trengs bare for de andre på benken. En spillende trener som står i troppen, regnes som
+spiller. `match_events.staff` viser verdien.
+
+```yaml
+  - minute: 21
+    type: yellow_card
+    team: home
+    player: Kari Leder
+    staff: team_official
+```
+
 Et mål kan stå uten `minute`. Eldre referater gir ofte bare målscorerne («Mål: Hansen 2,
 Olsen»), og en målscorer uten minutt er bedre enn ingen. Da står målene i den rekkefølgen
 de falt, og lista sorteres ikke på minutt; `match_events` har `event_index` for
@@ -1136,7 +1153,8 @@ referatene; uten koblingen telte ikke Arne Finsnes' mål på Arne Finsnes. Viewe
 samme per personfil. Et selvmål står på laget som fikk målet, så et selvmål ført på
 motstanderen var en av våre. Et etternavn alene («Nedregård») kobles ikke, fordi det kan
 høre til flere. `pnpm data:unlinked-scorers` lister målscorerne ingen personfil dekker,
-flest mål først, med mulige personfiler og beslektede skrivemåter.
+flest mål først, med mulige personfiler og beslektede skrivemåter. Kort til trenere og
+andre i støtteapparatet (`staff`) kobles ikke; se «Kort til treneren» under Hendelser.
 
 **Tre ting tallene ikke sier.** `appearances` teller oppsatte tropper, ikke spilletid, fordi
 kilden ikke skiller mellom en som satt på benken og en som kom inn. «Ny» betyr at spilleren

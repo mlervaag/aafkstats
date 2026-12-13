@@ -680,6 +680,7 @@ export const views: ViewDoc[] = [
       { name: "player", type: "text", description: "Spiller." },
       { name: "assist", type: "text", description: "Målgivende." },
       { name: "player_off", type: "text", description: "Ved innbytte: spilleren som gikk ut." },
+      { name: "staff", type: "text", description: "'coach', 'assistant_coach' eller 'team_official' når player er trener eller annen i støtteapparatet (f.eks. kort til treneren); NULL for spillere. Slike rader gir ingen spilt kamp og er ikke koblet til person." },
       { name: "person_key", type: "text", description: "Navnenøkkelen til AaFK-spilleren i player, den samme som i squad. NULL for motstanderens spillere og hendelser uten navn." },
       { name: "person_id", type: "text", description: "Personfila AaFK-spilleren i player hører til den sesongen. NULL for motstanderens spillere og for navn ingen personfil dekker." },
       { name: "assist_person_id", type: "text", description: "Personfila til AaFK-målgiveren, når den finnes." },

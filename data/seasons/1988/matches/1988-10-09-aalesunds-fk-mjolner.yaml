@@ -89,7 +89,15 @@ providers:
     note: Lest i faksimile av Sunnmørsposten 1988-10-10, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: referee
+    values:
+      - value: Kjell Spanne
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 10.10.1988 s. 9.
+      - value: Kjetil Spanne
+        providerId: nasjonalbiblioteket
+        note: Jubileumsboka «Tango siden 1914» (2013), skann 138 (trykt s. 140), kapitlet om kvalikkampen. Boka sier at han var 27 år og fra Haugesund. Kontrollert mot bildet 13. desember 2026.
 tags: []
 aliases: {}
 manual: []

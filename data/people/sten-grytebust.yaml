@@ -1,5 +1,7 @@
 id: sten-grytebust
 name: Sten Grytebust
+birthDate: "1989-10-25"
+birthPlace: "Ålesund"
 names:
   - Sten Michael Grytebust
 nationality: Norge
@@ -16,6 +18,12 @@ squadNumbers:
     number: 1
 coachSpells: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Sten_Grytebust
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: wikipedia
     url: https://no.wikipedia.org/w/index.php?title=Aalesunds%20Fotballklubb&oldid=25538954
     retrievedAt: 2025-12-29
