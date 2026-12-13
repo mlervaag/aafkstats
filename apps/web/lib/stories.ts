@@ -137,6 +137,18 @@ const checkSchema = z.discriminatedUnion("kind", [
   z.object({
     kind: z.literal("seasonLeagueGoals"), claim: z.string(), season: z.number().int(), goalsFor: z.number().int(),
     goalsAgainst: z.number().int().optional(), rank: z.number().int().optional(),
+    /** Ranger bare sesongene på dette nivået. */
+    tier: z.number().int().optional(),
+  }).strict(),
+  /**
+   * Seriemål per seriekamp for én spiller i én sesong, og plassen blant alle spillersesonger på et nivå
+   * med minst `minGoals` seriemål. En kamp telles når spilleren startet, ble byttet inn eller har en
+   * hendelse i kampen.
+   */
+  z.object({
+    kind: z.literal("leagueScoringRate"), claim: z.string(), personId: z.string(), season: z.number().int(),
+    tier: z.number().int(), minGoals: z.number().int(), goals: z.number().int(), played: z.number().int(),
+    penalties: z.number().int().optional(), rank: z.number().int(),
   }).strict(),
   z.object({
     kind: z.literal("noLossAfter"), claim: z.string(), season: z.number().int(), after: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
@@ -465,14 +477,39 @@ export function runChecks(db: DatabaseSync, story: Story, playerTotals: PlayerTo
       case "seasonLeagueGoals": {
         const rows = db.prepare(
           `SELECT season, sum(aafk_score) AS gf, sum(opponent_score) AS ga FROM matches
-            WHERE competition_type = 'league' GROUP BY season ORDER BY gf DESC`,
-        ).all() as { season: number; gf: number; ga: number }[];
+            WHERE competition_type = 'league' AND (? IS NULL OR competition_tier = ?) GROUP BY season ORDER BY gf DESC`,
+        ).all(check.tier ?? null, check.tier ?? null) as { season: number; gf: number; ga: number }[];
         const index = rows.findIndex((r) => r.season === check.season);
         const row = rows[index];
         if (!row) { fail(check, "ingen seriekamper"); break; }
         if (row.gf !== check.goalsFor) fail(check, `${row.gf} mål for`);
         if (check.goalsAgainst !== undefined && row.ga !== check.goalsAgainst) fail(check, `${row.ga} mål imot`);
         if (check.rank !== undefined && index + 1 !== check.rank) fail(check, `plass ${index + 1} blant sesongene`);
+        break;
+      }
+      case "leagueScoringRate": {
+        const rows = db.prepare(
+          `WITH lm AS (SELECT match_id, season FROM matches
+                        WHERE competition_type = 'league' AND competition_tier = ? AND status = 'played'),
+                g AS (SELECT e.person_id, lm.season, count(*) AS goals, sum(e.event_type = 'penalty_goal') AS pens
+                        FROM match_events e JOIN lm USING (match_id)
+                       WHERE e.team = 'aafk' AND e.event_type IN ('goal','penalty_goal') AND e.person_id IS NOT NULL
+                       GROUP BY e.person_id, lm.season HAVING count(*) >= ?)
+           SELECT g.person_id, g.season, g.goals, g.pens,
+                  (SELECT count(*) FROM core_appearances a JOIN lm USING (match_id)
+                    WHERE a.person_id = g.person_id AND lm.season = g.season
+                      AND (a.role = 'start' OR EXISTS (SELECT 1 FROM match_events x WHERE x.match_id = a.match_id
+                           AND x.person_id = a.person_id))) AS played
+             FROM g`,
+        ).all(check.tier, check.minGoals) as { person_id: string; season: number; goals: number; pens: number; played: number }[];
+        rows.sort((a, b) => b.goals / Math.max(b.played, 1) - a.goals / Math.max(a.played, 1));
+        const index = rows.findIndex((r) => r.person_id === check.personId && r.season === check.season);
+        const row = rows[index];
+        if (!row) { fail(check, `at spilleren ikke har ${check.minGoals} seriemål den sesongen`); break; }
+        if (row.goals !== check.goals) fail(check, `${row.goals} seriemål`);
+        if (row.played !== check.played) fail(check, `${row.played} seriekamper`);
+        if (check.penalties !== undefined && row.pens !== check.penalties) fail(check, `${row.pens} straffemål`);
+        if (index + 1 !== check.rank) fail(check, `plass ${index + 1} (${rows.slice(0, 3).map((r) => `${r.person_id} ${r.season}`).join(", ")})`);
         break;
       }
       case "noLossAfter": {
