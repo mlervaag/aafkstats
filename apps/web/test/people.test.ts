@@ -73,7 +73,8 @@ describe("person- og organisasjonsarkivet", () => {
   it("holder organisasjonssnapshots atskilt fra rolleperioder", () => {
     const snapshots = getOrganizationSnapshots();
     expect(snapshots.some((entry) => entry.snapshot_date === "2009-09-20" && entry.person_id === "einar-welle" && entry.observed_title === "Arenasjef")).toBe(true);
-    expect(getPersonRoles("einar-welle")).toHaveLength(0);
+    // Snapshotet fra 2009 skal ikke bli en rolle; rollene han har, kommer fra kilder med periode.
+    expect(getPersonRoles("einar-welle").some((role) => role.title === "Arenasjef")).toBe(false);
   });
 
   it("fører Geir Steinar Viks felles lederjobb på både AaFK og ÅFAS", () => {
