@@ -53,6 +53,15 @@ transfers:
     date: "2009"
     sources: []
     providers:
+      - providerId: aafk-no
+        url: https://web.archive.org/web/20090211131826/http://aafk.no:80/default.aspx?menu=617&id=38270
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 11.02.2009. Bare fakta er hentet. Overgangen ble klar 16.1.2009."
       - providerId: wikipedia
         url: https://en.wikipedia.org/wiki/Haraldur_Freyr_Guðmundsson
         retrievedAt: 2026-12-13

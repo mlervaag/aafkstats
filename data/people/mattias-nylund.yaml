@@ -45,6 +45,15 @@ transfers:
     date: "2008"
     sources: []
     providers:
+      - providerId: aafk-no
+        url: https://web.archive.org/web/20080229174322/http://www.aafk.no:80/default.asp?page=1133&item=34722,1&lang=1
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 29.02.2008. Bare fakta er hentet. Toårskontrakt med Trelleborg, februar 2008."
       - providerId: wikipedia
         url: https://en.wikipedia.org/wiki/Mattias_Nylund
         retrievedAt: 2026-12-13

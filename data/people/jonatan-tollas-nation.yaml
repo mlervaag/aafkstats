@@ -46,6 +46,23 @@ sources:
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 transfers:
+  - id: inn-a-stallen-2007
+    direction: in
+    kind: academy
+    club: null
+    date: "2007"
+    sources: []
+    providers:
+      - providerId: aafk-no
+        url: https://web.archive.org/web/20070808025742/http://www.aafk.no:80/default.asp?page=1133&item=30603,1&lang=1
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 08.08.2007. Bare fakta er hentet."
+    note: "Flyttet opp i A-stallen med kontrakt til og med 2010; meldingen ble lagt ut i begynnelsen av august."
   - id: ut-valerenga-2015
     direction: out
     kind: transfer

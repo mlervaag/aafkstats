@@ -1,0 +1,136 @@
+version: 1
+id: aafk-no-internet-archive-2002-2009
+title: "aafk.no i Internet Archive 2002–2009: staller, ledelse, treningskamper og overganger"
+profile: generic_publication
+mode: initial
+status: discovered
+scope:
+  years:
+    from: 2002
+    to: 2009
+  sourceIds:
+    - aafk-no-arkiv-2002-07-lagbilde
+    - aafk-no-arkiv-2003-01-stall
+    - aafk-no-arkiv-2003-01-stotteapparat
+    - aafk-no-arkiv-2003-01-trenere
+    - aafk-no-arkiv-2003-03-afas
+    - aafk-no-arkiv-2003-03-klubbinfo
+    - aafk-no-arkiv-2003-08-stall
+    - aafk-no-arkiv-2003-08-stotteapparat
+    - aafk-no-arkiv-2003-12-klubbinfo
+    - aafk-no-arkiv-2004-02-stall
+    - aafk-no-arkiv-2007-06-administrasjon
+    - aafk-no-arkiv-2007-06-afas
+    - aafk-no-arkiv-2007-06-sport
+    - aafk-no-arkiv-2007-06-stotteapparat
+    - aafk-no-arkiv-2007-06-styret
+    - aafk-no-arkiv-2007-06-trenerteam
+    - aafk-no-arkiv-2007-06-treningskamper
+sourceInventory:
+  - sourceId: aafk-no-arkiv-2002-07-lagbilde
+    title: "A-laget: lagbilde (aafk.no, arkivert juli 2002)"
+    year: 2002
+    reviewStatus: unknown
+  - sourceId: aafk-no-arkiv-2003-01-stall
+    title: "Spillerstall, sesongen 2002 (aafk.no, arkivert januar 2003)"
+    year: 2002
+    reviewStatus: unknown
+  - sourceId: aafk-no-arkiv-2003-01-stotteapparat
+    title: "Støtteapparat (aafk.no, arkivert januar 2003)"
+    year: 2003
+    reviewStatus: unknown
+  - sourceId: aafk-no-arkiv-2003-01-trenere
+    title: "Trenere, sesongen 2002 (aafk.no, arkivert januar 2003)"
+    year: 2002
+    reviewStatus: unknown
+  - sourceId: aafk-no-arkiv-2003-03-afas
+    title: "Ålesund Fotball AS (aafk.no, arkivert mars 2003)"
+    year: 2003
+    reviewStatus: unknown
+  - sourceId: aafk-no-arkiv-2003-03-klubbinfo
+    title: "Klubbfakta med administrasjon og sportslig ledelse (aafk.no, arkivert mars 2003)"
+    year: 2003
+    reviewStatus: unknown
+  - sourceId: aafk-no-arkiv-2003-08-stall
+    title: "Spillerstall (aafk.no, arkivert august 2003)"
+    year: 2003
+    reviewStatus: unknown
+  - sourceId: aafk-no-arkiv-2003-08-stotteapparat
+    title: "Støtteapparat (aafk.no, arkivert august 2003)"
+    year: 2003
+    reviewStatus: unknown
+  - sourceId: aafk-no-arkiv-2003-12-klubbinfo
+    title: "Klubbfakta med administrasjon og sportslig ledelse (aafk.no, arkivert desember 2003)"
+    year: 2003
+    reviewStatus: unknown
+  - sourceId: aafk-no-arkiv-2004-02-stall
+    title: "Spillerstall, sesongen 2004 (aafk.no, arkivert februar 2004)"
+    year: 2004
+    reviewStatus: unknown
+  - sourceId: aafk-no-arkiv-2007-06-administrasjon
+    title: "Administrasjon 2007 (aafk.no, arkivert juni 2007)"
+    year: 2007
+    reviewStatus: unknown
+  - sourceId: aafk-no-arkiv-2007-06-afas
+    title: "Ålesund Fotball AS (aafk.no, arkivert juni 2007)"
+    year: 2007
+    reviewStatus: unknown
+  - sourceId: aafk-no-arkiv-2007-06-sport
+    title: "Sport 2007 (aafk.no, arkivert juni 2007)"
+    year: 2007
+    reviewStatus: unknown
+  - sourceId: aafk-no-arkiv-2007-06-stotteapparat
+    title: "Støtteapparat 2007 (aafk.no, arkivert juni 2007)"
+    year: 2007
+    reviewStatus: unknown
+  - sourceId: aafk-no-arkiv-2007-06-styret
+    title: "Styret 2007 (aafk.no, arkivert juni 2007)"
+    year: 2007
+    reviewStatus: unknown
+  - sourceId: aafk-no-arkiv-2007-06-trenerteam
+    title: "Trenerteam 2007 (aafk.no, arkivert juni 2007)"
+    year: 2007
+    reviewStatus: unknown
+  - sourceId: aafk-no-arkiv-2007-06-treningskamper
+    title: "Treningskamper 2007 (aafk.no, arkivert juni 2007)"
+    year: 2007
+    reviewStatus: unknown
+coverage:
+  mode: pages
+  expected: 0
+  reviewed: 0
+passes:
+  facsimile_review:
+    status: pending
+    findings: 0
+    note: Visuell gjennomgang av samtlige tilgjengelige sider mot faksimile/skann.
+  explicit_results:
+    status: pending
+    findings: 0
+    note: Vurdering og avstemming av kampresultater, motstandere, datoer og mål.
+  people_and_roles:
+    status: pending
+    findings: 0
+    note: Gjennomgang av spillere, trenere, tillitsvalgte, dommere og æresmedlemmer.
+  organization:
+    status: pending
+    findings: 0
+    note: Årsmøter, styresammensetning, utvalg og organisatoriske endringer.
+  retrospectives_and_claims:
+    status: pending
+    findings: 0
+    note: Historiske tilbakeblikk og memoarer (faktum-år skilles fra utgivelsesår).
+  observations:
+    status: pending
+    findings: 0
+    note: Milepæler, anlegg, baner, arrangementer og administrative vedtak.
+reviewMethod:
+  facsimile: required
+review:
+  file: docs/data/reviews/aafk-no-internet-archive-2002-2009.md
+findings: []
+unresolved: []
+createdAt: 2026-12-13
+notes:
+  - Initialisert for profil «Generisk historisk publikasjon» med 17 kilder i
+    scope.

@@ -1,0 +1,38 @@
+id: 2007-02-24-molde-fk-aalesunds-fk
+date: 2007-02-24
+dateConfidence: exact
+kickoff: "14:00"
+status: played
+competition:
+  id: treningskamp
+  season: 2007
+  stage: regular_season
+home:
+  clubId: molde-fk
+  score: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+neutralVenue: false
+events: []
+providers:
+  - providerId: aafk-no
+    url: https://web.archive.org/web/20070629185123/http://www.aafk.no:80/07/default.asp?page=1030,1863&lang=1
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - kickoff
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Klubbens oversikt over treningskampene 2007, lest i kopien Internet Archive tok 29. juni 2007. Lista gir dato, lag, kampsted og resultat, ikke målscorere.
+sources: []
+confidence: probable
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: Kampstedet står som «Lubbenes kunstgress» i klubbens liste.

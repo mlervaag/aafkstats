@@ -54,6 +54,15 @@ transfers:
     date: "2008"
     sources: []
     providers:
+      - providerId: aafk-no
+        url: https://web.archive.org/web/20080117022221/http://www.aafk.no:80/default.asp?page=1133&item=33659,1&lang=1
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 17.01.2008. Bare fakta er hentet. Treårskontrakt; i Vålerengas A-stall siden 2005."
       - providerId: wikipedia
         url: https://en.wikipedia.org/wiki/Alexander_Mathisen
         retrievedAt: 2026-12-13

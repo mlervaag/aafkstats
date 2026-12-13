@@ -48,6 +48,23 @@ providers:
       - wikidata
     note: Bare ID-en. Dataene bak den er CC0, men de hentes ikke hit.
 transfers:
+  - id: inn-a-stallen-2008
+    direction: in
+    kind: academy
+    club: null
+    date: "2008"
+    sources: []
+    providers:
+      - providerId: aafk-no
+        url: https://web.archive.org/web/20080117022224/http://www.aafk.no:80/default.asp?page=1133&item=33664,1&lang=1
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 17.01.2008. Bare fakta er hentet."
+    note: "Treårskontrakt og plass i A-stallen. Meldingen ble lagt ut mellom 27. desember 2007 og 17. januar 2008."
   - id: ut-released-2016
     direction: out
     kind: released

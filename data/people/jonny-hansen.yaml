@@ -88,6 +88,16 @@ transfers:
     - club
     - date
   note: Opp fra myra kaller det lån; quizboka sier bare at han kom fra Molde i 2002.
+  providers:
+    - providerId: aafk-no
+      url: https://web.archive.org/web/20041005032802/http://www.aafk.no/innhold/nyheter.asp?page=1133&item=1946,1&lang=1
+      retrievedAt: 2026-12-13
+      fields:
+        - direction
+        - club
+        - date
+        - kind
+      note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 05.10.2004. Bare fakta er hentet. Utlånsavtale med Molde."
 - id: ut-skeid-2004
   direction: out
   kind: transfer

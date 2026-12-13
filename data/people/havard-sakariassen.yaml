@@ -11,6 +11,15 @@ transfers:
     date: "2007"
     sources: []
     providers:
+      - providerId: aafk-no
+        url: https://web.archive.org/web/20070915191601/http://www.aafk.no:80/default.asp?page=1133&item=31722,1&lang=1
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 15.09.2007. Bare fakta er hentet. Utlån fra Bryne ut sesongen 2007; drakt nummer 11."
       - providerId: wikipedia
         url: https://en.wikipedia.org/wiki/Håvard_Sakariassen
         retrievedAt: 2026-12-13

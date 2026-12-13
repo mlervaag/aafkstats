@@ -12,6 +12,15 @@ transfers:
     date: "2008"
     sources: []
     providers:
+      - providerId: aafk-no
+        url: https://web.archive.org/web/20071224194646/http://www.aafk.no:80/default.asp?page=1133&item=33332,1&lang=1
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 24.12.2007. Bare fakta er hentet. Treårskontrakt fra 1.1.2008, avtalt i desember 2007."
       - providerId: wikipedia
         url: https://en.wikipedia.org/wiki/Johan_Arneng
         retrievedAt: 2026-12-13
