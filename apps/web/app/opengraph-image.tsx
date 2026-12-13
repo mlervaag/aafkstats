@@ -23,7 +23,7 @@ export default function Image() {
     <OgFrame kind="ARKIVET" path="/">
       <Eyebrow>Aalesunds Fotballklubb{first ? ` · ${first} til i dag` : ""}</Eyebrow>
       <Headline size={86}>
-        <span>Kamphistorien,&nbsp;</span>
+        <span>Klubbhistorien,&nbsp;</span>
         <span style={{ color: OG.accent }}>kildeført</span>
       </Headline>
       <div style={{ display: "flex", marginTop: 20, fontSize: 31, lineHeight: 1.3, color: OG.muted, maxWidth: 980 }}>
