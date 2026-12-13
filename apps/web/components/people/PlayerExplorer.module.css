@@ -1,0 +1,200 @@
+/*
+ * Spillerregisteret er satt som et oppslag i en årbok, ikke som et dashbord:
+ * hårstreker, serif på navnene, tall i fast bredde. Ingen bokser rundt radene
+ * og ingen merkelapper. Fargen bærer én opplysning: kamper spilt.
+ */
+
+/* ---------- Søket ---------- */
+
+.finder { position: relative; max-width: 34rem; margin-top: 1.6rem; }
+.finder label { display: block; margin-bottom: 0.45rem; font-size: 0.82rem; font-weight: 650; }
+.finder input {
+  width: 100%;
+  min-height: 3rem;
+  padding: 0.75rem 0.95rem;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-bottom: 2px solid var(--text);
+  border-radius: var(--radius) var(--radius) 0 0;
+  font: inherit;
+  font-size: 1.05rem;
+}
+.finder input:focus-visible { outline: none; border-bottom-color: var(--accent); }
+.hits { border-bottom: 1px solid var(--border); }
+.hits ol { margin: 0; padding: 0; list-style: none; }
+.hits a {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 0.1rem 1rem;
+  padding: 0.6rem 0.2rem;
+  color: inherit;
+  border-top: 1px solid var(--border);
+  text-decoration: none;
+}
+.hits li:first-child a { border-top: 0; }
+.hits a:hover .hitName, .hits a:focus-visible .hitName { color: var(--accent); }
+.hitName { font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; }
+.hitSpan { color: var(--muted); font-family: var(--font-mono); font-size: 0.78rem; text-align: right; }
+.hitFigures { grid-column: 1 / -1; color: var(--muted); font-size: 0.82rem; }
+.noHits { margin: 0; padding: 0.8rem 0.2rem; color: var(--muted); font-size: 0.88rem; }
+
+/* ---------- Tidslinjen ---------- */
+
+.decades { margin-top: 0.4rem; }
+
+.timeline {
+  display: flex;
+  align-items: stretch;
+  gap: 3px;
+  border-bottom: 1px solid var(--text);
+}
+.decadeButton {
+  display: flex;
+  flex: 1 1 0;
+  flex-direction: column;
+  gap: 0.35rem;
+  min-width: 0;
+  padding: 0.4rem 0 0;
+  color: var(--muted);
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  cursor: pointer;
+  font: inherit;
+  text-decoration: none;
+}
+.bars {
+  display: flex;
+  align-items: flex-end;
+  gap: 1px;
+  height: 7.5rem;
+  padding: 0 1px;
+}
+.bar {
+  flex: 1 1 0;
+  min-width: 0;
+  background: var(--accent-2);
+  opacity: 0.8;
+  transition: opacity 120ms ease, background-color 120ms ease;
+}
+/* Skravert: sesonger der laget ikke er kjent, bare målscorerne. */
+.barThin {
+  background: repeating-linear-gradient(135deg, var(--accent-2) 0 1.5px, transparent 1.5px 4px);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent-2) 55%, transparent);
+  opacity: 0.7;
+}
+.decadeButton:hover .bar { opacity: 1; }
+.decadeButton[aria-pressed="true"] .bar { background-color: var(--accent); opacity: 1; }
+.decadeButton[aria-pressed="true"] .barThin {
+  background: repeating-linear-gradient(135deg, var(--accent) 0 1.5px, transparent 1.5px 4px);
+  box-shadow: inset 0 0 0 1px var(--accent);
+}
+.decadeLabel {
+  display: block;
+  padding: 0.35rem 0 0.45rem;
+  font-family: var(--font-mono);
+  font-size: 0.74rem;
+  font-variant-numeric: tabular-nums;
+  text-align: left;
+  border-top: 1px solid var(--border);
+}
+.decadeButton[aria-pressed="true"] .decadeLabel { color: var(--accent-ink); font-weight: 750; border-top: 2px solid var(--accent); }
+.decadeButton:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.labelShort { display: none; }
+
+.legend { display: flex; flex-wrap: wrap; gap: 0.4rem 1.4rem; margin: 0.7rem 0 0; color: var(--muted); font-size: 0.78rem; }
+.legend span { display: inline-flex; align-items: center; gap: 0.45rem; }
+.legend i { display: inline-block; width: 0.8rem; height: 0.8rem; }
+.keyKnown { background: var(--accent-2); opacity: 0.8; }
+.keyThin {
+  background: repeating-linear-gradient(135deg, var(--accent-2) 0 1.5px, transparent 1.5px 4px);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent-2) 55%, transparent);
+}
+
+/* ---------- Tiåret ---------- */
+
+.panel { margin-top: 2.2rem; }
+.panelHeader h3 { margin: 0; font-size: clamp(1.6rem, 4vw, 2.2rem); }
+.panelHeader p { max-width: 64ch; margin: 0.5rem 0 0; }
+.caveat { color: var(--muted); font-size: 0.88rem; font-style: italic; }
+
+.register { margin-top: 1.4rem; }
+.registerHead, .registerRow {
+  display: grid;
+  grid-template-columns: minmax(10rem, 1.1fr) minmax(0, 1.6fr) 4.2rem 3.2rem;
+  gap: 1rem;
+  align-items: center;
+}
+.registerHead {
+  padding: 0 0 0.45rem;
+  color: var(--muted);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--text);
+}
+.yearHead, .cells { display: grid; grid-template-columns: repeat(var(--cells), minmax(0, 1fr)); gap: 3px; }
+.yearHead span {
+  font-family: var(--font-mono);
+  font-weight: 500;
+  letter-spacing: 0;
+  text-align: center;
+  text-transform: none;
+}
+.registerRows { margin: 0; padding: 0; list-style: none; }
+.registerRow {
+  padding: 0.55rem 0;
+  color: inherit;
+  border-bottom: 1px solid var(--border);
+  text-decoration: none;
+}
+.registerRow:hover .name, .registerRow:focus-visible .name { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.who { display: grid; min-width: 0; }
+.name { overflow: hidden; font-family: var(--font-display); font-size: 1.02rem; font-weight: 700; text-overflow: ellipsis; white-space: nowrap; }
+.career { overflow: hidden; color: var(--muted); font-size: 0.76rem; text-overflow: ellipsis; white-space: nowrap; }
+.cell { display: grid; place-items: center; height: 1.7rem; }
+.cellGap { box-shadow: inset 0 0 0 1px var(--border); }
+.cellOn { background: color-mix(in srgb, var(--accent-2) var(--strength), transparent); }
+/* Lys tekst bare på de mørke rutene; på de lyse ville den forsvunnet. --bg er
+   lys i lys modus og mørk i mørk, der --accent-2 er lyseblå. */
+.cellStrong .cellNumber { color: var(--bg); }
+.cellNumber {
+  color: var(--text);
+  font-family: var(--font-mono);
+  font-size: 0.68rem;
+  font-variant-numeric: tabular-nums;
+}
+.figure { font-family: var(--font-mono); font-size: 0.9rem; font-variant-numeric: tabular-nums; text-align: right; }
+.registerHead .figure { font-family: inherit; font-size: inherit; }
+.registerNote { max-width: 64ch; margin: 0.8rem 0 0; color: var(--muted); font-size: 0.78rem; }
+.more {
+  margin-top: 1rem;
+  padding: 0.55rem 0;
+  color: var(--accent-ink);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid currentColor;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 650;
+}
+
+@media (max-width: 760px) {
+  .bars { height: 5.5rem; gap: 0; padding: 0; }
+  .timeline { gap: 2px; }
+  .labelLong { display: none; }
+  .labelShort { display: inline; }
+  .decadeLabel { font-size: 0.68rem; text-align: center; }
+  .registerHead, .registerRow { grid-template-columns: minmax(0, 1fr) 2.6rem 2rem; gap: 0.3rem 0.7rem; }
+  /* Rutene får en egen linje under navnet på telefon, i full bredde. */
+  /* Årstallene står over rutene, på en egen linje som rutene selv. */
+  .registerHead .yearHead { grid-column: 1 / -1; grid-row: 2; gap: 2px; font-size: 0.62rem; }
+  .cells { grid-column: 1 / -1; grid-row: 2; gap: 2px; }
+  .cell { height: 1.35rem; }
+  .cellNumber { font-size: 0.6rem; }
+  .who { grid-column: 1; grid-row: 1; }
+}
+

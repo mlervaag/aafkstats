@@ -1,6 +1,7 @@
 import { PLAYED_SQL, all, one, open, type Db } from "@aafkstats/db";
 import { slugify } from "@aafkstats/schema";
 import { NEWSPAPER_FACSIMILE } from "./newspaper-articles";
+import { getPlayerIndex } from "@aafkstats/query/services/player-index";
 
 export interface ArchiveMatch {
   matchId: string;
@@ -1050,6 +1051,11 @@ export interface SquadPlayer {
   arrivedFrom: string | null;
   /** Personsiden: personfila, eller den utledede siden når fila mangler. */
   url: string | null;
+  /**
+   * Kamper spilt i sesongen, talt som på spillersiden (spillerindeksen):
+   * startet eller kom inn. `appearances` er kamptropper, benken medregnet.
+   */
+  played: number;
 }
 
 /**
@@ -1176,6 +1182,13 @@ export function loadSquad(season: number): SquadPlayer[] {
       groups.set(key, [...(groups.get(key) ?? []), row]);
     }
 
+    // Kamper spilt i sesongen fra spillerindeksen, samme nøkkel som der:
+    // personfila når den finnes, ellers skrivemåten.
+    const playedThisSeason = new Map(getPlayerIndex().flatMap((entry) => {
+      const value = entry.perSeason.find((entry) => entry.season === season)?.played;
+      return value === undefined ? [] : [[entry.personId ?? `navn:${entry.personKey}`, value] as const];
+    }));
+
     return [...groups.values()].map((group) => {
       const row = group[0]!;
       const sum = (pick: (entry: typeof row) => number) => group.reduce((total, entry) => total + pick(entry), 0);
@@ -1194,8 +1207,9 @@ export function loadSquad(season: number): SquadPlayer[] {
         isNew: knowPrevious && !group.some((entry) => before.has(entry.person_key) || (entry.person_id !== null && before.has(entry.person_id))),
         arrivedFrom: row.person_id === null ? null : arrivals.get(row.person_id) ?? null,
         url: playerUrl(row.person_id, row.person_key, personIds),
+        played: playedThisSeason.get(row.person_id ?? `navn:${row.person_key}`) ?? 0,
       };
-    }).sort((a, b) => b.appearances - a.appearances || a.name.localeCompare(b.name, "nb"));
+    }).sort((a, b) => b.played - a.played || b.appearances - a.appearances || a.name.localeCompare(b.name, "nb"));
   } finally {
     db.close();
   }

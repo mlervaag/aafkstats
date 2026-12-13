@@ -37,6 +37,7 @@ import {
   isCurrentCoach,
 } from "@aafkstats/query/services/coach-matches";
 import { ShareButton } from "@/components/ShareButton";
+import { getPlayerIntro } from "@/lib/player-register";
 
 const POSITION_LABELS: Record<string, string> = { keeper: "Keeper", forsvar: "Forsvar", midtbane: "Midtbane", angrep: "Angrep" };
 
@@ -186,12 +187,14 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
             played,
           }),
           breadcrumbJsonLd([
-            { name: "Personer", path: "/personer" },
+            played ? { name: "Spillerne", path: "/spillere" } : { name: "Personer", path: "/personer" },
             { name: person.name, path: `/personer/${id}` },
           ]),
         ]}
       />
-      <Link href="/personer" className={styles.backLink}>← Tilbake til personer</Link>
+      {played
+        ? <Link href="/spillere" className={styles.backLink}>← Alle spillerne</Link>
+        : <Link href="/personer" className={styles.backLink}>← Tilbake til personer</Link>}
       <header className={`page-header ${styles.detailHeader}`}>
         <div className={styles.detailMonogram} aria-hidden="true">{initials}</div>
         <div>
@@ -206,6 +209,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
           <div className="share-row"><ShareButton path={`/personer/${id}`} title={person.name} /></div>
         </div>
       </header>
+      <PlayerIntro sentences={getPlayerIntro(id, person.position)} />
 
       {matches.length > 0 ? (
         <>
@@ -587,6 +591,22 @@ function Mentions({ mentions, titles }: { mentions: PersonMention[]; titles: Map
  * oppføring, på samme måte som et kildedokumentert resultat er noe annet enn en
  * kanonisk kamp, og den sier tydelig hva den er.
  */
+/**
+ * To setninger om hvem spilleren var, før tallrekka. Lenken til /spillere står
+ * her fordi plasseringen ellers ikke har noe å sammenlignes med.
+ */
+function PlayerIntro({ sentences }: { sentences: string[] }) {
+  if (sentences.length === 0) return null;
+  const [first, ...rest] = sentences;
+  return (
+    <p className={`lead ${styles.intro}`}>
+      {first}
+      {rest.length > 0 && <> {rest.join(" ")}</>}{" "}
+      <Link href="/spillere#toppene" className={styles.introLink}>Se alle spillerne</Link>
+    </p>
+  );
+}
+
 function DerivedPlayerPage({ player }: { player: DerivedPlayer }) {
   const matches = getPlayerMatches({ personKey: player.personKey });
   const career = totals(matches);
@@ -607,12 +627,12 @@ function DerivedPlayerPage({ player }: { player: DerivedPlayer }) {
             played: true,
           }),
           breadcrumbJsonLd([
-            { name: "Personer", path: "/personer" },
+            { name: "Spillerne", path: "/spillere" },
             { name: player.name, path: `/personer/${player.id}` },
           ]),
         ]}
       />
-      <Link href="/personer" className={styles.backLink}>← Tilbake til personer</Link>
+      <Link href="/spillere" className={styles.backLink}>← Alle spillerne</Link>
       <header className={`page-header ${styles.detailHeader}`}>
         <div className={styles.detailMonogram} aria-hidden="true">{initials}</div>
         <div>
@@ -625,6 +645,7 @@ function DerivedPlayerPage({ player }: { player: DerivedPlayer }) {
           <div className="share-row"><ShareButton path={`/personer/${player.id}`} title={player.name} /></div>
         </div>
       </header>
+      <PlayerIntro sentences={getPlayerIntro(player.id)} />
 
       <PlayerCareer name={player.name} matches={matches} personPath={`/personer/${player.id}`} />
       <PlayerPartners
