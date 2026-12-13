@@ -6,4 +6,6 @@ matchEvents:
     name: "Klausen"
     basis: "Eneste Klausen i klubben 1967; kjent med fullt navn 1964, 1970, 1971 og 1972"
 reportedTotals:
-  - { metric: goals, value: 59, scope: all_matches, from: 1965, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }] }
+  - { metric: goals, value: 59, scope: all_matches, from: 1965, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }], note: "Tango sier ikke hva lista teller. Klubbens egen statistikk i medlemsbladene 1967–1979 talte også private kamper og treningskamper, så lista teller trolig dem også." }
+  - { metric: appearances, value: 11, scope: all_matches, from: 1967, to: 1967, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1967-bebf, page: "5", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (35 kamper i 1967)." }
+  - { metric: goals, value: 14, scope: all_matches, from: 1967, to: 1967, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1967-bebf, page: "5", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (35 kamper i 1967)." }

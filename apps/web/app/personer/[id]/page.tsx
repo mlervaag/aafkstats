@@ -741,11 +741,17 @@ function totalLabel(total: PersonReportedTotal): string {
  * Forskjellen er som regel kamper eller bytter arkivet mangler, og den skal synes.
  */
 function ReportedTotals({ totals, titles }: { totals: PersonReportedTotal[]; titles: Map<string, string> }) {
+  // Tall for én sesong (som klubbens årsstatistikk i medlemsbladet) samles i en
+  // tabell; summer over flere år står hver for seg med forklaringen av avviket.
+  const isSeason = (t: PersonReportedTotal) => t.year_from !== null && t.year_from === t.year_to && t.scope === "all_matches";
+  const seasonal = totals.filter(isSeason);
+  const spans = totals.filter((t) => !isSeason(t));
   return (
     <section className={styles.section}>
       <h2>Tall fra kildene</h2>
+      {seasonal.length > 0 ? <SeasonTotals totals={seasonal} titles={titles} /> : null}
       <ul className={styles.reportedTotals}>
-        {totals.map((total, index) => (
+        {spans.map((total, index) => (
           <li key={index}>
             <strong>{totalLabel(total)}: {total.value}</strong>
             {total.archive_value === total.value
@@ -762,6 +768,59 @@ function ReportedTotals({ totals, titles }: { totals: PersonReportedTotal[]; tit
         ))}
       </ul>
     </section>
+  );
+}
+
+/**
+ * Sesongtall fra kildene ved siden av arkivets telling for samme sesong. Klubbens
+ * egen statistikk talte også private kamper og treningskamper, som arkivet stort
+ * sett mangler før 2011; derfor blir arkivets tall ofte lavere.
+ */
+function SeasonTotals({ totals, titles }: { totals: PersonReportedTotal[]; titles: Map<string, string> }) {
+  const bySeason = new Map<number, { appearances?: PersonReportedTotal; goals?: PersonReportedTotal }>();
+  for (const total of totals) {
+    const row = bySeason.get(total.year_from!) ?? {};
+    row[total.metric] = total;
+    bySeason.set(total.year_from!, row);
+  }
+  const seasons = [...bySeason.keys()].sort((a, b) => a - b);
+  const cell = (t?: PersonReportedTotal) => t
+    ? <>{t.value}{t.archive_value !== t.value ? <span className="small muted"> ({t.archive_value})</span> : null}</>
+    : "–";
+  // Fellesteksten om hva klubben talte står under tabellen; resten av notatet
+  // (skrivemåter, uenighet på siden) vises per sesong.
+  const notes = totals
+    .map((t) => ({ season: t.year_from!, text: (t.note ?? "").replace(/^Klubbens egen statistikk for A-laget[^)]*\)\.\s*/, "") }))
+    .filter((n, i, all) => n.text.length > 0 && all.findIndex((m) => m.season === n.season && m.text === n.text) === i);
+  const sources = totals.flatMap((t) => t.sources);
+  return (
+    <>
+      <div className="table-scroll">
+        <table className={styles.seasonTable}>
+          <thead><tr><th>Sesong</th><th>Kamper</th><th>Mål</th></tr></thead>
+          <tbody>
+            {seasons.map((season) => {
+              const row = bySeason.get(season)!;
+              return (
+                <tr key={season}>
+                  <td><Link href={`/sesong/${season}`}>{season}</Link></td>
+                  <td>{cell(row.appearances)}</td>
+                  <td>{cell(row.goals)}</td>
+                </tr>
+              );
+            })}
+          </tbody>
+        </table>
+      </div>
+      <p className="small muted">
+        Kildens tall for hele sesongen, med arkivets i parentes der de er ulike. Klubbens egen statistikk
+        talte også private kamper og treningskamper, og dem mangler arkivet for de fleste sesonger før 2011.
+      </p>
+      {notes.map((n, index) => (
+        <p key={index} className="small muted">{n.season}: {n.text}</p>
+      ))}
+      <SourceChips refs={sources} titles={titles} />
+    </>
   );
 }
 

@@ -75,3 +75,7 @@ roles:
       - { sourceId: aftenbladet-vaagnes-slutter-2009, fields: [title, from, to] }
     note: Vågnes fikk tilbud om den operative åremålsrollen ved omorganiseringen 8. desember 2008 og varslet avgang i midten av november 2009; eksakt siste dag er ikke dokumentert.
 sources: []
+reportedTotals:
+  - { metric: appearances, value: 30, scope: all_matches, from: 1979, to: 1979, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4, page: "3", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (41 kamper i 1979, 17 av dem private eller treningskamper)." }
+  - { metric: goals, value: 5, scope: all_matches, from: 1979, to: 1979, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4, page: "3", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (41 kamper i 1979, 17 av dem private eller treningskamper)." }
+  - { metric: appearances, value: 60, scope: all_matches, to: 1979, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4, page: "3", fields: [reportedTotals] }], note: "Kamper på A-laget i alt ved utgangen av 1979, etter klubbens egen statistikk, som også teller private kamper og treningskamper." }
