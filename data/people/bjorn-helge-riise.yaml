@@ -16,6 +16,12 @@ coachSpells: []
 roles: []
 providers:
 - providerId: wikipedia
+  url: https://en.wikipedia.org/wiki/Bjørn_Helge_Riise
+  retrievedAt: 2026-12-13
+  fields:
+  - birthDate
+  - birthPlace
+- providerId: wikipedia
   url: https://no.wikipedia.org/w/index.php?title=Aalesunds%20Fotballklubb&oldid=18102417
   retrievedAt: 2017-12-31
   fields:
@@ -30,12 +36,6 @@ providers:
   fields:
   - wikidata
   note: Bare ID-en. Dataene bak den er CC0, men de hentes ikke hit.
-- providerId: wikipedia
-  url: https://en.wikipedia.org/wiki/Bjørn_Helge_Riise
-  retrievedAt: 2026-12-13
-  fields:
-  - birthDate
-  - birthPlace
 sources:
 - sourceId: tango-siden-1914-2013-806b
   page: '114'
