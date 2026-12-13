@@ -275,7 +275,8 @@ sources:
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
   - sourceId: medlemsblad-for-aalesunds-fotb-1975-78b5
     page: "5"
-    fields: []
+    fields:
+      - birthDate
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
   - sourceId: medlemsblad-for-aalesunds-fotb-1975-f9b3
     page: "9"
@@ -333,10 +334,6 @@ sources:
     page: "54"
   - sourceId: medlemsblad-for-aalesunds-fotb-1951-b0e6
     page: "81"
-  - sourceId: medlemsblad-for-aalesunds-fotb-1975-78b5
-    page: "5"
-    fields:
-      - birthDate
 transfers:
   - id: ut-frigg-1950
     direction: out

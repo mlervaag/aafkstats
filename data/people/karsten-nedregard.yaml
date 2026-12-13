@@ -44,7 +44,8 @@ sources:
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
   - sourceId: medlemsblad-for-aalesunds-fotb-1969-da4a
     page: "7"
-    fields: []
+    fields:
+      - birthDate
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
   - sourceId: medlemsblad-for-aalesunds-fotb-1972-9160
     page: "5"
@@ -86,10 +87,6 @@ sources:
     page: "29"
   - sourceId: medlemsblad-for-aalesunds-fotb-1951-b0e6
     page: "81"
-  - sourceId: medlemsblad-for-aalesunds-fotb-1969-da4a
-    page: "7"
-    fields:
-      - birthDate
 matchEvents:
   - match: 1946-06-27-aalesunds-fk-rollon
     event: 0

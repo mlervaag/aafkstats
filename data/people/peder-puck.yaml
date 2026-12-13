@@ -504,7 +504,8 @@ sources:
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-bebf
     page: "12"
-    fields: []
+    fields:
+      - birthDate
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
   - sourceId: medlemsblad-for-aalesunds-fotb-1968-6ec3
     page: "2"
@@ -573,10 +574,6 @@ sources:
     fields:
       - birthDate
       - birthPlace
-  - sourceId: medlemsblad-for-aalesunds-fotb-1967-bebf
-    page: "12"
-    fields:
-      - birthDate
 conflicts:
   - field: formann.1932
     values:
