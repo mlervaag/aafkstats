@@ -41,4 +41,9 @@ i søkemotorene (`robots: noindex`). Lenk ikke til dem fra andre sider før det 
 kort i et gitt minutt), `scorer` (antall mål i en rekke kamper), `appearance` (start, innbytter,
 benk eller ikke med), `player` (kamper, mål, sesonger som på spillersiden), `standing` (plass og
 poeng), `seasonAttendance` (snitt per sesong), `averageAttendance` (snitt for en rekke kamper) og
-`noLossAfter` (ingen tap etter en dato i en sesong).
+`noLossAfter` (ingen tap etter en dato i en sesong), `seasonGoals` (seriemål for én spiller i én
+sesong), `scoredTogether` (seriekamper der flere spillere scoret), `bestSeasonGoals` (ingen annen
+spiller har flere seriemål i én sesong i et tidsrom) og `seasonLeagueGoals` (lagets seriemål, og
+plassen blant alle sesongene).
+
+En `matches`-blokk kan få `scorers` med opptil tre spillere, som får hver sin målkolonne.
