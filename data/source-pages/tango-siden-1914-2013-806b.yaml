@@ -4712,6 +4712,15 @@ pages:
     date: 2026-12-13
     outcome: needs_visual
     note: Formannslista stemmer med arkivet 1977–2011; styret og de ansatte i 2013 er ikke ført.
+  - purposes:
+    - roles
+    method: machine_ocr
+    by: claude
+    date: '2026-12-13'
+    outcome: extracted
+    note: Styrene i klubben og Ålesund Fotball AS, administrasjonen og sportsavdelingen 2013 ført som
+      snapshot 2013; 11 nye personfiler. Styret i yngres avdeling og oppmannsutvalget utenom lederen er
+      ikke tatt inn.
 - page: '347'
   printedPage: '349'
   kinds:
@@ -4748,6 +4757,14 @@ pages:
     by: claude
     date: 2026-12-13
     outcome: needs_visual
+  - purposes:
+    - roles
+    method: machine_ocr
+    by: claude
+    date: '2026-12-13'
+    outcome: nothing_new
+    note: 'Alle 12 æresmedlemmer og 43 gullmerker kontrollert mot personfilene etter rollerettelsen i
+      #604; alle står med samme år.'
 - page: '349'
   printedPage: '351'
   kinds:
@@ -4766,6 +4783,14 @@ pages:
     date: 2026-12-13
     outcome: nothing_new
     note: Samme rekke som trenerperiodene i arkivet.
+  - purposes:
+    - roles
+    method: machine_ocr
+    by: claude
+    date: '2026-12-13'
+    outcome: extracted
+    note: Trenerrekka kontrollert mot trenerperiodene. Åkebys sluttdato 31.8.2008 og Nøstdahls overtakelse
+      de fire siste kampene i 1983 ført; boka setter altså byttet Sourza–Nøstdahl til høsten 1983.
 - page: '350'
   printedPage: '352'
   kinds:
