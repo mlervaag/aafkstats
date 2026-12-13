@@ -96,6 +96,17 @@ events:
     attendance: 4789
     score: { homeTeam: AaFK, awayTeam: Kongsvinger, home: 3, away: 1 }
     sources: [{ sourceId: aafk-historie-kramyra-stadion }]
+  - id: kjop-vedtatt-1947
+    date: 1947-03
+    kind: ownership_change
+    title: Ekstraordinær generalforsamling vedtok enstemmig å kjøpe Tørlemyra fra Volsdal-familien
+    sources: [{ sourceId: tango-siden-1914-2013-806b, page: "234" }]
+    note: Området var 7–8 mål og ble kalt Kråmyra. Første kalkyle var over 300 000 kroner.
+  - id: tilsadd-1954
+    date: "1954"
+    kind: other
+    title: Et område på 90 × 52 meter tilsådd
+    sources: [{ sourceId: tango-siden-1914-2013-806b, page: "234" }]
 sources:
   - sourceId: aafk-historie-hjemmebaner
     fields: [surface]
