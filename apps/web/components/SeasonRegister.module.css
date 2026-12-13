@@ -1,0 +1,191 @@
+/*
+ * Registeret er en tett liste, ikke kort: årstall i display-skrift, tall i
+ * tabellsifre, hårstreker mellom radene. Stigen er den eneste grafikken, og den
+ * bærer innholdet (nivå og plassering), ikke pynt.
+ */
+.register {
+  --year-col: 4.75rem;
+  --ladder-col: 12rem;
+  --grid: var(--year-col) var(--ladder-col) minmax(11rem, 1.25fr) 6rem 6.5rem minmax(12rem, 1.6fr);
+  font-variant-numeric: tabular-nums;
+}
+
+.columns,
+.decadeHead,
+.row,
+.gap {
+  display: grid;
+  grid-template-columns: var(--grid);
+  column-gap: 0;
+}
+
+.columns {
+  position: relative;
+  padding: 0 0 0.45rem;
+  color: var(--muted);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  border-bottom: 1px solid var(--text);
+}
+.columns > span { padding: 0 0.75rem; align-self: end; }
+.columns > span:first-child { padding-left: 0; }
+.laneHead {
+  display: grid !important;
+  grid-template-columns: repeat(var(--tiers), 1fr);
+  padding: 0 !important;
+  text-align: center;
+  letter-spacing: 0.02em !important;
+  text-transform: none !important;
+  font-weight: 600 !important;
+}
+.numHead { text-align: right; }
+
+/* ── Tiårene ─────────────────────────────────────────────────────── */
+.decade { scroll-margin-top: 4.5rem; }
+.decadeHead { align-items: stretch; }
+.decadeTitle {
+  grid-column: 1;
+  margin: 0;
+  padding: 1.6rem 0 0.55rem;
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.1;
+  white-space: nowrap;
+  border-bottom: 1px solid var(--border);
+}
+.decadeSummary {
+  grid-column: 3 / -1;
+  align-self: end;
+  margin: 0;
+  padding: 0 0.75rem 0.6rem;
+  color: var(--muted);
+  font-size: 0.85rem;
+  border-bottom: 1px solid var(--border);
+}
+
+.rows { margin: 0; padding: 0; list-style: none; }
+
+/* ── Én rad per år ───────────────────────────────────────────────── */
+.row { position: relative; }
+.row:hover > .year,
+.row:hover > .body > * { background: color-mix(in srgb, var(--surface-2) 70%, transparent); }
+.row:hover .competition { text-decoration: underline; text-decoration-color: var(--accent); text-underline-offset: 3px; }
+
+.year {
+  display: flex;
+  align-items: center;
+  padding: 0.55rem 0;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 1.12rem;
+  text-decoration: none;
+  border-bottom: 1px solid var(--border);
+}
+/* Hele raden er lenken til året. */
+.row .year::after { content: ""; position: absolute; inset: 0; }
+.row .year:focus-visible { outline: none; }
+.row .year:focus-visible::after { outline: 2px solid var(--accent); outline-offset: -2px; border-radius: var(--radius); }
+
+/* På desktop står hvert felt i sin kolonne. På mobil stables de. */
+.body { display: contents; }
+.body > * {
+  display: flex;
+  align-items: center;
+  padding: 0.55rem 0.75rem;
+  min-width: 0;
+  border-bottom: 1px solid var(--border);
+}
+.league { flex-wrap: wrap; column-gap: 0.4rem; }
+.competition { font-weight: 600; }
+.position { white-space: nowrap; }
+.of { color: var(--muted); }
+.record, .goals { justify-content: flex-end; white-space: nowrap; }
+.goalsUnit { color: var(--muted); font-size: 0.82rem; margin-left: 0.15rem; }
+.partial { grid-column: span 2; color: var(--muted); font-size: 0.92rem; }
+.summary { grid-column: span 3; font-size: 0.92rem; }
+.notes { flex-wrap: wrap; gap: 0.15rem 0.85rem; font-size: 0.86rem; }
+.note { color: var(--muted); }
+.up { color: var(--win); font-weight: 650; }
+.down { color: var(--loss); font-weight: 650; }
+.gold { color: var(--accent-ink); font-weight: 700; }
+
+.gap > .year { color: var(--muted); font-size: 0.95rem; padding: 0.3rem 0; }
+.gapText {
+  grid-column: 3 / -1;
+  align-self: center;
+  padding: 0.3rem 0.75rem;
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-style: italic;
+}
+
+/* ── Stigen ──────────────────────────────────────────────────────── */
+.ladder { position: relative; display: block; min-height: 100%; }
+.ladder svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.rule { stroke: var(--border); stroke-width: 1; }
+.line { fill: none; stroke: var(--accent); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.lane1 { fill: color-mix(in srgb, var(--accent) 20%, var(--surface)); }
+.lane2 { fill: color-mix(in srgb, var(--accent-2) 20%, var(--surface)); }
+.lane3 { fill: color-mix(in srgb, var(--muted) 22%, var(--surface)); }
+.dot, .dotHollow {
+  position: absolute;
+  top: 50%;
+  width: 9px;
+  height: 9px;
+  margin: -4.5px 0 0 -4.5px;
+  border-radius: 50%;
+  background: var(--accent);
+  box-shadow: 0 0 0 2px var(--surface);
+}
+.dotHollow { background: var(--surface); border: 2px solid var(--accent); box-shadow: none; }
+.decadeHead .ladder { grid-column: 2; }
+
+/* ── Nettbrett: ta bort målkolonnen før noe annet må vike ───────── */
+@media (max-width: 62rem) {
+  .register {
+    --ladder-col: 8rem;
+    --grid: var(--year-col) var(--ladder-col) minmax(9rem, 1.2fr) 5.5rem 6rem minmax(9rem, 1.3fr);
+  }
+}
+
+/* ── Mobil ───────────────────────────────────────────────────────── */
+@media (max-width: 40rem) {
+  .register {
+    --year-col: 3.1rem;
+    --ladder-col: 5.6rem;
+    --grid: var(--year-col) var(--ladder-col) minmax(0, 1fr);
+  }
+  .columns > span:nth-child(n + 3) { display: none; }
+  .columns { font-size: 0.64rem; }
+  .laneHead span { font-size: 0; }
+  .laneHead span::after { content: attr(data-short); font-size: 0.64rem; }
+  /* Overskriften flyttes til tekstkolonnen, så stigen kan fortsette gjennom
+     tiårsskiftet i stedet for å brytes av en bred overskrift. */
+  .decadeHead { grid-template-rows: auto auto; }
+  .decadeHead::before { content: ""; grid-column: 1; grid-row: 1 / 3; border-bottom: 1px solid var(--border); }
+  .decadeTitle { grid-column: 3; grid-row: 1; font-size: 1.2rem; padding: 1.3rem 0 0.1rem 0.6rem; border: 0; }
+  .decadeHead .ladder { grid-column: 2; grid-row: 1 / 3; }
+  .decadeSummary { grid-column: 3; grid-row: 2; padding: 0 0 0.55rem 0.6rem; font-size: 0.8rem; }
+  .year { font-size: 1rem; padding: 0.5rem 0; }
+  .body {
+    display: flex;
+    flex-wrap: wrap;
+    align-content: center;
+    column-gap: 0.6rem;
+    row-gap: 0.1rem;
+    padding: 0.5rem 0 0.5rem 0.6rem;
+    border-bottom: 1px solid var(--border);
+  }
+  .body > * { display: inline-flex; padding: 0; border: 0; background: none !important; }
+  .league { flex-basis: 100%; font-size: 0.95rem; column-gap: 0.3rem; }
+  .record, .goals { font-size: 0.85rem; color: var(--muted); }
+  .record .num { color: var(--text); }
+  .partial, .summary { font-size: 0.86rem; }
+  .notes { flex-basis: 100%; font-size: 0.8rem; gap: 0 0.7rem; }
+  .notes:empty { display: none; }
+  .row:hover > .body { background: color-mix(in srgb, var(--surface-2) 70%, transparent); }
+  .gapText { padding-left: 0.6rem; }
+}
