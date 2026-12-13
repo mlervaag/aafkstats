@@ -1,0 +1,66 @@
+id: 1968-07-28-vard-haugesund-aalesunds-fk
+date: 1968-07-28
+dateConfidence: exact
+status: played
+competition:
+  id: tippecupen
+  season: 1968
+  stage: regular_season
+home:
+  clubId: vard-haugesund
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+venueId: haugesund-stadion
+neutralVenue: false
+referee: Jostein Haug
+attendance: 1244
+events:
+  - minute: 30
+    type: goal
+    team: away
+    player: Leif Bugge Aarøe
+  - minute: 50
+    type: penalty_goal
+    team: away
+    player: Magne Fylling
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1968-07-29 s. 3
+    url: https://www.nb.no/items/d689392345a9f28b4002c54ec870dd42?page=2
+    date: 1968-07-29
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d689392345a9f28b4002c54ec870dd42?page=2
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - attendance
+      - events
+      - externalReports
+    note: "Lest i faksimile av Sunnmørsposten 1968-07-29, side 3 («Fortjent Ålesund-seier i tippeoppgjøret mot Vard»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir Vard–Ålesund 0–2 i Haugesund «i går», Bugge Aarøes mål etter en halv time, Fyllings mål fem minutter ut i andre omgang etter at Bugge Aarøe ble hektet, og et «nytt straffespark» som Bugge Aarøe satte utenfor. Dommer Jostein Haug, 1244 betalende tilskuere. Arrangøren av Nordsjømessen satte opp en pokal for vinneren. Ingen avistekst er lagret utover ordene i anførselstegn."
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1968-d3ee
+    page: "2"
+    fields:
+      - home.score
+      - away.score
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: "Tippekamp i sommeropphold, med pokal fra Nordsjømessen i Haugesund. Medlemsbladet 1968 nr. 3 s. 2 har samme resultat. Bugge Aarøe brente et straffespark noen minutter etter 2–0; det er ikke ført som hendelse fordi minuttet mangler. Banen er ikke navngitt i referatet; Haugesund stadion er ført som Vards hjemmebane."
