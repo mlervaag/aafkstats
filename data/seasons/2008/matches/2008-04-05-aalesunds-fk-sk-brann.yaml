@@ -54,6 +54,10 @@ events:
     type: goal
     team: home
     player: Denis Selimovic
+  - minute: 65
+    type: red_card
+    team: away
+    player: Kristjan Örn Sigurdsson
 lineups:
   home:
     starters:
@@ -131,6 +135,12 @@ providers:
     fields:
       - events
     note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3490558
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: "Utvisningen av Kristjan Örn Sigurdsson (Brann) lest 13. des 2026 fra kamphendelsene på NFFs kampside i nettleser."
 sources: []
 confidence: probable
 conflicts: []
