@@ -1,6 +1,7 @@
 id: bjorn-helge-riise
 name: Bjørn Helge Riise
 names: []
+birthDate: "1983-06-21"
 nationality: Norge
 position: midtbane
 wikidata: Q313154
@@ -32,6 +33,11 @@ sources:
     page: "114"
     fields: []
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: "100"
+    fields:
+      - birthDate
+    note: Spillerpresentasjonen 2002, lest i faksimile.
 transfers:
   - id: inn-lillestrom-2015
     direction: in
@@ -91,3 +97,29 @@ transfers:
         note: Riise forlater AaFK
     note: "Kilden fotnoten peker på: Riise forlater AaFK (Aalesunds FK, 2018-08-15)
       http://www.aafk.no/nyheter/riise-forlater-aafk"
+  - id: inn-junior-2001
+    direction: in
+    kind: academy
+    club: null
+    date: "2001"
+    sources:
+      - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+        page: "44"
+        fields:
+          - kind
+          - date
+    note: Tatt opp fra juniorlaget foran sesongen 2001.
+  - id: ut-lan-viking-2002
+    direction: out
+    kind: loan
+    club: Viking
+    clubId: viking
+    date: "2002"
+    sources:
+      - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+        page: "100"
+        fields:
+          - direction
+          - kind
+          - club
+          - date

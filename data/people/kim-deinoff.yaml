@@ -11,3 +11,18 @@ providers:
       - wikidata
     note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
 note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+transfers:
+  - id: inn-raufoss-2005
+    direction: in
+    kind: transfer
+    club: Raufoss
+    clubId: raufoss-il
+    date: "2005"
+    sources:
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "58"
+        fields:
+          - direction
+          - kind
+          - club
+          - date

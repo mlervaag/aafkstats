@@ -1,2 +1,17 @@
 id: thomas-mala
 name: Thomas Mala
+transfers:
+  - id: inn-fyllingen-1994
+    direction: in
+    kind: transfer
+    club: Fyllingen
+    clubId: fyllingen
+    date: "1994"
+    sources:
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "50"
+        fields:
+          - direction
+          - kind
+          - club
+          - date

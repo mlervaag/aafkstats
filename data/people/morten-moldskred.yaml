@@ -12,3 +12,20 @@ note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnm
 reportedTotals:
   - { metric: goals, value: 44, scope: all_matches, from: 1965, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }] }
   - { metric: appearances, value: 50, scope: eliteserien, from: 2003, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }] }
+transfers:
+  - id: ut-fk-haugesund-2005
+    direction: out
+    kind: transfer
+    club: FK Haugesund
+    clubId: fk-haugesund
+    date: "2005"
+    season: 2006
+    sources:
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "34"
+        fields:
+          - direction
+          - kind
+          - club
+          - date
+    note: Etter sesongen 2005, sammen med Paulo dos Santos.

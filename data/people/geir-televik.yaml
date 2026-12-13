@@ -1,2 +1,18 @@
 id: geir-televik
 name: Geir Televik
+transfers:
+  - id: inn-lan-hodd-1999
+    direction: in
+    kind: loan
+    club: Hødd
+    clubId: hodd
+    date: "1999"
+    sources:
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "42"
+        fields:
+          - direction
+          - kind
+          - club
+          - date
+    note: Høsten 1999.

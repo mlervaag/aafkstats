@@ -12,3 +12,25 @@ providers:
       - wikidata
     note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
 note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+reportedTotals:
+  - metric: goals
+    value: 5
+    scope: all_matches
+    from: 2007
+    to: 2007
+    sources:
+      - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+        page: "58"
+        fields:
+          - reportedTotals
+    note: 5 mål på 11 kamper.
+  - metric: appearances
+    value: 11
+    scope: all_matches
+    from: 2007
+    to: 2007
+    sources:
+      - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+        page: "58"
+        fields:
+          - reportedTotals

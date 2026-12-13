@@ -37,3 +37,21 @@ sources:
     fields:
       - birthDate
       - squadNumbers
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: "100"
+    fields:
+      - birthDate
+    note: Spillerpresentasjonen 2002, lest i faksimile.
+transfers:
+  - id: inn-junior-2001
+    direction: in
+    kind: academy
+    club: null
+    date: "2001"
+    sources:
+      - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+        page: "44"
+        fields:
+          - kind
+          - date
+    note: Tatt opp fra juniorlaget foran sesongen 2001.

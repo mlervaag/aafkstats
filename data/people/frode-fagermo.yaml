@@ -1,8 +1,9 @@
 id: frode-fagermo
 name: Frode Fagermo
-birthDate: "1973"
+birthDate: "1973-05-08"
 names:
   - Frode Fagernes
+position: midtbane
 note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 providers:
   - providerId: wikipedia
@@ -10,3 +11,31 @@ providers:
     retrievedAt: 2026-12-13
     fields:
       - birthDate
+sources:
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: "100"
+    fields:
+      - birthDate
+      - position
+    note: Spillerpresentasjonen 2002, lest i faksimile.
+transfers:
+  - id: inn-stalkameratene-2001
+    direction: in
+    kind: transfer
+    club: Stålkameratene
+    clubId: stalkameratene
+    date: "2001"
+    sources:
+      - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+        page: "44"
+        fields:
+          - direction
+          - date
+        note: Signert foran sesongen 2001; klubbene hans er listet på s. 100.
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "34"
+        fields:
+          - direction
+          - kind
+          - club
+          - date

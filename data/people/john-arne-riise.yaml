@@ -73,3 +73,35 @@ transfers:
         note: Velkommen hjem!
     note: "Kilden fotnoten peker på: Velkommen hjem! (Aalesunds FK, 2016-03-11)
       http://www.aafk.no/news/article/1m76u0cf2l8a41gpdk1gp3vipw/title/velkommen-hjem"
+  - id: ut-monaco-1998
+    direction: out
+    kind: transfer
+    club: Monaco
+    date: "1998-08-15"
+    sources:
+      - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+        page: "32"
+        fields:
+          - direction
+          - kind
+          - club
+          - date
+        note: Overgangsavtalen mellom klubbene ble signert kl. 13; Riise skrev under sin personlige avtale
+          noen dager senere (s. 33).
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "50"
+        fields:
+          - direction
+          - club
+          - date
+reportedTotals:
+  - metric: appearances
+    value: 25
+    scope: all_matches
+    from: 1998
+    to: 1998
+    sources:
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "50"
+        fields:
+          - reportedTotals

@@ -37,4 +37,20 @@ transfers:
     sources:
       - sourceId: nff-adressebok-2005
         page: "92"
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "52"
+        fields:
+          - direction
+          - club
     note: Nevnt blant spillerne AaFK hadde hentet foran 2005.
+reportedTotals:
+  - metric: appearances
+    value: 39
+    scope: all_matches
+    from: 2005
+    to: 2007
+    sources:
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "52"
+        fields:
+          - reportedTotals

@@ -1,2 +1,32 @@
 id: glenn-hartmann
 name: Glenn Hartmann
+transfers:
+  - id: inn-ullern-1997
+    direction: in
+    kind: transfer
+    club: Ullern
+    clubId: ullern
+    date: "1997"
+    sources:
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "32"
+        fields:
+          - direction
+          - kind
+          - club
+          - date
+  - id: ut-hodd-2002
+    direction: out
+    kind: transfer
+    club: Hødd
+    clubId: hodd
+    date: "2002"
+    sources:
+      - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+        page: "48"
+        fields:
+          - direction
+          - kind
+          - club
+          - date
+    note: Ved nyttår 2001/02.

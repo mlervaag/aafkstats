@@ -6,6 +6,7 @@ squadNumbers:
     number: 4
 names:
   - Hermann Ekeberg
+position: forsvar
 sources:
   - sourceId: aafk-salgsprospekt-2014
     fields: []
@@ -15,9 +16,60 @@ sources:
     fields:
       - birthDate
       - squadNumbers
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: "98"
+    fields:
+      - birthDate
+      - position
+    note: Spillerpresentasjonen 2002, lest i faksimile.
 providers:
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Herman_Ekeberg
     retrievedAt: 2026-12-13
     fields:
       - birthDate
+transfers:
+  - id: inn-mjondalen-1997
+    direction: in
+    kind: transfer
+    club: Mjøndalen
+    clubId: mjondalen
+    date: "1997"
+    sources:
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "18"
+        fields:
+          - direction
+          - kind
+          - club
+          - date
+      - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+        page: "120"
+        fields:
+          - direction
+          - club
+  - id: ut-retired-2006
+    direction: out
+    kind: retired
+    club: null
+    date: "2006"
+    sources:
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "50"
+        fields:
+          - kind
+          - date
+        note: La opp etter ti år i klubben fra 1997.
+roles:
+  - id: markedssjef-2008
+    category: administration
+    title: Markedssjef
+    from: "2008"
+    to: "2008"
+    sources:
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "50"
+        fields:
+          - title
+          - from
+          - to

@@ -7,3 +7,35 @@ providers:
     retrievedAt: 2026-12-13
     fields:
       - birthDate
+transfers:
+  - id: ut-stabaek-1994
+    direction: out
+    kind: transfer
+    club: Stabæk
+    clubId: stabaek
+    date: "1994"
+    season: 1995
+    sources:
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "32"
+        fields:
+          - direction
+          - kind
+          - club
+          - date
+    note: Etter sesongen 1994.
+  - id: inn-stabaek-1996
+    direction: in
+    kind: transfer
+    club: Stabæk
+    clubId: stabaek
+    date: "1996"
+    sources:
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "32"
+        fields:
+          - direction
+          - kind
+          - club
+          - date
+    note: Tilbake til AaFK i 1996.

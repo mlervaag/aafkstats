@@ -40,3 +40,17 @@ transfers:
       - sourceId: nff-adressebok-2006
         page: "128"
     note: Forsvarsspiller hentet fra Sverige foran 2006.
+  - id: ut-mjallby-2008
+    direction: out
+    kind: transfer
+    club: Mjällby
+    date: "2008"
+    sources:
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "74"
+        fields:
+          - direction
+          - kind
+          - club
+          - date
+        note: Solgt.

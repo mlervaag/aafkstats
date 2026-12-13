@@ -1,2 +1,18 @@
 id: ola-svensson
 name: Ola Svensson
+transfers:
+  - id: inn-moss-1998
+    direction: in
+    kind: transfer
+    club: Moss
+    clubId: moss
+    date: "1998"
+    sources:
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "42"
+        fields:
+          - direction
+          - kind
+          - club
+          - date
+        note: Svaret på s. 44.

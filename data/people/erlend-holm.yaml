@@ -1,6 +1,7 @@
 id: erlend-holm
 name: Erlend Holm
 birthDate: "1983-05-17"
+position: midtbane
 birthPlace: "Ålesund"
 squadNumbers:
   - season: 2006
@@ -34,6 +35,11 @@ sources:
     fields:
       - birthDate
       - squadNumbers
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    fields:
+      - birthDate
+      - position
+    note: Spillerpresentasjonen 2002 (s. 98–100), lest i faksimile.
 transfers:
   - id: ut-sluppet-2009
     direction: out
@@ -44,3 +50,15 @@ transfers:
       - sourceId: rekdal-mitt-liv-som-i-2012
         page: "338"
     note: Sluppet etter 2008, 25 år gammel (Rekdal).
+  - id: inn-junior-2001
+    direction: in
+    kind: academy
+    club: null
+    date: "2001"
+    sources:
+      - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+        page: "44"
+        fields:
+          - kind
+          - date
+    note: Tatt opp fra juniorlaget foran sesongen 2001.

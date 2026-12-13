@@ -5,13 +5,32 @@ birthPlace: "Åndalsnes"
 names:
   - Amund Robertsen Skiri
   - Amund R. Skiri
+position: forsvar
 nationality: Norge
 wikidata: Q2627976
 squadNumbers:
   - season: 2007
     number: 2
 coachSpells: []
-roles: []
+roles:
+  - id: kaptein-2002
+    category: sporting_staff
+    title: Kaptein
+    body: A-laget
+    from: "2002"
+    to: "2002"
+    sources:
+      - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+        page: "48"
+        fields:
+          - title
+          - from
+          - to
+        note: Overtok bindet etter Johnny Vattøy.
+      - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+        page: "76"
+        fields:
+          - title
 providers:
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Amund_Skiri
@@ -38,6 +57,12 @@ sources:
     fields:
       - squadNumbers
       - birthDate
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: "98"
+    fields:
+      - birthDate
+      - position
+    note: Spillerpresentasjonen 2002, lest i faksimile.
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 reportedTotals:
