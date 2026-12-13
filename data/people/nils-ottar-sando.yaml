@@ -6,3 +6,14 @@ names:
 note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 reportedTotals:
   - { metric: goals, value: 57, scope: all_matches, from: 1965, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }] }
+transfers:
+  - id: ut-hodd-2005
+    direction: out
+    kind: transfer
+    club: Hødd
+    clubId: hodd
+    date: "2005"
+    sources:
+      - sourceId: nff-adressebok-2005
+        page: "92"
+    note: Intervjuet før 2005 sier at han har forlatt klubben etter opprykkssesongen 2004.

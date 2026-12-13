@@ -29,3 +29,14 @@ sources:
     fields:
       - birthDate
       - squadNumbers
+transfers:
+  - id: inn-elfsborg-2006
+    direction: in
+    kind: transfer
+    club: Elfsborg
+    clubId: elfsborg
+    date: "2006"
+    sources:
+      - sourceId: nff-adressebok-2006
+        page: "128"
+    note: Forsvarsspiller hentet fra Sverige foran 2006.
