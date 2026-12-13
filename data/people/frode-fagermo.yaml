@@ -14,19 +14,37 @@ providers:
   fields:
   - birthDate
 sources:
-- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
-  page: '100'
-  fields:
-  - birthDate
-  - position
-  note: Spillerpresentasjonen 2002, lest i faksimile.
 - sourceId: footballsquads-aalesund-2003
   fields:
   - squadNumbers
 - sourceId: footballsquads-aalesund-2005
   fields:
   - squadNumbers
+- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+  page: '100'
+  fields:
+  - birthDate
+  - position
+  note: Spillerpresentasjonen 2002, lest i faksimile.
 transfers:
+- id: inn-stalkameratene-2001
+  direction: in
+  kind: transfer
+  club: Stålkameratene
+  clubId: stalkameratene
+  date: '2001'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Frode_Fagermo
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
 - id: inn-stalkameratene-2001
   direction: in
   kind: transfer

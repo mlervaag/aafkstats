@@ -1,5 +1,7 @@
 id: magne-fylling
 name: Magne Fylling
+birthDate: "1937-12-09"
+wikidata: Q53673406
 matchEvents:
   - match: 1967-06-11-aalesunds-fk-spjelkavik
     event: 1
@@ -16,3 +18,9 @@ matchEvents:
 reportedTotals:
   - { metric: appearances, value: 29, scope: all_matches, from: 1967, to: 1967, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1967-bebf, page: "5", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (35 kamper i 1967)." }
   - { metric: goals, value: 11, scope: all_matches, from: 1967, to: 1967, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1967-bebf, page: "5", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (35 kamper i 1967)." }
+providers:
+  - providerId: wikidata
+    url: https://www.wikidata.org/wiki/Q53673406
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate

@@ -1,5 +1,7 @@
 id: petter-hagen
 name: Petter Hagen
+birthDate: "1969-09-08"
+wikidata: Q64746594
 roles:
   - id: sportslig-leder-1999
     category: sporting_staff
@@ -26,3 +28,95 @@ opponentSpells:
         fields:
           - opponentSpells
         note: Klubb og årstall fra karriereoversikten i artikkelen.
+transfers:
+  - id: ut-fyllingen-1990
+    direction: out
+    kind: transfer
+    club: "Fyllingen"
+    clubId: fyllingen
+    date: "1990"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Petter_Hagen
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: inn-fyllingen-1992
+    direction: in
+    kind: loan
+    club: "Fyllingen"
+    clubId: fyllingen
+    date: "1992"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Petter_Hagen
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: inn-fyllingen-1993
+    direction: in
+    kind: transfer
+    club: "Fyllingen"
+    clubId: fyllingen
+    date: "1993"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Petter_Hagen
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: ut-hodd-1994
+    direction: out
+    kind: transfer
+    club: "Hødd"
+    clubId: hodd
+    date: "1994"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Petter_Hagen
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: inn-hodd-1997
+    direction: in
+    kind: transfer
+    club: "Hødd"
+    clubId: hodd
+    date: "1997"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Petter_Hagen
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+providers:
+  - providerId: wikidata
+    url: https://www.wikidata.org/wiki/Q64746594
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate

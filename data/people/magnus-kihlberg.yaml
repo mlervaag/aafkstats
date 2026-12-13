@@ -5,6 +5,39 @@ squadNumbers:
   - season: 2007
     number: 77
 wikidata: Q724838
+transfers:
+  - id: inn-ifk-goteborg-2007
+    direction: in
+    kind: transfer
+    club: "IFK Göteborg"
+    date: "2007"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Magnus_Kihlberg
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: ut-orebro-2008
+    direction: out
+    kind: transfer
+    club: "Örebro"
+    date: "2008"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Magnus_Kihlberg
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikidata
     url: https://www.wikidata.org/wiki/Q724838

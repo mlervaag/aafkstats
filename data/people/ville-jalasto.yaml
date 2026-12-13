@@ -62,6 +62,22 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Ville Jalasto til Stabæk (nettavisen.no, 2012-07-30)
       http://www.nettavisen.no/sport/fotball/article3442320.ece"
+  - id: inn-honka-2009
+    direction: in
+    kind: transfer
+    club: "Honka"
+    date: "2009"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Ville_Jalasto
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 reportedTotals:
   - { metric: appearances, value: 84, scope: eliteserien, from: 2003, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }] }
 opponentSpells:

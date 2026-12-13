@@ -2,6 +2,24 @@ id: havard-sakariassen
 name: Håvard Sakariassen
 birthDate: "1976-08-28"
 wikidata: Q3788079
+transfers:
+  - id: inn-bryne-2007
+    direction: in
+    kind: loan
+    club: "Bryne"
+    clubId: bryne
+    date: "2007"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Håvard_Sakariassen
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikidata
     url: https://www.wikidata.org/wiki/Q3788079

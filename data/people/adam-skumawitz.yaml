@@ -2,6 +2,23 @@ id: adam-skumawitz
 name: Adam Skumawitz
 birthDate: "1979-06-02"
 wikidata: Q56222126
+transfers:
+  - id: inn-fc-grun-wei-wolfen-2003
+    direction: in
+    kind: transfer
+    club: "FC Grün-Weiß Wolfen"
+    date: "2003"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Adam_Skumawitz
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikidata
     url: https://www.wikidata.org/wiki/Q56222126

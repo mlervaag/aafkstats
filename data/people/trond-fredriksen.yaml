@@ -75,11 +75,6 @@ sources:
   page: '119'
   fields: []
   note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
-- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
-  fields:
-  - birthDate
-  - position
-  note: Spillerpresentasjonen 2002 (s. 98–100), lest i faksimile.
 - sourceId: footballsquads-aalesund-2003
   fields:
   - squadNumbers
@@ -95,6 +90,11 @@ sources:
 - sourceId: footballsquads-aalesund-2010
   fields:
   - squadNumbers
+- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+  fields:
+  - birthDate
+  - position
+  note: Spillerpresentasjonen 2002 (s. 98–100), lest i faksimile.
 reportedTotals:
 - metric: goals
   value: 51
@@ -130,3 +130,21 @@ reportedTotals:
     - reportedTotals
     note: I A-stallen fra 1996 (s. 42).
   note: Per september 2007, da han ble hedret før hjemmekampen mot Strømsgodset.
+transfers:
+- id: inn-spk-guard-2001
+  direction: in
+  kind: transfer
+  club: SPK Guard
+  date: '2001'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Trond_Fredriksen
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.

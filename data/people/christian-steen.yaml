@@ -3,6 +3,41 @@ name: Christian Steen
 birthDate: "1977-07-02"
 birthPlace: "Trondheim"
 wikidata: Q3675709
+transfers:
+  - id: inn-bodo-glimt-2003
+    direction: in
+    kind: transfer
+    club: "Bodø/Glimt"
+    clubId: bodo-glimt
+    date: "2003"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Christian_Steen_(footballer)
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: ut-tromso-2006
+    direction: out
+    kind: transfer
+    club: "Tromsø"
+    clubId: tromso
+    date: "2006"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Christian_Steen_(footballer)
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Christian_Steen_(footballer)

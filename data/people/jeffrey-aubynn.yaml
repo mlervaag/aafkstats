@@ -4,6 +4,40 @@ names:
 - Jeffey Aubynn
 - Jeffery Aubynn
 wikidata: Q187233
+transfers:
+  - id: inn-hammarby-2007
+    direction: in
+    kind: transfer
+    club: "Hammarby"
+    clubId: hammarby
+    date: "2007"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Jeffrey_Aubynn
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: ut-malmo-ff-2008
+    direction: out
+    kind: transfer
+    club: "Malmö FF"
+    date: "2008"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Jeffrey_Aubynn
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
 - providerId: wikidata
   url: https://www.wikidata.org/wiki/Q187233

@@ -41,14 +41,14 @@ sources:
   page: '114'
   fields: []
   note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
+- sourceId: footballsquads-aalesund-2015
+  fields:
+  - squadNumbers
 - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
   page: '100'
   fields:
   - birthDate
   note: Spillerpresentasjonen 2002, lest i faksimile.
-- sourceId: footballsquads-aalesund-2015
-  fields:
-  - squadNumbers
 transfers:
 - id: inn-lillestrom-2015
   direction: in
@@ -106,6 +106,23 @@ transfers:
     - kind
     note: Riise forlater AaFK
   note: 'Kilden fotnoten peker på: Riise forlater AaFK (Aalesunds FK, 2018-08-15) http://www.aafk.no/nyheter/riise-forlater-aafk'
+- id: ut-standard-liege-2003
+  direction: out
+  kind: transfer
+  club: Standard Liège
+  date: '2003'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Bjørn_Helge_Riise
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
 - id: inn-junior-2001
   direction: in
   kind: academy

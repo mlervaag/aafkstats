@@ -1,24 +1,6 @@
 id: reidar-vagnes
 name: Reidar Vågnes
 roles:
-- id: sportslig-leder-1999
-  category: sporting_staff
-  title: Sportslig leder
-  from: '1999'
-  to: '1999'
-  sources:
-  - sourceId: tango-siden-1914-2013-806b
-    page: '116'
-    fields:
-    - title
-    - from
-  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
-    page: '41'
-    fields:
-    - title
-    - from
-    note: Fra høsten 1999.
-  note: Tango (2013) skriver at han ble sportslig leder sommeren 1999; 90-årsboka fører ham fra 2000.
 - id: sportslig-leder-2000
   category: sporting_staff
   title: Sportslig leder
@@ -110,6 +92,24 @@ roles:
     - to
   note: Vågnes fikk tilbud om den operative åremålsrollen ved omorganiseringen 8. desember 2008 og varslet
     avgang i midten av november 2009; eksakt siste dag er ikke dokumentert.
+- id: sportslig-leder-1999
+  category: sporting_staff
+  title: Sportslig leder
+  from: '1999'
+  to: '1999'
+  sources:
+  - sourceId: tango-siden-1914-2013-806b
+    page: '116'
+    fields:
+    - title
+    - from
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: '41'
+    fields:
+    - title
+    - from
+    note: Fra høsten 1999.
+  note: Tango (2013) skriver at han ble sportslig leder sommeren 1999; 90-årsboka fører ham fra 2000.
 sources: []
 reportedTotals:
 - metric: appearances
@@ -147,3 +147,11 @@ reportedTotals:
     - reportedTotals
   note: Kamper på A-laget i alt ved utgangen av 1979, etter klubbens egen statistikk, som også teller
     private kamper og treningskamper.
+birthDate: '1950-01-10'
+wikidata: Q3808878
+providers:
+- providerId: wikidata
+  url: https://www.wikidata.org/wiki/Q3808878
+  retrievedAt: 2026-12-13
+  fields:
+  - birthDate

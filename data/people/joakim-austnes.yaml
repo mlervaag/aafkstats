@@ -15,6 +15,24 @@ names:
 - Joachim Austnes
 - Joakim R. Austnes
 wikidata: Q3808537
+transfers:
+  - id: ut-viking-2008
+    direction: out
+    kind: transfer
+    club: "Viking"
+    clubId: viking
+    date: "2008"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Joakim_Austnes
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
 - providerId: wikipedia
   url: https://en.wikipedia.org/wiki/Joakim_Austnes

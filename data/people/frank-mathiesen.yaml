@@ -3,6 +3,57 @@ name: Frank Mathiesen
 birthDate: '1969-02-13'
 position: keeper
 wikidata: Q11969913
+transfers:
+  - id: inn-orskog-1988
+    direction: in
+    kind: transfer
+    club: "Ørskog"
+    date: "1988"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Frank_Mathiesen
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: ut-valerenga-1992
+    direction: out
+    kind: transfer
+    club: "Vålerenga"
+    clubId: valerenga
+    date: "1992"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Frank_Mathiesen
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: inn-valerenga-1995
+    direction: in
+    kind: transfer
+    club: "Vålerenga"
+    clubId: valerenga
+    date: "1995"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Frank_Mathiesen
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
 - providerId: wikipedia
   url: https://en.wikipedia.org/wiki/Frank_Mathiesen

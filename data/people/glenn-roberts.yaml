@@ -3,6 +3,24 @@ name: Glenn Roberts
 birthDate: "1988-06-26"
 birthPlace: "Oslo"
 wikidata: Q1780659
+transfers:
+  - id: inn-valerenga-2008
+    direction: in
+    kind: transfer
+    club: "Vålerenga"
+    clubId: valerenga
+    date: "2008"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Glenn_Roberts_(footballer)
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Glenn_Roberts_(footballer)

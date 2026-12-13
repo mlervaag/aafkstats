@@ -1,0 +1,64 @@
+id: 1967-07-23-nessegutten-aalesunds-fk
+date: 1967-07-23
+dateConfidence: exact
+status: played
+competition:
+  id: tippecupen
+  season: 1967
+  stage: regular_season
+home:
+  clubId: nessegutten
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+venueId: levanger-stadion
+neutralVenue: false
+events:
+  - type: goal
+    team: home
+  - type: goal
+    team: home
+  - type: goal
+    team: away
+    player: Leif Bugge Aarøe
+  - type: goal
+    team: away
+    player: Svein Rødland
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1967-07-24 s. 2
+    url: https://www.nb.no/items/2ee6d07461e79c5e008648f2e359a529?page=1
+    date: 1967-07-24
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/2ee6d07461e79c5e008648f2e359a529?page=1
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+      - externalReports
+    note: "Lest i faksimile av Sunnmørsposten 1967-07-24, side 2 («Trønderne skuffet over ÅFK»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir 2–2 mot Nessegutten «i tippemøtet» i Levanger «i går», 0–0 ved pause, 2–0 til Nessegutten midtveis i andre omgang og utligning ved «i. v. Bugge Aarø og i. h. Rødland». Nessegutten-målene er uten navn. Banen er ikke navngitt utover Levanger. Ingen avistekst er lagret utover ordene i anførselstegn."
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1967-bebf
+    page: "5"
+    fields:
+      - home.score
+      - away.score
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: "Tippekamp i sommeropphold. Medlemsbladet 1967 nr. 5–6 s. 5 har samme resultat."

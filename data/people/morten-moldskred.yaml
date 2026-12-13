@@ -1,6 +1,41 @@
 id: morten-moldskred
 name: Morten Moldskred
 wikidata: Q738073
+transfers:
+  - id: inn-moss-2003
+    direction: in
+    kind: transfer
+    club: "Moss"
+    clubId: moss
+    date: "2003"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Morten_Moldskred
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: ut-haugesund-2006
+    direction: out
+    kind: transfer
+    club: "Haugesund"
+    clubId: fk-haugesund
+    date: "2006"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Morten_Moldskred
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
 - providerId: wikidata
   url: https://www.wikidata.org/wiki/Q738073

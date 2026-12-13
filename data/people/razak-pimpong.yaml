@@ -3,6 +3,24 @@ name: Razak Pimpong
 names:
 - Razaik Pimpong
 wikidata: Q707797
+transfers:
+  - id: inn-viking-2008
+    direction: in
+    kind: loan
+    club: "Viking"
+    clubId: viking
+    date: "2008"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Razak_Pimpong
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
 - providerId: wikidata
   url: https://www.wikidata.org/wiki/Q707797

@@ -16,6 +16,39 @@ squadNumbers:
   - {"season": 2012, "number": 27}
 coachSpells: []
 roles: []
+transfers:
+  - id: inn-torpedo-moskva-2007
+    direction: in
+    kind: transfer
+    club: "Torpedo Moskva"
+    date: "2007"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Enar_Jääger
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: ut-ascoli-2009
+    direction: out
+    kind: transfer
+    club: "Ascoli"
+    date: "2009"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Enar_Jääger
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Enar_Jääger

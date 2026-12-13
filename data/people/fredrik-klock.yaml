@@ -5,6 +5,40 @@ names:
 birthDate: '1981-09-03'
 position: forsvar
 wikidata: Q3752831
+transfers:
+  - id: ut-ff-lillehammer-2002
+    direction: out
+    kind: loan
+    club: "FF Lillehammer"
+    date: "2002"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Fredrik_Klock
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: ut-brann-2004
+    direction: out
+    kind: transfer
+    club: "Brann"
+    clubId: sk-brann
+    date: "2004"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Fredrik_Klock
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
 - providerId: wikidata
   url: https://www.wikidata.org/wiki/Q3752831

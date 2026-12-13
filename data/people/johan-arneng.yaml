@@ -3,6 +3,24 @@ name: Johan Arneng
 birthDate: "1979-06-14"
 birthPlace: "Uddevalla, Sverige"
 wikidata: Q1372938
+transfers:
+  - id: inn-djurgardens-if-2008
+    direction: in
+    kind: transfer
+    club: "Djurgårdens IF"
+    clubId: djurgarden
+    date: "2008"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Johan_Arneng
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Johan_Arneng

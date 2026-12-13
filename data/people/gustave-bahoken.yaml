@@ -14,6 +14,39 @@ names:
 - Gus Bahoken
 - Gustave Baheten Bahoken
 wikidata: Q2635862
+transfers:
+  - id: inn-livingston-2005
+    direction: in
+    kind: transfer
+    club: "Livingston"
+    date: "2005"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Gustave_Bahoken
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: ut-botev-plovdiv-2009
+    direction: out
+    kind: transfer
+    club: "Botev Plovdiv"
+    date: "2009"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Gustave_Bahoken
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
 - providerId: wikidata
   url: https://www.wikidata.org/wiki/Q2635862

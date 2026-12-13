@@ -1,0 +1,125 @@
+version: 1
+id: nff-adressebok-1940-1975
+title: "NFFs adressebok 1940–1975: AaFKs klubboppføring"
+profile: yearbook
+mode: initial
+status: discovered
+scope:
+  years:
+    from: 1940
+    to: 1975
+  sourceIds:
+    - nff-adressebok-1940
+    - nff-adressebok-1948
+    - nff-adressebok-1949
+    - nff-adressebok-1963
+    - nff-adressebok-1964
+    - nff-adressebok-1965
+    - nff-adressebok-1966
+    - nff-adressebok-1967
+    - nff-adressebok-1968
+    - nff-adressebok-1969
+    - nff-adressebok-1970
+    - nff-adressebok-1972
+    - nff-adressebok-1973
+    - nff-adressebok-1974
+    - nff-adressebok-1975
+sourceInventory:
+  - sourceId: nff-adressebok-1940
+    title: Adressebok for Norges fotballforbund. 1940
+    year: 1940
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1948
+    title: Adressebok for Norges fotballforbund. 1948
+    year: 1948
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1949
+    title: Adressebok for Norges fotballforbund. 1949
+    year: 1949
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1963
+    title: Adressebok for Norges fotballforbund. 1963
+    year: 1963
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1964
+    title: Adressebok for Norges fotballforbund. 1964
+    year: 1964
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1965
+    title: Adressebok for Norges fotballforbund. 1965
+    year: 1965
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1966
+    title: Adressebok for Norges fotballforbund. 1966
+    year: 1966
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1967
+    title: Adressebok for Norges fotballforbund. 1967
+    year: 1967
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1968
+    title: Adressebok for Norges fotballforbund. 1968
+    year: 1968
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1969
+    title: Adressebok for Norges fotballforbund. 1969
+    year: 1969
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1970
+    title: Adressebok for Norges fotballforbund. 1970
+    year: 1970
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1972
+    title: Adressebok for Norges fotballforbund. 1972
+    year: 1972
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1973
+    title: Adressebok for Norges fotballforbund. 1973
+    year: 1973
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1974
+    title: Adressebok for Norges fotballforbund. 1974
+    year: 1974
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1975
+    title: Adressebok for Norges fotballforbund. 1975
+    year: 1975
+    reviewStatus: unknown
+coverage:
+  mode: pages
+  expected: 0
+  reviewed: 0
+passes:
+  facsimile_review:
+    status: pending
+    findings: 0
+    note: Visuell gjennomgang av samtlige tilgjengelige sider mot faksimile/skann.
+  explicit_results:
+    status: pending
+    findings: 0
+    note: Vurdering og avstemming av kampresultater, motstandere, datoer og mål.
+  people_and_roles:
+    status: pending
+    findings: 0
+    note: Gjennomgang av spillere, trenere, tillitsvalgte, dommere og æresmedlemmer.
+  organization:
+    status: pending
+    findings: 0
+    note: Årsmøter, styresammensetning, utvalg og organisatoriske endringer.
+  retrospectives_and_claims:
+    status: pending
+    findings: 0
+    note: Historiske tilbakeblikk og memoarer (faktum-år skilles fra utgivelsesår).
+  observations:
+    status: pending
+    findings: 0
+    note: Milepæler, anlegg, baner, arrangementer og administrative vedtak.
+reviewMethod:
+  facsimile: required
+review:
+  file: docs/data/reviews/nff-adressebok-1940-1975.md
+findings: []
+unresolved: []
+createdAt: 2026-12-13
+notes:
+  - Initialisert for profil «NFF Årbok» med 15 kilder i scope.

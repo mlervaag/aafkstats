@@ -13,25 +13,6 @@ names:
 - Bjørn E. Melland
 position: forsvar
 roles:
-- id: medisinsk-rolle-2007-2017
-  category: sporting_staff
-  title: Medisinsk rolle
-  organizationId: aafk
-  body: A-laget
-  from: '2007'
-  to: '2017'
-  sources:
-  - sourceId: aafk-melland-medisinsk-koordinator
-    fields:
-    - title
-    - from
-    - to
-    note: Retrospektiv kilde.
-  - sourceId: aalesunds-fk-quiz-2008-fd43
-    page: '52'
-    fields:
-    - title
-    note: Fysioterapeut i 2008.
 - id: sportslig-leder-2017-2024
   category: sporting_staff
   title: Sportslig leder / sportssjef
@@ -61,6 +42,25 @@ roles:
   - sourceId: aafk-ansatte-2026
     fields:
     - title
+- id: medisinsk-rolle-2007-2017
+  category: sporting_staff
+  title: Medisinsk rolle
+  organizationId: aafk
+  body: A-laget
+  from: '2007'
+  to: '2017'
+  sources:
+  - sourceId: aafk-melland-medisinsk-koordinator
+    fields:
+    - title
+    - from
+    - to
+    note: Retrospektiv kilde.
+  - sourceId: aalesunds-fk-quiz-2008-fd43
+    page: '52'
+    fields:
+    - title
+    note: Fysioterapeut i 2008.
 reportedTotals:
 - metric: appearances
   value: 42
@@ -78,18 +78,18 @@ sources:
   fields:
   - birthDate
   - squadNumbers
-- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
-  page: '99'
-  fields:
-  - birthDate
-  - position
-  note: Spillerpresentasjonen 2002, lest i faksimile.
 - sourceId: footballsquads-aalesund-2003
   fields:
   - squadNumbers
 - sourceId: footballsquads-aalesund-2005
   fields:
   - squadNumbers
+- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+  page: '99'
+  fields:
+  - birthDate
+  - position
+  note: Spillerpresentasjonen 2002, lest i faksimile.
 providers:
 - providerId: wikipedia
   url: https://en.wikipedia.org/wiki/Bjørn_Erik_Melland
@@ -97,6 +97,42 @@ providers:
   fields:
   - birthDate
 transfers:
+- id: inn-byasen-2001
+  direction: in
+  kind: transfer
+  club: Byåsen
+  clubId: byasen
+  date: '2001'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Bjørn_Erik_Melland
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: ut-skarbovik-2007
+  direction: out
+  kind: transfer
+  club: Skarbøvik
+  clubId: skarbovik
+  date: '2007'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Bjørn_Erik_Melland
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
 - id: ut-retired-2007
   direction: out
   kind: retired

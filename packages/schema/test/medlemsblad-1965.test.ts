@@ -87,8 +87,9 @@ describe("Medlemsblad 1965 (Vol. 16 nr. 1–6)", () => {
       "olaf-bigseth",
     );
     // Valget fant sted i 1965, men gjelder 1966: det skal ikke ligge på 1965.
+    // (1965 har et eget snapshot fra NFFs adressebok, men ikke fra dette bladet.)
     const snapshot1965 = archive.organizationSnapshots.find((s) => s.date === "1965");
-    expect(snapshot1965).toBeUndefined();
+    expect(snapshot1965?.sources.some((s) => s.sourceId === SOURCE_ID) ?? false).toBe(false);
   });
 
   it("dokumenterer sølvmerket for 150 A-kamper på alle tre mottakerne", () => {

@@ -34,6 +34,12 @@ pages:
     outcome: needs_visual
     note: Tre spalter flettet i OCR. Datoene i bladet (27. aug. Mjøndalen) avviker fra arkivet (25. aug.);
       tilskuertall 6000 bør kontrolleres.
+  - purposes:
+    - matches
+    method: visual
+    by: claude
+    date: '2026-12-13'
+    outcome: extracted
 - page: '3'
   kinds:
   - youth

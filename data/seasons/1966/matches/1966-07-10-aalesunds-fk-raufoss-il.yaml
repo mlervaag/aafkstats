@@ -1,0 +1,84 @@
+id: 1966-07-10-aalesunds-fk-raufoss-il
+date: 1966-07-10
+dateConfidence: exact
+status: played
+competition:
+  id: tippecupen
+  season: 1966
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 6
+  halfTimeScore: 3
+away:
+  clubId: raufoss-il
+  score: 3
+  halfTimeScore: 2
+venueId: aksla-stadion
+neutralVenue: false
+referee: Arne Henningsen
+events:
+  - type: goal
+    team: away
+    player: Willy Hagen
+  - type: goal
+    team: away
+    player: Leif Solbakken
+  - type: goal
+    team: home
+    player: Leif Bugge Aarøe
+  - type: goal
+    team: home
+    player: Steinar Nedregård
+  - minute: 39
+    type: goal
+    team: home
+    player: Leif Bugge Aarøe
+  - minute: 56
+    type: goal
+    team: away
+  - type: goal
+    team: home
+    player: Leif Bugge Aarøe
+  - type: goal
+    team: home
+    player: Leif Bugge Aarøe
+  - type: goal
+    team: home
+    player: Leif Bugge Aarøe
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1966-07-11 s. 3
+    url: https://www.nb.no/items/5081c5c013a8e36e5171c9b2a6f59ded?page=2
+    date: 1966-07-11
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5081c5c013a8e36e5171c9b2a6f59ded?page=2
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: "Lest i faksimile av Sunnmørsposten 1966-07-11, side 3 («Aarøe-scoringer knekte Raufoss»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir ÅFK–Raufoss 6–3 på Aksla stadion «i går», at Raufoss scoret to ganger i de fire første minuttene, 3–2 ved pause, Raufoss’ utligning 11 minutter ut i andre omgang og fem mål av Bugge Aarøe. Raufoss-målet til 3–3 er uten navn. Dommer Arne Henningsen fra Guard. Ingen avistekst er lagret utover ordene i anførselstegn."
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1966-42a2
+    page: "6"
+    fields:
+      - home.score
+      - away.score
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: "Tippekamp i sommeropphold. Medlemsbladet 1966 nr. 5–6 s. 6 har samme resultat og fem mål av Leif Bugge Aarøe."

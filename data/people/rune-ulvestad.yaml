@@ -1,2 +1,30 @@
 id: rune-ulvestad
 name: Rune Ulvestad
+birthDate: "1957"
+birthPlace: "Ålesund"
+wikidata: Q3376039
+transfers:
+  - id: inn-molde-1987
+    direction: in
+    kind: transfer
+    club: "Molde"
+    clubId: molde-fk
+    date: "1987"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Rune_Ulvestad
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+providers:
+  - providerId: wikidata
+    url: https://www.wikidata.org/wiki/Q3376039
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace

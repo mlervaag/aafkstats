@@ -6,102 +6,127 @@ squadNumbers: []
 coachSpells: []
 roles: []
 providers:
-  - providerId: fotmob
-    url: https://www.fotmob.com/players/24130/john-arne-riise
-    retrievedAt: 2026-08-12
-    fields:
-      - name
-      - nationality
-    note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll, ikke kopiert som biografi.
+- providerId: wikidata
+  url: https://www.wikidata.org/wiki/Q189827
+  retrievedAt: 2026-12-13
+  fields:
+  - birthDate
+  - birthPlace
+- providerId: fotmob
+  url: https://www.fotmob.com/players/24130/john-arne-riise
+  retrievedAt: 2026-08-12
+  fields:
+  - name
+  - nationality
+  note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll,
+    ikke kopiert som biografi.
 sources: []
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 transfers:
-  - id: ut-retired-2016
-    direction: out
-    kind: retired
-    club: null
-    date: 2016-06-13
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/w/index.php?oldid=1369966456
-        retrievedAt: 2026-09-02
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-        note: Lest fra «List of Norwegian football transfers summer 2016». Wikipedia er registeret, ikke
-          kilden — meldingen står i notatet.
-      - providerId: aafk-no
-        url: http://www.aafk.no/latest-news/article/193yi83t5znhw1e1ky0u7z10xf/title/legger-opp
-        retrievedAt: 2016-06-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-        note: Legger opp
-    note: "Kilden fotnoten peker på: Legger opp (Aalesunds FK, 2016-06-13)
-      http://www.aafk.no/latest-news/article/193yi83t5znhw1e1ky0u7z10xf/title/legger-opp"
-  - id: inn-free-2016
-    direction: in
-    kind: free
-    club: null
-    date: 2016-03-11
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/w/index.php?oldid=1369966462
-        retrievedAt: 2026-09-02
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-        note: Lest fra «List of Norwegian football transfers winter 2015–16». Wikipedia er registeret, ikke
-          kilden — meldingen står i notatet.
-      - providerId: aafk-no
-        url: http://www.aafk.no/news/article/1m76u0cf2l8a41gpdk1gp3vipw/title/velkommen-hjem
-        retrievedAt: 2016-03-11
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-        note: Velkommen hjem!
-    note: "Kilden fotnoten peker på: Velkommen hjem! (Aalesunds FK, 2016-03-11)
-      http://www.aafk.no/news/article/1m76u0cf2l8a41gpdk1gp3vipw/title/velkommen-hjem"
-  - id: ut-monaco-1998
-    direction: out
-    kind: transfer
-    club: Monaco
-    date: "1998-08-15"
-    sources:
-      - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
-        page: "32"
-        fields:
-          - direction
-          - kind
-          - club
-          - date
-        note: Overgangsavtalen mellom klubbene ble signert kl. 13; Riise skrev under sin personlige avtale
-          noen dager senere (s. 33).
-      - sourceId: aalesunds-fk-quiz-2008-fd43
-        page: "50"
-        fields:
-          - direction
-          - club
-          - date
+- id: ut-retired-2016
+  direction: out
+  kind: retired
+  club: null
+  date: 2016-06-13
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/w/index.php?oldid=1369966456
+    retrievedAt: 2026-09-02
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+    note: Lest fra «List of Norwegian football transfers summer 2016». Wikipedia er registeret, ikke kilden
+      — meldingen står i notatet.
+  - providerId: aafk-no
+    url: http://www.aafk.no/latest-news/article/193yi83t5znhw1e1ky0u7z10xf/title/legger-opp
+    retrievedAt: 2016-06-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+    note: Legger opp
+  note: 'Kilden fotnoten peker på: Legger opp (Aalesunds FK, 2016-06-13) http://www.aafk.no/latest-news/article/193yi83t5znhw1e1ky0u7z10xf/title/legger-opp'
+- id: inn-free-2016
+  direction: in
+  kind: free
+  club: null
+  date: 2016-03-11
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/w/index.php?oldid=1369966462
+    retrievedAt: 2026-09-02
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+    note: Lest fra «List of Norwegian football transfers winter 2015–16». Wikipedia er registeret, ikke
+      kilden — meldingen står i notatet.
+  - providerId: aafk-no
+    url: http://www.aafk.no/news/article/1m76u0cf2l8a41gpdk1gp3vipw/title/velkommen-hjem
+    retrievedAt: 2016-03-11
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+    note: Velkommen hjem!
+  note: 'Kilden fotnoten peker på: Velkommen hjem! (Aalesunds FK, 2016-03-11) http://www.aafk.no/news/article/1m76u0cf2l8a41gpdk1gp3vipw/title/velkommen-hjem'
+- id: ut-monaco-1998
+  direction: out
+  kind: transfer
+  club: Monaco
+  date: '1998'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/John_Arne_Riise
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: ut-monaco-1998
+  direction: out
+  kind: transfer
+  club: Monaco
+  date: '1998-08-15'
+  sources:
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: '32'
+    fields:
+    - direction
+    - kind
+    - club
+    - date
+    note: Overgangsavtalen mellom klubbene ble signert kl. 13; Riise skrev under sin personlige avtale
+      noen dager senere (s. 33).
+  - sourceId: aalesunds-fk-quiz-2008-fd43
+    page: '50'
+    fields:
+    - direction
+    - club
+    - date
 reportedTotals:
-  - metric: appearances
-    value: 25
-    scope: all_matches
-    from: 1998
-    to: 1998
-    sources:
-      - sourceId: aalesunds-fk-quiz-2008-fd43
-        page: "50"
-        fields:
-          - reportedTotals
+- metric: appearances
+  value: 25
+  scope: all_matches
+  from: 1998
+  to: 1998
+  sources:
+  - sourceId: aalesunds-fk-quiz-2008-fd43
+    page: '50'
+    fields:
+    - reportedTotals
+birthDate: '1980-09-24'
+birthPlace: Molde
+wikidata: Q189827

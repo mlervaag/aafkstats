@@ -5,6 +5,24 @@ names:
 birthDate: "1978-07-24"
 position: keeper
 wikidata: Q1770515
+transfers:
+  - id: inn-molde-2002
+    direction: in
+    kind: loan
+    club: "Molde"
+    clubId: molde-fk
+    date: "2002"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Knut_Dørum_Lillebakk
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikidata
     url: https://www.wikidata.org/wiki/Q1770515

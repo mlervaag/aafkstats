@@ -17,6 +17,23 @@ squadNumbers:
   - {"season": 2014, "number": 15}
 coachSpells: []
 roles: []
+transfers:
+  - id: inn-aik-2008
+    direction: in
+    kind: transfer
+    club: "AIK"
+    date: "2008"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Daniel_Arnefjord
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Daniel_Arnefjord
