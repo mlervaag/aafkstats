@@ -43,28 +43,32 @@
 .numHead { text-align: right; }
 
 /* ── Tiårene ─────────────────────────────────────────────────────── */
+/* Overskriften står i tekstkolonnen, ikke over årstallene: «1990-tallet» er
+   bredere enn årskolonnen og ble dekket av stigen ved siden av. Der får den
+   plass, og stigen kan fortsette gjennom tiårsskiftet. */
 .decade { scroll-margin-top: 4.5rem; }
-.decadeHead { align-items: stretch; }
+.decadeHead { grid-template-rows: auto auto; }
+.decadeHead::before { content: ""; grid-column: 1; grid-row: 1 / 3; border-bottom: 1px solid var(--border); }
 .decadeTitle {
-  grid-column: 1;
+  grid-column: 3 / -1;
+  grid-row: 1;
   margin: 0;
-  padding: 1.6rem 0 0.55rem;
+  padding: 1.6rem 0.75rem 0.15rem;
   font-family: var(--font-display);
   font-size: 1.35rem;
   font-weight: 700;
-  line-height: 1.1;
-  white-space: nowrap;
-  border-bottom: 1px solid var(--border);
+  line-height: 1.15;
 }
 .decadeSummary {
   grid-column: 3 / -1;
-  align-self: end;
+  grid-row: 2;
   margin: 0;
   padding: 0 0.75rem 0.6rem;
   color: var(--muted);
   font-size: 0.85rem;
   border-bottom: 1px solid var(--border);
 }
+.decadeHead .ladder { grid-column: 2; grid-row: 1 / 3; }
 
 .rows { margin: 0; padding: 0; list-style: none; }
 
@@ -141,7 +145,6 @@
   box-shadow: 0 0 0 2px var(--surface);
 }
 .dotHollow { background: var(--surface); border: 2px solid var(--accent); box-shadow: none; }
-.decadeHead .ladder { grid-column: 2; }
 
 /* ── Nettbrett: ta bort målkolonnen før noe annet må vike ───────── */
 @media (max-width: 62rem) {
@@ -162,13 +165,8 @@
   .columns { font-size: 0.64rem; }
   .laneHead span { font-size: 0; }
   .laneHead span::after { content: attr(data-short); font-size: 0.64rem; }
-  /* Overskriften flyttes til tekstkolonnen, så stigen kan fortsette gjennom
-     tiårsskiftet i stedet for å brytes av en bred overskrift. */
-  .decadeHead { grid-template-rows: auto auto; }
-  .decadeHead::before { content: ""; grid-column: 1; grid-row: 1 / 3; border-bottom: 1px solid var(--border); }
-  .decadeTitle { grid-column: 3; grid-row: 1; font-size: 1.2rem; padding: 1.3rem 0 0.1rem 0.6rem; border: 0; }
-  .decadeHead .ladder { grid-column: 2; grid-row: 1 / 3; }
-  .decadeSummary { grid-column: 3; grid-row: 2; padding: 0 0 0.55rem 0.6rem; font-size: 0.8rem; }
+  .decadeTitle { font-size: 1.2rem; padding: 1.3rem 0 0.1rem 0.6rem; }
+  .decadeSummary { padding: 0 0 0.55rem 0.6rem; font-size: 0.8rem; }
   .year { font-size: 1rem; padding: 0.5rem 0; }
   .body {
     display: flex;

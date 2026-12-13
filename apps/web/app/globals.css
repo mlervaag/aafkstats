@@ -251,7 +251,9 @@ table,
 .project-links { display: grid; gap: 0.7rem; margin-bottom: 1.5rem; }
 .source-paths { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; margin-bottom: 3rem; }
 .source-section { scroll-margin-top: 6rem; }
-.coverage-explanation { max-width: 62rem; margin: -1rem 0 2rem; }
+/* Står nå under «Opp og ned» på /sesonger. Den negative toppmargen var for
+   plassen rett under dekningsstripa, og la lenken oppå kortene over. */
+.coverage-explanation { max-width: 62rem; margin: 2rem 0 1.5rem; }
 .coverage-explanation summary { color: var(--accent); cursor: pointer; font-weight: 700; }
 .coverage-explanation[open] summary { margin-bottom: 0.75rem; }
 .season-help { padding-top: 1.25rem; border-top: 3px double var(--border); }

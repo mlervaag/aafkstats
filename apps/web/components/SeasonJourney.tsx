@@ -22,31 +22,55 @@ function years(spell: Spell) {
   return spell.from === spell.to ? `${spell.from}` : `${spell.from}–${spell.to}`;
 }
 
-function TierCard({ tier, names }: { tier: TierSummary; names: string[] }) {
-  const pct = tier.played === 0 ? 0 : Math.round((100 * tier.wins) / tier.played);
+/**
+ * Nivåene som én tabell. Tre like kort ved siden av hverandre gjorde det
+ * tungvint å sammenligne tallene, som er hele poenget: i en tabell står
+ * seiersprosenten for hvert nivå rett under hverandre.
+ */
+function TierTable({ tiers, names }: { tiers: TierSummary[]; names: Map<number, string[]> }) {
   return (
-    <div className={styles.tierCard}>
-      <h3 className={styles.tierHeading}>{tierName(tier.tier)}</h3>
-      <p className={styles.tierNames}>{names.join(", ")}</p>
-      <dl className={styles.tierFacts}>
-        <div><dt>Sesonger</dt><dd>{tier.seasons}</dd></div>
-        <div><dt>Seiersprosent</dt><dd>{pct} %</dd></div>
-        <div>
-          <dt>Seriekamper</dt>
-          <dd>{count(tier.played)} <span>{tier.wins}–{tier.draws}–{tier.losses}</span></dd>
-        </div>
-        <div><dt>Mål</dt><dd>{count(tier.goalsFor)}–{count(tier.goalsAgainst)}</dd></div>
-        {tier.titles > 0 && <div><dt>Vant serien</dt><dd>{tier.titles} {tier.titles === 1 ? "gang" : "ganger"}</dd></div>}
-        {tier.averageAttendance !== null && (
-          <div>
-            <dt>Publikum hjemme</dt>
-            <dd>
-              {count(tier.averageAttendance)}{" "}
-              <span>snitt, kjent for {tier.attendanceMatches} av {tier.homeMatches}</span>
-            </dd>
-          </div>
-        )}
-      </dl>
+    <div className="table-scroll">
+      <table className={styles.tierTable}>
+        <thead>
+          <tr>
+            <th scope="col">Nivå</th>
+            <th scope="col" className={styles.num}><span className={styles.long}>Sesonger</span><span className={styles.short} aria-hidden="true">Ses.</span></th>
+            <th scope="col" className={`${styles.num} ${styles.optional}`}>Kamper</th>
+            <th scope="col" className={`${styles.num} ${styles.optional}`}>S–U–T</th>
+            <th scope="col" className={styles.num}>Seier</th>
+            <th scope="col" className={`${styles.num} ${styles.optional}`}>Mål</th>
+            <th scope="col" className={styles.num}><span className={styles.long}>Vant serien</span><span className={styles.short} aria-hidden="true">Vant</span></th>
+            <th scope="col" className={styles.num}><span className={styles.long}>Publikum hjemme</span><span className={styles.short} aria-hidden="true">Publikum</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          {tiers.map((tier) => {
+            const pct = tier.played === 0 ? 0 : Math.round((100 * tier.wins) / tier.played);
+            return (
+              <tr key={tier.tier}>
+                <th scope="row" className={styles.tierName}>
+                  {tierName(tier.tier)}
+                  <span className={styles.tierNote}>{(names.get(tier.tier) ?? []).join(", ")}</span>
+                </th>
+                <td className={styles.num}>{tier.seasons}</td>
+                <td className={`${styles.num} ${styles.optional}`}>{count(tier.played)}</td>
+                <td className={`${styles.num} ${styles.optional}`}>{tier.wins}–{tier.draws}–{tier.losses}</td>
+                <td className={styles.num}>{pct} %</td>
+                <td className={`${styles.num} ${styles.optional}`}>{count(tier.goalsFor)}–{count(tier.goalsAgainst)}</td>
+                <td className={styles.num}>{tier.titles > 0 ? <>{tier.titles}<span className={styles.long}> {tier.titles === 1 ? "gang" : "ganger"}</span></> : "–"}</td>
+                <td className={styles.num}>
+                  {tier.averageAttendance !== null ? (
+                    <>
+                      {count(tier.averageAttendance)}
+                      <span className={`${styles.tierNote} ${styles.attendanceNote}`}>snitt, kjent for {tier.attendanceMatches} av {tier.homeMatches}</span>
+                    </>
+                  ) : "–"}
+                </td>
+              </tr>
+            );
+          })}
+        </tbody>
+      </table>
     </div>
   );
 }
@@ -88,7 +112,7 @@ export function SeasonJourney({ journey }: { journey: Journey }) {
           <thead>
             <tr>
               <th scope="col">År</th>
-              <th scope="col"><span className="sr-only">Nivå</span></th>
+              <th scope="col" className={styles.optional}><span className="sr-only">Nivå</span></th>
               <th scope="col">Serie</th>
               <th scope="col" className={styles.num}><span className={styles.long}>Sesonger</span><span className={styles.short} aria-hidden="true">Ses.</span></th>
               <th scope="col" className={`${styles.num} ${styles.optional}`}>Best</th>
@@ -101,7 +125,7 @@ export function SeasonJourney({ journey }: { journey: Journey }) {
                 <th scope="row" className={styles.years}>
                   <a href={`/sesong/${spell.from}`}>{years(spell)}</a>
                 </th>
-                <td className={styles.stepsCell}><TierSteps tier={spell.tier} maxTier={journey.maxTier} /></td>
+                <td className={`${styles.stepsCell} ${styles.optional}`}><TierSteps tier={spell.tier} maxTier={journey.maxTier} /></td>
                 <td className={styles.league}>
                   {spell.competitions.join(" / ")}
                   <span className={styles.tierNote}>{tierName(spell.tier)}</span>
@@ -122,11 +146,7 @@ export function SeasonJourney({ journey }: { journey: Journey }) {
       <p className={styles.scope}>
         Bare kampene i selve serien. Kvalifiseringskamper er holdt utenfor, siden de spilles mellom to nivåer.
       </p>
-      <div className={styles.tiers}>
-        {tiers.map((tier) => (
-          <TierCard key={tier.tier} tier={tier} names={names.get(tier.tier) ?? []} />
-        ))}
-      </div>
+      <TierTable tiers={tiers} names={names} />
     </section>
   );
 }

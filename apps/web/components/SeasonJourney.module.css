@@ -76,7 +76,12 @@
 .spell3 { fill: color-mix(in srgb, var(--muted) 22%, var(--surface)); }
 .spellLabel {
   position: absolute;
-  padding: 0.2rem 0.35rem 0;
+  /* Linja går ofte gjennom toppen av båndet (1.–2. plass). En lys bakgrunn
+     holder årstallene lesbare der de krysser. */
+  margin: 0.15rem 0 0 0.15rem;
+  padding: 0 0.25rem;
+  background: color-mix(in srgb, var(--surface) 82%, transparent);
+  border-radius: var(--radius);
   color: var(--muted);
   font-size: 0.68rem;
   font-variant-numeric: tabular-nums;
@@ -114,23 +119,20 @@
 .relegated { color: var(--loss); }
 
 /* ── Nivå for nivå ─────────────────────────────────────────────────── */
-.tiers {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
-  gap: 1rem;
+.tierTable { width: 100%; font-variant-numeric: tabular-nums; }
+.tierTable th, .tierTable td { padding: 0.55rem 0.6rem; vertical-align: baseline; border-bottom: 1px solid var(--border); white-space: nowrap; }
+.tierTable thead th {
+  color: var(--muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  text-align: left;
 }
-.tierCard {
-  padding: 1rem 1.1rem;
-  background: var(--surface);
-  border: 1px solid var(--border);
-  border-radius: var(--radius-lg);
-}
-.tierHeading { margin: 0; font-size: 1.05rem; }
-.tierNames { margin: 0.15rem 0 0.8rem; color: var(--muted); font-size: 0.82rem; }
-.tierFacts { display: grid; grid-template-columns: 1fr 1fr; gap: 0.7rem 1rem; margin: 0; }
-.tierFacts dt { color: var(--muted); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.05em; text-transform: uppercase; }
-.tierFacts dd { margin: 0.1rem 0 0; font-variant-numeric: tabular-nums; font-weight: 600; }
-.tierFacts dd span { display: block; color: var(--muted); font-size: 0.78rem; font-weight: 400; }
+.tierTable tbody th { text-align: left; font-weight: 600; }
+.tierName { white-space: normal !important; min-width: 9rem; }
+.tierTable .tierNote { font-weight: 400; white-space: normal; }
+.tierTable .attendanceNote { white-space: nowrap; }
 
 @media (max-width: 40rem) {
   .chart { grid-template-columns: 3.6rem minmax(0, 1fr); }
@@ -140,7 +142,9 @@
   .long { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .short { display: inline; }
   .optional { display: none; }
-  .register th, .register td { padding: 0.45rem 0.35rem; }
+  .attendanceNote { display: none !important; }
+  .tierName { min-width: 0; }
+  .register th, .register td, .tierTable th, .tierTable td { padding: 0.45rem 0.35rem; }
   .years { font-size: 0.92rem; }
   .league { min-width: 0; }
 }
