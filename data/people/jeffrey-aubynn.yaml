@@ -1,53 +1,84 @@
 id: jeffrey-aubynn
 name: Jeffrey Aubynn
-birthDate: "1977-05-12"
 names:
-  - Jeffey Aubynn
-  - Jeffery Aubynn
+- Jeffey Aubynn
+- Jeffery Aubynn
 wikidata: Q187233
-transfers:
-  - id: inn-hammarby-2007
-    direction: in
-    kind: transfer
-    club: "Hammarby"
-    clubId: hammarby
-    date: "2007"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Jeffrey_Aubynn
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
-  - id: ut-malmo-ff-2008
-    direction: out
-    kind: transfer
-    club: "Malmö FF"
-    date: "2008"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Jeffrey_Aubynn
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
-  - providerId: wikidata
-    url: https://www.wikidata.org/wiki/Q187233
-    retrievedAt: 2026-12-08
+- providerId: wikidata
+  url: https://www.wikidata.org/wiki/Q187233
+  retrievedAt: 2026-12-08
+  fields:
+  - wikidata
+  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot
+    årene i laguttakene, ikke kopiert hit.
+note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene
+  i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
+  ikke av denne personfila.
+reportedTotals:
+- metric: goals
+  value: 5
+  scope: all_matches
+  from: 2007
+  to: 2007
+  sources:
+  - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+    page: '58'
     fields:
-      - wikidata
-    note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
-note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+    - reportedTotals
+  note: 5 mål på 11 kamper.
+- metric: appearances
+  value: 11
+  scope: all_matches
+  from: 2007
+  to: 2007
+  sources:
+  - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+    page: '58'
+    fields:
+    - reportedTotals
+birthDate: '1977-05-12'
 squadNumbers:
-  - {"season": 2007, "number": 23}
+- season: 2007
+  number: 23
 sources:
-  - {"sourceId": "footballsquads-aalesund-2007", "fields": ["birthDate", "squadNumbers"]}
+- sourceId: footballsquads-aalesund-2007
+  fields:
+  - birthDate
+  - squadNumbers
+transfers:
+- id: inn-hammarby-2007
+  direction: in
+  kind: transfer
+  club: Hammarby
+  clubId: hammarby
+  date: '2007'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Jeffrey_Aubynn
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: ut-malmo-ff-2008
+  direction: out
+  kind: transfer
+  club: Malmö FF
+  date: '2008'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Jeffrey_Aubynn
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.

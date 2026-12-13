@@ -27,6 +27,19 @@ roles:
           - title
           - from
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
+      - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+        page: "41"
+        fields:
+          - title
+          - from
+        note: Valgt til leder i februar 1999; leder også i 2002 (s. 101).
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "44"
+        fields:
+          - title
+          - from
+          - to
+        note: Leder i sju år, etter Arnstein Johansen.
   - id: gullmerkeinnehaver-2005
     category: honorary
     title: Gullmerkeinnehaver
@@ -43,6 +56,20 @@ roles:
           - title
           - from
         note: Manuelt verifisert.
+  - id: styremedlem-aafk-as-2002
+    category: board
+    title: Styremedlem
+    organizationId: aafk-as
+    body: Styret
+    from: "2002"
+    to: "2002"
+    sources:
+      - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+        page: "101"
+        fields:
+          - title
+          - from
+          - to
 sources:
   - sourceId: aalesunds-fk-quiz-2008-fd43
     page: "43"

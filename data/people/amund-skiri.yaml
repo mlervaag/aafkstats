@@ -1,106 +1,173 @@
 id: amund-skiri
 name: Amund Skiri
-birthDate: "1978-02-25"
-birthPlace: "Åndalsnes"
+birthDate: '1978-02-25'
+birthPlace: Åndalsnes
 names:
-  - Amund Robertsen Skiri
-  - Amund R. Skiri
+- Amund Robertsen Skiri
+- Amund R. Skiri
+position: forsvar
 nationality: Norge
 wikidata: Q2627976
 squadNumbers:
-  - season: 2007
-    number: 2
-  - {"season": 2003, "number": 3}
-  - {"season": 2008, "number": 2}
-  - {"season": 2009, "number": 2}
-  - {"season": 2010, "number": 2}
-  - {"season": 2011, "number": 2}
-  - {"season": 2012, "number": 2}
+- season: 2007
+  number: 2
+- season: 2003
+  number: 3
+- season: 2008
+  number: 2
+- season: 2009
+  number: 2
+- season: 2010
+  number: 2
+- season: 2011
+  number: 2
+- season: 2012
+  number: 2
 coachSpells: []
-roles: []
+roles:
+- id: kaptein-2002
+  category: sporting_staff
+  title: Kaptein
+  body: A-laget
+  from: '2002'
+  to: '2002'
+  sources:
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: '48'
+    fields:
+    - title
+    - from
+    - to
+    note: Overtok bindet etter Johnny Vattøy.
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: '76'
+    fields:
+    - title
 providers:
+- providerId: wikipedia
+  url: https://en.wikipedia.org/wiki/Amund_Skiri
+  retrievedAt: 2026-12-13
+  fields:
+  - birthDate
+  - birthPlace
+- providerId: fotmob
+  url: https://www.fotmob.com/players/35428/amund-skiri
+  retrievedAt: 2026-08-12
+  fields:
+  - name
+  - nationality
+  note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll,
+    ikke kopiert som biografi.
+- providerId: wikidata
+  url: https://www.wikidata.org/wiki/Q2627976
+  retrievedAt: 2026-12-08
+  fields:
+  - wikidata
+  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot
+    årene i laguttakene, ikke kopiert hit.
+sources:
+- sourceId: nff-fotballboka-2007
+  page: '66'
+  fields:
+  - squadNumbers
+  - birthDate
+- sourceId: footballsquads-aalesund-2003
+  fields:
+  - squadNumbers
+- sourceId: footballsquads-aalesund-2008
+  fields:
+  - squadNumbers
+- sourceId: footballsquads-aalesund-2009
+  fields:
+  - squadNumbers
+- sourceId: footballsquads-aalesund-2010
+  fields:
+  - squadNumbers
+- sourceId: footballsquads-aalesund-2011
+  fields:
+  - squadNumbers
+- sourceId: footballsquads-aalesund-2012
+  fields:
+  - squadNumbers
+- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+  page: '98'
+  fields:
+  - birthDate
+  - position
+  note: Spillerpresentasjonen 2002, lest i faksimile.
+conflicts: []
+note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+reportedTotals:
+- metric: goals
+  value: 40
+  scope: all_matches
+  from: 1965
+  to: 2012
+  sources:
+  - sourceId: tango-siden-1914-2013-806b
+    page: '351'
+    fields:
+    - reportedTotals
+  note: Tango sier ikke hva lista teller. Klubbens egen statistikk i medlemsbladene 1967–1979 talte også
+    private kamper og treningskamper, så lista teller trolig dem også.
+- metric: appearances
+  value: 132
+  scope: eliteserien
+  from: 2003
+  to: 2012
+  sources:
+  - sourceId: tango-siden-1914-2013-806b
+    page: '351'
+    fields:
+    - reportedTotals
+transfers:
+- id: inn-andalsnes-1996
+  direction: in
+  kind: transfer
+  club: Åndalsnes
+  clubId: andalsnes
+  date: '1996'
+  sources:
+  - sourceId: tango-siden-1914-2013-806b
+    page: '195'
+  note: Signerte etter sesongen 1996, 18 år gammel. Tango oppgir 7 000 kroner i måneden og 100 000 kroner
+    i kompensasjon til Åndalsnes.
+- id: ut-valerenga-2005
+  direction: out
+  kind: transfer
+  club: Vålerenga
+  clubId: valerenga
+  date: '2005'
+  sources:
+  - sourceId: nff-adressebok-2005
+    page: '92'
+  note: Intervjuet før 2005 sier at han har forlatt klubben etter opprykkssesongen 2004.
+- id: inn-valerenga-2006
+  direction: in
+  kind: transfer
+  club: Vålerenga
+  clubId: valerenga
+  date: '2006'
+  sources: []
+  providers:
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Amund_Skiri
     retrievedAt: 2026-12-13
     fields:
-      - birthDate
-      - birthPlace
-  - providerId: fotmob
-    url: https://www.fotmob.com/players/35428/amund-skiri
-    retrievedAt: 2026-08-12
-    fields:
-      - name
-      - nationality
-    note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll, ikke kopiert som biografi.
-  - providerId: wikidata
-    url: https://www.wikidata.org/wiki/Q2627976
-    retrievedAt: 2026-12-08
-    fields:
-      - wikidata
-    note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
-sources:
-  - sourceId: nff-fotballboka-2007
-    page: "66"
-    fields:
-      - squadNumbers
-      - birthDate
-  - {"sourceId": "footballsquads-aalesund-2003", "fields": ["squadNumbers"]}
-  - {"sourceId": "footballsquads-aalesund-2008", "fields": ["squadNumbers"]}
-  - {"sourceId": "footballsquads-aalesund-2009", "fields": ["squadNumbers"]}
-  - {"sourceId": "footballsquads-aalesund-2010", "fields": ["squadNumbers"]}
-  - {"sourceId": "footballsquads-aalesund-2011", "fields": ["squadNumbers"]}
-  - {"sourceId": "footballsquads-aalesund-2012", "fields": ["squadNumbers"]}
-conflicts: []
-note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
-reportedTotals:
-  - { metric: goals, value: 40, scope: all_matches, from: 1965, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }], note: "Tango sier ikke hva lista teller. Klubbens egen statistikk i medlemsbladene 1967–1979 talte også private kamper og treningskamper, så lista teller trolig dem også." }
-  - { metric: appearances, value: 132, scope: eliteserien, from: 2003, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }] }
-transfers:
-  - id: inn-andalsnes-1996
-    direction: in
-    kind: transfer
-    club: Åndalsnes
-    clubId: andalsnes
-    date: "1996"
-    sources:
-      - sourceId: tango-siden-1914-2013-806b
-        page: "195"
-    note: Signerte etter sesongen 1996, 18 år gammel. Tango oppgir 7 000 kroner i måneden og 100 000 kroner i kompensasjon til Åndalsnes.
-  - id: ut-valerenga-2005
-    direction: out
-    kind: transfer
-    club: Vålerenga
-    clubId: valerenga
-    date: "2005"
-    sources:
-      - sourceId: nff-adressebok-2005
-        page: "92"
-    note: Intervjuet før 2005 sier at han har forlatt klubben etter opprykkssesongen 2004.
-  - id: inn-valerenga-2006
-    direction: in
-    kind: transfer
-    club: "Vålerenga"
-    clubId: valerenga
-    date: "2006"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Amund_Skiri
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
 opponentSpells:
-  - clubId: valerenga
-    from: 2005
-    to: 2006
-    providers:
-      - providerId: wikipedia
-        url: https://no.wikipedia.org/w/index.php?title=Amund_Skiri&oldid=26094535
-        retrievedAt: 2026-12-13
-        fields:
-          - opponentSpells
-        note: Klubb og årstall fra karriereoversikten i artikkelen.
+- clubId: valerenga
+  from: 2005
+  to: 2006
+  providers:
+  - providerId: wikipedia
+    url: https://no.wikipedia.org/w/index.php?title=Amund_Skiri&oldid=26094535
+    retrievedAt: 2026-12-13
+    fields:
+    - opponentSpells
+    note: Klubb og årstall fra karriereoversikten i artikkelen.

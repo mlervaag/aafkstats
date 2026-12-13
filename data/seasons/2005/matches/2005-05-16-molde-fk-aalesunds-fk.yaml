@@ -51,6 +51,10 @@ events:
     type: goal
     team: away
     player: Morten Moldskred
+  - minute: 90
+    type: red_card
+    team: home
+    player: Thomas Mork
 lineups:
   home:
     starters:
@@ -145,6 +149,12 @@ providers:
     note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
       er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
       skrevet slik arkivet skriver dem.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484775
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: "Utvisningene (Thomas Mork) lest 13. des 2026 fra kamphendelsene på NFFs kampside i nettleser, etter at Quizboka 2008 s. 29–30 nevnte dem."
 sources: []
 confidence: probable
 conflicts:

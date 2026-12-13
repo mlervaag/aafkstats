@@ -1,8 +1,19 @@
 id: pal-stadsnes
 name: Pål Stadsnes
-birthDate: "1973-02-11"
-note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
-squadNumbers:
-  - {"season": 2003, "number": 2}
+birthDate: '1973-02-11'
+note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene
+  i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
+  ikke av denne personfila.
 sources:
-  - {"sourceId": "footballsquads-aalesund-2003", "fields": ["birthDate", "squadNumbers"]}
+- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+  page: '99'
+  fields:
+  - birthDate
+  note: Spillerpresentasjonen 2002, lest i faksimile.
+- sourceId: footballsquads-aalesund-2003
+  fields:
+  - birthDate
+  - squadNumbers
+squadNumbers:
+- season: 2003
+  number: 2

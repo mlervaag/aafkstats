@@ -1,0 +1,44 @@
+id: 1972-07-19-aalesunds-fk-queens-park-rangers
+date: 1972-07-19
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1972
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 0
+away:
+  clubId: queens-park-rangers
+  score: 1
+venueId: aksla-stadion
+neutralVenue: false
+events:
+  - type: goal
+    team: away
+    player: John O'Rourke
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/9fb4649c5e21b2c45ea8b48051c92255?page=5
+    date: 1972-07-20
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9fb4649c5e21b2c45ea8b48051c92255?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - events
+      - externalReports
+    note: "Lest i faksimile av Sunnmørsposten 20.7.1972 s. 6 hos Nasjonalbiblioteket 13. desember 2026. Et forsterket AaFK tapte 0–1 for Queens Park Rangers på Aksla onsdag 19. juli; John O'Rourke scoret. Tango nevner kampen blant besøkene fra England. Ingen avistekst er lagret."
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

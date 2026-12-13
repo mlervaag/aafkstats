@@ -1,2 +1,34 @@
 id: jan-arild-austnes
 name: Jan Arild Austnes
+birthDate: "1979-07-02"
+position: angrep
+sources:
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: "100"
+    fields:
+      - birthDate
+      - position
+    note: Spillerpresentasjonen 2002, lest i faksimile.
+transfers:
+  - id: inn-lan-skarbovik-2002
+    direction: in
+    kind: loan
+    club: Skarbøvik
+    clubId: skarbovik
+    date: "2002"
+    sources:
+      - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+        page: "100"
+        fields:
+          - kind
+          - club
+          - date
+        note: Boka skriver «lån fra SIF».
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "34"
+        fields:
+          - direction
+          - kind
+          - club
+          - date
+    note: Høsten 2002.

@@ -1,67 +1,115 @@
 id: gustave-bahoken
 name: Gustave Bahoken
-birthDate: "1979-06-13"
+birthDate: '1979-06-13'
 squadNumbers:
-  - season: 2006
-    number: 15
-  - season: 2007
-    number: 15
-  - {"season": 2005, "number": 15}
-  - {"season": 2008, "number": 15}
+- season: 2006
+  number: 15
+- season: 2007
+  number: 15
+- season: 2005
+  number: 15
+- season: 2008
+  number: 15
 names:
-  - Gus Bahoken
-  - Gustave Baheten Bahoken
+- Gus Bahoken
+- Gustave Baheten Bahoken
 wikidata: Q2635862
-transfers:
-  - id: inn-livingston-2005
-    direction: in
-    kind: transfer
-    club: "Livingston"
-    date: "2005"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Gustave_Bahoken
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
-  - id: ut-botev-plovdiv-2009
-    direction: out
-    kind: transfer
-    club: "Botev Plovdiv"
-    date: "2009"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Gustave_Bahoken
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
-  - providerId: wikidata
-    url: https://www.wikidata.org/wiki/Q2635862
-    retrievedAt: 2026-12-08
-    fields:
-      - wikidata
-    note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
-note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+- providerId: wikidata
+  url: https://www.wikidata.org/wiki/Q2635862
+  retrievedAt: 2026-12-08
+  fields:
+  - wikidata
+  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot
+    årene i laguttakene, ikke kopiert hit.
+note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene
+  i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
+  ikke av denne personfila.
 sources:
-  - sourceId: nff-fotballboka-2007
-    page: "66"
+- sourceId: nff-fotballboka-2007
+  page: '66'
+  fields:
+  - squadNumbers
+- sourceId: nff-adressebok-2006
+  page: '128'
+  fields:
+  - birthDate
+  - squadNumbers
+- sourceId: footballsquads-aalesund-2005
+  fields:
+  - squadNumbers
+- sourceId: footballsquads-aalesund-2008
+  fields:
+  - squadNumbers
+transfers:
+- id: inn-livingston-2005
+  direction: in
+  kind: transfer
+  club: Livingston
+  date: '2005'
+  sources:
+  - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+    page: '73'
     fields:
-      - squadNumbers
-  - sourceId: nff-adressebok-2006
-    page: "128"
+    - direction
+    - kind
+    - club
+    - date
+    note: I fellesferien 2005, på treårskontrakt.
+  - sourceId: aalesunds-fk-quiz-2008-fd43
+    page: '50'
     fields:
-      - birthDate
-      - squadNumbers
-  - {"sourceId": "footballsquads-aalesund-2005", "fields": ["squadNumbers"]}
-  - {"sourceId": "footballsquads-aalesund-2008", "fields": ["squadNumbers"]}
+    - direction
+    - club
+    - date
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Gustave_Bahoken
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: ut-botev-plovdiv-2009
+  direction: out
+  kind: transfer
+  club: Botev Plovdiv
+  date: '2009'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Gustave_Bahoken
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+reportedTotals:
+- metric: appearances
+  value: 68
+  scope: all_matches
+  from: 2005
+  to: 2007
+  sources:
+  - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+    page: '80'
+    fields:
+    - reportedTotals
+  note: Boka sier ikke hvilke kamper som er talt med.
+- metric: goals
+  value: 1
+  scope: all_matches
+  from: 2005
+  to: 2007
+  sources:
+  - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+    page: '80'
+    fields:
+    - reportedTotals
+  note: Boka sier ikke hvilke kamper som er talt med.

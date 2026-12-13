@@ -1,74 +1,143 @@
 id: frank-mathiesen
 name: Frank Mathiesen
-birthDate: "1969-02-13"
+birthDate: '1969-02-13'
+position: keeper
 wikidata: Q11969913
-transfers:
-  - id: inn-orskog-1988
-    direction: in
-    kind: transfer
-    club: "Ørskog"
-    date: "1988"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Frank_Mathiesen
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
-  - id: ut-valerenga-1992
-    direction: out
-    kind: transfer
-    club: "Vålerenga"
-    clubId: valerenga
-    date: "1992"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Frank_Mathiesen
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
-  - id: inn-valerenga-1995
-    direction: in
-    kind: transfer
-    club: "Vålerenga"
-    clubId: valerenga
-    date: "1995"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Frank_Mathiesen
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
+- providerId: wikipedia
+  url: https://en.wikipedia.org/wiki/Frank_Mathiesen
+  retrievedAt: 2026-12-13
+  fields:
+  - birthDate
+- providerId: wikidata
+  url: https://www.wikidata.org/wiki/Q11969913
+  retrievedAt: 2026-12-08
+  fields:
+  - wikidata
+  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot
+    årene i laguttakene, ikke kopiert hit.
+note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene
+  i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
+  ikke av denne personfila.
+sources:
+- sourceId: footballsquads-aalesund-2003
+  fields:
+  - squadNumbers
+- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+  page: '98'
+  fields:
+  - birthDate
+  - position
+  note: Spillerpresentasjonen 2002, lest i faksimile.
+transfers:
+- id: inn-orskog-1988
+  direction: in
+  kind: transfer
+  club: Ørskog
+  date: '1988'
+  sources: []
+  providers:
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Frank_Mathiesen
     retrievedAt: 2026-12-13
     fields:
-      - birthDate
-  - providerId: wikidata
-    url: https://www.wikidata.org/wiki/Q11969913
-    retrievedAt: 2026-12-08
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: ut-valerenga-1992
+  direction: out
+  kind: transfer
+  club: Vålerenga
+  clubId: valerenga
+  date: '1992'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Frank_Mathiesen
+    retrievedAt: 2026-12-13
     fields:
-      - wikidata
-    note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
-note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: inn-valerenga-1995
+  direction: in
+  kind: transfer
+  club: Vålerenga
+  clubId: valerenga
+  date: '1995'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Frank_Mathiesen
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: ut-retired-2003
+  direction: out
+  kind: retired
+  club: null
+  date: '2003'
+  sources:
+  - sourceId: aalesunds-fk-quiz-2008-fd43
+    page: '58'
+    fields:
+    - kind
+    - date
+    note: Svaret på s. 60. Opp fra myra (s. 75) sier at han fortsatte i 2003.
 roles:
-  - {"id": "keepertrener-til-2024", "category": "coach", "title": "Keepertrener", "organizationId": "aafk", "body": "A-laget", "from": "2024", "to": "2024", "sources": [{"sourceId": "aafk-ny-keepertrener-2024", "fields": ["title", "from", "to"]}], "note": "Kilden sier bare at han gikk over til kretsen før juli 2024; startåret er ikke kjent, og 2024 er bare året han sist er dokumentert i rollen."}
+- id: keepertrener-til-2024
+  category: coach
+  title: Keepertrener
+  organizationId: aafk
+  body: A-laget
+  from: '2024'
+  to: '2024'
+  sources:
+  - sourceId: aafk-ny-keepertrener-2024
+    fields:
+    - title
+    - from
+    - to
+  note: Kilden sier bare at han gikk over til kretsen før juli 2024; startåret er ikke kjent, og 2024
+    er bare året han sist er dokumentert i rollen.
+- id: keepertrener-2008
+  category: coach
+  title: Keepertrener
+  body: A-laget
+  from: '2008'
+  to: '2008'
+  sources:
+  - sourceId: aalesunds-fk-quiz-2008-fd43
+    page: '58'
+    fields:
+    - title
+    - from
+    - to
+    note: Svaret på s. 60.
+- id: keepertrener-2013
+  category: coach
+  title: Keepertrener
+  body: A-laget
+  from: '2013'
+  to: '2013'
+  sources:
+  - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+    page: '11'
+    fields:
+    - title
+    - from
+    - to
 squadNumbers:
-  - {"season": 2003, "number": 1}
-sources:
-  - {"sourceId": "footballsquads-aalesund-2003", "fields": ["squadNumbers"]}
+- season: 2003
+  number: 1

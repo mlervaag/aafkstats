@@ -1,5 +1,20 @@
 id: per-waagan
 name: Per Waagan
+roles:
+  - id: styremedlem-aafk-as-2002
+    category: board
+    title: Styremedlem
+    organizationId: aafk-as
+    body: Styret
+    from: "2002"
+    to: "2002"
+    sources:
+      - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+        page: "101"
+        fields:
+          - title
+          - from
+          - to
 sources:
   - { sourceId: tango-siden-1914-2013-806b, page: "346", fields: [] }
 note: Styremedlem i Ålesund Fotball AS 2013 ifølge Tango.

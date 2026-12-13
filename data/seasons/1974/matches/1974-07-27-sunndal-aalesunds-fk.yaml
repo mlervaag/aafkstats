@@ -1,0 +1,57 @@
+id: 1974-07-27-sunndal-aalesunds-fk
+date: 1974-07-27
+dateConfidence: exact
+status: played
+competition:
+  id: tippecupen
+  season: 1974
+  stage: regular_season
+home:
+  clubId: sunndal
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+venueId: sande-stadion
+neutralVenue: false
+attendance: 150
+events:
+  - type: goal
+    team: away
+    player: Tor Solvang
+  - type: goal
+    team: away
+    player: Arne Grønvik
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1974-07-29 s. 3
+    url: https://www.nb.no/items/0c08146b14635adf8c2873909b88335a?page=2
+    date: 1974-07-29
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0c08146b14635adf8c2873909b88335a?page=2
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+      - externalReports
+    note: "Lest i faksimile av Sunnmørsposten 1974-07-29, side 3 («Bra generalprøve for ÅFK: 2–0 over Sunndal»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir tippekampen på Sunndals hjemmebane lørdag ettermiddag i regn. Etter en målløs første omgang satte innbytter Solvang inn returen etter Kallen Johannessens skudd «i det 13. minutt», og tre minutter senere scoret Grønvik etter pasning fra Nedregård. Om lag 150 tilskuere. Ingen avistekst er lagret utover ordene i anførselstegn."
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: "Tippekamp og generalprøve før seriestarten. Om lag 150 tilskuere. Banen er ikke navngitt; Sande stadion er ført som Sunndals hjemmebane. Solvangs mål kom etter 13 minutter av andre omgang ifølge referatet, så minuttet er ikke ført."

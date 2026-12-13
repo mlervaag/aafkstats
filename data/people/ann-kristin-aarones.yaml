@@ -4,3 +4,16 @@ sources:
   - { sourceId: aftenposten-aafk-administrasjon-2009, fields: [], note: Administrasjonssekretær i snapshotet. }
   - { sourceId: aafk-ansatte-2026, fields: [], note: Økonomimedarbeider i snapshotet. }
 note: Også dokumentert som billettansvarlig i 2021 og 2022; tittelskiftene trenger egne periodiske kilder.
+roles:
+  - id: administrativ-sekretaer-2008
+    category: administration
+    title: Administrativ sekretær
+    from: "2008"
+    to: "2008"
+    sources:
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "44"
+        fields:
+          - title
+          - from
+          - to

@@ -1,31 +1,61 @@
 id: glenn-hartmann
 name: Glenn Hartmann
-birthDate: "1973-05-02"
-wikidata: Q65606869
+transfers:
+- id: inn-ullern-1997
+  direction: in
+  kind: transfer
+  club: Ullern
+  clubId: ullern
+  date: '1997'
+  sources:
+  - sourceId: aalesunds-fk-quiz-2008-fd43
+    page: '32'
+    fields:
+    - direction
+    - kind
+    - club
+    - date
+- id: ut-hodd-2002
+  direction: out
+  kind: transfer
+  club: Hødd
+  clubId: hodd
+  date: '2002'
+  sources:
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: '48'
+    fields:
+    - direction
+    - kind
+    - club
+    - date
+  note: Ved nyttår 2001/02.
 opponentSpells:
-  - clubId: hodd
-    from: 2002
-    to: 2002
-    providers:
-      - providerId: wikipedia
-        url: https://no.wikipedia.org/w/index.php?title=Glenn_Hartmann&oldid=25514601
-        retrievedAt: 2026-12-13
-        fields:
-          - opponentSpells
-        note: Klubb og årstall fra karriereoversikten i artikkelen.
-  - clubId: hodd
-    from: 2004
-    to: 2004
-    providers:
-      - providerId: wikipedia
-        url: https://no.wikipedia.org/w/index.php?title=Glenn_Hartmann&oldid=25514601
-        retrievedAt: 2026-12-13
-        fields:
-          - opponentSpells
-        note: Klubb og årstall fra karriereoversikten i artikkelen.
-providers:
+- clubId: hodd
+  from: 2002
+  to: 2002
+  providers:
   - providerId: wikipedia
-    url: https://no.wikipedia.org/wiki/Glenn_Hartmann
+    url: https://no.wikipedia.org/w/index.php?title=Glenn_Hartmann&oldid=25514601
     retrievedAt: 2026-12-13
     fields:
-      - birthDate
+    - opponentSpells
+    note: Klubb og årstall fra karriereoversikten i artikkelen.
+- clubId: hodd
+  from: 2004
+  to: 2004
+  providers:
+  - providerId: wikipedia
+    url: https://no.wikipedia.org/w/index.php?title=Glenn_Hartmann&oldid=25514601
+    retrievedAt: 2026-12-13
+    fields:
+    - opponentSpells
+    note: Klubb og årstall fra karriereoversikten i artikkelen.
+birthDate: '1973-05-02'
+wikidata: Q65606869
+providers:
+- providerId: wikipedia
+  url: https://no.wikipedia.org/wiki/Glenn_Hartmann
+  retrievedAt: 2026-12-13
+  fields:
+  - birthDate

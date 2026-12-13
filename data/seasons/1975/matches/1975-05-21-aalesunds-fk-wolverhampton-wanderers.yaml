@@ -1,0 +1,64 @@
+id: 1975-05-21-aalesunds-fk-wolverhampton-wanderers
+date: 1975-05-21
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1975
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: wolverhampton-wanderers
+  score: 3
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 1000
+referee: Robert Iversen
+events:
+  - minute: 17
+    type: goal
+    team: away
+    player: Steve Kindon
+  - minute: 57
+    type: goal
+    team: away
+    player: Steve Kindon
+  - type: goal
+    team: home
+    player: Bjarte Steinsbu
+  - minute: 75
+    type: goal
+    team: away
+    player: John Farley
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/a6980aa4bd0c0befd7583ce16fce94b1?page=5
+    date: 1975-05-22
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a6980aa4bd0c0befd7583ce16fce94b1?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - events
+      - externalReports
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+    note: "Lest i faksimile av Sunnmørsposten 22.5.1975 s. 6 hos Nasjonalbiblioteket 13. desember 2026. AaFK, med tre gjestespillere fra Rollon, Skarbøvik og Sykkylven, tapte 1–3 for Wolverhampton på Aksla onsdag 21. mai. Steve Kindon scoret etter 17 og 57 minutter, Bjarte Steinsbu reduserte til 1–2, og John Farley satte 1–3 et kvarter før slutt via Kallen Johannessen. Pausestillingen er regnet ut av målrekka. 1000 tilskuere, dommer Robert Iversen. Ingen avistekst er lagret."
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

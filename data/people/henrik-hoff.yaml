@@ -24,6 +24,7 @@ roles:
       - { sourceId: aafk-omorganisering-2008, fields: [title, from] }
       - { sourceId: aafk-henrik-hoff-slutter, fields: [title, to] }
       - { sourceId: aafk-ny-daglig-leder-vik, fields: [to] }
+      - { sourceId: aalesunds-fk-quiz-2008-fd43, page: "44", fields: [ title ], note: Administrerende leder i 2008. }
     note: Ved omorganiseringen fikk rollen hovedvekt på forretnings- og organisasjonsutvikling. Enkelte kilder brukte fortsatt daglig leder eller direktør.
   - id: daglig-leder-aafk-as-1994-2017
     category: administration
@@ -34,6 +35,8 @@ roles:
     sources:
       - { sourceId: aafk-henrik-hoff-slutter, fields: [title, from, to] }
       - { sourceId: smp-henrik-hoff-retrospektiv, fields: [title, from, to] }
+      - { sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192, page: "25", fields: [ title, from ], note: Daglig leder i Ålesund Fotball fra våren 1994. }
+      - { sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192, page: "101", fields: [ title ], note: Daglig leder i 2002. }
     note: Eksakte selskapsrettslige rollegrenser bør kontrolleres mot Brønnøysundregistrene.
   - id: styremedlem-2025
     category: board
