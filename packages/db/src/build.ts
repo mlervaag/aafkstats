@@ -317,8 +317,9 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
     }
 
     const insertPerson = db.prepare(
-      `INSERT INTO core_people (id, person_key, name, nationality, position, wikidata, sources, conflicts, note)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+      `INSERT INTO core_people
+         (id, person_key, name, nationality, birth_date, birth_place, position, wikidata, sources, conflicts, note)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
     );
     const insertOrganization = db.prepare(
       `INSERT INTO core_organizations (id, name, organization_number, kind, note)
@@ -346,6 +347,11 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
          (person_id, transfer_id, direction, kind, club, club_id, date, season, sources, providers, note)
        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
     );
+    const insertReportedTotal = db.prepare(
+      `INSERT INTO core_person_reported_totals
+         (person_id, total_no, metric, value, scope, year_from, year_to, sources, note)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+    );
     const insertPersonRole = db.prepare(
       `INSERT INTO core_person_roles
          (person_id, role_id, category, title, organization_id, body, from_date, to_date, sources, note)
@@ -354,7 +360,7 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
     for (const p of archive.people) {
       insertPerson.run(
         p.id, personKey(p.name), p.name, p.nationality ?? null,
-        p.position ?? null, p.wikidata ?? null, json(p.sources ?? []), json(p.conflicts), p.note ?? null,
+        p.birthDate ?? null, p.birthPlace ?? null, p.position ?? null, p.wikidata ?? null, json(p.sources ?? []), json(p.conflicts), p.note ?? null,
       );
       for (const written of [p.name, ...p.names]) {
         insertPersonName.run(
@@ -371,6 +377,12 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
           entry.date, transferSeason(entry), json(entry.sources), json(entry.providers), entry.note ?? null,
         );
       }
+      (p.reportedTotals ?? []).forEach((total, index) => {
+        insertReportedTotal.run(
+          p.id, index, total.metric, total.value, total.scope, total.from ?? null, total.to ?? null,
+          json(total.sources), total.note ?? null,
+        );
+      });
       for (const role of p.roles) {
         insertPersonRole.run(
           p.id, role.id, role.category, role.title, role.organizationId ?? null, role.body ?? null,
