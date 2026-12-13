@@ -106,7 +106,13 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmøre Arbeideravis 1982-08-02, side 10, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
-sources: []
+sources:
+  - sourceId: heia-hodd-1919-1994
+    page: "0242"
+    fields:
+      - home.score
+      - away.score
+    note: Boka oppgir 2000 tilskuere; arkivet har 1800.
 confidence: confirmed
 conflicts: []
 tags: []

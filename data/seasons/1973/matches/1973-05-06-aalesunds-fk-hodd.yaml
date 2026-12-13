@@ -18,6 +18,7 @@ away:
   halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
+attendance: 2850
 referee: Ole Venås
 events: []
 externalReports:
@@ -66,7 +67,13 @@ providers:
     fields:
       - externalReports
     note: Lest i faksimile av Romsdalsposten 1973-05-07, side 10, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
-sources: []
+sources:
+  - sourceId: heia-hodd-1919-1994
+    page: "0240"
+    fields:
+      - home.score
+      - away.score
+      - attendance
 confidence: confirmed
 conflicts: []
 tags: []
