@@ -16,9 +16,10 @@ import {
   getSourceSeasonUsages,
   getSourceResultUsages,
   getSourceObservationUsages,
+  getClippingNeighbours,
 } from "@/lib/sources";
 import { pageMetadata, sourceDescription } from "@/lib/metadata";
-import { formatDateShort, formatObservationDate } from "@/lib/date";
+import { formatDateShort, formatObservationDate, formatWeekdayDate } from "@/lib/date";
 import Link from "next/link";
 import type { Metadata } from "next";
 import { JsonLd } from "@/components/JsonLd";
@@ -77,6 +78,11 @@ export default async function SourceDetailPage({ params }: { params: Promise<{ i
   const observationUsages = getSourceObservationUsages(id);
   // Visningsnavnet på en leverandør står i providerfila. Kildesiden hadde
   // «Nasjonalbiblioteket» hardkodet, og alle andre leverandører sto med sin ID.
+  const clipping = getClippingNeighbours(source);
+  // Sesongen kilden hører til, når den er brukt i kamper fra én sesong. Et
+  // utklipp om flere sesonger får ingen sesonglenke heller enn en tilfeldig.
+  const usageSeasons = [...new Set(usages.map((match) => match.season))];
+  const clippingSeason = usageSeasons.length === 1 ? usageSeasons[0] : null;
   const providerNames = getProviderNames();
   const providerName = (providerId: string) => providerNames.get(providerId) ?? providerId;
   // Utgavene i en serie er nesten alltid periodika, og da er år → nummer den
@@ -102,6 +108,9 @@ export default async function SourceDetailPage({ params }: { params: Promise<{ i
       <header className={`page-header ${styles.header}`}>
         <SourceTypeBadge type={source.source_type} year={source.year} />
         <h1>{source.title}</h1>
+        {/* Tittelen har datoen på formen 1993-05-03, slik kildefila skriver den.
+            Leseren skal ikke måtte regne ut hvilken dag det var. */}
+        {clipping && <div className={styles.headerIssue}>{formatWeekdayDate(clipping.date)} {clipping.date.slice(0, 4)}</div>}
         {source.issue && (
           <div className={styles.headerIssue}>
             Utgave: {source.issue}{source.volume ? `, Årgang: ${source.volume}` : ""}
@@ -316,6 +325,21 @@ export default async function SourceDetailPage({ params }: { params: Promise<{ i
             ))}
           </ol>
         </section>
+      )}
+
+      {clipping && (clipping.previous || clipping.next || clippingSeason) && (
+        <nav className="match-nav clipping-nav" aria-label={`Andre utklipp fra ${source.publisher}`}>
+          {/* Avisnavnet står én gang her. Gjentatt i begge lenkene ble linja
+              for lang til å stå på én linje på mobil. */}
+          <p className="small muted clipping-nav-label">Utklipp fra {source.publisher} før og etter</p>
+          {clipping.previous
+            ? <Link href={`/kilder/${clipping.previous.id}`}>← <span className="sr-only">{source.publisher} </span>{formatDateShort(clipping.previous.date)}</Link>
+            : <span />}
+          {clippingSeason ? <Link href={`/sesong/${clippingSeason}`}>Sesongen {clippingSeason}</Link> : <span />}
+          {clipping.next
+            ? <Link href={`/kilder/${clipping.next.id}`}><span className="sr-only">{source.publisher} </span>{formatDateShort(clipping.next.date)} →</Link>
+            : <span />}
+        </nav>
       )}
 
       <ContributionCallToAction sourceTitle={source.title} sourceId={source.id} />

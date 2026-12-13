@@ -99,6 +99,11 @@ export function OpponentHistory({ insights, opponent }: { insights: OpponentInsi
 
       <div className={styles.facts}>
         <MatchFact label="Første tellende møte" match={insights.firstMeeting} />
+        {/* Det siste møtet er det folk husker og slår opp først. Det sto bare
+            nederst i den lange kamplista. */}
+        {insights.lastMeeting?.matchId !== insights.firstMeeting?.matchId && (
+          <MatchFact label="Siste tellende møte" match={insights.lastMeeting} />
+        )}
         <MatchFact label="Største seier" match={insights.biggestWin} />
         <MatchFact label="Største tap" match={insights.biggestDefeat} />
         <StreakFact label="Lengste rekke uten tap" streak={insights.longestUnbeaten} />

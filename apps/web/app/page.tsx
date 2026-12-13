@@ -126,23 +126,32 @@ export default function Home() {
             {/* Lista sorterer på kampdato, ikke på når raden kom inn i arkivet.
                 «Sist registrert» lovet det motsatte. */}
             <div><h2>Siste kamper</h2></div>
-            <a href="/sesonger">Alle sesonger →</a>
+            {/* Kampene over er fra inneværende sesong. «Alle sesonger» sendte
+                leseren til registeret, et steg lenger unna enn det de så på. */}
+            {recent[0] ? <a href={`/sesong/${recent[0].date.slice(0, 4)}`}>Hele {recent[0].date.slice(0, 4)} →</a> : <a href="/sesonger">Alle sesonger →</a>}
           </div>
           <MatchList matches={recent} />
         </div>
-        <aside className="explore-panel">
-          <h2>Gå rett i arkivet</h2>
+        {/* Gruppert etter hva man leter etter, ikke en lang liste. Historie og
+            rekorder var ikke med, og /rekorder hadde 3 besøkende på en måned. */}
+        <nav className="explore-panel" aria-labelledby="explore-title">
+          <h2 id="explore-title">Gå rett i arkivet</h2>
+          <h3 className="subsection-heading">Kamper</h3>
           <a href="/sesonger"><strong>Sesonger</strong><span>Resultater og alle kamper, år for år</span></a>
           <a href="/motstandere"><strong>Motstandere</strong><span>Innbyrdes statistikk gjennom historien</span></a>
+          <a href="/rekorder"><strong>Rekorder</strong><span>Største seire, lengste rekker og flest mål</span></a>
+          <h3 className="subsection-heading">Folk</h3>
           <a href="/spillere"><strong>Spillere</strong><span>Alle som har spilt, tiår for tiår</span></a>
           <a href="/trenere"><strong>Trenere</strong><span>Hver trener med kamper og resultater</span></a>
           <a href="/personer"><strong>Personer</strong><span>Hele registeret, også styret og æresmedlemmene</span></a>
+          <h3 className="subsection-heading">Klubben</h3>
+          <a href="/historie"><strong>Klubbens historie</strong><span>Fra 1914 til i dag, med titler og hjemmebaner</span></a>
           <a href="/organisasjon"><strong>Organisasjon</strong><span>Styrer og verv, kildeført over tid</span></a>
           <a href="/hjemmebaner"><strong>Hjemmebaner</strong><span>Nørvebana, Aksla, Kråmyra og Color Line</span></a>
+          <h3 className="subsection-heading">Hjelp arkivet</h3>
           <a href="/etterlyst"><strong>Etterlyst</strong><span>Målscorere og trenerbytter arkivet ikke kjenner</span></a>
-          <a href="/data"><strong>Datasettet</strong><span>Utforsk åpne data, tabeller og felt</span></a>
           <a href="/bidra"><strong>Bidra</strong><span>Del minner, rett feil og tips oss om kilder</span></a>
-        </aside>
+        </nav>
       </section>
 
       {onThisDay && <OnThisDay day={onThisDay} today={today} sharePath={dayPath(today.slice(5))} />}

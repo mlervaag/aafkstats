@@ -32,6 +32,7 @@ export interface SourceUsage {
   source_id: string;
   source_title: string;
   date: string;
+  season: number;
   opponent: string;
   competition: string;
   is_home: number;
@@ -206,6 +207,7 @@ export function getSourceUsages(sourceId: string): SourceUsage[] {
          source.id AS source_id,
          source.title AS source_title,
          m.match_date AS date,
+         m.season,
          c.name AS opponent,
          comp.name AS competition,
          m.home_club_id = 'aalesunds-fk' AS is_home,
@@ -293,4 +295,69 @@ export function getSourceObservationUsages(sourceId: string): SourceObservationU
        WHERE source.id = ? OR source.parent_source_id = ?
        ORDER BY o.date, o.id`, sourceId, sourceId);
   } finally { db.close(); }
+}
+
+export interface SourceNeighbour {
+  id: string;
+  title: string;
+  date: string;
+}
+
+/** Datoen i tittelen på et avisutklipp: «Sunnmørsposten 1993-05-03». */
+const CLIPPING_DATE = /(\d{4}-\d{2}-\d{2})$/;
+
+let clippingIndex: Map<string, SourceNeighbour[]> | null = null;
+
+/**
+ * Utklippene fra hver avis, i datorekkefølge.
+ *
+ * Bygges én gang: dataene endrer seg ikke før neste utrulling, og alle de
+ * rundt 600 utklippssidene trenger den samme lista.
+ */
+function clippingsByPublisher(): Map<string, SourceNeighbour[]> {
+  if (clippingIndex) return clippingIndex;
+  const db = open();
+  try {
+    const rows = all<{ id: string; title: string; publisher: string }>(
+      db,
+      `SELECT id, title, publisher FROM core_sources
+        WHERE parent_source_id IS NULL AND publisher IS NOT NULL`,
+    );
+    const index = new Map<string, SourceNeighbour[]>();
+    for (const row of rows) {
+      const date = CLIPPING_DATE.exec(row.title)?.[1];
+      if (!date) continue;
+      const list = index.get(row.publisher) ?? [];
+      list.push({ id: row.id, title: row.title, date });
+      index.set(row.publisher, list);
+    }
+    for (const list of index.values()) list.sort((a, b) => a.date.localeCompare(b.date) || a.id.localeCompare(b.id));
+    clippingIndex = index;
+    return index;
+  } finally {
+    db.close();
+  }
+}
+
+/**
+ * Utklippet før og etter i samme avis, og datoen til dette.
+ *
+ * Kildesidene er de mest besøkte i arkivet, og de fleste kommer rett inn fra
+ * et søk. Etter kampen kilden er brukt i, var det ingen vei videre. Avisa
+ * leses i datorekkefølge, og det er den rekkefølgen som kan følges herfra.
+ * Bare utklipp med dato i tittelen er med; bøker og blad har sin egen
+ * oversikt over utgivelsene.
+ */
+export function getClippingNeighbours(source: Pick<Source, "id" | "publisher" | "parent_source_id" | "title">): {
+  date: string;
+  previous?: SourceNeighbour;
+  next?: SourceNeighbour;
+} | null {
+  if (source.parent_source_id || !source.publisher) return null;
+  const date = CLIPPING_DATE.exec(source.title)?.[1];
+  if (!date) return null;
+  const list = clippingsByPublisher().get(source.publisher) ?? [];
+  const index = list.findIndex((entry) => entry.id === source.id);
+  if (index === -1) return null;
+  return { date, previous: list[index - 1], next: list[index + 1] };
 }

@@ -33,6 +33,11 @@
   max-width: var(--measure);
 }
 
+/* Lenken skal ikke gjøre lista til en vegg av aksentfarge. Teksten står i
+   vanlig farge med en dempet strek under, og får aksentfargen når man peker. */
+.link { color: inherit; text-decoration-color: var(--muted); text-decoration-thickness: 1px; }
+.link:hover { color: var(--accent); text-decoration-color: currentColor; }
+
 .source {
   color: var(--muted);
   font-size: 0.8rem;
