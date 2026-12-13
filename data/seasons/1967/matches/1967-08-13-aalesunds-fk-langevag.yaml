@@ -19,7 +19,26 @@ away:
 venueId: aksla-stadion
 neutralVenue: false
 referee: Sigmund Andersen
-events: []
+events:
+  - minute: 10
+    type: goal
+    team: home
+    player: Leif Bugge Aarøe
+  - minute: 30
+    type: goal
+    team: home
+    player: Magne Fylling
+  - minute: 50
+    type: goal
+    team: away
+  - minute: 65
+    type: goal
+    team: home
+    player: Magne Fylling
+  - minute: 75
+    type: goal
+    team: home
+    player: Leif Bugge Aarøe
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/6c9e2d6c9981899998ccd3df9f4fb28a?page=0
@@ -43,7 +62,8 @@ providers:
     fields:
       - referee
       - externalReports
-    note: Lest i faksimile av Sunnmørsposten 1967-08-14, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 1967-08-14, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret. Målene lest 13. des 2026: Bugge Aarøe etter 10 minutter (forarbeid av Fylling), Fylling på hodet etter corner 20 minutter senere, Langevåg reduserte med hodet fem minutter etter pause (skytter ikke nevnt), Fylling 3–1 etter 20 minutter av andre omgang (forarbeid av Rødland), og Bugge Aarøe 4–1 et kvarter før slutt. Minuttene i andre omgang er regnet ut fra referatet."
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-4999
     page: "3"

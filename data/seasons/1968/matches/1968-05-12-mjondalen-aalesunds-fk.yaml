@@ -18,7 +18,20 @@ away:
   halfTimeScore: 1
 neutralVenue: false
 referee: Rolf Bjerkvoll
-events: []
+events:
+  - minute: 2
+    type: goal
+    team: home
+    player: Jan Erik Holmen
+  - type: own_goal
+    team: away
+  - minute: 60
+    type: goal
+    team: home
+    player: Jan Erik Holmen
+  - minute: 62
+    type: penalty_goal
+    team: home
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/79dbd1cb8efc32f72bc274952ca7a251?page=2
@@ -49,7 +62,8 @@ providers:
       - home.halfTimeScore
       - away.halfTimeScore
       - referee
-    note: Lest i faksimile av Sunnmørsposten 1968-05-13, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+      - events
+    note: "Lest i faksimile av Sunnmørsposten 1968-05-13, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret. Målene lest 13. des 2026: centeren Jan Erik Holmen 1–0 knapt to minutter ut i kampen; ÅFKs 1–1 mot slutten av første omgang var et selvmål av en Mjøndalen-back (ikke navngitt); 2–1 etter et kvarter av andre omgang av «senteren», som referatet ellers kaller Holmen; 3–1 på straffe knapt to minutter etter (skytter ikke nevnt). Minuttene i andre omgang er regnet ut fra referatet."
 sources: []
 confidence: confirmed
 conflicts: []
