@@ -1,0 +1,80 @@
+id: 1983-07-17-rollon-aalesunds-fk
+date: 1983-07-17
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1983
+  stage: friendly
+home:
+  clubId: rollon
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 500
+referee: Gunnar Aakernes
+events:
+  - minute: 19
+    type: goal
+    team: home
+    player: Geir Eidskrem
+  - minute: 36
+    type: goal
+    team: away
+    player: Elling Kjerstad
+  - minute: 46
+    type: substitution
+    team: away
+    player: Bjørn Hatlø
+    playerOff: Jarle Myking
+  - minute: 75
+    type: substitution
+    team: away
+    player: Tore Kristoffersen
+    playerOff: Roger Holand
+  - type: goal
+    team: away
+    player: Steinar Krøvel
+externalReports:
+  - publisher: Sunnmøre Arbeideravis
+    url: https://www.nb.no/items/ff34eb06bfcdcf4c594e91585fa074b4?page=11
+    date: 1983-07-18
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ff34eb06bfcdcf4c594e91585fa074b4?page=11
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmøre Arbeideravis mandag 18.7.1983 s. 12, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Faktaboksen «Tippekamp» gir Rollon–AaFK 1–2 (1–1), mål ved Geir Eidskrem (19.), Elling Kjerstad (36.) og Steinar Krøvel (minuttet er utydelig), innbytterne Bjørn Hatlø (45 minutter, for Jarle Myking) og Tore Kristoffersen (15 minutter, for Roger Holand), ca. 500 tilskuere og dommer Gunnar Aakernes, Blindheim. Referatet sier at kampen ble spilt på Aksla stadion «i går», søndag 17. juli. Kampen sto på sommerkupong nr. 28 (forhåndsomtale 11.7.1983 s. 15). Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: rollon-100-ar-2014
+    page: "0053"
+    fields:
+      - home.score
+      - away.score
+      - venueId
+    note: Bildeteksten sier «Fra tippekamp på Aksla stadion mot AaFK sommeren 1983. AaFK vant 2-1.»
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: Sommerkamp som sto på tippekupongen, ikke seriekamp. Funnet gjennom Rollons jubileumsbok.

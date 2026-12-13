@@ -1,0 +1,70 @@
+version: 1
+id: rollon-100-ar-2014
+title: "Rollon 100 år (2014): AaFK-oppgjør og byrivalisering"
+profile: anniversary_book
+mode: initial
+status: discovered
+scope:
+  years:
+    from: 1914
+    to: 2014
+  sourceIds:
+    - rollon-100-ar-2014
+sourceInventory:
+  - sourceId: rollon-100-ar-2014
+    title: "100 år med idrett og trivsel : Sportsklubben Rollon"
+    year: 2014
+    reviewStatus: unknown
+coverage:
+  mode: pages
+  expected: 0
+  reviewed: 0
+passes:
+  facsimile_review:
+    status: pending
+    findings: 0
+    note: Visuell gjennomgang av samtlige tilgjengelige sider mot faksimile/skann.
+  explicit_results:
+    status: pending
+    findings: 0
+    note: Vurdering og avstemming av kampresultater, motstandere, datoer og mål.
+  people_and_roles:
+    status: pending
+    findings: 0
+    note: Gjennomgang av spillere, trenere, tillitsvalgte, dommere og æresmedlemmer.
+  organization:
+    status: pending
+    findings: 0
+    note: Årsmøter, styresammensetning, utvalg og organisatoriske endringer.
+  retrospectives_and_claims:
+    status: pending
+    findings: 0
+    note: Historiske tilbakeblikk og memoarer (faktum-år skilles fra utgivelsesår).
+  observations:
+    status: pending
+    findings: 0
+    note: Milepæler, anlegg, baner, arrangementer og administrative vedtak.
+  chronology_audit:
+    status: pending
+    findings: 0
+    note: Verifisere at alle påstander er tidfestet til historisk faktum-år, ikke
+      bokens utgivelsesår.
+reviewMethod:
+  facsimile: required
+review:
+  file: docs/data/reviews/rollon-100-ar-2014.md
+findings:
+  - id: 1983-07-17-rollon-aalesunds-fk
+    sources:
+      - { sourceId: rollon-100-ar-2014, page: "0053" }
+    type: match_result
+    claim: { text: "Tippekamp på Aksla stadion sommeren 1983, AaFK vant 2–1. Dato og kampfakta fra Sunnmøre Arbeideravis 18.7.1983 s. 12." }
+    confidence: certain
+    disposition: canonical_created
+    status: normalized
+    targets:
+      - { entity: match, id: 1983-07-17-rollon-aalesunds-fk, path: data/seasons/1983/matches/1983-07-17-rollon-aalesunds-fk.yaml }
+unresolved: []
+createdAt: 2026-12-13
+notes:
+  - Initialisert for profil «Jubileumsbok / Historiebok» med 1 kilder i scope.
