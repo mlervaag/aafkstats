@@ -46,6 +46,8 @@ sesong), `scoredTogether` (seriekamper der flere spillere scoret), `bestSeasonGo
 spiller har flere seriemål i én sesong i et tidsrom) `seasonLeagueGoals` (lagets seriemål, og
 plassen blant alle sesongene), `tierSeasons` (hvilke sesonger laget spilte på et nivå i et tidsrom)
 og `homeAttendanceRank` (plassen et tilskuertall har blant hjemmekampene med kjent tall i et
-tidsrom, med `from` og `before`).
+tidsrom, med `from` og `before`). `seasonLeagueGoals` kan få `tier` for å rangere bare sesongene på
+ett nivå, og `leagueScoringRate` kontrollerer seriemål, seriekamper, straffemål og plassen på mål per
+kamp blant alle spillersesonger på et nivå med minst `minGoals` mål.
 
 En `matches`-blokk kan få `scorers` med opptil tre spillere, som får hver sin målkolonne.
