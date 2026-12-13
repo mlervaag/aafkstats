@@ -15,8 +15,8 @@ blocks:
       Søndag 6. august tapte AaFK [1–6 for Skarbøvik](/kamp/2000-08-06-skarbovik-aalesunds-fk) i 15. runde av
       2. divisjon. Skarbøvik ledet 2–0 etter ni minutter, og etter 19 minutter ble
       [Ola Engvik](/personer/ola-engvik) utvist. AaFK spilte altså over 70 minutter med ti mann.
-      [Erling Ytterland](/personer/erling-ytterland) scoret lagets eneste mål. Begge klubbøkene beskriver
-      kampen som spilt i regn og vind foran rundt 500 tilskuere.
+      [Erling Ytterland](/personer/erling-ytterland) scoret lagets eneste mål. Det var rundt 500 tilskuere,
+      og begge klubbøkene beskriver kampen som spilt i regn og vind.
     observations: [tango-2000-natten-etter-skarbovik, oppframyra-2000-taktikktavla-etter-skarbovik]
 
   - type: heading
@@ -174,7 +174,7 @@ blocks:
       det. Publikumstallene steg først senere: 641 i snitt hjemme i 2000, 1 107 i 2001 og 2 497 i 2002.
 
 checks:
-  - { kind: match, claim: "1–6 for Skarbøvik", match: 2000-08-06-skarbovik-aalesunds-fk, score: "1-6", attendance: null }
+  - { kind: match, claim: "1–6 for Skarbøvik", match: 2000-08-06-skarbovik-aalesunds-fk, score: "1-6", attendance: 500 }
   - { kind: event, claim: "etter 19 minutter ble Ola Engvik utvist", match: 2000-08-06-skarbovik-aalesunds-fk, personId: ola-engvik, minute: 19, event: red_card }
   - { kind: event, claim: "Erling Ytterland scoret lagets eneste mål", match: 2000-08-06-skarbovik-aalesunds-fk, personId: erling-ytterland, minute: 73 }
   - { kind: match, claim: "8–0 over Dahle uka før", match: 2000-07-30-aalesunds-fk-dahle, score: "8-0" }
@@ -220,8 +220,8 @@ checks:
 
 limits:
   - >
-    Arkivet har ikke oppstillingen fra Skarbøvik-kampen, og ikke tilskuertallet. «Rundt 500» kommer fra
-    begge klubbøkene.
+    Arkivet har ikke oppstillingen fra Skarbøvik-kampen. Tilskuertallet er et rundt tall: «ca. 500» i
+    Sunnmørsposten og «bare sørgelige 500» i Opp fra myra.
   - >
     Formasjonene står bare i bøkene. Om 4-4-2 var grunnen til de sju seirene, kan ikke kontrolleres i
     kampdataene.
