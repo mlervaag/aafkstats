@@ -20,10 +20,20 @@ neutralVenue: false
 attendance: 956
 referee: Kjetil Sælen
 events:
+  - minute: 27
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Erlend Holm
   - minute: 50
     type: goal
     team: away
     player: Tor Hogne Aarøy
+  - minute: 59
+    type: substitution
+    team: away
+    player: Pål Stadsnes
+    playerOff: Jonny Hansen
   - minute: 60
     type: goal
     team: away
@@ -32,6 +42,11 @@ events:
     type: goal
     team: home
     player: Espen Haug
+  - minute: 87
+    type: substitution
+    team: away
+    player: Nils Ottar Sandø
+    playerOff: Eirik Hoseth
 lineups:
   home:
     formation: 4-3-3
@@ -109,6 +124,12 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2002-09-09, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3461291
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

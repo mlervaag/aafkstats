@@ -20,14 +20,29 @@ neutralVenue: false
 attendance: 9667
 referee: Terje Hauge
 events:
+  - minute: 63
+    type: substitution
+    team: home
+    player: Joakim Austnes
+    playerOff: Paulo dos Santos
   - minute: 77
     type: penalty_goal
     team: home
     player: Frode Fagermo
+  - minute: 89
+    type: substitution
+    team: home
+    player: Fredrik Klock
+    playerOff: Eirik Hoseth
   - minute: 90
     type: goal
     team: away
     player: Trond Strande
+  - minute: 90
+    type: substitution
+    team: home
+    player: Adam Skumawitz
+    playerOff: Morten Moldskred
 lineups:
   home:
     starters:
@@ -99,6 +114,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2003-10-20, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3481158
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: aafk-historie-kramyra-stadion
     fields:

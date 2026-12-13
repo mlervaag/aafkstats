@@ -32,6 +32,21 @@ events:
     type: goal
     team: home
     player: Robbie Winters
+  - minute: 74
+    type: substitution
+    team: away
+    player: Nils Ottar Sandø
+    playerOff: Rune Johansen
+  - minute: 74
+    type: substitution
+    team: away
+    player: Frode Fagermo
+    playerOff: Eirik Hoseth
+  - minute: 78
+    type: substitution
+    team: away
+    player: Marius Aam
+    playerOff: Paulo dos Santos
 lineups:
   home:
     formation: 4-4-2
@@ -104,6 +119,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2003-08-11, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3481102
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

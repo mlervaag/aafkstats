@@ -20,6 +20,16 @@ neutralVenue: false
 attendance: 5856
 referee: Svein-Erik Edvardsen
 events:
+  - minute: 18
+    type: substitution
+    team: away
+    player: Mattias Nylund
+    playerOff: Gustave Bahoken
+  - minute: 66
+    type: substitution
+    team: away
+    player: Jonathan Parr
+    playerOff: Mattias Nylund
   - minute: 76
     type: goal
     team: away
@@ -104,6 +114,12 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2007-06-11, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3488454
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

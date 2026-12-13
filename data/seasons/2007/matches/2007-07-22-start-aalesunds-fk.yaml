@@ -24,14 +24,29 @@ events:
     type: goal
     team: home
     player: Espen Børufsen
+  - minute: 57
+    type: substitution
+    team: away
+    player: Karl Oskar Fjørtoft
+    playerOff: Gustave Bahoken
   - minute: 65
     type: goal
     team: away
     player: Tor Hogne Aarøy
+  - minute: 73
+    type: substitution
+    team: away
+    player: Lasse Olsen
+    playerOff: Diego Silva
   - minute: 80
     type: goal
     team: away
     player: Tor Hogne Aarøy
+  - minute: 86
+    type: substitution
+    team: away
+    player: Trond Fredriksen
+    playerOff: Magnus Kihlberg
 lineups:
   home:
     formation: 4-3-3
@@ -104,6 +119,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2007-07-23, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3488487
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

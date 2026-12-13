@@ -28,6 +28,21 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
+  - minute: 76
+    type: substitution
+    team: away
+    player: Abdoulaye M'Baye
+    playerOff: Morten Moldskred
+  - minute: 76
+    type: substitution
+    team: away
+    player: Eirik Hoseth
+    playerOff: Tor Hogne Aarøy
+  - minute: 90
+    type: substitution
+    team: away
+    player: Oddbjørn Lie
+    playerOff: Trond Fredriksen
 lineups:
   away:
     starters:
@@ -86,6 +101,12 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2005-05-19, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3486419
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2005
     page: "18"

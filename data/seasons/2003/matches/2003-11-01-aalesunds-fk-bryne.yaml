@@ -24,10 +24,25 @@ events:
     type: goal
     team: home
     player: Trond Fredriksen
+  - minute: 61
+    type: substitution
+    team: home
+    player: Joakim Austnes
+    playerOff: Nils Ottar Sandø
+  - minute: 83
+    type: substitution
+    team: home
+    player: Fredrik Klock
+    playerOff: Herman Ekeberg
   - minute: 88
     type: goal
     team: home
     player: Joakim Austnes
+  - minute: 90
+    type: substitution
+    team: home
+    player: Adam Skumawitz
+    playerOff: Tor Hogne Aarøy
 lineups:
   home:
     starters:
@@ -99,6 +114,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2003-11-03, side 15, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3481173
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

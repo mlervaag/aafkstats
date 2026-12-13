@@ -24,6 +24,16 @@ events:
     type: goal
     team: away
     player: Adriano Munoz
+  - minute: 66
+    type: substitution
+    team: home
+    player: Lasse Olsen
+    playerOff: Diego Silva
+  - minute: 66
+    type: substitution
+    team: home
+    player: Jonathan Parr
+    playerOff: Karl Oskar Fjørtoft
   - minute: 71
     type: goal
     team: home
@@ -36,6 +46,11 @@ events:
     type: goal
     team: home
     player: Haraldur Gudmundsson
+  - minute: 88
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Magnus Kihlberg
   - minute: 90
     type: penalty_goal
     team: home
@@ -112,6 +127,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2007-07-30, side 19, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3488494
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

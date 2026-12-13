@@ -24,6 +24,21 @@ events:
     type: goal
     team: away
     player: Runar Berg
+  - minute: 45
+    type: substitution
+    team: home
+    player: Nils Ottar Sandø
+    playerOff: Joakim Austnes
+  - minute: 66
+    type: substitution
+    team: home
+    player: Paulo dos Santos
+    playerOff: Frode Fagermo
+  - minute: 72
+    type: substitution
+    team: home
+    player: Erlend Holm
+    playerOff: Eirik Hoseth
   - minute: 78
     type: goal
     team: away
@@ -99,6 +114,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2003-06-16, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3481061
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

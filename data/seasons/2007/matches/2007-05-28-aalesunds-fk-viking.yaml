@@ -20,6 +20,16 @@ neutralVenue: false
 attendance: 10522
 referee: Terje Hauge
 events:
+  - minute: 59
+    type: substitution
+    team: home
+    player: Lasse Olsen
+    playerOff: Magnus Kihlberg
+  - minute: 77
+    type: substitution
+    team: home
+    player: Joakim Alexandersson
+    playerOff: Haraldur Gudmundsson
   - minute: 80
     type: goal
     team: away
@@ -99,6 +109,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2007-05-29, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3488447
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

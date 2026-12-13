@@ -28,6 +28,21 @@ events:
     type: goal
     team: home
     player: Samuel Isaksen
+  - minute: 60
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Trond Fredriksen
+  - minute: 60
+    type: substitution
+    team: away
+    player: Adam Skumawitz
+    playerOff: Eirik Hoseth
+  - minute: 78
+    type: substitution
+    team: away
+    player: Jonny Hansen
+    playerOff: Paulo dos Santos
 lineups:
   home:
     formation: 4-3-3
@@ -103,6 +118,12 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2004-06-07, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484001
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

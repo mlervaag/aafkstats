@@ -28,6 +28,11 @@ events:
     type: penalty_goal
     team: away
     player: Espen Hoff
+  - minute: 46
+    type: substitution
+    team: home
+    player: Peter Orry Larsen
+    playerOff: Diego Silva
   - minute: 49
     type: goal
     team: away
@@ -36,6 +41,16 @@ events:
     type: goal
     team: away
     player: Kim Holmen
+  - minute: 58
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Karl Oskar Fjørtoft
+  - minute: 60
+    type: substitution
+    team: home
+    player: Pat Noonan
+    playerOff: Alexander Mathisen
 lineups:
   home:
     starters:
@@ -108,6 +123,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2008-05-05, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3490586
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

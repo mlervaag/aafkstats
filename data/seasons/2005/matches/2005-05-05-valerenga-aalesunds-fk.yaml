@@ -28,14 +28,29 @@ events:
     type: penalty_goal
     team: home
     player: Steffen Iversen
+  - minute: 45
+    type: substitution
+    team: away
+    player: Morten Moldskred
+    playerOff: Stian Johnsen
   - minute: 49
     type: goal
     team: home
     player: Morten Berre
+  - minute: 61
+    type: substitution
+    team: away
+    player: Eirik Hoseth
+    playerOff: Paulo dos Santos
   - minute: 70
     type: goal
     team: home
     player: Stefan Ishizaki
+  - minute: 81
+    type: substitution
+    team: away
+    player: Thomas Pedersen
+    playerOff: Rune Johansen
 lineups:
   home:
     formation: 4-4-2
@@ -113,6 +128,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2005-05-06, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484760
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

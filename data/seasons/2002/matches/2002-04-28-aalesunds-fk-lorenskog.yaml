@@ -37,11 +37,31 @@ events:
     team: away
     player: Thomas Melby
     playerOff: Stefan Amundsen
+  - minute: 57
+    type: substitution
+    team: home
+    player: Eirik Hoseth
+    playerOff: Tor Hogne Aarøy
+  - minute: 65
+    type: substitution
+    team: home
+    player: Jonny Hansen
+    playerOff: Paulo dos Santos
   - minute: 73
     type: substitution
     team: away
     player: Robert Alfsen
     playerOff: Torje Sulland
+  - minute: 77
+    type: substitution
+    team: home
+    player: Frode Fagermo
+    playerOff: Trond Fredriksen
+  - minute: 82
+    type: substitution
+    team: home
+    player: Bjørnar Hoel
+    playerOff: Frank Mathiesen
 lineups:
   home:
     starters:
@@ -109,6 +129,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2002-04-29, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3461123
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "90"

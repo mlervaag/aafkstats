@@ -24,6 +24,20 @@ events:
     type: goal
     team: away
     player: Pål Kristian Økland
+  - minute: 46
+    type: substitution
+    team: home
+    player: Tor Hogne Aarøy
+  - minute: 72
+    type: substitution
+    team: home
+    player: Nils Ottar Sandø
+    playerOff: Erling Ytterland
+  - minute: 89
+    type: substitution
+    team: home
+    player: Fredrik Klock
+    playerOff: Hans Jørgen Andersen
 lineups:
   home:
     starters:
@@ -104,6 +118,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Lindesnes 2001-05-14, side 5, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3459316
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

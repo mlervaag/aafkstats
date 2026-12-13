@@ -28,10 +28,25 @@ events:
     type: goal
     team: away
     player: Morten Moldskred
+  - minute: 46
+    type: substitution
+    team: away
+    player: Abdoulaye M'Baye
+    playerOff: Paulo dos Santos
+  - minute: 46
+    type: substitution
+    team: away
+    player: Karl Oskar Fjørtoft
+    playerOff: Lasse Olsen
   - minute: 63
     type: goal
     team: away
     player: Morten Moldskred
+  - minute: 65
+    type: substitution
+    team: away
+    player: Marius Aam
+    playerOff: Erlend Holm
   - minute: 70
     type: goal
     team: away
@@ -114,6 +129,12 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2005-05-12, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3486376
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2005
     page: "18"

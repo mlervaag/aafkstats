@@ -23,6 +23,21 @@ neutralVenue: false
 attendance: 1687
 referee: Frode Lindboe
 events:
+  - minute: 81
+    type: substitution
+    team: away
+    player: Tor Hogne Aarøy
+    playerOff: Hans Jørgen Andersen
+  - minute: 83
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Nils Ottar Sandø
+  - minute: 95
+    type: substitution
+    team: away
+    player: Eirik Hoseth
+    playerOff: Paulo dos Santos
   - minute: 101
     type: goal
     team: home
@@ -121,6 +136,12 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Fædrelandsvennen 2001-06-28, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3460818
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2001
     page: "15"

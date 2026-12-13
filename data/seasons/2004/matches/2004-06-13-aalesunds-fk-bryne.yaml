@@ -20,10 +20,25 @@ neutralVenue: false
 attendance: 4017
 referee: Kjell Alseth
 events:
+  - minute: 65
+    type: substitution
+    team: home
+    player: Paulo dos Santos
+    playerOff: Joakim Austnes
   - minute: 71
     type: goal
     team: home
     player: Erlend Holm
+  - minute: 75
+    type: substitution
+    team: home
+    player: Rune Johansen
+    playerOff: Eirik Hoseth
+  - minute: 85
+    type: substitution
+    team: home
+    player: Adam Skumawitz
+    playerOff: Erlend Holm
 lineups:
   home:
     starters:
@@ -94,6 +109,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2004-06-14, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484005
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

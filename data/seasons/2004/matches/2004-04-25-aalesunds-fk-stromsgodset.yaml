@@ -28,6 +28,21 @@ events:
     type: goal
     team: home
     player: Erlend Holm
+  - minute: 70
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Adam Skumawitz
+  - minute: 83
+    type: substitution
+    team: home
+    player: Rune Johansen
+    playerOff: Paulo dos Santos
+  - minute: 88
+    type: substitution
+    team: home
+    player: Kristoffer Tollås
+    playerOff: Erlend Holm
   - minute: 90
     stoppage: 2
     type: goal
@@ -110,6 +125,12 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Drammens Tidende 2004-04-26, side 31, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målminuttene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3483941
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

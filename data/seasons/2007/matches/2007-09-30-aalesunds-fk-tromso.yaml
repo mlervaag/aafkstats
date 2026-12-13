@@ -32,14 +32,29 @@ events:
     type: penalty_goal
     team: home
     player: Jeffrey Aubynn
+  - minute: 64
+    type: substitution
+    team: home
+    player: Håvard Sakariassen
+    playerOff: Trond Fredriksen
   - minute: 65
     type: goal
     team: away
     player: Lars Iver Strand
+  - minute: 77
+    type: substitution
+    team: home
+    player: Jonathan Parr
+    playerOff: Jeffrey Aubynn
   - minute: 79
     type: goal
     team: away
     player: Sigurd Rushfeldt
+  - minute: 83
+    type: substitution
+    team: home
+    player: Denis Selimovic
+    playerOff: Diego Silva
 lineups:
   home:
     starters:
@@ -111,6 +126,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2007-10-01, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3488545
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []
