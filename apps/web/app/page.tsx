@@ -23,12 +23,12 @@ import type { Metadata } from "next";
  * ikke overstyrte den, sagt at den er et duplikat av forsida.
  */
 export const metadata: Metadata = {
-  title: { absolute: "AaFK-arkivet – Aalesunds Fotballklubbs kamphistorie" },
+  title: { absolute: "AaFK-arkivet – Aalesunds Fotballklubbs historie" },
   description:
     "AaFKs kamper, sesonger, personer og historie samlet i et åpent, kildeført arkiv du kan søke i og stille spørsmål til.",
   alternates: { canonical: "/" },
   openGraph: {
-    title: "AaFK-arkivet – Aalesunds Fotballklubbs kamphistorie",
+    title: "AaFK-arkivet – Aalesunds Fotballklubbs historie",
     description:
       "AaFKs kamper, sesonger, personer og historie samlet i et åpent, kildeført arkiv.",
     url: "/",
@@ -83,13 +83,14 @@ export default function Home() {
       <section className="hero">
         <div>
           <p className="eyebrow">Uoffisielt historisk arkiv</p>
-          <h1>Aalesunds Fotballklubbs kamphistorie</h1>
+          <h1>Aalesunds Fotballklubbs historie</h1>
           {/* «Serie og cup» sto her mens arkivet også hadde europacup og
               treningskamper. Setningen leses av hver besøkende og var det siste
               stedet dekningen fortsatt ble påstått for hånd. */}
           <p className="lede">
-            Kamper, sesonger, spillere og kilder fra {totals.first?.slice(0, 4) ?? "-"} til{" "}
-            {totals.last?.slice(0, 4) ?? "-"}. Arkivet dekker foreløpig {coveredCompetitions()}.
+            Kamper, sesonger, spillere, trenere, klubbens ledere og kildene bak, fra{" "}
+            {totals.first?.slice(0, 4) ?? "-"} til {totals.last?.slice(0, 4) ?? "-"}. Kampene
+            dekker foreløpig {coveredCompetitions()}.
             Søk etter kamper og personer, eller still et spørsmål med egne ord.
           </p>
         </div>

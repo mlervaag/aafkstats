@@ -11,7 +11,7 @@ export const metadata: Metadata = pageMetadata(
 export default function AboutPage() {
   return (
     <article>
-      <header className="page-intro"><h1>Om arkivet</h1><p className="lede">AaFK-arkivet er et uoffisielt fritidsprosjekt. Målet er å samle kamphistorien i en åpen struktur som kan kontrolleres, rettes og bygges videre på.</p></header>
+      <header className="page-intro"><h1>Om arkivet</h1><p className="lede">AaFK-arkivet er et uoffisielt fritidsprosjekt. Målet er å samle klubbhistorien i en åpen struktur som kan kontrolleres, rettes og bygges videre på.</p></header>
       <div className="article-grid">
         <div className="prose-stack">
           <section>
