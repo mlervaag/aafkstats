@@ -98,3 +98,14 @@ transfers:
         note: Ødven trapper ned
     note: "Kilden fotnoten peker på: Ødven trapper ned (Aalesunds FK, 2023-08-03)
       https://www.aafk.no/nyheter/odven-trapper-ned"
+opponentSpells:
+  - clubId: hodd
+    from: 2022
+    to: 2022
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Kristoffer_Strand_%C3%98dven&oldid=23736292
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

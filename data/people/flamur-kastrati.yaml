@@ -60,3 +60,44 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: To nye forsterkninger på plass (Sandefjord Fotball, 2016-12-13)
       http://www.sandefjordfotball.no/nyheter/to-nye-forsterkninger-pa-plass"
+opponentSpells:
+  - clubId: stromsgodset
+    from: 2013
+    to: 2016
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Flamur_Kastrati&oldid=24823040
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: sandefjord
+    from: 2017
+    to: 2018
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Flamur_Kastrati&oldid=24823040
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: kristiansund
+    from: 2018
+    to: 2021
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Flamur_Kastrati&oldid=24823040
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: odds-ballklubb
+    from: 2021
+    to: 2022
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Flamur_Kastrati&oldid=24823040
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

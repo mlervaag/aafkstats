@@ -63,3 +63,34 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Simen Rafn kommer hjem! (Fredrikstad FK, 2022-11-21)
       https://www.fredrikstadfk.no/nyheter/simen-rafn-kommer-hjem"
+opponentSpells:
+  - clubId: fredrikstad
+    from: 2010
+    to: 2015
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Simen_Rafn&oldid=25452233
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: fredrikstad
+    from: 2023
+    to: 2026
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Simen_Rafn&oldid=25452233
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: lillestrom
+    from: 2017
+    to: 2020
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Simen_Rafn&oldid=25452233
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

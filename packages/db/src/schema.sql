@@ -274,6 +274,20 @@ CREATE TABLE core_transfers (
 
 CREATE INDEX idx_transfers_season ON core_transfers(season);
 
+-- Perioder en AaFK-spiller var i en annen klubb, bekreftet av en kilde. Navnet i
+-- den klubbens oppstilling mot AaFK i disse sesongene er da personen. Uten en
+-- slik periode kobles motstandernes navn aldri til personer.
+CREATE TABLE core_opponent_spells (
+  person_id    TEXT NOT NULL REFERENCES core_people(id),
+  club_id      TEXT NOT NULL REFERENCES core_clubs(id),
+  from_season  INTEGER NOT NULL,
+  to_season    INTEGER NOT NULL,
+  providers    TEXT NOT NULL,
+  note         TEXT
+);
+
+CREATE INDEX idx_opponent_spells_club ON core_opponent_spells(club_id);
+
 -- Summer en publikasjon oppgir for en person (mål, kamper), med periode og omfang.
 -- Kildens tall, ikke arkivets telling; se person_reported_totals.
 CREATE TABLE core_person_reported_totals (

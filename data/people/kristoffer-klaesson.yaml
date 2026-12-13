@@ -75,3 +75,24 @@ transfers:
         note: Henter Klaesson fra seriemesterene
     note: "Kilden fotnoten peker på: Henter Klaesson fra seriemesterene (Aalesunds FK, 2026-01-13)
       https://www.aafk.no/nyheter/henter-klaesson-fra-seriemesterene"
+opponentSpells:
+  - clubId: valerenga
+    from: 2018
+    to: 2021
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Kristoffer_Klaesson&oldid=25973904
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: viking
+    from: 2025
+    to: 2025
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Kristoffer_Klaesson&oldid=25973904
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

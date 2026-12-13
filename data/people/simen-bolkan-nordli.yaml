@@ -72,3 +72,24 @@ transfers:
     note: "Kilden fotnoten peker på: Randers henter Simen Bolkan Nordli (Randers FC, 2022-07-27)
       https://randersfc.dk/nyheder-superliga/2022/07-juli-2022/randers-fc-henter-simen-bolkan-nordl\
       i"
+opponentSpells:
+  - clubId: hamarkameratene
+    from: 2016
+    to: 2020
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Simen_Bolkan_Nordli&oldid=26008324
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: rosenborg-bk
+    from: 2025
+    to: 2026
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Simen_Bolkan_Nordli&oldid=26008324
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

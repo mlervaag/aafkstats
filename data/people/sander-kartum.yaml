@@ -40,3 +40,24 @@ transfers:
 providers: []
 sources: []
 conflicts: []
+opponentSpells:
+  - clubId: kristiansund
+    from: 2021
+    to: 2023
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Sander_Kartum&oldid=25934367
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: sk-brann
+    from: 2023
+    to: 2024
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Sander_Kartum&oldid=25934367
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

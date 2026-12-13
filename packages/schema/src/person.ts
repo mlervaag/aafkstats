@@ -180,6 +180,29 @@ export function transferSeason(entry: Pick<Transfer, "date" | "season">): number
   return entry.season ?? Number(entry.date.slice(0, 4));
 }
 
+/**
+ * En periode personen spilte for en annen klubb, slik at navnet i den klubbens
+ * lagoppstillinger mot AaFK kan knyttes til personen.
+ *
+ * Motstandernes oppstillinger er bare navn. «Trond Olsen» hos Bodø/Glimt er
+ * ikke nødvendigvis han som spilte én kamp for AaFK i 1997, og navnet alene
+ * avgjør ingenting. En periode her er en bekreftelse fra en kilde (oftest
+ * Wikipedia-artikkelens karriereoversikt): personen var i klubben disse
+ * årene, og da er navnet i klubbens oppstilling de årene hans eller hennes.
+ */
+export const opponentSpell = z
+  .object({
+    clubId: slug,
+    from: seasonYear,
+    to: seasonYear,
+    providers: z.array(providerRef).min(1),
+    note: z.string().optional(),
+  })
+  .strict()
+  .refine((value) => value.from <= value.to, { message: "from kan ikke være etter to" });
+
+export type OpponentSpell = z.infer<typeof opponentSpell>;
+
 /** Draktnummeret personen hadde en gitt sesong. Nummer flytter seg mellom år. */
 export const squadNumber = z
   .object({
@@ -367,6 +390,8 @@ export const person = z
      * overgang er en sterkere grunn til en fil enn et draktnummer er.
      */
     transfers: z.array(transfer).default([]),
+    /** Perioder i andre klubber, for kampene personen spilte mot AaFK; se `opponentSpell`. */
+    opponentSpells: z.array(opponentSpell).optional(),
     /** Kildens egne summer for personen; se `personReportedTotal`. */
     reportedTotals: z.array(personReportedTotal).optional(),
     providers: z.array(providerRef).default([]),

@@ -348,6 +348,10 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
          (person_id, transfer_id, direction, kind, club, club_id, date, season, sources, providers, note)
        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
     );
+    const insertOpponentSpell = db.prepare(
+      `INSERT INTO core_opponent_spells (person_id, club_id, from_season, to_season, providers, note)
+       VALUES (?, ?, ?, ?, ?, ?)`,
+    );
     const insertReportedTotal = db.prepare(
       `INSERT INTO core_person_reported_totals
          (person_id, total_no, metric, value, scope, year_from, year_to, sources, note)
@@ -369,6 +373,9 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
         );
       }
       for (const entry of p.squadNumbers) insertSquadNumber.run(p.id, entry.season, entry.number);
+      for (const spell of p.opponentSpells ?? []) {
+        insertOpponentSpell.run(p.id, spell.clubId, spell.from, spell.to, json(spell.providers), spell.note ?? null);
+      }
       for (const spell of p.coachSpells) {
         insertDeclaredSpell.run(p.id, spell.fromSeason, spell.toSeason, spell.fromDate ?? null, spell.toDate ?? null);
       }

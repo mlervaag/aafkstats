@@ -74,3 +74,24 @@ transfers:
         note: Dette er AaFKs nye spiss
     note: "Kilden fotnoten peker på: Dette er AaFKs nye spiss (Aalesunds FK, 2018-03-07)
       http://www.aafk.no/nyheter/dette-er-aafks-nye-spiss"
+opponentSpells:
+  - clubId: fk-haugesund
+    from: 2014
+    to: 2017
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Torbj%C3%B8rn_Agdestein&oldid=23382995
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: odds-ballklubb
+    from: 2017
+    to: 2018
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Torbj%C3%B8rn_Agdestein&oldid=23382995
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

@@ -1123,6 +1123,33 @@ finnes: en spiller som bare er kjent fra oppstillingene, kan ikke ha en overgang
 før noen skriver fila. Det er riktig utfall — en kildeført overgang er en sterkere grunn til
 en fil enn et draktnummer er.
 
+### Perioder i motstanderklubber
+
+`opponentSpells` sier at en person var i en motstanderklubb i et sett med sesonger. Feltet
+finnes for én ting: å koble navnet i motstandernes lagoppstillinger til personen, slik at
+personsiden kan vise kampene vedkommende spilte mot AaFK.
+
+```yaml
+opponentSpells:
+  - clubId: odd              # må finnes i data/clubs/
+    from: 2020
+    to: 2022
+    providers:
+      - { providerId: wikipedia, url: "https://no.wikipedia.org/w/index.php?title=…&oldid=…", retrievedAt: "2026-12-13" }
+    note: Klubb og årstall fra karriereoversikten i artikkelen.
+```
+
+| Regel | Hvorfor |
+|---|---|
+| Aldri koblet på navnet alene | Arkivet har 168 navn som står både i AaFK- og motstanderoppstillinger. Mange er samme spiller, men flere er det ikke (to Trond Olsen, to Thomas Pedersen). Kampen kobles bare når navnet står hos `clubId` i en sesong mellom `from` og `to` |
+| Minst én kilde | Samme krav som overgangene. Wikipedias karriereoversikt er nok; en revisjons-ID (`oldid`) i adressen gjør påstanden etterprøvbar |
+| Bare klubber AaFK har møtt | Feltet har ingen verdi for en klubb uten kamper mot AaFK, og da er det ingenting å koble |
+| Ikke en overgang | En periode i en annen klubb sier ingenting om når eller hvordan spilleren kom eller gikk. `transfers` er fortsatt stedet for det |
+
+Bygget legger radene i `core_opponent_spells`. Kampene regnes ut i
+`packages/query/src/services/against-aafk.ts`: start i oppstillingen, eller innbytter når kampen
+har et bytte eller et mål på personen, og bare i tellende kamper.
+
 **Hvorfor filene finnes.** `personKey()` slår sammen skrivemåter som er samme bokstav
 skrevet på to måter. Det den ikke kan, er å avgjøre om «Mathias Kristensen» og «Mathias
 Christensen» er samme mann. Wikipedia svarer: begge står i samme stall, med hvert sitt
