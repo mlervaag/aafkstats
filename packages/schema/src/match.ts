@@ -158,8 +158,9 @@ export const shootoutOutcome = z.enum(["scored", "saved", "missed"]);
 
 /**
  * Ett spark i straffesparkkonkurransen. Sparkene står i den rekkefølgen de ble
- * tatt. `missed` er utenfor eller i stolpen/tverrliggeren uten mål; `saved` er
- * reddet av keeperen. Kilden som bare sier «bommet», føres som `missed`.
+ * tatt. `saved` er reddet av keeperen, og brukes bare når kilden sier det.
+ * `missed` er ethvert annet spark uten mål: utenfor, i treverket, eller en kilde
+ * som bare skiller mellom mål og ikke mål.
  */
 const shootoutKick = z
   .object({

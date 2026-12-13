@@ -242,7 +242,7 @@ motstander hører hjemme i arkivet med `confidence: probable`, ikke utenfor det.
 | `home.halfTimeScore`, `away.halfTimeScore` | heltall eller `null` | Pauseresultat. |
 | `extraTime.home`, `extraTime.away` | heltall | Mål scoret *i* ekstraomgangene, i tillegg til `score`. |
 | `penaltyShootout.home`, `penaltyShootout.away` | heltall | Straffesparkkonkurranse. Forutsetter uavgjort etter ordinær tid og eventuell ekstraomgang. |
-| `penaltyShootout.kicks[]` | liste | Sparkene i den rekkefølgen de ble tatt: `team` (`home`/`away`), `player`, `outcome` (`scored`, `saved` = reddet, `missed` = utenfor eller i treverket) og `note`. Antallet scorede spark per lag må gå opp i `home`/`away`. |
+| `penaltyShootout.kicks[]` | liste | Sparkene i den rekkefølgen de ble tatt: `team` (`home`/`away`), `player`, `outcome` (`scored`, `saved` = reddet etter kilden, `missed` = ethvert annet spark uten mål, også når kilden ikke skiller redning fra bom) og `note`. Antallet scorede spark per lag må gå opp i `home`/`away`. |
 
 Sluttresultatet er `score` + `extraTime`. Det er summen `toAafkPerspective()` gir som
 `aafk_score` og `opponent_score`, og den straffesparkkonkurransen kontrolleres mot. En cupkamp
