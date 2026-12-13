@@ -860,6 +860,30 @@ export const views: ViewDoc[] = [
     ],
   },
   {
+    name: "source_pages",
+    summary: "Sideregisteret: hva som står på hver kartlagte side i en publikasjon, og hva sida er lest for.",
+    caveats: [
+      "summary er en kort beskrivelse med egne ord, ikke avskrift av sida.",
+      "En side som ikke står her, er ikke kartlagt. Det betyr ikke at den er tom.",
+      "machine_ocr betyr at OCR-teksten er lest maskinelt. Tall og navn derfra er ikke kontrollert før en lesing med method visual finnes.",
+    ],
+    columns: [
+      { name: "source_id", type: "text", description: "Publikasjonen i sources." },
+      { name: "source_title", type: "text", description: "Publikasjonens tittel." },
+      { name: "page", type: "text", description: "Skann-nummeret hos Nasjonalbiblioteket, som page ellers i arkivet." },
+      { name: "printed_page", type: "text", description: "Trykt sidetall når det avviker fra skann-nummeret. NULL ellers." },
+      { name: "kinds", type: "JSON", description: "Hva sida inneholder, f.eks. statistics, squad_list, board_list, records, finance." },
+      { name: "heading", type: "text", description: "Overskriften slik den står. NULL når sida ikke har en." },
+      { name: "year_from", type: "integer", description: "Første år sida handler om. NULL når ukjent." },
+      { name: "year_to", type: "integer", description: "Siste år sida handler om. NULL når ukjent." },
+      { name: "summary", type: "text", description: "Kort beskrivelse av innholdet med egne ord." },
+      { name: "readings", type: "JSON", description: "Lesingene i rekkefølge: formål, metode (machine_ocr eller visual), hvem, dato, utfall og merknad." },
+      { name: "latest_outcome", type: "text", description: "Utfallet av siste lesing: indexed, extracted, nothing_new eller needs_visual." },
+      { name: "read_visually", type: "integer (0/1)", description: "1 når sida er lest eller kontrollert i faksimile minst én gang." },
+      { name: "url", type: "text", description: "Kildesida på vårt nettsted." },
+    ],
+  },
+  {
     name: "fact_candidates",
     summary: "Strukturerte faktakandidater med sidehenvisning, klare for redaksjonell kontroll.",
     caveats: [
