@@ -17,7 +17,7 @@ away:
   halfTimeScore: 0
 venueId: kramyra-stadion
 neutralVenue: false
-attendance: 11000
+attendance: 9667
 referee: Terje Hauge
 events:
   - minute: 77
@@ -93,6 +93,7 @@ providers:
     url: https://www.nb.no/items/46640099b46a7477c0827416a7a19030?page=16
     retrievedAt: 2026-12-07
     fields:
+      - attendance
       - referee
       - lineups.home
       - lineups.away
@@ -106,6 +107,11 @@ sources:
       - home.score
       - away.score
     note: Kilden oppgir tilskuertallet som cirka 11 000.
+  - sourceId: tango-siden-1914-2013-806b
+    page: "345"
+    fields:
+      - attendance
+    note: Faktasiden i Tango (s. 347) fører kampen som publikumsrekorden på Kråmyra, 9 667 tilskuere. Faktaboksen i Sunnmørsposten 20.10.2003 s. 17 har det samme. Det eksakte tallet erstatter det runde.
 confidence: probable
 conflicts: []
 tags: []

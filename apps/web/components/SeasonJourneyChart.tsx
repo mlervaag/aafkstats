@@ -92,7 +92,7 @@ export function SeasonJourneyChart({ seasons, spells, maxTier }: { seasons: Jour
               className={styles.spellLabel}
               style={{
                 left: `${(left(spell.from) / width) * 100}%`,
-                width: `${((left(spell.to + 1) - left(spell.from)) / width) * 100}%`,
+                maxWidth: `${((left(spell.to + 1) - left(spell.from)) / width) * 100}%`,
                 top: `${((spell.tier - 1) / maxTier) * 100}%`,
               }}
               aria-hidden="true"

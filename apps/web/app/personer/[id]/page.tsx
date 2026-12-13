@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
-import { getPersonById, getPersonIds, getPersonRoles, getPersonSeasons, getPersonTransfers, getSourceTitles, mergeRoleSpells } from "@/lib/people";
-import type { PersonConflict, PersonMention, PersonRole, PersonSummary, PersonTransfer } from "@/lib/people";
+import { getPersonById, getPersonIds, getPersonReportedTotals, getPersonRoles, getPersonSeasons, getPersonTransfers, getSourceTitles, mergeRoleSpells } from "@/lib/people";
+import type { PersonConflict, PersonMention, PersonReportedTotal, PersonRole, PersonSummary, PersonTransfer } from "@/lib/people";
 import {
   getDerivedPlayerById,
   getDerivedPlayerNameForms,
@@ -150,6 +150,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
   const roles = mergeRoleSpells(getPersonRoles(id)).reverse();
   const seasons = getPersonSeasons(id);
   const transfers = getPersonTransfers(id);
+  const reportedTotals = getPersonReportedTotals(id);
   const sourceTitles = getSourceTitles();
   const contributions = loadContributions(id, "person");
   const observations = getPersonObservations(id);
@@ -203,6 +204,9 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
           <div className={styles.detailMeta}>
             {person.position ? <span>{POSITION_LABELS[person.position] ?? person.position}</span> : null}
             {person.nationality ? <span>{person.nationality}</span> : null}
+            {person.birth_date ? (
+              <span>Født {person.birth_date.length === 4 ? person.birth_date : formatDate(person.birth_date)}{person.birth_place ? ` i ${person.birth_place}` : ""}</span>
+            ) : null}
             {matchSpan ? <span>Kamper {matchSpan.first === matchSpan.last ? matchSpan.first : `${matchSpan.first}–${matchSpan.last}`}</span> : null}
             {person.first_role_year ? <span>Roller {person.first_role_year}–{person.last_role_year}</span> : null}
           </div>
@@ -275,6 +279,10 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
                 Kildeført enkeltvis · lista er ikke fullstendig.
               </p>
             </section>
+          ) : null}
+
+          {reportedTotals.length > 0 ? (
+            <ReportedTotals totals={reportedTotals} titles={sourceTitles} />
           ) : null}
 
           <HistoricalObservations observations={observations} titles={sourceTitles} className={styles.section} />
@@ -691,5 +699,39 @@ function DerivedPlayerPage({ player }: { player: DerivedPlayer }) {
         </section>
       </div>
     </article>
+  );
+}
+
+const METRIC_LABELS: Record<PersonReportedTotal["metric"], string> = { goals: "Mål", appearances: "Kamper" };
+
+function totalLabel(total: PersonReportedTotal): string {
+  const span = total.year_from && total.year_to
+    ? ` ${total.year_from}–${total.year_to}`
+    : total.year_from ? ` fra ${total.year_from}` : total.year_to ? ` til ${total.year_to}` : "";
+  const scope = total.scope === "eliteserien" ? " i Eliteserien" : " for AaFK";
+  return `${METRIC_LABELS[total.metric]}${scope}${span}`;
+}
+
+/**
+ * Summer en bok eller et blad oppgir, med arkivets egen telling ved siden av.
+ * Forskjellen er som regel kamper eller bytter arkivet mangler, og den skal synes.
+ */
+function ReportedTotals({ totals, titles }: { totals: PersonReportedTotal[]; titles: Map<string, string> }) {
+  return (
+    <section className={styles.section}>
+      <h2>Tall fra kildene</h2>
+      <ul className={styles.reportedTotals}>
+        {totals.map((total, index) => (
+          <li key={index}>
+            <strong>{totalLabel(total)}: {total.value}</strong>
+            {total.archive_value === total.value
+              ? <span className="small muted"> · arkivet har det samme</span>
+              : <span className="small muted"> · arkivet har {total.archive_value}</span>}
+            {total.note ? <p className="small muted">{total.note}</p> : null}
+            <SourceChips refs={total.sources} titles={titles} />
+          </li>
+        ))}
+      </ul>
+    </section>
   );
 }

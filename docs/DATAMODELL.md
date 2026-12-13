@@ -991,6 +991,37 @@ people:
     body: Stadion
 ```
 
+### Fødselsdato og fødested
+
+`birthDate` (ÅÅÅÅ-MM-DD, eller ÅÅÅÅ når kilden bare har året) og `birthPlace` krever en
+kilde eller leverandør med feltet i `fields`. Fødselsdatoen vises, også for levende
+personer.
+
+```yaml
+birthDate: "1969-03-14"
+birthPlace: Ålesund
+providers:
+  - { providerId: wikidata, url: "https://www.wikidata.org/wiki/Q…", retrievedAt: "2026-12-13", fields: [birthDate, birthPlace] }
+```
+
+### Tall fra kildene
+
+`reportedTotals` på en person er summer en publikasjon oppgir, for eksempel lista
+«Flest mål for AaFK (1965–2012)» bak i Tango. Tallet er kildens og regnes ikke ut:
+
+```yaml
+reportedTotals:
+  - metric: goals            # goals | appearances
+    value: 170
+    scope: all_matches       # all_matches | eliteserien
+    from: 1965
+    to: 2012
+    sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }]
+```
+
+Viewet `person_reported_totals` setter arkivets egen telling (`archive_value`) ved siden
+av. Personsiden viser begge, slik at hullet i arkivet blir synlig.
+
 ### Overganger
 
 `transfers` er kildeførte overganger inn til og ut av klubben. AaFK er alltid den ene
