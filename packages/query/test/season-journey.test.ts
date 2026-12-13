@@ -37,6 +37,13 @@ describe("spellsOf", () => {
     ]);
     expect(spells[0]!.competitions).toEqual(["Nivå 2", "1. divisjon"]);
   });
+
+  it("lar siste periode slutte når opp- eller nedrykket er avgjort", () => {
+    const last = { ...season(2026, 1, 15), relegated: true, inProgress: true };
+    const spells = spellsOf([season(2025, 2, 4), last]);
+    expect(spells.at(-1)!.ended).toBe("relegated");
+    expect(spellsOf([season(2025, 2, 4), season(2026, 1, 15)]).at(-1)!.ended).toBe("ongoing");
+  });
 });
 
 describe("computeSeasonJourney", () => {

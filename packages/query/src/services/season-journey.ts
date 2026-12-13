@@ -115,6 +115,16 @@ export function spellsOf(seasons: JourneySeason[]): Spell[] {
       });
     }
   }
+  // Den siste perioden har ingen etterfølger å lese utfallet av. Står opp- eller
+  // nedrykket på sesongfila, er perioden likevel slutt: 2026 sto som «pågår»
+  // etter at nedrykket var matematisk avgjort, og ville stått slik helt til
+  // det fantes kamper fra 2027.
+  const last = spells.at(-1);
+  const lastSeason = seasons.at(-1);
+  if (last && lastSeason) {
+    if (lastSeason.relegated) last.ended = "relegated";
+    else if (lastSeason.promoted) last.ended = "promoted";
+  }
   return spells;
 }
 
