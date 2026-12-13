@@ -1,5 +1,7 @@
 id: demar-phillips
 name: Demar Phillips
+birthDate: "1983-09-23"
+birthPlace: "Kingston, Jamaica"
 names:
   - Demar Philips
   - Demar Phillip
@@ -9,6 +11,12 @@ squadNumbers: []
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Demar_Phillips
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: wikipedia
     url: https://en.wikipedia.org/w/index.php?title=Demar+Phillips&oldid=1356955294
     retrievedAt: 2026-05-30

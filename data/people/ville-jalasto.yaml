@@ -1,5 +1,7 @@
 id: ville-jalasto
 name: Ville Jalasto
+birthDate: "1986-04-19"
+birthPlace: "Espoo, Finland"
 names: []
 nationality: Finland
 position: forsvar
@@ -8,6 +10,12 @@ squadNumbers: []
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Ville_Jalasto
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: fotmob
     url: https://www.fotmob.com/players/66549/ville-jalasto
     retrievedAt: 2026-08-12

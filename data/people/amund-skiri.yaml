@@ -1,6 +1,7 @@
 id: amund-skiri
 name: Amund Skiri
 birthDate: "1978-02-25"
+birthPlace: "Åndalsnes"
 names:
   - Amund Robertsen Skiri
   - Amund R. Skiri
@@ -12,6 +13,12 @@ squadNumbers:
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Amund_Skiri
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: fotmob
     url: https://www.fotmob.com/players/35428/amund-skiri
     retrievedAt: 2026-08-12

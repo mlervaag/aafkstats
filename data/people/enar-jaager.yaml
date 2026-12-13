@@ -1,6 +1,7 @@
 id: enar-jaager
 name: Enar Jääger
 birthDate: "1984-11-18"
+birthPlace: "Kohila, Estland"
 names: []
 nationality: Estland
 position: forsvar
@@ -11,6 +12,12 @@ squadNumbers:
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Enar_Jääger
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: wikipedia
     url: https://no.wikipedia.org/w/index.php?title=Enar+J%C3%A4%C3%A4ger&oldid=25627667
     retrievedAt: 2026-02-13
