@@ -1,0 +1,56 @@
+id: 1928-06-03-aalesunds-fk-viktoria-zizkov
+date: 1928-06-03
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1928
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: viktoria-zizkov
+  score: 2
+  halfTimeScore: 2
+neutralVenue: false
+attendance: 2000
+events:
+  - type: goal
+    team: away
+  - type: goal
+    team: home
+    player: Helseth
+  - type: goal
+    team: away
+  - minute: 60
+    type: missed_penalty
+    team: home
+    player: Ringdal
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/ba628561afa1a02dbd5d81d965893061?page=2
+    date: 1928-06-04
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ba628561afa1a02dbd5d81d965893061?page=2
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - events
+      - externalReports
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+    note: "Lest i Sunnmørsposten 4.6.1928 s. 3 hos Nasjonalbiblioteket 13. desember 2026 (overskrift kontrollert i faksimile, referatet i NBs tekstlag). Viktoria Žižkov slo AaFK 2–1 søndag 3. juni i regn og nordavind foran henimot 2000. Alle målene kom i første omgang: tsjekkernes høyreving 0–1, Helset (arkivets Helseth) utlignet tre minutter senere, og gjestenes venstre indre gjorde 1–2 sekunder etter. Ringdal misset et straffespark et kvarter ut i andre omgang (minuttet er regnet ut). Ingen avistekst er lagret."
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
