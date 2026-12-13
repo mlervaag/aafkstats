@@ -10,13 +10,38 @@ competition:
 home:
   clubId: velledalen-ringen
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: aalesunds-fk
   score: 6
-  halfTimeScore: null
+  halfTimeScore: 3
 neutralVenue: false
-events: []
+attendance: 250
+events:
+  - minute: 4
+    type: goal
+    team: away
+    player: Nils Ottar Sandø
+  - minute: 30
+    type: goal
+    team: away
+    player: Jonny Hansen
+  - minute: 34
+    type: goal
+    team: away
+    player: Amund Skiri
+  - minute: 55
+    type: goal
+    team: away
+    player: Eirik Hoseth
+  - minute: 82
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
+  - minute: 90
+    type: goal
+    team: away
+    player: Tor Hogne Aarøy
 externalReports: []
 providers:
   - providerId: rsssf
@@ -31,6 +56,15 @@ providers:
       - home.score
       - away.score
       - competition.round
+sources:
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: "96"
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - events
+    note: Cupstatistikken for 2002 i boka, lest i faksimile.
 confidence: probable
 conflicts: []
 tags: []
