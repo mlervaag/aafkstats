@@ -1,9 +1,11 @@
 id: andreas-nordvik
 name: Andreas Nordvik
+birthDate: "1987-03-18"
 names: []
 nationality: Norge
 position: forsvar
-squadNumbers: []
+squadNumbers:
+  - {"season": 2013, "number": 5}
 coachSpells: []
 roles: []
 providers:
@@ -15,7 +17,8 @@ providers:
       - position
       - nationality
     note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll, ikke kopiert som biografi.
-sources: []
+sources:
+  - {"sourceId": "footballsquads-aalesund-2013", "fields": ["birthDate", "squadNumbers"]}
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 transfers:

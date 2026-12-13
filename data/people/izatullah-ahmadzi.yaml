@@ -1,9 +1,13 @@
 id: izatullah-ahmadzi
 name: Izatullah Ahmadzi
+birthDate: "1996-02-08"
 names:
   - Izantullah Ahmadzai
   - Izatullah Ahmadzei
-squadNumbers: []
+squadNumbers:
+  - {"season": 2013, "number": 34}
+  - {"season": 2014, "number": 34}
+  - {"season": 2015, "number": 34}
 coachSpells: []
 roles: []
 transfers:
@@ -38,5 +42,8 @@ transfers:
       http://www.aafk.no/latest-news/article/w6ptz6n6z7l518hn0rtz7kbe3/title/izza-tilbake-til-lange\
       vag"
 providers: []
-sources: []
+sources:
+  - {"sourceId": "footballsquads-aalesund-2013", "fields": ["birthDate", "squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2014", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2015", "fields": ["squadNumbers"]}
 conflicts: []

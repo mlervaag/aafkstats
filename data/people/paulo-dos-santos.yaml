@@ -1,53 +1,68 @@
 id: paulo-dos-santos
 name: Paulo dos Santos
 names:
-  - Paolo dos Santos
-birthDate: "1973-11-13"
+- Paolo dos Santos
+birthDate: '1973-11-13'
 position: midtbane
 wikidata: Q7155204
 providers:
-  - providerId: wikidata
-    url: https://www.wikidata.org/wiki/Q7155204
-    retrievedAt: 2026-12-08
-    fields:
-      - wikidata
-    note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
-note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+- providerId: wikidata
+  url: https://www.wikidata.org/wiki/Q7155204
+  retrievedAt: 2026-12-08
+  fields:
+  - wikidata
+  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot
+    årene i laguttakene, ikke kopiert hit.
+note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene
+  i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
+  ikke av denne personfila.
 sources:
-  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
-    page: "99"
-    fields:
-      - birthDate
-      - position
-    note: Spillerpresentasjonen 2002, lest i faksimile.
+- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+  page: '99'
+  fields:
+  - birthDate
+  - position
+  note: Spillerpresentasjonen 2002, lest i faksimile.
+- sourceId: footballsquads-aalesund-2003
+  fields:
+  - birthDate
+  - squadNumbers
+- sourceId: footballsquads-aalesund-2005
+  fields:
+  - squadNumbers
 transfers:
-  - id: inn-boston-bulldogs-2000
-    direction: in
-    kind: transfer
-    club: Boston Bulldogs
-    date: "2000"
-    sources:
-      - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
-        page: "39"
-        fields:
-          - direction
-          - kind
-          - club
-          - date
-    note: August 2000.
-  - id: ut-fk-haugesund-2005
-    direction: out
-    kind: transfer
-    club: FK Haugesund
-    clubId: fk-haugesund
-    date: "2005"
-    season: 2006
-    sources:
-      - sourceId: aalesunds-fk-quiz-2008-fd43
-        page: "34"
-        fields:
-          - direction
-          - kind
-          - club
-          - date
-    note: Etter sesongen 2005, sammen med Morten Moldskred.
+- id: inn-boston-bulldogs-2000
+  direction: in
+  kind: transfer
+  club: Boston Bulldogs
+  date: '2000'
+  sources:
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: '39'
+    fields:
+    - direction
+    - kind
+    - club
+    - date
+  note: August 2000.
+- id: ut-fk-haugesund-2005
+  direction: out
+  kind: transfer
+  club: FK Haugesund
+  clubId: fk-haugesund
+  date: '2005'
+  season: 2006
+  sources:
+  - sourceId: aalesunds-fk-quiz-2008-fd43
+    page: '34'
+    fields:
+    - direction
+    - kind
+    - club
+    - date
+  note: Etter sesongen 2005, sammen med Morten Moldskred.
+squadNumbers:
+- season: 2003
+  number: 14
+- season: 2005
+  number: 14

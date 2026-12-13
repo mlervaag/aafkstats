@@ -1,5 +1,6 @@
 id: leif-olsen
 name: Leif Olsen
+birthDate: "1893-11-29"
 roles:
   - { id: stifter-1914, category: founder, title: Stifter, body: Konstituerende generalforsamling, from: "1914-06-25", to: "1914-06-25", sources: [ { sourceId: aafk-historie-stiftelsen, fields: [ title, from, to ] } ] }
   - { id: banekomite-1914-1915, category: project, title: Medlem av banekomiteen, body: Nørvebana, from: "1914", to: "1915", sources: [ { sourceId: aafk-historie-norvebana, fields: [ title, from, to ] } ] }
@@ -38,5 +39,6 @@ sources:
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
   - sourceId: medlemsblad-for-aalesunds-fotb-1973-3fac
     page: "10"
-    fields: []
+    fields:
+      - birthDate
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.

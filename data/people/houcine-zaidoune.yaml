@@ -1,8 +1,10 @@
 id: houcine-zaidoune
 name: Houcine Zaidoune
+birthDate: "1990-03-12"
 names: []
 position: midtbane
-squadNumbers: []
+squadNumbers:
+  - {"season": 2013, "number": 6}
 coachSpells: []
 roles: []
 providers:
@@ -13,6 +15,7 @@ providers:
       - name
       - position
     note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll, ikke kopiert som biografi.
-sources: []
+sources:
+  - {"sourceId": "footballsquads-aalesund-2013", "fields": ["birthDate", "squadNumbers"]}
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.

@@ -1,5 +1,7 @@
 id: john-kitolano
 name: John Kitolano
+birthDate: "1999-10-18"
+birthPlace: "DR Kongo"
 names: []
 nationality: Norge
 position: forsvar
@@ -14,6 +16,12 @@ squadNumbers:
     number: 25
 coachSpells: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/John_Kitolano
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: wikipedia
     url: https://no.wikipedia.org/w/index.php?title=Aalesunds%20Fotballklubb&oldid=25538954
     retrievedAt: 2025-12-29

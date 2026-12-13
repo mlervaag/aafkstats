@@ -4,6 +4,7 @@ birthDate: "1981-11-01"
 squadNumbers:
   - season: 2006
     number: 25
+  - {"season": 2005, "number": 25}
 wikidata: Q3973475
 providers:
   - providerId: wikidata
@@ -19,3 +20,4 @@ sources:
     fields:
       - birthDate
       - squadNumbers
+  - {"sourceId": "footballsquads-aalesund-2005", "fields": ["squadNumbers"]}

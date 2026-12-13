@@ -1,125 +1,135 @@
 id: bjorn-helge-riise
 name: Bjørn Helge Riise
 names: []
-birthDate: "1983-06-21"
+birthDate: '1983-06-21'
 nationality: Norge
 position: midtbane
 wikidata: Q313154
 squadNumbers:
-  - season: 2016
-    number: 21
-  - season: 2017
-    number: 21
+- season: 2016
+  number: 21
+- season: 2017
+  number: 21
+- season: 2015
+  number: 21
 coachSpells: []
 roles: []
 providers:
-  - providerId: wikipedia
-    url: https://no.wikipedia.org/w/index.php?title=Aalesunds%20Fotballklubb&oldid=18102417
-    retrievedAt: 2017-12-31
-    fields:
-      - name
-      - position
-      - nationality
-      - squadNumbers
-    note: Fakta fra stallmalen. Artikkelteksten er CC BY-SA og er ikke gjengitt.
-  - providerId: wikidata
-    url: https://www.wikidata.org/wiki/Q313154
-    retrievedAt: 2026-08-04
-    fields:
-      - wikidata
-    note: Bare ID-en. Dataene bak den er CC0, men de hentes ikke hit.
+- providerId: wikipedia
+  url: https://no.wikipedia.org/w/index.php?title=Aalesunds%20Fotballklubb&oldid=18102417
+  retrievedAt: 2017-12-31
+  fields:
+  - name
+  - position
+  - nationality
+  - squadNumbers
+  note: Fakta fra stallmalen. Artikkelteksten er CC BY-SA og er ikke gjengitt.
+- providerId: wikidata
+  url: https://www.wikidata.org/wiki/Q313154
+  retrievedAt: 2026-08-04
+  fields:
+  - wikidata
+  note: Bare ID-en. Dataene bak den er CC0, men de hentes ikke hit.
+- providerId: wikipedia
+  url: https://en.wikipedia.org/wiki/Bjørn_Helge_Riise
+  retrievedAt: 2026-12-13
+  fields:
+  - birthDate
+  - birthPlace
 sources:
-  - sourceId: tango-siden-1914-2013-806b
-    page: "114"
-    fields: []
-    note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
-  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
-    page: "100"
-    fields:
-      - birthDate
-    note: Spillerpresentasjonen 2002, lest i faksimile.
+- sourceId: tango-siden-1914-2013-806b
+  page: '114'
+  fields: []
+  note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
+- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+  page: '100'
+  fields:
+  - birthDate
+  note: Spillerpresentasjonen 2002, lest i faksimile.
+- sourceId: footballsquads-aalesund-2015
+  fields:
+  - squadNumbers
 transfers:
-  - id: inn-lillestrom-2015
-    direction: in
-    kind: transfer
-    club: Lillestrøm
-    clubId: lillestrom
-    date: 2015-07-08
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/w/index.php?oldid=1369861440
-        retrievedAt: 2026-09-02
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-        note: Lest fra «List of Norwegian football transfers summer 2015». Wikipedia er registeret, ikke
-          kilden — meldingen står i notatet.
-      - providerId: aafk-no
-        url: http://www.aafk.no/news/article/nf2dnwsr9b4r1h1puqnmr8yn7/title/riise-klar-for-aafk
-        retrievedAt: 2015-07-08
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-        note: Bjørn Helge Riise klar for AaFK
-    note: "Kilden fotnoten peker på: Bjørn Helge Riise klar for AaFK (Aalesunds FK, 2015-07-08)
-      http://www.aafk.no/news/article/nf2dnwsr9b4r1h1puqnmr8yn7/title/riise-klar-for-aafk"
-  - id: ut-sogndal-2018
-    direction: out
-    kind: transfer
-    club: Sogndal
-    clubId: sogndal
-    date: 2018-08-15
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/w/index.php?oldid=1365468717
-        retrievedAt: 2026-09-02
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-        note: Lest fra «List of Norwegian football transfers summer 2018». Wikipedia er registeret, ikke
-          kilden — meldingen står i notatet.
-      - providerId: aafk-no
-        url: http://www.aafk.no/nyheter/riise-forlater-aafk
-        retrievedAt: 2018-08-15
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-        note: Riise forlater AaFK
-    note: "Kilden fotnoten peker på: Riise forlater AaFK (Aalesunds FK, 2018-08-15)
-      http://www.aafk.no/nyheter/riise-forlater-aafk"
-  - id: inn-junior-2001
-    direction: in
-    kind: academy
-    club: null
-    date: "2001"
-    sources:
-      - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
-        page: "44"
-        fields:
-          - kind
-          - date
-    note: Tatt opp fra juniorlaget foran sesongen 2001.
-  - id: ut-lan-viking-2002
-    direction: out
-    kind: loan
-    club: Viking
-    clubId: viking
-    date: "2002"
-    sources:
-      - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
-        page: "100"
-        fields:
-          - direction
-          - kind
-          - club
-          - date
+- id: inn-lillestrom-2015
+  direction: in
+  kind: transfer
+  club: Lillestrøm
+  clubId: lillestrom
+  date: 2015-07-08
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/w/index.php?oldid=1369861440
+    retrievedAt: 2026-09-02
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+    note: Lest fra «List of Norwegian football transfers summer 2015». Wikipedia er registeret, ikke kilden
+      — meldingen står i notatet.
+  - providerId: aafk-no
+    url: http://www.aafk.no/news/article/nf2dnwsr9b4r1h1puqnmr8yn7/title/riise-klar-for-aafk
+    retrievedAt: 2015-07-08
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+    note: Bjørn Helge Riise klar for AaFK
+  note: 'Kilden fotnoten peker på: Bjørn Helge Riise klar for AaFK (Aalesunds FK, 2015-07-08) http://www.aafk.no/news/article/nf2dnwsr9b4r1h1puqnmr8yn7/title/riise-klar-for-aafk'
+- id: ut-sogndal-2018
+  direction: out
+  kind: transfer
+  club: Sogndal
+  clubId: sogndal
+  date: 2018-08-15
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/w/index.php?oldid=1365468717
+    retrievedAt: 2026-09-02
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+    note: Lest fra «List of Norwegian football transfers summer 2018». Wikipedia er registeret, ikke kilden
+      — meldingen står i notatet.
+  - providerId: aafk-no
+    url: http://www.aafk.no/nyheter/riise-forlater-aafk
+    retrievedAt: 2018-08-15
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+    note: Riise forlater AaFK
+  note: 'Kilden fotnoten peker på: Riise forlater AaFK (Aalesunds FK, 2018-08-15) http://www.aafk.no/nyheter/riise-forlater-aafk'
+- id: inn-junior-2001
+  direction: in
+  kind: academy
+  club: null
+  date: '2001'
+  sources:
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: '44'
+    fields:
+    - kind
+    - date
+  note: Tatt opp fra juniorlaget foran sesongen 2001.
+- id: ut-lan-viking-2002
+  direction: out
+  kind: loan
+  club: Viking
+  clubId: viking
+  date: '2002'
+  sources:
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: '100'
+    fields:
+    - direction
+    - kind
+    - club
+    - date
+birthPlace: Ålesund

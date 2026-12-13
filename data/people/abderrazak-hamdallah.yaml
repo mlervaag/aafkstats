@@ -1,9 +1,11 @@
 id: abderrazak-hamdallah
 name: Abderrazak Hamdallah
+birthDate: "1990-12-17"
 names:
   - Abderrazzak Hamdallah
 position: angrep
-squadNumbers: []
+squadNumbers:
+  - {"season": 2013, "number": 9}
 coachSpells: []
 roles: []
 providers:
@@ -14,7 +16,8 @@ providers:
       - name
       - position
     note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll, ikke kopiert som biografi.
-sources: []
+sources:
+  - {"sourceId": "footballsquads-aalesund-2013", "fields": ["birthDate", "squadNumbers"]}
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 transfers:

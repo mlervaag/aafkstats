@@ -1,2 +1,21 @@
 id: christian-myklebust
 name: Christian Myklebust
+birthDate: "1992-03-11"
+birthPlace: "Ålesund"
+providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Christian_Myklebust
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
+squadNumbers:
+  - {"season": 2011, "number": 18}
+  - {"season": 2012, "number": 18}
+  - {"season": 2013, "number": 18}
+  - {"season": 2014, "number": 18}
+sources:
+  - {"sourceId": "footballsquads-aalesund-2011", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2012", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2013", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2014", "fields": ["squadNumbers"]}

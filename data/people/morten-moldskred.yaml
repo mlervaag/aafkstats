@@ -9,6 +9,12 @@ providers:
   - wikidata
   note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot
     årene i laguttakene, ikke kopiert hit.
+- providerId: wikipedia
+  url: https://en.wikipedia.org/wiki/Morten_Moldskred
+  retrievedAt: 2026-12-13
+  fields:
+  - birthDate
+  - birthPlace
 note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene
   i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
   ikke av denne personfila.
@@ -93,3 +99,17 @@ opponentSpells:
     fields:
     - opponentSpells
     note: Klubb og årstall fra karriereoversikten i artikkelen.
+birthDate: '1980-06-13'
+birthPlace: Ulsteinvik
+squadNumbers:
+- season: 2003
+  number: 11
+- season: 2005
+  number: 11
+sources:
+- sourceId: footballsquads-aalesund-2003
+  fields:
+  - squadNumbers
+- sourceId: footballsquads-aalesund-2005
+  fields:
+  - squadNumbers

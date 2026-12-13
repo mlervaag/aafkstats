@@ -1,60 +1,75 @@
 id: jonny-hansen
 name: Jonny Hansen
 names:
-  - Johnny Hansen
-birthDate: "1981-01-12"
+- Johnny Hansen
+birthDate: '1981-01-12'
 position: midtbane
 wikidata: Q10469151
 providers:
-  - providerId: wikidata
-    url: https://www.wikidata.org/wiki/Q10469151
-    retrievedAt: 2026-12-08
-    fields:
-      - wikidata
-    note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
-note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+- providerId: wikidata
+  url: https://www.wikidata.org/wiki/Q10469151
+  retrievedAt: 2026-12-08
+  fields:
+  - wikidata
+  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot
+    årene i laguttakene, ikke kopiert hit.
+note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene
+  i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
+  ikke av denne personfila.
 sources:
-  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
-    page: "100"
-    fields:
-      - birthDate
-      - position
-    note: Spillerpresentasjonen 2002, lest i faksimile.
+- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+  page: '100'
+  fields:
+  - birthDate
+  - position
+  note: Spillerpresentasjonen 2002, lest i faksimile.
+- sourceId: footballsquads-aalesund-2003
+  fields:
+  - birthDate
+  - squadNumbers
+- sourceId: footballsquads-aalesund-2005
+  fields:
+  - squadNumbers
 transfers:
-  - id: inn-lan-molde-2002
-    direction: in
-    kind: loan
-    club: Molde
-    clubId: molde-fk
-    date: "2002"
-    sources:
-      - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
-        page: "100"
-        fields:
-          - direction
-          - kind
-          - club
-          - date
-      - sourceId: aalesunds-fk-quiz-2008-fd43
-        page: "32"
-        fields:
-          - direction
-          - club
-          - date
-    note: Opp fra myra kaller det lån; quizboka sier bare at han kom fra Molde i 2002.
-  - id: ut-skeid-2004
-    direction: out
-    kind: transfer
-    club: Skeid
-    clubId: skeid
-    date: "2004"
-    season: 2005
-    sources:
-      - sourceId: aalesunds-fk-quiz-2008-fd43
-        page: "32"
-        fields:
-          - direction
-          - kind
-          - club
-          - date
-    note: Etter sesongen 2004.
+- id: inn-lan-molde-2002
+  direction: in
+  kind: loan
+  club: Molde
+  clubId: molde-fk
+  date: '2002'
+  sources:
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: '100'
+    fields:
+    - direction
+    - kind
+    - club
+    - date
+  - sourceId: aalesunds-fk-quiz-2008-fd43
+    page: '32'
+    fields:
+    - direction
+    - club
+    - date
+  note: Opp fra myra kaller det lån; quizboka sier bare at han kom fra Molde i 2002.
+- id: ut-skeid-2004
+  direction: out
+  kind: transfer
+  club: Skeid
+  clubId: skeid
+  date: '2004'
+  season: 2005
+  sources:
+  - sourceId: aalesunds-fk-quiz-2008-fd43
+    page: '32'
+    fields:
+    - direction
+    - kind
+    - club
+    - date
+  note: Etter sesongen 2004.
+squadNumbers:
+- season: 2003
+  number: 15
+- season: 2005
+  number: 15

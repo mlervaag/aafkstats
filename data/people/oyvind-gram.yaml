@@ -1,5 +1,6 @@
 id: oyvind-gram
 name: Øyvind Gram
+birthDate: "1985-10-11"
 wikidata: Q4025524
 providers:
   - providerId: wikidata
@@ -9,3 +10,9 @@ providers:
       - wikidata
     note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
 note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+squadNumbers:
+  - {"season": 2008, "number": 6}
+  - {"season": 2009, "number": 6}
+sources:
+  - {"sourceId": "footballsquads-aalesund-2008", "fields": ["birthDate", "squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2009", "fields": ["squadNumbers"]}

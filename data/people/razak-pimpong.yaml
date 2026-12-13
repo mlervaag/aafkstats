@@ -1,48 +1,60 @@
 id: razak-pimpong
 name: Razak Pimpong
 names:
-  - Razaik Pimpong
+- Razaik Pimpong
 wikidata: Q707797
 providers:
-  - providerId: wikidata
-    url: https://www.wikidata.org/wiki/Q707797
-    retrievedAt: 2026-12-08
-    fields:
-      - wikidata
-    note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
-note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+- providerId: wikidata
+  url: https://www.wikidata.org/wiki/Q707797
+  retrievedAt: 2026-12-08
+  fields:
+  - wikidata
+  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot
+    årene i laguttakene, ikke kopiert hit.
+note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene
+  i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
+  ikke av denne personfila.
 transfers:
-  - id: inn-lan-viking-2008
-    direction: in
-    kind: loan
-    club: Viking
-    clubId: viking
-    date: "2008"
-    sources:
-      - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
-        page: "33"
-        fields:
-          - direction
-          - kind
-          - club
-          - date
-      - sourceId: aalesunds-fk-quiz-2008-fd43
-        page: "74"
-        fields:
-          - kind
-          - date
-  - id: ut-viking-2008
-    direction: out
-    kind: loan_return
-    club: Viking
-    clubId: viking
-    date: "2008"
-    sources:
-      - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
-        page: "33"
-        fields:
-          - direction
-          - kind
-          - club
-          - date
-    note: Sendt tilbake midt i sesongen etter tre kamper fra start.
+- id: inn-lan-viking-2008
+  direction: in
+  kind: loan
+  club: Viking
+  clubId: viking
+  date: '2008'
+  sources:
+  - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+    page: '33'
+    fields:
+    - direction
+    - kind
+    - club
+    - date
+  - sourceId: aalesunds-fk-quiz-2008-fd43
+    page: '74'
+    fields:
+    - kind
+    - date
+- id: ut-viking-2008
+  direction: out
+  kind: loan_return
+  club: Viking
+  clubId: viking
+  date: '2008'
+  sources:
+  - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+    page: '33'
+    fields:
+    - direction
+    - kind
+    - club
+    - date
+  note: Sendt tilbake midt i sesongen etter tre kamper fra start.
+birthDate: '1982-12-30'
+squadNumbers:
+- season: 2008
+  number: 20
+sources:
+- sourceId: footballsquads-aalesund-2008
+  fields:
+  - birthDate
+  - squadNumbers

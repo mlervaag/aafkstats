@@ -1,9 +1,12 @@
 id: dan-peter-ulvestad
 name: Dan Peter Ulvestad
+birthDate: "1989-04-04"
 names: []
 nationality: Norge
 position: forsvar
-squadNumbers: []
+squadNumbers:
+  - {"season": 2010, "number": 27}
+  - {"season": 2011, "number": 27}
 coachSpells: []
 roles: []
 providers:
@@ -15,7 +18,9 @@ providers:
       - position
       - nationality
     note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll, ikke kopiert som biografi.
-sources: []
+sources:
+  - {"sourceId": "footballsquads-aalesund-2010", "fields": ["birthDate", "squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2011", "fields": ["squadNumbers"]}
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 opponentSpells:

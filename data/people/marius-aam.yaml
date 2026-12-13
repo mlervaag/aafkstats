@@ -1,27 +1,40 @@
 id: marius-aam
 name: Marius Aam
-birthDate: "1980-11-14"
+birthDate: '1980-11-14'
 position: forsvar
 squadNumbers:
-  - season: 2006
-    number: 2
+- season: 2006
+  number: 2
+- season: 2003
+  number: 19
+- season: 2005
+  number: 2
 wikidata: Q21285175
 providers:
-  - providerId: wikidata
-    url: https://www.wikidata.org/wiki/Q21285175
-    retrievedAt: 2026-12-08
-    fields:
-      - wikidata
-    note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
-note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+- providerId: wikidata
+  url: https://www.wikidata.org/wiki/Q21285175
+  retrievedAt: 2026-12-08
+  fields:
+  - wikidata
+  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot
+    årene i laguttakene, ikke kopiert hit.
+note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene
+  i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
+  ikke av denne personfila.
 sources:
-  - sourceId: nff-adressebok-2006
-    page: "128"
-    fields:
-      - birthDate
-      - squadNumbers
-  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
-    fields:
-      - birthDate
-      - position
-    note: Spillerpresentasjonen 2002 (s. 98–100), lest i faksimile.
+- sourceId: nff-adressebok-2006
+  page: '128'
+  fields:
+  - birthDate
+  - squadNumbers
+- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+  fields:
+  - birthDate
+  - position
+  note: Spillerpresentasjonen 2002 (s. 98–100), lest i faksimile.
+- sourceId: footballsquads-aalesund-2003
+  fields:
+  - squadNumbers
+- sourceId: footballsquads-aalesund-2005
+  fields:
+  - squadNumbers

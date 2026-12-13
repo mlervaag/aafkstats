@@ -47,6 +47,13 @@ sources:
   - birthDate
   - position
   note: Spillerpresentasjonen 2002, lest i faksimile.
+- sourceId: footballsquads-aalesund-2003
+  fields:
+  - birthDate
+  - squadNumbers
+- sourceId: footballsquads-aalesund-2005
+  fields:
+  - squadNumbers
 opponentSpells:
 - clubId: clausenengen
   from: 1998
@@ -68,3 +75,8 @@ opponentSpells:
     fields:
     - opponentSpells
     note: Klubb og årstall fra karriereoversikten i artikkelen.
+squadNumbers:
+- season: 2003
+  number: 22
+- season: 2005
+  number: 22
