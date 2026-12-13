@@ -1,0 +1,48 @@
+id: 1928-06-15-aalesunds-fk-aberdeen
+date: 1928-06-15
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1928
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aberdeen
+  score: 1
+  halfTimeScore: 1
+neutralVenue: false
+attendance: 1800
+events:
+  - type: goal
+    team: away
+    player: Gordon
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/14f5d0c00834f0cb588c1f73bfe7ff8e?page=3
+    date: 1928-06-16
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/14f5d0c00834f0cb588c1f73bfe7ff8e?page=3
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - events
+      - externalReports
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+    note: "Lest i Sunnmørsposten 16.6.1928 s. 4 hos Nasjonalbiblioteket 13. desember 2026 (overskrift kontrollert i faksimile, referatet i NBs tekstlag). Aberdeen vant 1–0 over AaFK fredag 15. juni foran 1800, i en «uryddig og unfair» kamp. Høyre indre Gordon scoret tidlig i første omgang, og venstre indre McLean skjøt et straffespark rett på Frøysa før pause. Datoen følger av SMP 11.6.1928 (kampen «fredag»). Ingen avistekst er lagret utover ordene i anførselstegn."
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
