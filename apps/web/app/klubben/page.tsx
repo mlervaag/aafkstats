@@ -26,7 +26,6 @@ export default function ClubPage() {
   return (
     <article>
       <header className="page-intro">
-        <p className="eyebrow">Menneskene og institusjonen</p>
         <h1>Klubben</h1>
         <p className="lede">
           Gå inn i personregisteret, følg ledelse og verv gjennom historien, eller se banene

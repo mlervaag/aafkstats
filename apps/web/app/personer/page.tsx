@@ -54,7 +54,7 @@ export default function PeoplePage() {
       />
       <header className={`page-header ${styles.header}`}>
         <div>
-          <p className="eyebrow">Menneskene i arkivet</p>
+          <p className="eyebrow">Klubben</p>
           <h1>Personer</h1>
           <p className="lead">
             Spillere, trenere og menneskene som har bygget klubben utenfor banen. Hver

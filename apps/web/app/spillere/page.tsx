@@ -84,15 +84,12 @@ export default function PlayersPage() {
         })}
       />
       <header className={`page-header ${styles.header}`}>
-        <p className="eyebrow">Spillerne</p>
-        <h1>
-          {playing.length.toLocaleString("nb-NO")} spillere.<br />
-          <span className={styles.headSecond}>Hver med sine kamper.</span>
-        </h1>
+        <p className="eyebrow">{playing.length.toLocaleString("nb-NO")} spillere</p>
+        <h1>Spillere</h1>
         <p className="lead">
-          Alle som står med minst én kamp for AaFK i arkivet, fra målscorerne i
-          referatene fra {firstSeason}-årene til de {usedNow} som er brukt i {currentSeason}.
-          Hver spiller har en egen side med alle kampene, sesong for sesong.
+          Alle som står med minst én kamp for AaFK i arkivet, fra {firstSeason}-årene til i dag.
+          I {currentSeason} er {usedNow} spillere brukt. Hver spiller har en egen side med
+          kampene sesong for sesong. For de eldste årene kjenner arkivet ofte bare målscorerne.
         </p>
         <PlayerFinder rows={rows} />
         <p className={styles.related}>
@@ -103,12 +100,12 @@ export default function PlayersPage() {
 
       <section className="content-section" aria-labelledby="argangene">
         <div className="section-heading">
-          <h2 id="argangene">Årgangene</h2>
-          <span className="muted small">Spillere brukt per sesong, {seasons[0]?.season}–{currentSeason}</span>
+          <h2 id="argangene">Spillere per sesong</h2>
+          <span className="muted small">{seasons[0]?.season}–{currentSeason}</span>
         </div>
         <p className={styles.intro}>
-          Hver strek er en sesong, og høyden er hvor mange spillere arkivet vet ble
-          brukt. Velg et tiår for å se hvem som bar det, og når.
+          Hver strek er en sesong, og høyden viser hvor mange spillere arkivet vet ble
+          brukt. Velg et tiår for å se hvem som spilte, og i hvilke sesonger.
         </p>
         <PlayerDecades rows={rows} seasons={seasons} initialDecade={Math.floor(currentSeason / 10) * 10} />
       </section>

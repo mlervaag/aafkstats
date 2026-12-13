@@ -330,8 +330,7 @@ export function AskBox() {
 
   return (
     <section className="ask" aria-labelledby="sporre">
-      <p className="eyebrow">Smart arkivsøk</p>
-      <h2 id="sporre">Hva leter du etter?</h2>
+      <h2 id="sporre">Søk i arkivet</h2>
       <p className="prose muted">
         Skriv <strong>Haller</strong>, <strong>formann 1961</strong> eller <strong>2013 Tromsø</strong> for
         direkte treff på personer, kilder og kamper. Trykk Enter for å åpne det første

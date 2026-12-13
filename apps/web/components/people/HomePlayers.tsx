@@ -32,8 +32,7 @@ export function HomePlayers() {
     <section className={`content-section ${styles.section}`} aria-labelledby="home-players-title">
       <div className="section-heading">
         <div>
-          <p className="eyebrow">Spillerne</p>
-          <h2 id="home-players-title">{playing.toLocaleString("nb-NO")} spillere, tiår for tiår</h2>
+          <h2 id="home-players-title">Spillere per tiår</h2>
         </div>
         <Link href="/spillere">Alle spillerne →</Link>
       </div>
@@ -68,7 +67,7 @@ export function HomePlayers() {
             })}
           </nav>
           <p className={styles.caption}>
-            Spillere brukt per sesong. Skravert: bare målscorerne er kjent, ikke hele laget.
+            Spillere brukt per sesong, {playing.toLocaleString("nb-NO")} i alt. Skravert: bare målscorerne er kjent, ikke hele laget.
             Velg et tiår for å se hvem som spilte.
           </p>
         </div>

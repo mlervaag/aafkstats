@@ -253,7 +253,6 @@ export default async function SeasonPage({ params }: Props) {
 
         {lead ? (
           <section className="content-section season-help">
-            <p className="eyebrow">Gjør arkivet bedre</p>
             <h2>Kan du hjelpe oss å dokumentere {year} bedre?</h2>
             <SeasonGaps year={year} gaps={gaps} />
           </section>

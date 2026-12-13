@@ -156,12 +156,10 @@ export default function RecordsPage() {
     <>
       <JsonLd data={breadcrumbJsonLd([{ name: "Rekorder", path: "/rekorder" }])} />
       <header className="page-intro">
-        <p className="eyebrow">Regnet ut av arkivet</p>
         <h1>Rekorder</h1>
         <p className="lede">
           Største seire, lengste rekker og klubbens toppscorere. Alt er regnet ut av kampene i arkivet,
-          og under hver overskrift står hvilke kamper og år tallet bygger på. Et tall er aldri bedre
-          enn dataene bak det.
+          og under hver overskrift står hvilke kamper og år tallet bygger på.
         </p>
       </header>
       <SectionIndex sections={sections} label="Rekordene på denne sida" />

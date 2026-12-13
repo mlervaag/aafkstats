@@ -79,7 +79,6 @@ export default function ArkivetPage() {
       </section>
 
       <section id="datakilder" className="content-section source-section rights-section">
-        <p className="eyebrow">Etterprøvbarhet</p>
         <h2>Datakilder, metode og rettigheter</h2>
         <div className="prose-stack">
           <p>

@@ -31,8 +31,7 @@ export default function NewsPage() {
         <p className="eyebrow">Prosjektet</p>
         <h1>Nytt i arkivet</h1>
         <p className="lede">
-          Arkivet vokser litt nesten hver dag. Her står det som er lagt til, utvidet og
-          rettet, med det nyeste først.
+          Det som er lagt til, utvidet og rettet i arkivet, med det nyeste først.
         </p>
       </header>
       {months.map((month) => (
