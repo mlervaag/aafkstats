@@ -44,7 +44,12 @@ providers:
   fields:
   - competition
   note: Poengstillingen etter høstterminen i Sunnmørsposten 1951-10-08, side 3, gir AaFK 9 kamper, 6–1–2 og 15–8. De ni høstkampene her summerer til det samme, og sammen med vårkampene 1952 gir de sluttabellen for Landsdelsserien 1951/52 (8–2–4, 20–14).
-sources: []
+sources:
+  - sourceId: heia-hodd-1919-1994
+    page: "0237"
+    fields:
+      - home.score
+      - away.score
 confidence: confirmed
 conflicts: []
 tags: []
