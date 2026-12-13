@@ -1,2 +1,9 @@
 id: robert-ekroll
 name: Robert Ekroll
+birthDate: "1995-09-21"
+squadNumbers:
+  - {"season": 2013, "number": 32}
+  - {"season": 2014, "number": 32}
+sources:
+  - {"sourceId": "footballsquads-aalesund-2013", "fields": ["birthDate", "squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2014", "fields": ["squadNumbers"]}

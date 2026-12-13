@@ -12,6 +12,8 @@ squadNumbers:
     number: 30
   - season: 2017
     number: 30
+  - {"season": 2014, "number": 30}
+  - {"season": 2015, "number": 30}
 coachSpells: []
 providers:
   - providerId: wikipedia
@@ -120,3 +122,6 @@ opponentSpells:
         fields:
           - opponentSpells
         note: Klubb og årstall fra karriereoversikten i artikkelen.
+sources:
+  - {"sourceId": "footballsquads-aalesund-2014", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2015", "fields": ["squadNumbers"]}

@@ -6,6 +6,7 @@ squadNumbers:
     number: 6
   - season: 2007
     number: 6
+  - {"season": 2005, "number": 6}
 names:
   - Petter Werni
 wikidata: Q3900957
@@ -27,6 +28,7 @@ sources:
     fields:
       - birthDate
       - squadNumbers
+  - {"sourceId": "footballsquads-aalesund-2005", "fields": ["squadNumbers"]}
 transfers:
   - id: inn-lillestrom-2005
     direction: in

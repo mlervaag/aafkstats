@@ -1,11 +1,15 @@
 id: henrik-rorvik-bjordal
 name: Henrik Rørvik Bjørdal
+birthDate: "1997-02-04"
 names:
   - Henrik Bjørdal
 nationality: Norge
 position: midtbane
 wikidata: Q16213248
-squadNumbers: []
+squadNumbers:
+  - {"season": 2013, "number": 35}
+  - {"season": 2014, "number": 35}
+  - {"season": 2015, "number": 17}
 coachSpells: []
 roles: []
 providers:
@@ -19,7 +23,10 @@ providers:
       - wikidata
       - names
     note: Fakta fra spillerprofilens infoboks og sideegenskaper. Artikkelteksten er ikke gjengitt.
-sources: []
+sources:
+  - {"sourceId": "footballsquads-aalesund-2013", "fields": ["birthDate", "squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2014", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2015", "fields": ["squadNumbers"]}
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 transfers:

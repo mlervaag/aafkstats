@@ -6,6 +6,8 @@ squadNumbers:
     number: 18
   - season: 2007
     number: 18
+  - {"season": 2005, "number": 18}
+  - {"season": 2008, "number": 18}
 names:
   - Karl O. Fjørtoft
 wikidata: Q2464826
@@ -29,6 +31,8 @@ sources:
     fields:
       - birthDate
       - squadNumbers
+  - {"sourceId": "footballsquads-aalesund-2005", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2008", "fields": ["squadNumbers"]}
 transfers:
   - id: ut-sluppet-2009
     direction: out
@@ -49,3 +53,5 @@ transfers:
       - sourceId: nff-adressebok-2005
         page: "92"
     note: Omtalt av Normark som en klar forsterkning foran 2005.
+roles:
+  - {"id": "assistenttrener-2015-2016", "category": "coach", "title": "Assistenttrener", "organizationId": "aafk", "body": "A-laget", "from": "2015", "to": "2016", "sources": [{"sourceId": "wikipedia-karl-oskar-fjortoft", "fields": ["title", "from", "to"]}, {"sourceId": "aafk-joore-ferdig", "fields": ["to"]}], "note": "Assistent for Trond Fredriksen til han ble tatt av sommeren 2016."}

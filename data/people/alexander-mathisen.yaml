@@ -1,11 +1,15 @@
 id: alexander-mathisen
 name: Alexander Mathisen
+birthDate: "1986-11-24"
 names:
   - Alexander Mathiesen
 nationality: Norge
 position: angrep
 wikidata: Q1752515
-squadNumbers: []
+squadNumbers:
+  - {"season": 2008, "number": 21}
+  - {"season": 2009, "number": 21}
+  - {"season": 2010, "number": 21}
 coachSpells: []
 roles: []
 providers:
@@ -23,7 +27,10 @@ providers:
     fields:
       - wikidata
     note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
-sources: []
+sources:
+  - {"sourceId": "footballsquads-aalesund-2008", "fields": ["birthDate", "squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2009", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2010", "fields": ["squadNumbers"]}
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 reportedTotals:

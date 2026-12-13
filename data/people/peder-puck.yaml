@@ -1,5 +1,7 @@
 id: peder-puck
 name: Peder Puck
+birthDate: "1892-09-24"
+birthPlace: Halden
 roles:
   - id: landslagsuttakingsradgiver-1935
     category: administration
@@ -502,7 +504,8 @@ sources:
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
   - sourceId: medlemsblad-for-aalesunds-fotb-1967-bebf
     page: "12"
-    fields: []
+    fields:
+      - birthDate
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
   - sourceId: medlemsblad-for-aalesunds-fotb-1968-6ec3
     page: "2"
@@ -566,6 +569,11 @@ sources:
     page: "72"
   - sourceId: medlemsblad-for-aalesunds-fotb-1951-b0e6
     page: "53"
+  - sourceId: medlemsblad-for-aalesunds-fotb-1972-49de
+    page: "7"
+    fields:
+      - birthDate
+      - birthPlace
 conflicts:
   - field: formann.1932
     values:

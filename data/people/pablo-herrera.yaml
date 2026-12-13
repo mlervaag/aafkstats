@@ -1,10 +1,14 @@
 id: pablo-herrera
 name: Pablo Herrera
+birthDate: "1987-02-14"
 names:
   - Pablo Herrera Barrantes
 position: forsvar
 wikidata: Q2734162
-squadNumbers: []
+squadNumbers:
+  - {"season": 2009, "number": 11}
+  - {"season": 2010, "number": 11}
+  - {"season": 2011, "number": 11}
 coachSpells: []
 roles: []
 providers:
@@ -21,6 +25,9 @@ providers:
     fields:
       - wikidata
     note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
-sources: []
+sources:
+  - {"sourceId": "footballsquads-aalesund-2009", "fields": ["birthDate", "squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2010", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2011", "fields": ["squadNumbers"]}
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
