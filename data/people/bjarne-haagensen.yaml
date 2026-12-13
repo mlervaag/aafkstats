@@ -1,6 +1,17 @@
 id: bjarne-haagensen
 name: Bjarne Haagensen
 roles:
+  - id: styreleder-aafk-as-2008
+    category: board
+    title: Styreleder i Ålesund Fotball AS
+    organizationId: aafk-as
+    from: "2008"
+    to: "2013"
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "29"
+        fields: [title, from]
+    note: Tango oppgir at han takket ja i 2008, 76 år gammel, og var styreleder da boka kom i 2013; når vervet sluttet, er ikke kildeført.
   - { id: aeresmedlem-2016, category: honorary, title: Æresmedlem, from: "2016", to: null, sources: [ { sourceId: aafk-historie-utmerkelser, fields: [ title, from ] } ] }
 sources:
   - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
