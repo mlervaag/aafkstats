@@ -35,7 +35,9 @@ const FORMAT = (competitionIds: string) => `Datamodellen, kort:
 Viktig om resultat: home.score og away.score er stillingen etter ORDINÆR TID.
 Mål i ekstraomganger føres i extraTime, og straffesparkkonkurranse i penaltyShootout.
 En kamp som endte 1-1 og ble avgjort 4-3 på straffer skrives altså med score 1 og 1,
-ikke 4 og 3.`;
+ikke 4 og 3. Et mål på straffe i ordinær tid er type penalty_goal blant events; sparkene i en
+straffesparkkonkurranse er ikke mål og føres i penaltyShootout.kicks med team, player og
+outcome (scored, saved eller missed).`;
 
 const SOURCE_RULES = `Kildekrav — dette er ufravikelig:
 

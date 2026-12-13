@@ -407,6 +407,27 @@ CREATE TABLE core_event_people (
 CREATE INDEX event_people_person_idx ON core_event_people (person_id);
 CREATE INDEX event_people_key_idx ON core_event_people (person_key);
 
+-- Én rad per spark i en straffesparkkonkurranse, i den rekkefølgen de ble tatt.
+-- Utledet av penaltyShootout.kicks ved bygging.
+--
+-- Sparkene er ikke mål og står med vilje utenfor core_event_people: der teller
+-- de i måltotalene. Bare AaFKs skyttere kobles til en person, med samme
+-- personoppslag per sesong som oppstillingene.
+CREATE TABLE core_shootout_kicks (
+  match_id     TEXT NOT NULL REFERENCES core_matches(id),
+  kick_index   INTEGER NOT NULL,
+  side         TEXT NOT NULL CHECK (side IN ('home','away')),
+  is_aafk      INTEGER NOT NULL CHECK (is_aafk IN (0,1)),
+  season       INTEGER NOT NULL,
+  player       TEXT,
+  person_key   TEXT,
+  person_id    TEXT REFERENCES core_people(id),
+  outcome      TEXT NOT NULL CHECK (outcome IN ('scored','saved','missed')),
+  note         TEXT,
+  PRIMARY KEY (match_id, kick_index)
+);
+CREATE INDEX shootout_kicks_person_idx ON core_shootout_kicks (person_id);
+
 -- Én rad per trener per kamp. Samme utledning, fra lineups.coach.
 --
 -- person_id avgjøres i byggesteget med personIndex(), som for spillerne. NULL
@@ -1286,6 +1307,25 @@ LEFT JOIN core_event_people ea
   ON ea.match_id = m.id AND ea.event_index = CAST(e.key AS INTEGER) AND ea.field = 'assist'
 LEFT JOIN core_event_people eo
   ON eo.match_id = m.id AND eo.event_index = CAST(e.key AS INTEGER) AND eo.field = 'player_off';
+
+-- Én rad per spark i en straffesparkkonkurranse. team er 'aafk' eller
+-- 'opponent'. Sparkene er ikke mål og telles ikke i goalscorers eller
+-- match_events.
+CREATE VIEW shootout_kicks AS
+SELECT
+  k.match_id,
+  m.match_date                            AS date,
+  k.season,
+  k.kick_index + 1                        AS kick_number,
+  CASE WHEN k.is_aafk = 1 THEN 'aafk' ELSE 'opponent' END AS team,
+  k.player,
+  k.person_key,
+  k.person_id,
+  k.outcome,
+  k.note,
+  '/kamp/' || k.match_id                  AS url
+FROM core_shootout_kicks k
+JOIN core_matches m ON m.id = k.match_id;
 
 -- AaFKs målscorere per sesong, talt fra hendelsene og ikke fra oppstillingene.
 --
