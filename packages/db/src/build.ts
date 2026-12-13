@@ -687,6 +687,29 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
       );
     }
 
+    // Sparkene i straffesparkkonkurransene. De er ikke mål og holdes utenfor
+    // core_event_people, ellers ville de telt i måltotalene. AaFKs skyttere får
+    // samme personoppslag som oppstillingene.
+    const insertShootoutKick = db.prepare(
+      `INSERT INTO core_shootout_kicks
+         (match_id, kick_index, side, is_aafk, season, player, person_key, person_id, outcome, note)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+    );
+    for (const m of archive.matches) {
+      const kicks = m.penaltyShootout?.kicks;
+      if (!kicks || kicks.length === 0) continue;
+      const ourSide = toAafkPerspective(m).isHome ? "home" : "away";
+      kicks.forEach((kick, index) => {
+        const ours = kick.team === ourSide;
+        const person = ours && kick.player ? people.find(kick.player, m.competition.season) : undefined;
+        const key = ours && kick.player ? personKey(kick.player) : null;
+        insertShootoutKick.run(
+          m.id, index, kick.team, bool(ours), m.competition.season, kick.player ?? null,
+          key, person?.id ?? null, kick.outcome, kick.note ?? null,
+        );
+      });
+    }
+
     const insertCoachMatch = db.prepare(
       `INSERT OR IGNORE INTO core_coach_matches (match_id, season, match_date, person_key, person_id, name)
        VALUES (?, ?, ?, ?, ?, ?)`,

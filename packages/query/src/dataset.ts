@@ -689,6 +689,28 @@ export const views: ViewDoc[] = [
     ],
   },
   {
+    name: "shootout_kicks",
+    summary: "Én rad per spark i en straffesparkkonkurranse, i den rekkefølgen sparkene ble tatt.",
+    caveats: [
+      "Sparkene i en straffesparkkonkurranse er ikke mål. De står verken i match_events eller goalscorers og teller ikke i noen måltotal. Straffemål i ordinær tid og ekstraomganger er event_type 'penalty_goal' i match_events.",
+      "Bare kamper der kilden navngir skytterne har rader her. Hvem som vant konkurransen står i matches (decided_on_penalties, won_on_penalties) også uten sparkene.",
+      "team er 'aafk' eller 'opponent'.",
+    ],
+    columns: [
+      { name: "match_id", type: "text", description: "Kampens ID." },
+      { name: "date", type: "text (YYYY-MM-DD)", description: "Kampdato." },
+      { name: "season", type: "integer", description: "Sesongår." },
+      { name: "kick_number", type: "integer", description: "Sparkets nummer i konkurransen, fra 1." },
+      { name: "team", type: "text", description: "'aafk' eller 'opponent'." },
+      { name: "player", type: "text", description: "Skytteren. NULL når kilden ikke navngir ham." },
+      { name: "person_key", type: "text", description: "Navnenøkkelen til AaFK-skytteren, den samme som i squad. NULL for motstanderen." },
+      { name: "person_id", type: "text", description: "Personfila AaFK-skytteren hører til. NULL for motstanderen og navn uten personfil." },
+      { name: "outcome", type: "text", description: "'scored', 'saved' (reddet) eller 'missed' (utenfor, i stolpen eller tverrliggeren)." },
+      { name: "note", type: "text", description: "Merknad til sparket." },
+      { name: "url", type: "text", description: "Lenke til kampsiden." },
+    ],
+  },
+  {
     name: "goalscorers",
     summary: "AaFKs målscorere per sesong, talt fra kamphendelsene. Én rad per sesong og spiller. Bruk denne for toppscorerlister over flere tiår.",
     caveats: [

@@ -242,11 +242,18 @@ motstander hører hjemme i arkivet med `confidence: probable`, ikke utenfor det.
 | `home.halfTimeScore`, `away.halfTimeScore` | heltall eller `null` | Pauseresultat. |
 | `extraTime.home`, `extraTime.away` | heltall | Mål scoret *i* ekstraomgangene, i tillegg til `score`. |
 | `penaltyShootout.home`, `penaltyShootout.away` | heltall | Straffesparkkonkurranse. Forutsetter uavgjort etter ordinær tid og eventuell ekstraomgang. |
+| `penaltyShootout.kicks[]` | liste | Sparkene i den rekkefølgen de ble tatt: `team` (`home`/`away`), `player`, `outcome` (`scored`, `saved` = reddet, `missed` = utenfor eller i treverket) og `note`. Antallet scorede spark per lag må gå opp i `home`/`away`. |
 
 Sluttresultatet er `score` + `extraTime`. Det er summen `toAafkPerspective()` gir som
 `aafk_score` og `opponent_score`, og den straffesparkkonkurransen kontrolleres mot. En cupkamp
 som sto 3–3 etter 90 minutter og endte 5–3, føres altså med 3–3 i `score` og 2–0 i
 `extraTime`, ikke med 5–3 i begge.
+
+**Straffemål og straffesparkkonkurranse er to forskjellige ting.** Et mål på straffespark i
+ordinær tid eller ekstraomgangene er en hendelse av typen `penalty_goal`, og en bom eller
+redning er `missed_penalty`. Det teller som mål i resultatet og i spillerens måltotal.
+Sparkene i en straffesparkkonkurranse er ikke mål. De står i `penaltyShootout.kicks`, ikke
+blant `events`, og teller verken i resultatet, i `goalscorers` eller i `people.goals`.
 
 Noen kilder, som RSSSF, oppgir bare sluttresultatet. Da føres sluttresultatet i `score` og
 0–0 i `extraTime`, og `note` sier at fordelingen mellom ordinær tid og ekstraomganger er
@@ -391,7 +398,8 @@ Ut over feltyper sjekker `pnpm validate` dette, og feiler med filnavn og feltsti
 1. `id` starter med `date`, og filnavnet er `<id>.yaml`.
 2. Nøyaktig én av sidene er `aalesunds-fk`, og AaFK spiller ikke mot seg selv.
 3. `status: played` krever resultat på begge lag.
-4. `penaltyShootout` krever uavgjort etter ordinær tid og eventuell ekstraomgang.
+4. `penaltyShootout` krever uavgjort etter ordinær tid og eventuell ekstraomgang, og
+   scorede spark i `penaltyShootout.kicks` må gå opp i konkurransens resultat.
 5. `confidence: disputed` krever minst én oppføring i `conflicts`.
 6. Alle `clubId`, `venueId`, `competition.id` og `sourceId` finnes.
 7. Ingen duplikate ID-er, og ingen to kamper med samme dato og samme motstander.
@@ -1155,6 +1163,11 @@ motstanderen var en av våre. Et etternavn alene («Nedregård») kobles ikke, f
 høre til flere. `pnpm data:unlinked-scorers` lister målscorerne ingen personfil dekker,
 flest mål først, med mulige personfiler og beslektede skrivemåter. Kort til trenere og
 andre i støtteapparatet (`staff`) kobles ikke; se «Kort til treneren» under Hendelser.
+
+**Straffesparkkonkurranser holdes utenfor.** Sparkene i `penaltyShootout.kicks` legges i
+`core_shootout_kicks` og vises i viewet `shootout_kicks`, med samme personoppslag for AaFKs
+skyttere. De står med vilje ikke i `core_event_people`, fordi alt som leser den tabellen
+teller mål.
 
 **Tre ting tallene ikke sier.** `appearances` teller oppsatte tropper, ikke spilletid, fordi
 kilden ikke skiller mellom en som satt på benken og en som kom inn. «Ny» betyr at spilleren

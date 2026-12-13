@@ -321,6 +321,36 @@ interface MatchCoach {
   basis: "registered" | "adjacent" | "period";
 }
 
+interface ShootoutKickRow {
+  kick_number: number;
+  team: "aafk" | "opponent";
+  player: string | null;
+  person_id: string | null;
+  outcome: "scored" | "saved" | "missed";
+  note: string | null;
+}
+
+/** Sparkene i straffesparkkonkurransen, i den rekkefølgen de ble tatt. */
+function loadShootoutKicks(matchId: string): ShootoutKickRow[] {
+  const db = open();
+  try {
+    return all<ShootoutKickRow>(
+      db,
+      `SELECT kick_number, team, player, person_id, outcome, note
+         FROM shootout_kicks WHERE match_id = ? ORDER BY kick_number`,
+      matchId,
+    );
+  } finally {
+    db.close();
+  }
+}
+
+const shootoutOutcomeNames: Record<ShootoutKickRow["outcome"], string> = {
+  scored: "Scoret",
+  saved: "Reddet",
+  missed: "Bom",
+};
+
 /**
  * AaFKs trener i kampen, slik trenersidene fordeler kampene.
  *
@@ -440,6 +470,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
   const observations = getMatchObservations(match.id);
 
   const events = json<EventRow[]>(match.events, []);
+  const shootoutKicks = loadShootoutKicks(match.id);
   // Bare AaFKs side lenkes; se loadMatchPlayerLinks.
   const aafkSide = match.is_home ? "home" : "away";
   const playerLinks = loadMatchPlayerLinks(match.id);
@@ -705,6 +736,41 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
               </li>
             ))}
           </ol>
+        )}
+        {/* Sparkene i straffesparkkonkurransen er ikke mål og står ikke i
+            hendelseslista over. Stillingen i venstre kolonne er konkurransens
+            egen, fra hjemmelagets side som resultatet ellers. */}
+        {shootoutKicks.length > 0 && (
+          <>
+            <h3 id="straffesparkkonkurranse">Straffesparkkonkurransen</h3>
+            <ol className="timeline">
+              {(() => {
+                let home = 0;
+                let away = 0;
+                return shootoutKicks.map((kick) => {
+                  const side = (kick.team === "aafk") === (aafkSide === "home") ? "home" : "away";
+                  if (kick.outcome === "scored") {
+                    if (side === "home") home += 1;
+                    else away += 1;
+                  }
+                  return (
+                    <li key={kick.kick_number}>
+                      <span className="event-time num">{kick.outcome === "scored" ? `${home}–${away}` : "–"}</span>
+                      <span>
+                        <strong>{shootoutOutcomeNames[kick.outcome]}</strong>{" "}
+                        {kick.player
+                          ? kick.person_id ? <Link href={`/personer/${kick.person_id}`}>{kick.player}</Link> : kick.player
+                          : "Ukjent skytter"}
+                        <span className="small muted"> · {side === "home" ? match.home_name : match.away_name}</span>
+                        {kick.note ? <span className="small muted"> · {kick.note}</span> : null}
+                      </span>
+                    </li>
+                  );
+                });
+              })()}
+            </ol>
+            <p className="small muted">Sparkene i straffesparkkonkurransen teller ikke som mål i spillernes statistikk.</p>
+          </>
         )}
       </section>
       )}
