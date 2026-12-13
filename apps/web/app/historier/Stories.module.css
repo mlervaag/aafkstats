@@ -129,6 +129,33 @@
 .barHighlight .barValue,
 .barHighlight .barLabel a { color: var(--text); font-weight: 600; }
 
+/* Mål for og mot per kvarter: søyler ut fra en midtkolonne. */
+.split { font-size: 0.85rem; font-variant-numeric: tabular-nums; }
+.splitRow {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 4.5rem minmax(0, 1fr);
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.3rem 0;
+}
+.splitHead { font-size: 0.75rem; letter-spacing: 0.04em; text-transform: uppercase; color: var(--muted); border-bottom: 1px solid var(--border); }
+.splitFoot { border-top: 1px solid var(--text); font-weight: 600; margin-top: 0.2rem; }
+.splitLabel { text-align: center; color: var(--muted); }
+.splitHead .splitLabel { color: var(--muted); }
+.splitFor, .splitAgainst { display: flex; align-items: center; gap: 0.5rem; min-width: 0; }
+.splitFor { justify-content: flex-end; }
+.splitTrack { display: flex; flex: 1; height: 0.65rem; }
+.splitFor .splitTrack { justify-content: flex-end; }
+.splitValue { min-width: 1.6rem; text-align: center; }
+.barFor, .barAgainst { display: block; height: 100%; min-width: 2px; }
+.barFor { border-radius: 4px 0 0 4px; background: color-mix(in srgb, var(--muted) 55%, transparent); }
+.barAgainst { border-radius: 0 4px 4px 0; background: var(--accent); }
+.swatchFor, .swatchAgainst { display: inline-block; width: 0.6rem; height: 0.6rem; border-radius: 2px; margin-right: 0.35rem; vertical-align: -0.05rem; }
+.swatchFor { background: color-mix(in srgb, var(--muted) 55%, transparent); }
+.swatchAgainst { background: var(--accent); }
+.rowHighlight th, .rowHighlight td { font-weight: 600; }
+.rowHighlight th a { color: var(--accent-ink); }
+
 /* Avslutningen: grenser, kilder og forslag. */
 .endSection {
   margin-top: 3rem;
@@ -159,6 +186,7 @@
   .matchTable tfoot th { white-space: normal; }
   .bars li { grid-template-columns: minmax(6rem, 9.5rem) minmax(0, 1fr) 3.75rem; gap: 0.5rem; font-size: 0.8rem; }
   .playerFacts { gap: 1.75rem; }
+  .splitRow { grid-template-columns: minmax(0, 1fr) 3.5rem minmax(0, 1fr); gap: 0.4rem; font-size: 0.8rem; }
   .playerFacts dd { font-size: 1.6rem; }
   .matchTable th,
   .matchTable td { padding: 0.45rem 0.4rem; }

@@ -64,6 +64,22 @@ const blockSchema = z.discriminatedUnion("type", [
     season: z.number().int().optional(),
     highlight: z.array(z.union([z.string(), z.number()])).optional(),
   }).strict(),
+  /**
+   * Et tall fra kampforløpet per sesong (se `loadSeasonFlow`), som søyler.
+   * Bare sesongene der arkivet har minuttet for hvert seriemål, er med.
+   */
+  z.object({
+    type: z.literal("flow"),
+    caption: z.string().min(1),
+    metric: z.enum(["leadsNotWon", "concededLate"]),
+    from: z.number().int(),
+    to: z.number().int(),
+    highlight: z.array(z.number().int()).optional(),
+  }).strict(),
+  /** Mål for og mot per kvarter i seriekampene en sesong. */
+  z.object({ type: z.literal("goalMinutes"), caption: z.string().min(1), season: z.number().int() }).strict(),
+  /** xG mot mål i sesongene der hver seriekamp har xG. */
+  z.object({ type: z.literal("xg"), caption: z.string().min(1), highlight: z.array(z.number().int()).optional() }).strict(),
 ]);
 
 /**
@@ -149,6 +165,38 @@ const checkSchema = z.discriminatedUnion("kind", [
     kind: z.literal("leagueScoringRate"), claim: z.string(), personId: z.string(), season: z.number().int(),
     tier: z.number().int(), minGoals: z.number().int(), goals: z.number().int(), played: z.number().int(),
     penalties: z.number().int().optional(), rank: z.number().int(),
+  }).strict(),
+  /**
+   * Et tall fra kampforløpet (se `loadSeasonFlow`), og eventuelt plassen blant
+   * de komplette sesongene i et tidsrom. Plass 1 krever at ingen annen sesong har like mye.
+   */
+  z.object({
+    kind: z.literal("seasonFlow"), claim: z.string(), season: z.number().int(),
+    metric: z.enum(["leadsNotWon", "pointsDroppedFromLead", "concededLate", "pointsLostLate", "pointsGainedLate"]),
+    value: z.number().int(), rank: z.number().int().optional(), from: z.number().int().optional(), to: z.number().int().optional(),
+    /** Antall komplette sesonger i tidsrommet, slik teksten oppgir det. */
+    seasons: z.number().int().optional(),
+  }).strict(),
+  /** Mål for og mot i ett kvarter (1–6) av seriekampene en sesong. */
+  z.object({
+    kind: z.literal("goalPeriod"), claim: z.string(), season: z.number().int(), period: z.number().int().min(1).max(6),
+    scored: z.number().int().optional(), conceded: z.number().int().optional(),
+  }).strict(),
+  /** Plassen i serietabellen på mål for eller mot (flest = 1). */
+  z.object({
+    kind: z.literal("tableRank"), claim: z.string(), season: z.number().int(), club: z.string(),
+    field: z.enum(["goalsFor", "goalsAgainst"]), value: z.number().int(), rank: z.number().int(),
+  }).strict(),
+  /** Plassen blant AaFKs sesonger på mål for eller mot (flest = 1), eventuelt bare nedrykkssesongene. */
+  z.object({
+    kind: z.literal("seasonRank"), claim: z.string(), season: z.number().int(), field: z.enum(["goalsFor", "goalsAgainst"]),
+    rank: z.number().int(), relegated: z.boolean().optional(), tier: z.number().int().optional(),
+  }).strict(),
+  /** xG, skudd og ballbesittelse for en sesong, og plassen på xG mot blant sesongene med xG (flest = 1). */
+  z.object({
+    kind: z.literal("seasonXg"), claim: z.string(), season: z.number().int(), xgFor: z.number(), xgAgainst: z.number(),
+    shotsFor: z.number().int().optional(), shotsAgainst: z.number().int().optional(), possession: z.number().int().optional(),
+    xgAgainstRank: z.number().int().optional(), seasons: z.number().int().optional(),
   }).strict(),
   z.object({
     kind: z.literal("noLossAfter"), claim: z.string(), season: z.number().int(), after: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
@@ -345,6 +393,102 @@ export function loadHomeMatches(db: DatabaseSync, season: number): StoryMatch[] 
   return loadStoryMatches(db, ids);
 }
 
+/** Seks kvarter: 1–15, 16–30, 31–45 (med tillegg), 46–60, 61–75, 76–90 (med tillegg). */
+export const PERIOD_LABELS = ["1–15", "16–30", "31–45", "46–60", "61–75", "76–90"];
+
+/**
+ * Kampforløpet i seriekampene en sesong, regnet av målminuttene.
+ *
+ * `complete` er sann bare når målene i hver seriekamp summerer seg til
+ * resultatet. Tall fra sesonger der det ikke stemmer, sammenlignes ikke.
+ */
+export interface SeasonFlow {
+  season: number;
+  complete: boolean;
+  matches: number;
+  /** Kamper AaFK ledet på et tidspunkt uten å vinne. */
+  leadsNotWon: number;
+  leadsNotWonMatchIds: string[];
+  /** Poengene som gikk tapt i de kampene: 2 for uavgjort, 3 for tap. */
+  pointsDroppedFromLead: number;
+  /** Baklengsmål fra og med `lateMinute`. */
+  concededLate: number;
+  /** Poeng mindre enn stillingen før `lateMinute` ga, summert over kampene der sene mål kostet. */
+  pointsLostLate: number;
+  /** Poeng mer enn stillingen før `lateMinute` ga, summert over kampene der sene mål ga noe. */
+  pointsGainedLate: number;
+  scoredByPeriod: number[];
+  concededByPeriod: number[];
+}
+
+const points = (a: number, o: number) => (a > o ? 3 : a === o ? 1 : 0);
+
+export function loadSeasonFlow(db: DatabaseSync, season: number, lateMinute = 80): SeasonFlow {
+  const matches = db.prepare(
+    `SELECT match_id, aafk_score, opponent_score, result FROM matches
+      WHERE season = ? AND competition_type = 'league' AND status = 'played' ORDER BY date`,
+  ).all(season) as { match_id: string; aafk_score: number; opponent_score: number; result: string }[];
+  const events = db.prepare(
+    `SELECT minute, team FROM match_events
+      WHERE match_id = ? AND event_type IN ('goal','penalty_goal','own_goal')
+      ORDER BY minute, coalesce(stoppage, 0), event_index`,
+  );
+  const flow: SeasonFlow = {
+    season, complete: matches.length > 0, matches: matches.length, leadsNotWon: 0, leadsNotWonMatchIds: [],
+    pointsDroppedFromLead: 0, concededLate: 0, pointsLostLate: 0, pointsGainedLate: 0,
+    scoredByPeriod: [0, 0, 0, 0, 0, 0], concededByPeriod: [0, 0, 0, 0, 0, 0],
+  };
+  for (const match of matches) {
+    // Et selvmål står på laget som fikk målet.
+    const goals = events.all(match.match_id) as { minute: number | null; team: string }[];
+    let a = 0, o = 0, aBefore = 0, oBefore = 0, led = false;
+    for (const goal of goals) {
+      if (goal.minute === null) { flow.complete = false; continue; }
+      const ours = goal.team === "aafk";
+      if (ours) a += 1; else o += 1;
+      if (a > o) led = true;
+      const period = Math.min(5, Math.max(0, Math.floor((goal.minute - 1) / 15)));
+      if (ours) flow.scoredByPeriod[period] += 1; else flow.concededByPeriod[period] += 1;
+      if (goal.minute < lateMinute) { if (ours) aBefore += 1; else oBefore += 1; }
+      else if (!ours) flow.concededLate += 1;
+    }
+    if (a !== match.aafk_score || o !== match.opponent_score) { flow.complete = false; continue; }
+    if (led && match.result !== "S") {
+      flow.leadsNotWon += 1;
+      flow.leadsNotWonMatchIds.push(match.match_id);
+      flow.pointsDroppedFromLead += match.result === "U" ? 2 : 3;
+    }
+    const change = points(a, o) - points(aBefore, oBefore);
+    if (change < 0) flow.pointsLostLate -= change; else flow.pointsGainedLate += change;
+  }
+  return flow;
+}
+
+/** Sesongene i et tidsrom med seriekamper, også de som ikke er komplette. */
+export function loadSeasonFlows(db: DatabaseSync, from: number, to: number, lateMinute = 80): SeasonFlow[] {
+  const seasons = db.prepare(
+    "SELECT DISTINCT season FROM matches WHERE competition_type = 'league' AND status = 'played' AND season BETWEEN ? AND ? ORDER BY season",
+  ).all(from, to) as { season: number }[];
+  return seasons.map((row) => loadSeasonFlow(db, row.season, lateMinute));
+}
+
+export interface SeasonXg { season: number; xgFor: number; xgAgainst: number; goalsFor: number; goalsAgainst: number; shotsFor: number | null; shotsAgainst: number | null; possession: number | null }
+
+/** xG for sesongene der hver seriekamp har tallet. Summene rundes til én desimal. */
+export function loadSeasonXg(db: DatabaseSync): SeasonXg[] {
+  const rows = db.prepare(
+    `SELECT season, count(*) AS n, count(aafk_xg) AS nx, count(aafk_shots) AS ns, count(aafk_possession) AS np,
+            sum(aafk_xg) AS xf, sum(opponent_xg) AS xa, sum(aafk_score) AS gf, sum(opponent_score) AS ga,
+            sum(aafk_shots) AS sf, sum(opponent_shots) AS sa, avg(aafk_possession) AS pos
+       FROM matches WHERE competition_type = 'league' AND status = 'played' GROUP BY season HAVING n = nx ORDER BY season`,
+  ).all() as { season: number; n: number; ns: number; np: number; xf: number; xa: number; gf: number; ga: number; sf: number; sa: number; pos: number }[];
+  const one = (n: number) => Math.round(n * 10) / 10;
+  return rows.map((r) => ({
+    season: r.season, xgFor: one(r.xf), xgAgainst: one(r.xa), goalsFor: r.gf, goalsAgainst: r.ga,
+    shotsFor: r.ns === r.n ? r.sf : null, shotsAgainst: r.ns === r.n ? r.sa : null, possession: r.np === r.n ? Math.round(r.pos) : null,
+  }));
+}
+
 // ---------------------------------------------------------------------------
 // Kontrollene
 
@@ -510,6 +654,69 @@ export function runChecks(db: DatabaseSync, story: Story, playerTotals: PlayerTo
         if (row.played !== check.played) fail(check, `${row.played} seriekamper`);
         if (check.penalties !== undefined && row.pens !== check.penalties) fail(check, `${row.pens} straffemål`);
         if (index + 1 !== check.rank) fail(check, `plass ${index + 1} (${rows.slice(0, 3).map((r) => `${r.person_id} ${r.season}`).join(", ")})`);
+        break;
+      }
+      case "seasonFlow": {
+        const flow = loadSeasonFlow(db, check.season);
+        if (!flow.complete) { fail(check, "at målminuttene ikke er komplette"); break; }
+        if (flow[check.metric] !== check.value) fail(check, `${flow[check.metric]}`);
+        if (check.rank !== undefined || check.seasons !== undefined) {
+          const flows = loadSeasonFlows(db, check.from ?? 0, check.to ?? 9999).filter((f) => f.complete);
+          if (check.seasons !== undefined && flows.length !== check.seasons) fail(check, `${flows.length} komplette sesonger`);
+          if (check.rank !== undefined) {
+            const greater = flows.filter((f) => f[check.metric] > flow[check.metric]).length;
+            const tied = flows.filter((f) => f.season !== check.season && f[check.metric] === flow[check.metric]);
+            if (greater + 1 !== check.rank) fail(check, `plass ${greater + 1}`);
+            else if (check.rank === 1 && tied.length > 0) fail(check, `delt førsteplass med ${tied.map((f) => f.season).join(", ")}`);
+          }
+        }
+        break;
+      }
+      case "goalPeriod": {
+        const flow = loadSeasonFlow(db, check.season);
+        const i = check.period - 1;
+        if (check.scored !== undefined && flow.scoredByPeriod[i] !== check.scored) fail(check, `${flow.scoredByPeriod[i]} scoret`);
+        if (check.conceded !== undefined && flow.concededByPeriod[i] !== check.conceded) fail(check, `${flow.concededByPeriod[i]} sluppet inn`);
+        break;
+      }
+      case "tableRank": {
+        const column = check.field === "goalsFor" ? "goals_for" : "goals_against";
+        const rows = db.prepare(`SELECT club_id, ${column} AS v FROM standings WHERE season = ?`).all(check.season) as { club_id: string; v: number }[];
+        const row = rows.find((r) => r.club_id === check.club);
+        if (!row) { fail(check, "ingen tabellrad"); break; }
+        if (row.v !== check.value) fail(check, `${row.v}`);
+        const rank = rows.filter((r) => r.v > row.v).length + 1;
+        if (rank !== check.rank) fail(check, `plass ${rank}`);
+        else if (rank === 1 && rows.some((r) => r.club_id !== check.club && r.v === row.v)) fail(check, "delt førsteplass");
+        break;
+      }
+      case "seasonRank": {
+        const column = check.field === "goalsFor" ? "goals_for" : "goals_against";
+        const rows = db.prepare(
+          `SELECT season, ${column} AS v FROM seasons WHERE competition_type = 'league'
+             AND (? IS NULL OR relegated = ?) AND (? IS NULL OR competition_tier = ?)`,
+        ).all(check.relegated === undefined ? null : Number(check.relegated), check.relegated === undefined ? null : Number(check.relegated),
+          check.tier ?? null, check.tier ?? null) as { season: number; v: number | null }[];
+        const row = rows.find((r) => r.season === check.season);
+        if (!row || row.v === null) { fail(check, "ingen sesongrad"); break; }
+        const rank = rows.filter((r) => (r.v ?? -1) > row.v!).length + 1;
+        if (rank !== check.rank) fail(check, `plass ${rank}`);
+        break;
+      }
+      case "seasonXg": {
+        const all = loadSeasonXg(db);
+        const row = all.find((r) => r.season === check.season);
+        if (!row) { fail(check, "at sesongen mangler xG"); break; }
+        if (row.xgFor !== check.xgFor) fail(check, `xG for ${row.xgFor}`);
+        if (row.xgAgainst !== check.xgAgainst) fail(check, `xG mot ${row.xgAgainst}`);
+        if (check.shotsFor !== undefined && row.shotsFor !== check.shotsFor) fail(check, `${row.shotsFor} skudd`);
+        if (check.shotsAgainst !== undefined && row.shotsAgainst !== check.shotsAgainst) fail(check, `${row.shotsAgainst} skudd mot`);
+        if (check.possession !== undefined && row.possession !== check.possession) fail(check, `${row.possession} % ballbesittelse`);
+        if (check.seasons !== undefined && all.length !== check.seasons) fail(check, `${all.length} sesonger med xG`);
+        if (check.xgAgainstRank !== undefined) {
+          const rank = all.filter((r) => r.xgAgainst > row.xgAgainst).length + 1;
+          if (rank !== check.xgAgainstRank) fail(check, `plass ${rank} på xG mot`);
+        }
         break;
       }
       case "noLossAfter": {

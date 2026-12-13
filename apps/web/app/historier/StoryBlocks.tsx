@@ -7,8 +7,9 @@ import { formatDayMonth } from "@/lib/date";
 import { playedSeasonSpan, totals } from "@/lib/player-career";
 import { shootoutFrom } from "@/lib/score";
 import {
-  loadHomeMatches, loadScorerGoals, loadSeasonAttendance, loadStoryMatches, matchTotals, parseInline,
-  type SeasonAttendance, type StoryBlock, type StoryMatch,
+  loadHomeMatches, loadScorerGoals, loadSeasonAttendance, loadSeasonFlow, loadSeasonFlows, loadSeasonXg, loadStoryMatches,
+  matchTotals, parseInline, PERIOD_LABELS,
+  type SeasonAttendance, type SeasonFlow, type SeasonXg, type StoryBlock, type StoryMatch,
 } from "@/lib/stories";
 import styles from "./Stories.module.css";
 
@@ -43,6 +44,9 @@ export interface BlockData {
   rows?: { label: string; matches: StoryMatch[] }[];
   player?: { name: string; played: number; goals: number; seasons: number; span: { first: number; last: number } | null };
   seasons?: SeasonAttendance[];
+  flows?: SeasonFlow[];
+  flow?: SeasonFlow;
+  xg?: SeasonXg[];
 }
 
 /**
@@ -77,6 +81,9 @@ export function resolveBlocks(db: DatabaseSync, blocks: StoryBlock[]): BlockData
         return block.seasons
           ? { seasons: loadSeasonAttendance(db, block.seasons.from, block.seasons.to) }
           : { matches: loadHomeMatches(db, block.season!) };
+      case "flow": return { flows: loadSeasonFlows(db, block.from, block.to).filter((f) => f.complete) };
+      case "goalMinutes": return { flow: loadSeasonFlow(db, block.season) };
+      case "xg": return { xg: loadSeasonXg(db) };
       default: return {};
     }
   });
@@ -118,7 +125,98 @@ export function StoryBlockView({ block, data, observationSources, titles }: {
       return block.seasons
         ? <SeasonBars caption={block.caption} seasons={data.seasons ?? []} highlight={block.highlight ?? []} />
         : <MatchBars caption={block.caption} matches={data.matches ?? []} highlight={block.highlight ?? []} />;
+    case "flow":
+      return <Bars caption={block.caption} rows={(data.flows ?? []).map((f) => ({
+        key: String(f.season),
+        label: <Link href={`/sesong/${f.season}`}>{f.season}</Link>,
+        title: `${f.season}: ${f[block.metric]}`,
+        value: f[block.metric],
+        highlight: (block.highlight ?? []).includes(f.season),
+      }))} />;
+    case "goalMinutes":
+      return data.flow ? <GoalMinutes caption={block.caption} flow={data.flow} /> : null;
+    case "xg":
+      return <XgTable caption={block.caption} rows={data.xg ?? []} highlight={block.highlight ?? []} />;
   }
+}
+
+/**
+ * Mål for og mot per kvarter, som søyler ut fra midten: scoret mot venstre,
+ * sluppet inn mot høyre. Kolonneoverskriftene navngir begge seriene, og
+ * tallet står alltid ved søylen.
+ */
+function GoalMinutes({ caption, flow }: { caption: string; flow: SeasonFlow }) {
+  const max = Math.max(1, ...flow.scoredByPeriod, ...flow.concededByPeriod);
+  const sum = (xs: number[]) => xs.reduce((a, b) => a + b, 0);
+  return (
+    <figure className={styles.figure}>
+      <figcaption className={styles.caption}>{caption}</figcaption>
+      <div className={styles.split} role="table" aria-label={caption}>
+        <div className={`${styles.splitRow} ${styles.splitHead}`} role="row">
+          <span role="columnheader" className={styles.splitFor}><span className={styles.swatchFor} aria-hidden="true" />Scoret</span>
+          <span role="columnheader" className={styles.splitLabel}>Minutt</span>
+          <span role="columnheader" className={styles.splitAgainst}><span className={styles.swatchAgainst} aria-hidden="true" />Sluppet inn</span>
+        </div>
+        {PERIOD_LABELS.map((label, i) => (
+          <div key={label} className={styles.splitRow} role="row">
+            <span role="cell" className={styles.splitFor}>
+              <span className={styles.splitValue}>{flow.scoredByPeriod[i]}</span>
+              <span className={styles.splitTrack} aria-hidden="true"><span className={styles.barFor} style={{ width: `${(flow.scoredByPeriod[i] / max) * 100}%` }} /></span>
+            </span>
+            <span role="rowheader" className={styles.splitLabel}>{label}</span>
+            <span role="cell" className={styles.splitAgainst}>
+              <span className={styles.splitTrack} aria-hidden="true"><span className={styles.barAgainst} style={{ width: `${(flow.concededByPeriod[i] / max) * 100}%` }} /></span>
+              <span className={styles.splitValue}>{flow.concededByPeriod[i]}</span>
+            </span>
+          </div>
+        ))}
+        <div className={`${styles.splitRow} ${styles.splitFoot}`} role="row">
+          <span role="cell" className={styles.splitFor}><span className={styles.splitValue}>{sum(flow.scoredByPeriod)}</span><span className={styles.splitTrack} aria-hidden="true" /></span>
+          <span role="rowheader" className={styles.splitLabel}>Sum</span>
+          <span role="cell" className={styles.splitAgainst}><span className={styles.splitTrack} aria-hidden="true" /><span className={styles.splitValue}>{sum(flow.concededByPeriod)}</span></span>
+        </div>
+      </div>
+    </figure>
+  );
+}
+
+function XgTable({ caption, rows, highlight }: { caption: string; rows: SeasonXg[]; highlight: number[] }) {
+  const one = (n: number) => n.toLocaleString("nb-NO", { minimumFractionDigits: 1, maximumFractionDigits: 1 });
+  return (
+    <figure className={styles.figure}>
+      <figcaption className={styles.caption}>{caption}</figcaption>
+      <div className="table-scroll" tabIndex={0} role="region" aria-label={caption}>
+        <table className={styles.matchTable}>
+          <thead>
+            <tr>
+              <th scope="col">Sesong</th>
+              <th scope="col" className={styles.num}>Mål</th>
+              <th scope="col" className={styles.num}>xG</th>
+              <th scope="col" className={styles.num}><span className={styles.wide}>Mål mot</span><span className={styles.narrow}>Mot</span></th>
+              <th scope="col" className={styles.num}>xG mot</th>
+              <th scope="col" className={`${styles.num} ${styles.wideCell}`}>Skudd</th>
+              <th scope="col" className={`${styles.num} ${styles.wideCell}`}>Skudd mot</th>
+              <th scope="col" className={`${styles.num} ${styles.wideCell}`}>Ballbesittelse</th>
+            </tr>
+          </thead>
+          <tbody>
+            {rows.map((r) => (
+              <tr key={r.season} className={highlight.includes(r.season) ? styles.rowHighlight : undefined}>
+                <th scope="row"><Link href={`/sesong/${r.season}`}>{r.season}</Link></th>
+                <td className={styles.num}>{r.goalsFor}</td>
+                <td className={styles.num}>{one(r.xgFor)}</td>
+                <td className={styles.num}>{r.goalsAgainst}</td>
+                <td className={styles.num}>{one(r.xgAgainst)}</td>
+                <td className={`${styles.num} ${styles.wideCell}`}>{r.shotsFor ?? "–"}</td>
+                <td className={`${styles.num} ${styles.wideCell}`}>{r.shotsAgainst ?? "–"}</td>
+                <td className={`${styles.num} ${styles.wideCell}`}>{r.possession === null ? "–" : `${r.possession} %`}</td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+    </figure>
+  );
 }
 
 /** «13.8.» til smale skjermer, der «13. august» presser tabellen ut av bredden. */

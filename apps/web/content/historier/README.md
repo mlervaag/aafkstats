@@ -34,6 +34,9 @@ i søkemotorene (`robots: noindex`). Lenk ikke til dem fra andre sider før det 
 | `compare` | To eller flere rekker kamper side om side (S–U–T, mål, per kamp). |
 | `player` | Kamper, mål og sesonger, regnet som på spillersiden. |
 | `attendance` | Tilskuere: `seasons: { from, to }` gir snitt per sesong, `season` gir hver hjemmekamp. |
+| `flow` | Søyler per sesong for et tall fra kampforløpet (`leadsNotWon`, `concededLate`), bare sesongene der hvert seriemål har minutt. |
+| `goalMinutes` | Mål for og mot per kvarter i seriekampene en sesong. |
+| `xg` | Mål og xG, skudd og ballbesittelse i sesongene der hver seriekamp har xG. |
 
 ## Kontrollene
 
@@ -49,5 +52,11 @@ og `homeAttendanceRank` (plassen et tilskuertall har blant hjemmekampene med kje
 tidsrom, med `from` og `before`). `seasonLeagueGoals` kan få `tier` for å rangere bare sesongene på
 ett nivå, og `leagueScoringRate` kontrollerer seriemål, seriekamper, straffemål og plassen på mål per
 kamp blant alle spillersesonger på et nivå med minst `minGoals` mål.
+
+Kampforløpet: `seasonFlow` (kamper ledet uten å vinne, poeng tapt fra ledelse, baklengsmål og poeng
+tapt eller vunnet fra og med 80. minutt, med plass blant de komplette sesongene), `goalPeriod` (mål for
+og mot i ett kvarter). Tabell og sesonger: `tableRank` (plass i serietabellen på mål for eller mot),
+`seasonRank` (plass blant AaFKs sesonger, eventuelt bare nedrykkssesongene) og `seasonXg` (xG, skudd,
+ballbesittelse og plass på xG mot).
 
 En `matches`-blokk kan få `scorers` med opptil tre spillere, som får hver sin målkolonne.
