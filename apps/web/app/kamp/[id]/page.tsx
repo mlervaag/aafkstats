@@ -24,7 +24,7 @@ import { resolveRetiredMatchId } from "@/lib/retired-match";
 import { ShareButton } from "@/components/ShareButton";
 import { dayPath } from "@/lib/day-path";
 import { getHomeVenues } from "@/lib/venues";
-import { ERAS, MILESTONES, eraOf } from "@/lib/club-history";
+import { ERAS, MILESTONES, cupEdition, eraOf } from "@/lib/club-history";
 import { getRecordMentions } from "@/lib/record-mentions";
 import { RecordMentionLinks } from "@/components/RecordMentions";
 
@@ -274,6 +274,45 @@ function loadSameDayCount(match: MatchDetail): number {
   }
 }
 
+interface CupStep {
+  id: string;
+  match_date: string;
+  opponent_name: string;
+  stage: string | null;
+  round: number | null;
+}
+
+/**
+ * AaFKs vei gjennom cupen det året kampen ble spilt, runde for runde.
+ *
+ * En cupkamp leses som ett steg i en rekke: hvem slo de ut for å komme hit,
+ * og hvor endte det? Sesongsiden har kampene, men blandet med serien. Høstcupen
+ * fra 2025 er sin egen utgave, samme regel som sesongsidene.
+ */
+function loadCupRun(match: MatchDetail): CupStep[] {
+  const db = open();
+  try {
+    const competition = one<{ competition_id: string }>(db, "SELECT competition_id FROM core_matches WHERE id = ?", match.id)?.competition_id;
+    if (competition !== "nm") return [];
+    const edition = cupEdition(match.season, match.match_date);
+    return all<CupStep>(
+      db,
+      `SELECT id, match_date, opponent_name, stage, round FROM core_matches
+        WHERE competition_id = 'nm' AND season = ? AND ${PLAYED_SQL}
+        ORDER BY match_date, id`,
+      match.season,
+    ).filter((step) => cupEdition(match.season, step.match_date) === edition);
+  } finally {
+    db.close();
+  }
+}
+
+/** «1. runde», «Kvartfinale». Runde uten nummer står uten etikett. */
+function cupStepLabel(step: CupStep): string | null {
+  if (step.stage && step.stage !== "regular_season") return stageNames[step.stage] ?? null;
+  return step.round ? `${step.round}. runde` : null;
+}
+
 interface MatchCoach {
   person_id: string;
   name: string;
@@ -380,6 +419,8 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
   const sameDay = loadSameDayCount(match);
   const coach = loadCoach(match.id);
   const recordMentions = getRecordMentions(`/kamp/${match.id}`);
+  const cupRun = loadCupRun(match);
+  const showCupRun = cupRun.length >= 2;
   // Kampene /historie trekker fram. Tittelen er historiesidens egen, og lenken
   // går til kapitlet kampen står i.
   const milestone = MILESTONES.find((m) => m.kind === "match" && m.id === match.id);
@@ -762,13 +803,32 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         <p className="small muted">{confidenceNote(match.confidence, played)}</p>
       </section>
 
-      {(meetings.previous || meetings.next || sameDay > 0 || recordMentions.length > 0 || milestoneEra) && (
+      {(meetings.previous || meetings.next || sameDay > 0 || recordMentions.length > 0 || milestoneEra || showCupRun) && (
         <section className="match-context" aria-label="Rundt kampen">
           <dl className="facts">
             {milestone && milestone.kind === "match" && milestoneEra && (
               <>
                 <dt>Klubbens historie</dt>
                 <dd><Link href={`/historie#${milestoneEra.id}`}>{milestone.title}</Link><span className="muted"> · {milestoneEra.title}</span></dd>
+              </>
+            )}
+            {showCupRun && (
+              <>
+                <dt>NM {cupEdition(match.season, match.match_date)}</dt>
+                <dd>
+                  {cupRun.map((step, index) => {
+                    const label = cupStepLabel(step);
+                    const text = <>{step.opponent_name}{label ? <span className="muted"> ({label.toLowerCase()})</span> : null}</>;
+                    return (
+                      <span key={step.id}>
+                        {index > 0 ? <span className="muted"> · </span> : null}
+                        {step.id === match.id
+                          ? <strong aria-current="page">{text}</strong>
+                          : <Link href={`/kamp/${step.id}`}>{text}</Link>}
+                      </span>
+                    );
+                  })}
+                </dd>
               </>
             )}
             {recordMentions.length > 0 && (
