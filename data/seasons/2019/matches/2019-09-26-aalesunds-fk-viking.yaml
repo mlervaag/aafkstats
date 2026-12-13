@@ -21,6 +21,36 @@ extraTime:
 penaltyShootout:
   home: 3
   away: 5
+  kicks:
+    - team: away
+      player: Tommy Høiland
+      outcome: scored
+    - team: home
+      player: Niklas Castro
+      outcome: scored
+    - team: away
+      player: Even Østensen
+      outcome: scored
+    - team: home
+      player: Oddbjørn Lie
+      outcome: scored
+    - team: away
+      player: Adrian Pereira
+      outcome: scored
+    - team: home
+      player: Ståle Steen Sæthre
+      outcome: saved
+      note: Reddet av Iven Austbø.
+    - team: away
+      player: Samuel Fridjonsson
+      outcome: scored
+    - team: home
+      player: Wilmer Azofeifa
+      outcome: scored
+    - team: away
+      player: Zlatko Tripic
+      outcome: scored
+      note: Avgjørende spark.
 venueId: color-line-stadion
 neutralVenue: false
 attendance: 5829
@@ -178,6 +208,12 @@ providers:
       - venueId
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c44a7080b6b57e8bca081a916e501ea8?page=61
+    retrievedAt: 2026-12-13
+    fields:
+      - penaltyShootout.kicks
+    note: Skytterne i rekkefølge fra referatet i VG 27. september 2019, side 62, lest i faksimile. FotMob har samme skyttere og rekkefølge, men fører Oddbjørn Lies spark som bom, noe som ikke går opp i 3–5; VG skriver at Lie scoret til 2–2.
 sources: []
 confidence: probable
 conflicts: []
