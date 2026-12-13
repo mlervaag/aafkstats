@@ -28,6 +28,11 @@ events:
     type: goal
     team: away
     player: Lasse Olsen
+  - minute: 45
+    type: substitution
+    team: away
+    player: Kim Deinoff
+    playerOff: Adin Brown
   - minute: 64
     type: goal
     team: away
@@ -40,6 +45,16 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
+  - minute: 71
+    type: substitution
+    team: away
+    player: Morten Moldskred
+    playerOff: Gustave Bahoken
+  - minute: 89
+    type: substitution
+    team: away
+    player: Eirik Hoseth
+    playerOff: Lasse Olsen
 lineups:
   home:
     formation: 4-4-2
@@ -117,6 +132,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2005-09-26, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484877
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

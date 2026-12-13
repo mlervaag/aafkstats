@@ -28,10 +28,25 @@ events:
     type: penalty_goal
     team: home
     player: Bård Karlsen
+  - minute: 46
+    type: substitution
+    team: away
+    player: Nils Ottar Sandø
+    playerOff: Frode Fagermo
+  - minute: 56
+    type: substitution
+    team: away
+    player: Jonny Hansen
+    playerOff: Morten Moldskred
   - minute: 61
     type: goal
     team: home
     player: Vegard Berg Johansen
+  - minute: 74
+    type: substitution
+    team: away
+    player: Kristoffer Tollås
+    playerOff: Eirik Hoseth
   - minute: 88
     type: penalty_goal
     team: away
@@ -119,6 +134,12 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2004-09-06, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484093
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts:

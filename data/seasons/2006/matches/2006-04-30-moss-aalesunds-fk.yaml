@@ -28,6 +28,11 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
+  - minute: 62
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Lasse Olsen
   - minute: 68
     type: substitution
     team: home
@@ -51,6 +56,16 @@ events:
     type: goal
     team: away
     player: Trond Fredriksen
+  - minute: 88
+    type: substitution
+    team: away
+    player: Kristoffer Tollås
+    playerOff: Karl Oskar Fjørtoft
+  - minute: 88
+    type: substitution
+    team: away
+    player: Stian Johnsen
+    playerOff: Dedé Anderson
   - minute: 89
     type: goal
     team: away
@@ -144,6 +159,12 @@ providers:
     note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
       er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
       skrevet slik arkivet skriver dem.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3486846
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts:

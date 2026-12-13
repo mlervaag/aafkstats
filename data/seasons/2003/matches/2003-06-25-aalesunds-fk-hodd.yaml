@@ -40,10 +40,25 @@ events:
     type: goal
     team: home
     player: Nils Ottar Sandø
+  - minute: 46
+    type: substitution
+    team: home
+    player: Rune Johansen
+    playerOff: Eirik Hoseth
   - minute: 68
     type: penalty_goal
     team: away
     player: Tommy Sylte
+  - minute: 68
+    type: substitution
+    team: home
+    player: Frode Fagermo
+    playerOff: Trond Fredriksen
+  - minute: 73
+    type: substitution
+    team: home
+    player: Jonny Hansen
+    playerOff: Bjørn Erik Melland
 lineups:
   home:
     formation: 4-4-2
@@ -117,6 +132,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2003-06-26, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3482720
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

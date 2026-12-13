@@ -25,11 +25,26 @@ events:
     team: home
     player: Tom Roger Ellefsen
     playerOff: Stian Rørby
+  - minute: 58
+    type: substitution
+    team: away
+    player: Paulo dos Santos
+    playerOff: Marius Aam
+  - minute: 64
+    type: substitution
+    team: away
+    player: Øystein Esjeholm
+    playerOff: Nils Ottar Sandø
   - minute: 76
     type: substitution
     team: home
     player: Magne Sturød
     playerOff: Jon Middtun Lie
+  - minute: 80
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Jonny Hansen
   - minute: 89
     type: substitution
     team: home
@@ -115,6 +130,12 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Sandefjords Blad 2002-07-01, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3461213
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "92"

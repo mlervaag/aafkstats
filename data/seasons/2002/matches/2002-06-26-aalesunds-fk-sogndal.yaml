@@ -36,10 +36,25 @@ events:
     type: goal
     team: home
     player: Tor Hogne Aarøy
+  - minute: 75
+    type: substitution
+    team: home
+    player: Øystein Esjeholm
+    playerOff: Nils Ottar Sandø
   - minute: 82
     type: goal
     team: home
     player: Øystein Esjeholm
+  - minute: 85
+    type: substitution
+    team: home
+    player: Johnny Vattøy
+    playerOff: Tor Hogne Aarøy
+  - minute: 85
+    type: substitution
+    team: home
+    player: Eirik Hoseth
+    playerOff: Hans Jørgen Andersen
 lineups:
   home:
     formation: 4-4-2
@@ -113,6 +128,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2002-06-27, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3462627
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "96"

@@ -20,6 +20,11 @@ neutralVenue: false
 attendance: 10528
 referee: Kristoffer Helgerud
 events:
+  - minute: 33
+    type: substitution
+    team: home
+    player: Trond Fredriksen
+    playerOff: Peter Orry Larsen
   - minute: 45
     type: penalty_goal
     team: home
@@ -32,6 +37,16 @@ events:
     type: goal
     team: away
     player: Didier Ya Konan
+  - minute: 82
+    type: substitution
+    team: home
+    player: Glenn Roberts
+    playerOff: Khari Stephenson
+  - minute: 82
+    type: substitution
+    team: home
+    player: Amund Skiri
+    playerOff: Haraldur Gudmundsson
 lineups:
   home:
     starters:
@@ -104,6 +119,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2008-09-29, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3490697
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

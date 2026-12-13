@@ -20,10 +20,20 @@ neutralVenue: false
 attendance: 4743
 referee: Kjell Alseth
 events:
+  - minute: 62
+    type: substitution
+    team: away
+    player: Peter Orry Larsen
+    playerOff: Johan Arneng
   - minute: 66
     type: goal
     team: home
     player: Ruben Yttergård Jenssen
+  - minute: 75
+    type: substitution
+    team: away
+    player: Trond Fredriksen
+    playerOff: Erlend Holm
 lineups:
   home:
     formation: 4-4-2
@@ -99,6 +109,12 @@ providers:
     fields:
       - venueId
     note: Rundestatistikken oppgir «Alfheim stadion». Feltet var tomt fordi parseren ikke koblet banen.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3490665
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

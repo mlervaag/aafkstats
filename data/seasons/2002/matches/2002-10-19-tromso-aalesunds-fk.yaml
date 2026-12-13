@@ -24,6 +24,21 @@ events:
     type: goal
     team: home
     player: Bjørn Johansen
+  - minute: 54
+    type: substitution
+    team: away
+    player: Erlend Holm
+    playerOff: Jonny Hansen
+  - minute: 64
+    type: substitution
+    team: away
+    player: Hans Jørgen Andersen
+    playerOff: Eirik Hoseth
+  - minute: 72
+    type: substitution
+    team: away
+    player: Øyvind Gjerde
+    playerOff: Pål Stadsnes
   - minute: 81
     type: goal
     team: home
@@ -107,6 +122,12 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2002-10-21, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3461331
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "95"

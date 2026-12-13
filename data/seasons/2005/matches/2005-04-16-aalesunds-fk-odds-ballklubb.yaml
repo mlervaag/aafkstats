@@ -24,6 +24,21 @@ events:
     type: goal
     team: away
     player: Olivier Occean
+  - minute: 55
+    type: substitution
+    team: home
+    player: Morten Moldskred
+    playerOff: Peter Werni
+  - minute: 74
+    type: substitution
+    team: home
+    player: Lasse Olsen
+    playerOff: Joakim Austnes
+  - minute: 74
+    type: substitution
+    team: home
+    player: Abdoulaye M'Baye
+    playerOff: Tor Hogne Aarøy
   - minute: 89
     type: goal
     team: home
@@ -111,6 +126,12 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Varden 2005-04-18, side 55, som tredje kilde fordi Sunnmørsposten har et mål av Eirik Hoseth i 90. minutt som manglet i arkivet. Varden har også målet, og det gir resultatet 2–1. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484737
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: aafk-historie-color-line-stadion
     fields:

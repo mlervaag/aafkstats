@@ -24,6 +24,21 @@ events:
     type: penalty_goal
     team: home
     player: Jan Michaelsen
+  - minute: 45
+    type: substitution
+    team: away
+    player: Morten Moldskred
+    playerOff: Joakim Austnes
+  - minute: 61
+    type: substitution
+    team: away
+    player: Abdoulaye M'Baye
+    playerOff: Lasse Olsen
+  - minute: 76
+    type: substitution
+    team: away
+    player: Frode Fagermo
+    playerOff: Eirik Hoseth
   - minute: 81
     type: goal
     team: home
@@ -109,6 +124,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2005-04-25, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484742
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

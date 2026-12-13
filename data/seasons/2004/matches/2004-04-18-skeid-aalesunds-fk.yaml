@@ -36,10 +36,25 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
+  - minute: 46
+    type: substitution
+    team: away
+    player: Christian Steen
+    playerOff: Herman Ekeberg
+  - minute: 69
+    type: substitution
+    team: away
+    player: Paulo dos Santos
+    playerOff: Bjørn Erik Melland
   - minute: 79
     type: goal
     team: home
     player: Daniel Braaten
+  - minute: 83
+    type: substitution
+    team: away
+    player: Rune Johansen
+    playerOff: Eirik Hoseth
 lineups:
   home:
     starters:
@@ -122,6 +137,12 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2004-04-19, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3483933
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

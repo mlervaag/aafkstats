@@ -36,10 +36,24 @@ events:
     type: goal
     team: home
     player: Tor Hogne Aarøy
+  - minute: 45
+    type: substitution
+    team: home
+    player: Eirik Hoseth
+    playerOff: Morten Moldskred
   - minute: 68
     type: goal
     team: home
     player: Tor Hogne Aarøy
+  - minute: 87
+    type: substitution
+    team: home
+    player: Rune Johansen
+    playerOff: Paulo dos Santos
+  - minute: 89
+    type: substitution
+    team: home
+    player: Adam Skumawitz
 lineups:
   home:
     starters:
@@ -117,6 +131,12 @@ providers:
       - attendance
       - events
     note: Lest i faksimile av Ringerikes Blad 2004-06-21, side 17, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om tilskuertallet og målminuttene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484021
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

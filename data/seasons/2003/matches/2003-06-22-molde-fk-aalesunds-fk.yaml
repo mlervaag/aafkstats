@@ -32,6 +32,11 @@ events:
     type: goal
     team: home
     player: David Ljung
+  - minute: 87
+    type: substitution
+    team: away
+    player: Nils Ottar Sandø
+    playerOff: Joakim Austnes
   - minute: 90
     stoppage: 3
     type: goal
@@ -42,6 +47,11 @@ events:
     type: goal
     team: away
     player: Øyvind Gjerde
+  - minute: 90
+    type: substitution
+    team: away
+    player: Øyvind Gjerde
+    playerOff: Tor Hogne Aarøy
 lineups:
   home:
     formation: 4-4-2
@@ -118,6 +128,12 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2003-06-23, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Avisa skriver «Molde stadion», som her er Aker stadion (11 167 tilskuere). Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3481067
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

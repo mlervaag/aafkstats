@@ -28,10 +28,25 @@ events:
     type: goal
     team: away
     player: Trond Strande
+  - minute: 53
+    type: substitution
+    team: home
+    player: Bechara Oliveira
+    playerOff: Stian Johnsen
+  - minute: 64
+    type: substitution
+    team: home
+    player: Tor Hogne Aarøy
+    playerOff: Gustave Bahoken
   - minute: 69
     type: goal
     team: home
     player: Tor Hogne Aarøy
+  - minute: 73
+    type: substitution
+    team: home
+    player: Eamon Zayed
+    playerOff: Lasse Olsen
   - minute: 76
     type: goal
     team: away
@@ -118,6 +133,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2005-09-14, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484866
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

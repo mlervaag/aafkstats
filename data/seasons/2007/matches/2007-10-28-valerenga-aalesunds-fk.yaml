@@ -32,6 +32,11 @@ events:
     type: goal
     team: away
     player: Joakim Austnes
+  - minute: 46
+    type: substitution
+    team: away
+    player: Karl Oskar Fjørtoft
+    playerOff: Håvard Sakariassen
 lineups:
   home:
     formation: 4-3-1-2
@@ -100,6 +105,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2007-10-29, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3488564
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

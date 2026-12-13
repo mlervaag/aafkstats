@@ -24,6 +24,21 @@ events:
     type: goal
     team: away
     player: Diego Silva
+  - minute: 75
+    type: substitution
+    team: away
+    player: Alexander Mathisen
+    playerOff: Diego Silva
+  - minute: 84
+    type: substitution
+    team: away
+    player: Johan Arneng
+    playerOff: Peter Orry Larsen
+  - minute: 90
+    type: substitution
+    team: away
+    player: Glenn Roberts
+    playerOff: Magnus Sylling Olsen
 lineups:
   away:
     starters:
@@ -76,6 +91,12 @@ providers:
     fields:
       - lineups.away
     note: AaFKs startende elleve og benk er lest fra kampsiden og koblet til fulle navn fra AaFKs laguttak i 2010. Innbytterne står på benken, men byttene er ikke ført, fordi siden ikke viser sikkert hvilket minutt som hører til hvilket bytte. Tilskuertall og dommer på siden stemmer med det arkivet har fra før.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3355198
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

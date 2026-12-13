@@ -32,6 +32,21 @@ events:
     type: goal
     team: home
     player: Paulo dos Santos
+  - minute: 69
+    type: substitution
+    team: home
+    player: Lasse Olsen
+    playerOff: Joakim Austnes
+  - minute: 83
+    type: substitution
+    team: home
+    player: Rune Johansen
+    playerOff: Erlend Holm
+  - minute: 83
+    type: substitution
+    team: home
+    player: Frode Fagermo
+    playerOff: Trond Fredriksen
 lineups:
   home:
     starters:
@@ -109,6 +124,12 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Varden 2004-08-30, side 51, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målene. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484087
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts:

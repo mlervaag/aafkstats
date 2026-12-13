@@ -16,6 +16,7 @@ away:
   halfTimeScore: 3
 venueId: aksla-stadion
 neutralVenue: false
+attendance: 800
 referee: Øyvind Haagensen
 events:
   - minute: 1
@@ -69,6 +70,11 @@ providers:
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1964-06-29, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
+  - sourceId: tango-siden-1914-2013-806b
+    page: "271"
+    fields:
+      - attendance
+    note: Tango oppgir at bare 800 møtte opp i regnværet til jubileumskampen.
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "16"
     fields:

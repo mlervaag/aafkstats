@@ -32,6 +32,16 @@ events:
     type: own_goal
     team: home
     player: Knut Walde
+  - minute: 64
+    type: substitution
+    team: home
+    player: Dag Roar Ørsal
+    playerOff: Erlend Holm
+  - minute: 72
+    type: substitution
+    team: home
+    player: Lasse Olsen
+    playerOff: Dedé Anderson
 lineups:
   home:
     starters:
@@ -107,6 +117,12 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Bergensavisen 2006-09-04, side 28, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målminuttene. Den gir også de to selvmålene til Arve Walde og Knut Walde, som Sunnmørsposten. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3486983
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts:

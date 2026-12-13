@@ -20,10 +20,25 @@ neutralVenue: false
 attendance: 10406
 referee: Tom Henning Øvrebø
 events:
+  - minute: 18
+    type: substitution
+    team: home
+    player: Herman Ekeberg
+    playerOff: Christian Steen
+  - minute: 65
+    type: substitution
+    team: home
+    player: Paulo dos Santos
+    playerOff: Karl Oskar Fjørtoft
   - minute: 67
     type: goal
     team: home
     player: Paulo dos Santos
+  - minute: 78
+    type: substitution
+    team: home
+    player: Eirik Hoseth
+    playerOff: Lasse Olsen
 lineups:
   home:
     starters:
@@ -101,6 +116,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2005-05-30, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484786
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

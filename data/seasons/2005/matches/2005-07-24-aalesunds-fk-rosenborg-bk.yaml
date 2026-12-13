@@ -32,6 +32,16 @@ events:
     type: goal
     team: home
     player: Haraldur Gudmundsson
+  - minute: 80
+    type: substitution
+    team: home
+    player: Tor Hogne Aarøy
+    playerOff: Paulo dos Santos
+  - minute: 80
+    type: substitution
+    team: home
+    player: Erlend Holm
+    playerOff: Karl Oskar Fjørtoft
 lineups:
   home:
     starters:
@@ -112,6 +122,12 @@ providers:
     retrievedAt: 2026-12-07
     fields: []
     note: Lest med nb-result-box@1 som tredje kilde for å avgjøre konflikt om tilskuertall; se conflicts.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484820
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts:

@@ -36,10 +36,20 @@ events:
     type: goal
     team: home
     player: Amund Robertsen Skiri
+  - minute: 72
+    type: substitution
+    team: home
+    player: Razak Pimpong
+    playerOff: Diego Silva
   - minute: 82
     type: goal
     team: away
     player: Robbie Winters
+  - minute: 82
+    type: substitution
+    team: home
+    player: Denis Selimovic
+    playerOff: Johan Arneng
   - minute: 90
     type: goal
     team: home
@@ -115,6 +125,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2008-04-07, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3490558
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

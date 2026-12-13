@@ -24,10 +24,20 @@ events:
     type: penalty_goal
     team: away
     player: Erling Ytterland
+  - minute: 65
+    type: substitution
+    team: away
+    player: Nils Ottar Sandø
+    playerOff: Paulo dos Santos
   - minute: 66
     type: goal
     team: away
     player: Hans Jørgen Andersen
+  - minute: 70
+    type: substitution
+    team: away
+    player: Johnny Vattøy
+    playerOff: Erling Ytterland
   - minute: 85
     type: goal
     team: away
@@ -36,6 +46,11 @@ events:
     type: penalty_goal
     team: home
     player: Stian Theting
+  - minute: 90
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Hans Jørgen Andersen
 lineups:
   home:
     formation: 4-4-2
@@ -126,6 +141,12 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Aftenposten 2001-09-24, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3459481
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts:

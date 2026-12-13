@@ -44,10 +44,25 @@ events:
     type: penalty_goal
     team: home
     player: Atle Roar Håland
+  - minute: 79
+    type: substitution
+    team: away
+    player: Eirik Hoseth
+    playerOff: Hans Jørgen Andersen
+  - minute: 79
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Trond Fredriksen
   - minute: 85
     type: goal
     team: home
     player: Tor Olve Fagnastøl
+  - minute: 85
+    type: substitution
+    team: away
+    player: Fredrik Klock
+    playerOff: Erling Ytterland
   - minute: 87
     type: goal
     team: away
@@ -146,6 +161,12 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Lindesnes 2001-08-13, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3459436
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts:

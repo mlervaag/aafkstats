@@ -28,6 +28,21 @@ events:
     type: goal
     team: home
     player: Bengt Sæternes
+  - minute: 71
+    type: substitution
+    team: away
+    player: Denis Selimovic
+    playerOff: Dag Roar Ørsal
+  - minute: 80
+    type: substitution
+    team: away
+    player: Jonathan Parr
+    playerOff: Joakim Austnes
+  - minute: 85
+    type: substitution
+    team: away
+    player: Erlend Holm
+    playerOff: Gustave Bahoken
   - minute: 90
     type: goal
     team: away
@@ -104,6 +119,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2007-06-21, side 25, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3488464
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

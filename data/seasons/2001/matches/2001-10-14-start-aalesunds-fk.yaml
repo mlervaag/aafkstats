@@ -32,6 +32,16 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
+  - minute: 45
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Nils Ottar Sandø
+  - minute: 73
+    type: substitution
+    team: away
+    player: Herman Ekeberg
+    playerOff: Erling Ytterland
   - minute: 81
     type: goal
     team: away
@@ -40,6 +50,11 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
+  - minute: 90
+    type: substitution
+    team: away
+    player: Fredrik Klock
+    playerOff: Bjørn Erik Melland
 lineups:
   home:
     starters:
@@ -125,6 +140,12 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Fædrelandsvennen 2001-10-15, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3459511
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

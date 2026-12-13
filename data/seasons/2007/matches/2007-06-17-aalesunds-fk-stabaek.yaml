@@ -36,6 +36,21 @@ events:
     type: goal
     team: away
     player: Alanzinho
+  - minute: 74
+    type: substitution
+    team: home
+    player: Jonathan Parr
+    playerOff: Joakim Austnes
+  - minute: 81
+    type: substitution
+    team: home
+    player: Dag Roar Ørsal
+    playerOff: Karl Oskar Fjørtoft
+  - minute: 88
+    type: substitution
+    team: home
+    player: Joakim Alexandersson
+    playerOff: Trond Fredriksen
   - minute: 90
     type: goal
     team: away
@@ -122,6 +137,12 @@ providers:
     retrievedAt: 2026-12-07
     fields: []
     note: Lest med nb-result-box@1 som tredje kilde for å avgjøre konflikt om dommer; se conflicts.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3488460
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts:

@@ -20,10 +20,25 @@ neutralVenue: false
 attendance: 14260
 referee: Roy Helge Olsen
 events:
+  - minute: 69
+    type: substitution
+    team: away
+    player: Lasse Olsen
+    playerOff: Diego Silva
+  - minute: 69
+    type: substitution
+    team: away
+    player: Øyvind Gram
+    playerOff: Jonathan Parr
   - minute: 73
     type: goal
     team: home
     player: Morten Berre
+  - minute: 83
+    type: substitution
+    team: away
+    player: Peter Orry Larsen
+    playerOff: Amund Skiri
 lineups:
   home:
     formation: 4-4-2
@@ -105,6 +120,12 @@ providers:
     retrievedAt: 2026-12-07
     fields: []
     note: Lest med nb-result-box@1 som tredje kilde for å avgjøre konflikt om tilskuertall; se conflicts.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3490550
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts:

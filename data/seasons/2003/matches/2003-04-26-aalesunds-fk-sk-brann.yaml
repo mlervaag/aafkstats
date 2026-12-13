@@ -36,10 +36,20 @@ events:
     type: goal
     team: away
     player: Jan Tore Ophaug
+  - minute: 70
+    type: substitution
+    team: home
+    player: Erlend Holm
+    playerOff: Morten Moldskred
   - minute: 85
     type: penalty_goal
     team: away
     player: Erlend Hanstveit
+  - minute: 88
+    type: substitution
+    team: home
+    player: Marius Aam
+    playerOff: Øyvind Gjerde
   - minute: 90
     stoppage: 1
     type: goal
@@ -116,6 +126,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2003-04-28, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3481011
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2003-67de
     page: "4"

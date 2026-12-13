@@ -28,10 +28,25 @@ events:
     type: goal
     team: away
     player: Yssouf Koné
+  - minute: 49
+    type: substitution
+    team: home
+    player: Erlend Holm
+    playerOff: Gustave Bahoken
+  - minute: 56
+    type: substitution
+    team: home
+    player: Peter Orry Larsen
+    playerOff: Karl Oskar Fjørtoft
   - minute: 72
     type: goal
     team: away
     player: Marek Sapara
+  - minute: 76
+    type: substitution
+    team: home
+    player: Diego Silva
+    playerOff: Jeffrey Aubynn
 lineups:
   home:
     starters:
@@ -102,6 +117,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2007-11-05, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3488570
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []
