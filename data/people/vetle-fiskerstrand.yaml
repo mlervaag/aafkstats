@@ -12,6 +12,11 @@ squadNumbers:
 coachSpells: []
 providers:
   - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Vetle_Fiskerstrand
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+  - providerId: wikipedia
     url: https://no.wikipedia.org/w/index.php?title=Aalesunds%20Fotballklubb&oldid=21041395
     retrievedAt: 2020-12-31
     fields:
@@ -20,11 +25,6 @@ providers:
       - nationality
       - squadNumbers
     note: Fakta fra stallmalen. Artikkelteksten er CC BY-SA og er ikke gjengitt.
-  - providerId: wikipedia
-    url: https://en.wikipedia.org/wiki/Vetle_Fiskerstrand
-    retrievedAt: 2026-12-13
-    fields:
-      - birthDate
 transfers:
   - id: inn-academy-2019
     direction: in

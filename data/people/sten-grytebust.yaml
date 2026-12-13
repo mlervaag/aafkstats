@@ -19,6 +19,12 @@ squadNumbers:
 coachSpells: []
 providers:
   - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Sten_Grytebust
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
+  - providerId: wikipedia
     url: https://no.wikipedia.org/w/index.php?title=Aalesunds%20Fotballklubb&oldid=25538954
     retrievedAt: 2025-12-29
     fields:
@@ -33,12 +39,6 @@ providers:
     fields:
       - wikidata
     note: Bare ID-en. Dataene bak den er CC0, men de hentes ikke hit.
-  - providerId: wikipedia
-    url: https://en.wikipedia.org/wiki/Sten_Grytebust
-    retrievedAt: 2026-12-13
-    fields:
-      - birthDate
-      - birthPlace
 transfers:
   - id: ut-released-2016
     direction: out

@@ -17,6 +17,12 @@ squadNumbers:
 coachSpells: []
 providers:
   - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Jonas_Grønner
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
+  - providerId: wikipedia
     url: https://no.wikipedia.org/w/index.php?title=Aalesunds%20Fotballklubb&oldid=22127285
     retrievedAt: 2021-12-31
     fields:
@@ -25,12 +31,6 @@ providers:
       - nationality
       - squadNumbers
     note: Fakta fra stallmalen. Artikkelteksten er CC BY-SA og er ikke gjengitt.
-  - providerId: wikipedia
-    url: https://en.wikipedia.org/wiki/Jonas_Grønner
-    retrievedAt: 2026-12-13
-    fields:
-      - birthDate
-      - birthPlace
 transfers:
   - id: inn-brann-2018
     direction: in

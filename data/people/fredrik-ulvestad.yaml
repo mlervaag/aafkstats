@@ -11,6 +11,12 @@ coachSpells: []
 roles: []
 providers:
   - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Fredrik_Ulvestad
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
+  - providerId: wikipedia
     url: https://no.wikipedia.org/w/index.php?title=Fredrik+Ulvestad&oldid=25294809
     retrievedAt: 2025-08-11
     fields:
@@ -19,12 +25,6 @@ providers:
       - nationality
       - wikidata
     note: Fakta fra spillerprofilens infoboks og sideegenskaper. Artikkelteksten er ikke gjengitt.
-  - providerId: wikipedia
-    url: https://en.wikipedia.org/wiki/Fredrik_Ulvestad
-    retrievedAt: 2026-12-13
-    fields:
-      - birthDate
-      - birthPlace
 sources: []
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.

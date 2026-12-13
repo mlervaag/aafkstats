@@ -13,6 +13,12 @@ squadNumbers:
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Amund_Skiri
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: fotmob
     url: https://www.fotmob.com/players/35428/amund-skiri
     retrievedAt: 2026-08-12
@@ -26,12 +32,6 @@ providers:
     fields:
       - wikidata
     note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
-  - providerId: wikipedia
-    url: https://en.wikipedia.org/wiki/Amund_Skiri
-    retrievedAt: 2026-12-13
-    fields:
-      - birthDate
-      - birthPlace
 sources:
   - sourceId: nff-fotballboka-2007
     page: "66"

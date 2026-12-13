@@ -10,6 +10,12 @@ coachSpells: []
 providers:
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Michael_Barrantes
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Michael_Barrantes
     retrievedAt: 2026-08-11
     fields:
       - name
@@ -25,12 +31,6 @@ providers:
     fields:
       - wikidata
     note: Bare ID-en. Dataene bak den er CC0, men de hentes ikke hit.
-  - providerId: wikipedia
-    url: https://en.wikipedia.org/wiki/Michael_Barrantes
-    retrievedAt: 2026-12-13
-    fields:
-      - birthDate
-      - birthPlace
 wikidata: Q2725258
 sources: []
 conflicts: []

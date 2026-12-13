@@ -11,6 +11,12 @@ coachSpells: []
 roles: []
 providers:
   - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Jo_Nymo_Matland
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
+  - providerId: wikipedia
     url: https://no.wikipedia.org/w/index.php?title=Jo+Nymo+Matland&oldid=24705038
     retrievedAt: 2024-09-29
     fields:
@@ -19,12 +25,6 @@ providers:
       - nationality
       - wikidata
     note: Fakta fra spillerprofilens infoboks og sideegenskaper. Artikkelteksten er ikke gjengitt.
-  - providerId: wikipedia
-    url: https://en.wikipedia.org/wiki/Jo_Nymo_Matland
-    retrievedAt: 2026-12-13
-    fields:
-      - birthDate
-      - birthPlace
 sources: []
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.

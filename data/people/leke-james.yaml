@@ -10,6 +10,12 @@ coachSpells: []
 roles: []
 providers:
   - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Leke_James
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
+  - providerId: wikipedia
     url: https://en.wikipedia.org/w/index.php?title=Leke+James&oldid=1351914163
     retrievedAt: 2026-04-30
     fields:
@@ -17,12 +23,6 @@ providers:
       - position
       - wikidata
     note: Fakta fra spillerprofilens infoboks og sideegenskaper. Artikkelteksten er ikke gjengitt.
-  - providerId: wikipedia
-    url: https://en.wikipedia.org/wiki/Leke_James
-    retrievedAt: 2026-12-13
-    fields:
-      - birthDate
-      - birthPlace
 sources: []
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.

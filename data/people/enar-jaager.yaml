@@ -13,6 +13,12 @@ coachSpells: []
 roles: []
 providers:
   - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Enar_Jääger
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
+  - providerId: wikipedia
     url: https://no.wikipedia.org/w/index.php?title=Enar+J%C3%A4%C3%A4ger&oldid=25627667
     retrievedAt: 2026-02-13
     fields:
@@ -21,12 +27,6 @@ providers:
       - nationality
       - wikidata
     note: Fakta fra spillerprofilens infoboks og sideegenskaper. Artikkelteksten er ikke gjengitt.
-  - providerId: wikipedia
-    url: https://en.wikipedia.org/wiki/Enar_Jääger
-    retrievedAt: 2026-12-13
-    fields:
-      - birthDate
-      - birthPlace
 sources:
   - sourceId: nff-fotballboka-2007
     page: "66"
