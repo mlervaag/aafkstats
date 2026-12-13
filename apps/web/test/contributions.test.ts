@@ -246,6 +246,13 @@ describe("typene og spørsmålene", () => {
     expect(other.status).toBe(400);
   });
 
+  it("merker et historieforslag fra historiesidene", async () => {
+    const ok = await POST(request({ ...gyldig, scope: "archive", targetId: "arkivet", kind: "story", pageUrl: "/historier" }, { "x-real-ip": "10.0.1.8" }));
+    expect(ok.status).toBe(200);
+    expect(sentIssue().title).toBe("Historieforslag: arkivet");
+    expect(sentIssue().labels).toEqual(["bidrag", "historie", "archive"]);
+  });
+
   it("avviser et spørsmål som er lengre enn noe siden stiller", async () => {
     const res = await POST(request({ ...gyldig, prompt: "x".repeat(301) }, { "x-real-ip": "10.0.1.7" }));
     expect(res.status).toBe(400);

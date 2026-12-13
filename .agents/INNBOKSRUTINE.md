@@ -43,9 +43,12 @@ Disse gjelder hver sakstype, uansett hva en sak eller et underdokument måtte si
 
 1. **Innboksrepoet** (`mlervaag/aafkstats-inbox`): åpne issues med etiketten `bidrag` eller
    `verifisering`. Bland aldri inn pull requests eller lukkede saker.
-   - **Skjemaet sender tre typer under `bidrag`.** Etiketten ved siden av sier hvilken:
+   - **Skjemaet sender fire typer under `bidrag`.** Etiketten ved siden av sier hvilken:
      `observation` er et minne, `rettelse` er noe som står feil, `mangler` er en opplysning
-     arkivet ikke har (målscorer, dato for trenerbytte, stadion, en kamp som mangler).
+     arkivet ikke har (målscorer, dato for trenerbytte, stadion, en kamp som mangler), og
+     `historie` er et forslag til historiesidene (`/historier`): opplysninger som henger
+     sammen. Et historieforslag endrer ingen data. Vurder det mot kampdataene og kildene,
+     og skriv det som utkast etter `apps/web/content/historier/README.md` hvis det holder.
      Rettelser og manglende opplysninger er datasaker og vurderes som datafeil, manglende
      kamp eller ny kilde lenger ned, ikke etter bidragsvurderingen. Står det et
      «Spørsmålet på siden» i saken, er det spørsmålet nettstedet stilte; svaret er
@@ -70,6 +73,7 @@ bli ferdig.
 | Minne / observasjon | inbox | `bidrag` + `observation` | [`BIDRAGSVURDERING.md`](BIDRAGSVURDERING.md) | `data/contributions/gh-<n>.yaml` + draft-PR |
 | Rettelse fra skjemaet | inbox | `bidrag` + `rettelse` | § Datafeil | Rettelse i `data/` + draft-PR |
 | Manglende opplysning fra skjemaet | inbox | `bidrag` + `mangler` | § Datafeil, § Manglende kamp eller § Ny kilde, etter innholdet | Berikelse i `data/` + draft-PR |
+| Historieforslag fra skjemaet | inbox | `bidrag` + `historie` | `apps/web/content/historier/README.md` | Ny fil i `content/historier/` + draft-PR, eller kommentar om hva som ikke holder |
 | JA/NEI-verifisering | inbox | `verifisering` | [`VERIFISERINGSVURDERING.md`](VERIFISERINGSVURDERING.md) | YAML-kjede + draft-PR |
 | Datafeil | main | `data`, tittel «Datafeil:» | § Datafeil | Rettelse i `data/` + draft-PR |
 | Manglende kamp | main | `data`, `manglende kamp` | § Manglende kamp | Ny kamp/kilderesultat + draft-PR |

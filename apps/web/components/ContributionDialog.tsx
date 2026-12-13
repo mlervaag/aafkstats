@@ -16,8 +16,12 @@ export type ContributionScope = "match" | "season" | "person" | "archive";
  * GitHub-maler som krevde konto, og ingen utenfor prosjektet brukte dem. De som
  * ville rette noe, skrev det i minnefeltet i stedet. Nå går alle tre samme vei,
  * og saken i innboksen får en etikett etter typen.
+ *
+ * `story` er et forslag til historiesidene: en rekke opplysninger som henger
+ * sammen og kan fortelle noe mer enn hver for seg. Den har egen knapp der
+ * historiene står, og velges ikke blant de tre andre.
  */
-export type ContributionKind = "memory" | "correction" | "missing";
+export type ContributionKind = "memory" | "correction" | "missing" | "story";
 
 export interface ContributionDialogProps {
   isOpen: boolean;
@@ -59,6 +63,11 @@ const COPY: Record<ContributionKind, { text: string; placeholder: (isPerson: boo
     placeholder: () => "For eksempel: «Kampen ble spilt på Kråmyra, avspark kl. 18.»",
     source: "Hvor vet du det fra?",
   },
+  story: {
+    text: "Hva er historien?",
+    placeholder: () => "For eksempel: «Samme uke som … skjedde også …, og etterpå …»",
+    source: "Hvor kan det kontrolleres? (valgfritt)",
+  },
 };
 
 /** Adressen til siden bidraget gjelder. */
@@ -74,7 +83,7 @@ function pathFor(scope: ContributionScope, targetId: string): string {
  * hovedveien, men en rettelse med konto og full mal er fortsatt velkommen.
  */
 function githubRoute(kind: ContributionKind, scope: ContributionScope, title: string, here: string): string | null {
-  if (kind === "memory") return null;
+  if (kind === "memory" || kind === "story") return null;
   if (kind === "missing" && scope === "match") return contributionIssueUrl("ny-kilde", title, { kamp: here });
   if (kind === "missing" && scope === "season") return contributionIssueUrl("manglende-kamp", title, { annet: `Gjelder ${title}.` });
   return contributionIssueUrl("datafeil", title, scope === "archive" ? undefined : { sted: here });
@@ -166,7 +175,7 @@ export function ContributionDialog({ isOpen, onClose, scope, targetId, title, ki
     >
       <div className="contribution-content">
         <div className="contribution-header">
-          <h2 id={`${ids}-title`}>{prompt ? "Vet du svaret?" : "Bidra til arkivet"}</h2>
+          <h2 id={`${ids}-title`}>{prompt ? "Vet du svaret?" : kind === "story" ? "Foreslå en historie" : "Bidra til arkivet"}</h2>
           <button type="button" className="close-button" onClick={onClose} aria-label="Lukk">×</button>
         </div>
 
@@ -176,6 +185,8 @@ export function ContributionDialog({ isOpen, onClose, scope, targetId, title, ki
             <p>
               {kind === "memory"
                 ? "Minnet ditt er sendt inn. Det blir lest før det eventuelt vises på siden."
+                : kind === "story"
+                ? "Forslaget er sendt inn. Det blir kontrollert mot kampdataene og kildene før det eventuelt blir en historie."
                 : "Opplysningen er sendt inn. Den blir kontrollert mot kildene før arkivet endres."}
               {" "}Arkivet drives på fritiden, så det kan ta litt tid.
             </p>
@@ -189,6 +200,11 @@ export function ContributionDialog({ isOpen, onClose, scope, targetId, title, ki
                 <p className="contribution-prompt-question">{prompt}</p>
                 <p className="small muted">{title}</p>
               </div>
+            ) : kind === "story" ? (
+              <p className="small muted contribution-context">
+                Kamper, personer, datoer eller hendelser som henger sammen, og som kanskje betyr mer enn hver for seg.
+                Det holder med et spor; resten kontrollerer vi.
+              </p>
             ) : (
               <>
                 <p className="small muted contribution-context">Gjelder: <strong>{title}</strong></p>
@@ -240,7 +256,7 @@ export function ContributionDialog({ isOpen, onClose, scope, targetId, title, ki
               />
               <p id={`${ids}-source-help`} className="small muted form-help">
                 En lenke, en avis med dato, et kampprogram, en bok, eller «jeg var der».
-                {kind !== "memory" && " Uten kilde kan vi ikke endre arkivet, men vi tar gjerne imot tipset likevel."}
+                {(kind === "correction" || kind === "missing") && " Uten kilde kan vi ikke endre arkivet, men vi tar gjerne imot tipset likevel."}
               </p>
             </div>
 
