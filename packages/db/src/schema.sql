@@ -100,6 +100,8 @@ CREATE TABLE core_seasons (
   expected_matches INTEGER,
   expected_rounds  INTEGER,
   head_coach       TEXT,
+  -- Snittet en publikasjon oppgir for hjemmekampene i serien. Ikke regnet ut.
+  reported_avg_home_attendance INTEGER,
   promoted         INTEGER NOT NULL DEFAULT 0,
   relegated        INTEGER NOT NULL DEFAULT 0,
   sources          TEXT NOT NULL DEFAULT '[]',
@@ -670,6 +672,7 @@ SELECT
   coalesce(sum(m.goal_difference), 0)                       AS goal_difference,
   CAST(round(avg(CASE WHEN m.is_home = 1 THEN m.attendance END)) AS INTEGER)
                                                             AS avg_home_attendance,
+  s.reported_avg_home_attendance                            AS reported_avg_home_attendance,
 
   -- Forventet antall seriekamper, og hvor tallet kommer fra.
   --

@@ -3,12 +3,14 @@ competitionId: forstedivisjon
 finalPosition: 3
 teamsInLeague: 8
 sources:
+  - { sourceId: tango-siden-1914-2013-806b, page: "345", fields: [reportedAverageHomeAttendance] }
   - sourceId: sunnmore-fotballkrets-arsrapport-1961
     page: "6"
     fields: [competitionId, finalPosition, teamsInLeague]
   - sourceId: medlemsblad-for-aalesunds-fotb-1961-a9f8
     page: "36"
     fields: [competitionId, finalPosition, teamsInLeague]
+reportedAverageHomeAttendance: 1386
 promoted: false
 relegated: false
 note: Sluttabellen gjelder Landsdelsserien Møre 1960/61.
