@@ -1,8 +1,11 @@
 id: trond-fredriksen
 name: Trond Fredriksen
+birthDate: "1977-05-21"
 names: []
 wikidata: Q3999679
-squadNumbers: []
+squadNumbers:
+  - season: 2006
+    number: 7
 coachSpells:
   - fromSeason: 2015
     toSeason: 2017
@@ -21,6 +24,11 @@ providers:
       - wikidata
     note: Bare ID-en. Dataene bak den er CC0, men de hentes ikke hit.
 sources:
+  - sourceId: nff-adressebok-2006
+    page: "128"
+    fields:
+      - birthDate
+      - squadNumbers
   - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
     page: "60"
     fields: []

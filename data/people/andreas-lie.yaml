@@ -1,10 +1,13 @@
 id: andreas-lie
 name: Andreas Lie
+birthDate: "1987-08-31"
 names: []
 nationality: Norge
 position: keeper
 wikidata: Q3616169
 squadNumbers:
+  - season: 2006
+    number: 12
   - season: 2016
     number: 1
   - season: 2017
@@ -34,6 +37,11 @@ providers:
       - wikidata
     note: Bare ID-en. Dataene bak den er CC0, men de hentes ikke hit.
 sources:
+  - sourceId: nff-adressebok-2006
+    page: "128"
+    fields:
+      - birthDate
+      - squadNumbers
   - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
     page: "64"
     fields: []

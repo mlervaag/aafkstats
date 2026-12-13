@@ -1,5 +1,17 @@
 id: herman-ekeberg
 name: Herman Ekeberg
+birthDate: "1972-03-14"
+squadNumbers:
+  - season: 2006
+    number: 4
 names:
   - Hermann Ekeberg
-sources: [{ sourceId: aafk-salgsprospekt-2014, fields: [], note: Markedskonsulent Web i 2014-snapshotet. }]
+sources:
+  - sourceId: aafk-salgsprospekt-2014
+    fields: []
+    note: Markedskonsulent Web i 2014-snapshotet.
+  - sourceId: nff-adressebok-2006
+    page: "128"
+    fields:
+      - birthDate
+      - squadNumbers
