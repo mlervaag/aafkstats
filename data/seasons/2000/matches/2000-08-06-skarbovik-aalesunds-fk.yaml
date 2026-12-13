@@ -17,6 +17,7 @@ away:
   halfTimeScore: 0
 venueId: skarbovik-stadion
 neutralVenue: false
+attendance: 500
 referee: Tor Sannes
 events:
   - minute: 3
@@ -92,6 +93,11 @@ sources:
       - home.score
       - away.score
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: "39"
+    fields:
+      - attendance
+    note: "Boka sier at det kom «bare sørgelige 500» tilskuere (lest i faksimile 13. des 2026). Et rundt tall fra en fortelling, ikke en offisiell opptelling."
 confidence: confirmed
 conflicts: []
 tags: []

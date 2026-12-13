@@ -51,6 +51,14 @@ events:
     type: goal
     team: home
     player: Kristian Sørli
+  - minute: 54
+    type: red_card
+    team: away
+    player: Christian Steen
+  - minute: 56
+    type: red_card
+    team: away
+    player: Paulo dos Santos
 lineups:
   home:
     formation: 4-4-2
@@ -134,6 +142,12 @@ providers:
     fields:
       - events
     note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3481126
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: "Utvisningene (Christian Steen og Paulo dos Santos) lest 13. des 2026 fra kamphendelsene på NFFs kampside i nettleser, etter at Quizboka 2008 s. 21–22 nevnte dem."
 sources:
   - sourceId: aalesunds-fk-quiz-2008-fd43
     page: "21"

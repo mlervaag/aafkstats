@@ -43,6 +43,14 @@ events:
     team: away
     player: Erlend Holm
     playerOff: Pål Stadsnes
+  - minute: 79
+    type: red_card
+    team: away
+    player: Paulo dos Santos
+  - minute: 79
+    type: red_card
+    team: home
+    player: Christopher Twiddy
 lineups:
   home:
     formation: 4-4-2
@@ -120,6 +128,12 @@ providers:
     fields:
       - events
     note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3461307
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: "Utvisningene (Paulo dos Santos og Christopher Twiddy) lest 13. des 2026 fra kamphendelsene på NFFs kampside i nettleser, etter at «Opp fra myra» s. 56 nevnte dem."
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "94"
