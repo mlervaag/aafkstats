@@ -1,0 +1,68 @@
+id: 1972-06-21-skarbovik-aalesunds-fk
+date: 1972-06-21
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1972
+  stage: regular_season
+  round: 2
+home:
+  clubId: skarbovik
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+extraTime:
+  home: 1
+  away: 0
+venueId: skarbovik-stadion
+neutralVenue: false
+attendance: 1100
+referee: Asbjørn Talsethagen
+events:
+  - minute: 105
+    type: penalty_goal
+    team: home
+    player: Helge Skuseth
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1972-06-22 s. 6
+    url: https://www.nb.no/items/44c8f4b81cb04fc893eafc5a66c352a6?page=5
+    date: 1972-06-22
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/44c8f4b81cb04fc893eafc5a66c352a6?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - extraTime
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1972-06-22, side 6 («Skuseth-kanon sendte SIF til 3. runde for første gang»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. «I går» kom kampens eneste mål i det 105. minutt, da Helge Skuseth scoret på straffe. Referatet beskriver begge omgangene uten mål, gir ca. 1100 tilskuere og dommer Asbjørn Talsethagen, MFK. Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1972-10d9
+    page: "3"
+    fields:
+      - home.score
+      - away.score
+      - extraTime
+      - venueId
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: NM 2. runde, avgjort etter ekstraomganger. Medlemsbladet 1972 nr. 3 s. 5 sier «vel 1000» tilskuere.

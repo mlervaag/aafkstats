@@ -1,0 +1,64 @@
+id: 1976-06-29-aalesunds-fk-sunndal
+date: 1976-06-29
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1976
+  stage: regular_season
+  round: 2
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: sunndal
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Åsmund Godø
+events:
+  - minute: 83
+    type: goal
+    team: home
+    player: Geir Eidskrem
+  - minute: 88
+    type: goal
+    team: home
+    player: Svein Slinning
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1976-06-30 s. 6
+    url: https://www.nb.no/items/00a63e24f382edacf6ed3b5972d4c308?page=5
+    date: 1976-06-30
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/00a63e24f382edacf6ed3b5972d4c308?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1976-06-30, side 6 («ÅFK til 3. runde med 2–0 – begge mål siste 7 minuttene mot Sunndal»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Kampen gikk «på Aksla i går». Steinar Nedregård la opp begge målene; Geir Eidskrem sendte ballen inn i kampens 83. minutt, og to minutter før slutt satte Svein Slinning inn returen etter innbytter Bjørn Andersen. Dommer Åsmund Godø. Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1976-e3df
+    page: "4"
+    fields:
+      - events
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: NM 2. runde. Medlemsbladet 1976 nr. 2 har de samme to skytterne de siste sju minuttene.

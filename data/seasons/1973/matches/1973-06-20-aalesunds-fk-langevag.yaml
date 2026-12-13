@@ -1,0 +1,67 @@
+id: 1973-06-20-aalesunds-fk-langevag
+date: 1973-06-20
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1973
+  stage: regular_season
+  round: 2
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: langevag
+  score: 0
+  halfTimeScore: 0
+extraTime:
+  home: 0
+  away: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Robert Iversen
+events:
+  - minute: 47
+    type: missed_penalty
+    team: away
+    player: Arnfinn Rudi
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1973-06-21 s. 6
+    url: https://www.nb.no/items/8a6233daaab6fa27f972612147f9176a?page=5
+    date: 1973-06-21
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8a6233daaab6fa27f972612147f9176a?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - extraTime
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1973-06-21, side 6 («Standard-resultatet» for ÅFK – 0–0 mot Langevåg, dermed omkamp for 3. runde-retten), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Kampen gikk «på Aksla i går» og sto 0–0 også etter ekstraomgangene. Robert Iversen dømte straffe for Langevåg etter 2 minutter av 2. omgang, og Bjørn Nilsen reddet Arnfinn Rudis spark. Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1973-0d5e
+    page: "4"
+    fields:
+      - home.score
+      - away.score
+      - extraTime
+      - venueId
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: NM 2. runde, uavgjort etter ekstraomganger og omkamp i Langevåg. Medlemsbladet 1973 nr. 3 s. 11 dater kampen «søndag 20. juni», men 20. juni 1973 var en onsdag, og Sunnmørsposten bekrefter onsdag. Bjørn Nilsen spilte sin 150. A-kamp her.

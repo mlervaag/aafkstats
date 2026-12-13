@@ -1,0 +1,69 @@
+id: 1968-06-21-langevag-aalesunds-fk
+date: 1968-06-21
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1968
+  stage: regular_season
+  round: 2
+home:
+  clubId: langevag
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+extraTime:
+  home: 0
+  away: 3
+neutralVenue: false
+referee: Robert Iversen
+events:
+  - minute: 96
+    type: goal
+    team: away
+    player: Olav Rebbestad
+  - minute: 112
+    type: goal
+    team: away
+    player: Olav Rebbestad
+  - minute: 116
+    type: goal
+    team: away
+    player: Leif Bugge Aarøe
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1968-06-22 s. 15
+    url: https://www.nb.no/items/6479fcc8c1fb31e06ac9dc2fada75797?page=14
+    date: 1968-06-22
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6479fcc8c1fb31e06ac9dc2fada75797?page=14
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - extraTime
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1968-06-22, side 15 («Langevåg–ÅFK 0–3 etter ekstraomganger»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. ÅFK måtte gå til ekstraomganger i Langevåg «i går» før laget var klart for 3. runde. Rebbestad scoret i det 6. minutt av 1. ekstraomgang og i det 7. minutt av 2. ekstraomgang, og Bugge Aarøe la på 3–0 etter 11 minutter av 2. ekstraomgang. Robert Iversen dømte. Forhåndsomtalen 20.6 s. 6 sa at omkampen skulle spilles i Langevåg «i morgen». Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1968-c2b6
+    fields:
+      - competition
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: Omkamp i NM 2. runde, spilt i Langevåg etter tåkekampen på Aksla 12. juni.
