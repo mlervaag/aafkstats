@@ -5,41 +5,6 @@ names:
 birthDate: '1981-01-12'
 position: midtbane
 wikidata: Q10469151
-transfers:
-  - id: inn-molde-2003
-    direction: in
-    kind: transfer
-    club: "Molde"
-    clubId: molde-fk
-    date: "2003"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Jonny_Hansen_(footballer)
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
-  - id: ut-skeid-2005
-    direction: out
-    kind: transfer
-    club: "Skeid"
-    clubId: skeid
-    date: "2005"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Jonny_Hansen_(footballer)
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
 - providerId: wikidata
   url: https://www.wikidata.org/wiki/Q10469151
@@ -52,12 +17,6 @@ note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnm
   i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
   ikke av denne personfila.
 sources:
-- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
-  page: '100'
-  fields:
-  - birthDate
-  - position
-  note: Spillerpresentasjonen 2002, lest i faksimile.
 - sourceId: footballsquads-aalesund-2003
   fields:
   - birthDate
@@ -65,7 +24,49 @@ sources:
 - sourceId: footballsquads-aalesund-2005
   fields:
   - squadNumbers
+- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+  page: '100'
+  fields:
+  - birthDate
+  - position
+  note: Spillerpresentasjonen 2002, lest i faksimile.
 transfers:
+- id: inn-molde-2003
+  direction: in
+  kind: transfer
+  club: Molde
+  clubId: molde-fk
+  date: '2003'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Jonny_Hansen_(footballer)
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: ut-skeid-2005
+  direction: out
+  kind: transfer
+  club: Skeid
+  clubId: skeid
+  date: '2005'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Jonny_Hansen_(footballer)
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
 - id: inn-lan-molde-2002
   direction: in
   kind: loan

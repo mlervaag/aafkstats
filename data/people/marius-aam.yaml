@@ -10,24 +10,6 @@ squadNumbers:
 - season: 2005
   number: 2
 wikidata: Q21285175
-transfers:
-  - id: ut-skarbovik-2007
-    direction: out
-    kind: transfer
-    club: "Skarbøvik"
-    clubId: skarbovik
-    date: "2007"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Marius_Aam
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
 - providerId: wikidata
   url: https://www.wikidata.org/wiki/Q21285175
@@ -45,14 +27,33 @@ sources:
   fields:
   - birthDate
   - squadNumbers
-- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
-  fields:
-  - birthDate
-  - position
-  note: Spillerpresentasjonen 2002 (s. 98–100), lest i faksimile.
 - sourceId: footballsquads-aalesund-2003
   fields:
   - squadNumbers
 - sourceId: footballsquads-aalesund-2005
   fields:
   - squadNumbers
+- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+  fields:
+  - birthDate
+  - position
+  note: Spillerpresentasjonen 2002 (s. 98–100), lest i faksimile.
+transfers:
+- id: ut-skarbovik-2007
+  direction: out
+  kind: transfer
+  club: Skarbøvik
+  clubId: skarbovik
+  date: '2007'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Marius_Aam
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.

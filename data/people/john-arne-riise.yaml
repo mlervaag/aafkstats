@@ -83,23 +83,6 @@ transfers:
   kind: transfer
   club: Monaco
   date: '1998'
-  sources: []
-  providers:
-  - providerId: wikipedia
-    url: https://en.wikipedia.org/wiki/John_Arne_Riise
-    retrievedAt: 2026-12-13
-    fields:
-    - direction
-    - club
-    - date
-    - kind
-  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
-    dagen står ikke der.
-- id: ut-monaco-1998
-  direction: out
-  kind: transfer
-  club: Monaco
-  date: '1998-08-15'
   sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: '32'
@@ -116,6 +99,17 @@ transfers:
     - direction
     - club
     - date
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/John_Arne_Riise
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
 reportedTotals:
 - metric: appearances
   value: 25

@@ -1,71 +1,75 @@
 id: magnus-kihlberg
 name: Magnus Kihlberg
-birthDate: "1973-10-25"
+birthDate: '1973-10-25'
 squadNumbers:
-  - season: 2007
-    number: 77
+- season: 2007
+  number: 77
 wikidata: Q724838
-transfers:
-  - id: inn-ifk-goteborg-2007
-    direction: in
-    kind: transfer
-    club: "IFK Göteborg"
-    date: "2007"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Magnus_Kihlberg
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
-  - id: ut-orebro-2008
-    direction: out
-    kind: transfer
-    club: "Örebro"
-    date: "2008"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Magnus_Kihlberg
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
-  - providerId: wikidata
-    url: https://www.wikidata.org/wiki/Q724838
-    retrievedAt: 2026-12-08
-    fields:
-      - wikidata
-    note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
-note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+- providerId: wikidata
+  url: https://www.wikidata.org/wiki/Q724838
+  retrievedAt: 2026-12-08
+  fields:
+  - wikidata
+  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot
+    årene i laguttakene, ikke kopiert hit.
+note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene
+  i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
+  ikke av denne personfila.
 sources:
-  - sourceId: nff-fotballboka-2007
-    page: "66"
-    fields:
-      - squadNumbers
-      - birthDate
+- sourceId: nff-fotballboka-2007
+  page: '66'
+  fields:
+  - squadNumbers
+  - birthDate
 transfers:
-  - id: inn-molde-2006
-    direction: in
-    kind: transfer
-    club: Molde
-    clubId: molde-fk
-    date: "2006"
-    season: 2007
-    sources:
-      - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
-        page: "53"
-        fields:
-          - direction
-          - kind
-          - club
-          - date
-    note: Etter sesongen 2006; ble kaptein.
+- id: inn-ifk-goteborg-2007
+  direction: in
+  kind: transfer
+  club: IFK Göteborg
+  date: '2007'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Magnus_Kihlberg
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: ut-orebro-2008
+  direction: out
+  kind: transfer
+  club: Örebro
+  date: '2008'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Magnus_Kihlberg
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: inn-molde-2006
+  direction: in
+  kind: transfer
+  club: Molde
+  clubId: molde-fk
+  date: '2006'
+  season: 2007
+  sources:
+  - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+    page: '53'
+    fields:
+    - direction
+    - kind
+    - club
+    - date
+  note: Etter sesongen 2006; ble kaptein.

@@ -33,24 +33,6 @@ transfers:
   club: Stålkameratene
   clubId: stalkameratene
   date: '2001'
-  sources: []
-  providers:
-  - providerId: wikipedia
-    url: https://en.wikipedia.org/wiki/Frode_Fagermo
-    retrievedAt: 2026-12-13
-    fields:
-    - direction
-    - club
-    - date
-    - kind
-  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
-    dagen står ikke der.
-- id: inn-stalkameratene-2001
-  direction: in
-  kind: transfer
-  club: Stålkameratene
-  clubId: stalkameratene
-  date: '2001'
   sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: '44'
@@ -65,6 +47,17 @@ transfers:
     - kind
     - club
     - date
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Frode_Fagermo
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
 squadNumbers:
 - season: 2003
   number: 8

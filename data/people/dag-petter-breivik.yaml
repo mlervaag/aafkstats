@@ -1,127 +1,123 @@
 id: dag-petter-breivik
 name: Dag Petter Breivik
-birthDate: "1970-05-31"
-transfers:
-  - id: inn-spjelkavik-1991
-    direction: in
-    kind: transfer
-    club: "Spjelkavik"
-    clubId: spjelkavik
-    date: "1991"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Dag_Petter_Breivik
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
-  - id: ut-stabaek-1995
-    direction: out
-    kind: transfer
-    club: "Stabæk"
-    clubId: stabaek
-    date: "1995"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Dag_Petter_Breivik
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
-  - id: inn-stabaek-1996
-    direction: in
-    kind: loan
-    club: "Stabæk"
-    clubId: stabaek
-    date: "1996"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Dag_Petter_Breivik
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
-  - id: inn-stabaek-1997
-    direction: in
-    kind: transfer
-    club: "Stabæk"
-    clubId: stabaek
-    date: "1997"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Dag_Petter_Breivik
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
-  - id: ut-spjelkavik-1999
-    direction: out
-    kind: transfer
-    club: "Spjelkavik"
-    clubId: spjelkavik
-    date: "1999"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Dag_Petter_Breivik
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+birthDate: '1970-05-31'
 providers:
+- providerId: wikipedia
+  url: https://en.wikipedia.org/wiki/Dag_Petter_Breivik
+  retrievedAt: 2026-12-13
+  fields:
+  - birthDate
+transfers:
+- id: inn-spjelkavik-1991
+  direction: in
+  kind: transfer
+  club: Spjelkavik
+  clubId: spjelkavik
+  date: '1991'
+  sources: []
+  providers:
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Dag_Petter_Breivik
     retrievedAt: 2026-12-13
     fields:
-      - birthDate
-transfers:
-  - id: ut-stabaek-1994
-    direction: out
-    kind: transfer
-    club: Stabæk
-    clubId: stabaek
-    date: "1994"
-    season: 1995
-    sources:
-      - sourceId: aalesunds-fk-quiz-2008-fd43
-        page: "32"
-        fields:
-          - direction
-          - kind
-          - club
-          - date
-    note: Etter sesongen 1994.
-  - id: inn-stabaek-1996
-    direction: in
-    kind: transfer
-    club: Stabæk
-    clubId: stabaek
-    date: "1996"
-    sources:
-      - sourceId: aalesunds-fk-quiz-2008-fd43
-        page: "32"
-        fields:
-          - direction
-          - kind
-          - club
-          - date
-    note: Tilbake til AaFK i 1996.
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: ut-stabaek-1995
+  direction: out
+  kind: transfer
+  club: Stabæk
+  clubId: stabaek
+  date: '1995'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Dag_Petter_Breivik
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: inn-stabaek-1996
+  direction: in
+  kind: loan
+  club: Stabæk
+  clubId: stabaek
+  date: '1996'
+  sources:
+  - sourceId: aalesunds-fk-quiz-2008-fd43
+    page: '32'
+    fields:
+    - direction
+    - kind
+    - club
+    - date
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Dag_Petter_Breivik
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: inn-stabaek-1997
+  direction: in
+  kind: transfer
+  club: Stabæk
+  clubId: stabaek
+  date: '1997'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Dag_Petter_Breivik
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: ut-spjelkavik-1999
+  direction: out
+  kind: transfer
+  club: Spjelkavik
+  clubId: spjelkavik
+  date: '1999'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Dag_Petter_Breivik
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: ut-stabaek-1994
+  direction: out
+  kind: transfer
+  club: Stabæk
+  clubId: stabaek
+  date: '1994'
+  season: 1995
+  sources:
+  - sourceId: aalesunds-fk-quiz-2008-fd43
+    page: '32'
+    fields:
+    - direction
+    - kind
+    - club
+    - date
+  note: Etter sesongen 1994.

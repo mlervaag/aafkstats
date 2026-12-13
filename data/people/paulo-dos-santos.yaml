@@ -5,40 +5,6 @@ names:
 birthDate: '1973-11-13'
 position: midtbane
 wikidata: Q7155204
-transfers:
-  - id: inn-boston-bulldogs-2002
-    direction: in
-    kind: transfer
-    club: "Boston Bulldogs"
-    date: "2002"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Paulo_Dos_Santos_(Cape_Verdean_footballer)
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
-  - id: ut-haugesund-2006
-    direction: out
-    kind: transfer
-    club: "Haugesund"
-    clubId: fk-haugesund
-    date: "2006"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Paulo_Dos_Santos_(Cape_Verdean_footballer)
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
 - providerId: wikidata
   url: https://www.wikidata.org/wiki/Q7155204
@@ -51,12 +17,6 @@ note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnm
   i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
   ikke av denne personfila.
 sources:
-- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
-  page: '99'
-  fields:
-  - birthDate
-  - position
-  note: Spillerpresentasjonen 2002, lest i faksimile.
 - sourceId: footballsquads-aalesund-2003
   fields:
   - birthDate
@@ -64,7 +24,48 @@ sources:
 - sourceId: footballsquads-aalesund-2005
   fields:
   - squadNumbers
+- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+  page: '99'
+  fields:
+  - birthDate
+  - position
+  note: Spillerpresentasjonen 2002, lest i faksimile.
 transfers:
+- id: inn-boston-bulldogs-2002
+  direction: in
+  kind: transfer
+  club: Boston Bulldogs
+  date: '2002'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Paulo_Dos_Santos_(Cape_Verdean_footballer)
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: ut-haugesund-2006
+  direction: out
+  kind: transfer
+  club: Haugesund
+  clubId: fk-haugesund
+  date: '2006'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Paulo_Dos_Santos_(Cape_Verdean_footballer)
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
 - id: inn-boston-bulldogs-2000
   direction: in
   kind: transfer
