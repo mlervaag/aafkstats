@@ -1114,6 +1114,8 @@ export function loadMatchPlayerLinks(matchId: string): Map<string, string> {
 
 export interface CoachSpell {
   name: string;
+  /** Personsiden, når treneren er koblet til en person. */
+  personId: string | null;
   fromDate: string;
   toDate: string;
   fromSeason: number;
@@ -1266,16 +1268,16 @@ export function loadTransfers(season: number): SeasonTransfer[] {
  * vikarene; de utledede har eksakte datoer og har med hver eneste en, men bare
  * fra 2010.
  */
-export function loadDeclaredCoaches(season: number): { name: string; fromSeason: number; toSeason: number | null }[] {
+export function loadDeclaredCoaches(season: number): { name: string; personId: string | null; fromSeason: number; toSeason: number | null }[] {
   const db = open();
   try {
-    return all<{ name: string; from_season: number; to_season: number | null }>(
+    return all<{ name: string; person_id: string | null; from_season: number; to_season: number | null }>(
       db,
-      `SELECT name, from_season, to_season FROM declared_coach_spells
+      `SELECT name, person_id, from_season, to_season FROM declared_coach_spells
         WHERE from_season <= ? AND (to_season IS NULL OR to_season >= ?)
         ORDER BY from_season`,
       season, season,
-    ).map((row) => ({ name: row.name, fromSeason: row.from_season, toSeason: row.to_season }));
+    ).map((row) => ({ name: row.name, personId: row.person_id, fromSeason: row.from_season, toSeason: row.to_season }));
   } finally {
     db.close();
   }
@@ -1286,15 +1288,16 @@ export function loadSeasonCoaches(season: number): CoachSpell[] {
   const db = open();
   try {
     return all<{
-      name: string; from_date: string; to_date: string;
+      name: string; person_id: string | null; from_date: string; to_date: string;
       from_season: number; to_season: number; matches: number;
     }>(
       db,
-      `SELECT name, from_date, to_date, from_season, to_season, matches
+      `SELECT name, person_id, from_date, to_date, from_season, to_season, matches
          FROM coach_spells WHERE from_season <= ? AND to_season >= ? ORDER BY from_date`,
       season, season,
     ).map((row) => ({
       name: row.name,
+      personId: row.person_id,
       fromDate: row.from_date,
       toDate: row.to_date,
       fromSeason: row.from_season,

@@ -9,13 +9,18 @@ import { formatDayMonth } from "@/lib/date";
  * sted. Perioden er utledet av kampene, ikke av ansettelsesdatoer vi ikke har,
  * så et trenerbytte midt i sesongen kommer fram av seg selv: 2023 har tre.
  */
+/** Navnet lenker til personsiden, der trenerkarrieren står. Før var det en blindvei. */
+function CoachName({ name, personId }: { name: string; personId: string | null }) {
+  return personId ? <a href={`/personer/${personId}`}><strong>{name}</strong></a> : <strong>{name}</strong>;
+}
+
 export function SeasonCoaches({
   coaches,
   declared,
   season,
 }: {
   coaches: CoachSpell[];
-  declared: { name: string; fromSeason: number; toSeason: number | null }[];
+  declared: { name: string; personId: string | null; fromSeason: number; toSeason: number | null }[];
   season: number;
 }) {
   // Faller tilbake på det kilden oppgir når kampene ikke rekker. Den er grovere
@@ -28,7 +33,7 @@ export function SeasonCoaches({
         {declared.map((spell, index) => (
           <span key={spell.name}>
             {index > 0 && ", "}
-            <strong>{spell.name}</strong>
+            <CoachName name={spell.name} personId={spell.personId} />
           </span>
         ))}{" "}
         <span className="coach-declared">oppgitt, ikke utledet av kampene</span>
@@ -54,7 +59,7 @@ export function SeasonCoaches({
       {coaches.map((spell, index) => (
         <span key={`${spell.name}-${spell.fromDate}`}>
           {index > 0 && ", "}
-          <strong>{spell.name}</strong>
+          <CoachName name={spell.name} personId={spell.personId} />
           {coaches.length > 1 && <> ({inSeason(spell)})</>}
         </span>
       ))}

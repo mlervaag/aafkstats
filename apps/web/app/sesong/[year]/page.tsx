@@ -1,4 +1,7 @@
+import Link from "next/link";
 import type { Metadata } from "next";
+import { ERAS, eraOf } from "@/lib/club-history";
+import { RecordMentions } from "@/components/RecordMentions";
 import { notFound } from "next/navigation";
 import { CoverageTag, SeasonCoverageTag, SeasonMeasure } from "@/components/Coverage";
 import { Contributions } from "@/components/Contributions";
@@ -89,6 +92,8 @@ export default async function SeasonPage({ params }: Props) {
   const standings = lead ? loadStandings(lead.competitionId, year) : { table: [], progression: [] };
 
   const { outcome, facts, groups } = overview;
+  const eraId = eraOf(year);
+  const era = ERAS.find((e) => e.id === eraId) ?? null;
   const scorers = showScorers(overview) ? overview.topScorers.slice(0, 10) : [];
   const hasPlayers = scorers.length > 0 || squad.length > 0 || transfers.length > 0;
   const hasSources = seasonSources.length > 0 || sourceResults.length > 0 || lead !== null || contributions.length > 0;
@@ -131,6 +136,15 @@ export default async function SeasonPage({ params }: Props) {
             {keepScores(outcome.sentence)}
           </p>
         ) : null}
+        {/* Hvor året hører hjemme i klubbens historie, og hvilke rekorder det
+            har. Sesongsiden var det eneste stedet en leser så året, og ingen av
+            de to sidene ble nevnt der. */}
+        {era ? (
+          <p className="small muted record-mentions">
+            Kapittel i klubbens historie: <Link href={`/historie#${era.id}`}>{era.title}</Link>
+          </p>
+        ) : null}
+        <RecordMentions path={`/sesong/${year}`} />
         <div className={styles.headerMeta}>
           {/* Merket for året står ved årstallet. Merket ved hver konkurranse
               under sier hva den ene konkurransen har. */}

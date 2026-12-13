@@ -328,6 +328,9 @@ export function PlayerCareer({
                 <ol className={styles.matches}>
                   {list.map((match) => <MatchRow key={match.matchId} match={match} />)}
                 </ol>
+                {/* Kampene er spillerens. Resten av sesongen, tabellen og stallen
+                    står på sesongsiden, som ikke var lenket herfra. */}
+                <p className={styles.seasonLink}><a href={`/sesong/${season}`}>Hele sesongen {season} →</a></p>
               </details>
             );
           })}
