@@ -1,33 +1,45 @@
 providerId: fotmob
 externalId: "5105074"
 matchId: 2026-12-13-sk-brann-aalesunds-fk
-retrievedAt: 2026-11-29
+retrievedAt: 2026-12-13
 adapter: fotmob@5
-payloadHash: sha256:119ddbab66f2c6b647c208e0342b255b150977b868c1069913bc46e03c349e60
+payloadHash: sha256:3c5ae6625670a048e67663485310768a83276c74b2a150a11eb30640ed067f39
 raw:
   externalId: "5105074"
   date: 2026-12-13
   kickoff: 17:00
-  status: scheduled
+  status: FT
   home: Brann
   homeId: "8468"
   away: Aalesund
   awayId: "8404"
+  homeScore: 0
+  awayScore: 2
+  homeHalfTime: 0
+  awayHalfTime: 2
   competition: Eliteserien
   competitionId: "59"
   season: 2026
   round: 30
+  venue: Brann Stadion
+  referee: Usman Aslam
   url: https://www.fotmob.com/matches/aalesund-vs-brann/2cr19k#5105074
 normalized:
   date: 2026-12-13
   kickoff: 17:00
-  status: scheduled
+  status: played
   home.clubId: sk-brann
   away.clubId: aalesunds-fk
+  home.score: 0
+  away.score: 2
+  home.halfTimeScore: 0
+  away.halfTimeScore: 2
   competition.id: eliteserien
   competition.season: 2026
   competition.round: 30
   competition.stage: regular_season
+  venueId: brann-stadion
+  referee.name: Usman Aslam
 fields:
   - date
   - kickoff
@@ -35,5 +47,14 @@ fields:
   - competition
   - home.clubId
   - away.clubId
+  - home.score
+  - away.score
   - competition.round
+  - venueId
+  - referee
+  - home.halfTimeScore
+  - away.halfTimeScore
+  - events
+  - stats
+  - lineups
 warnings: []
