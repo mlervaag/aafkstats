@@ -85,6 +85,16 @@ transfers:
       - sourceId: rekdal-mitt-liv-som-i-2012
         page: "340"
     note: Lånt fra Vålerenga foran 2009 (Rekdal).
+    providers:
+      - providerId: aafk-no
+        url: https://web.archive.org/web/20090220004128/http://aafk.no:80/?menu=617&id=40402
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 20.02.2009. Bare fakta er hentet. Lån til 1. august med opsjon ut sesongen."
   - id: ut-retired-2022
     direction: out
     kind: retired

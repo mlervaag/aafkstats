@@ -23,6 +23,15 @@ transfers:
   date: '2003'
   sources: []
   providers:
+  - providerId: aafk-no
+    url: https://web.archive.org/web/20030128172449/http://www.aafk.no:80/innhold/nyheter.asp?page=1133&item=4016,1&lang=1
+    retrievedAt: 2026-12-13
+    fields:
+      - direction
+      - club
+      - date
+      - kind
+    note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 28.01.2003. Bare fakta er hentet. Meldingen er datert 12.12.2002: treårsavtale."
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Kim_Deinoff
     retrievedAt: 2026-12-13

@@ -24,3 +24,38 @@ sources:
       - squadNumbers
       - birthDate
   - {"sourceId": "footballsquads-aalesund-2008", "fields": ["squadNumbers"]}
+transfers:
+  - id: ut-kontrakt-opphort-2009
+    direction: out
+    kind: released
+    club: null
+    date: "2009-01-20"
+    sources: []
+    providers:
+      - providerId: aafk-no
+        url: https://web.archive.org/web/20090211131849/http://aafk.no:80/default.aspx?menu=617&id=40285
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 11.02.2009. Bare fakta er hentet."
+    note: "Kontrakten ble avsluttet etter avtale; den gikk opprinnelig ut 2009."
+  - id: inn-nk-primorje-2007
+    direction: in
+    kind: transfer
+    club: "NK Primorje"
+    date: "2007-02-09"
+    sources: []
+    providers:
+      - providerId: aafk-no
+        url: https://web.archive.org/web/20070218162238/http://www.aafk.no:80/content.asp?page=1133&item=26262,1&lang=1
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 18.02.2007. Bare fakta er hentet."
+    note: "Treårskontrakt."
