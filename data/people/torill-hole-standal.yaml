@@ -18,6 +18,19 @@ roles:
               verifisert."
           }
       ]
+  - id: nff-forbundsstyret-2004
+    category: board
+    title: Styremedlem
+    body: NFFs forbundsstyre
+    from: "2004"
+    to: null
+    sources:
+      - sourceId: nff-adressebok-2004
+        page: "12"
+        fields:
+          - title
+          - from
+    note: Oppført som styremedlem i forbundsstyret, med Aalesunds FK som klubb.
 sources:
   - sourceId: aalesunds-fk-quiz-2008-fd43
     page: "3"
