@@ -1,0 +1,131 @@
+version: 1
+id: aafk-no-ledelse-2015-2026
+title: "aafk.no og Enhetsregisteret: styrer, trenerteam og utmerkelser 2015–2026"
+profile: generic_publication
+mode: initial
+status: discovered
+scope:
+  years:
+    from: 2015
+    to: 2026
+  sourceIds:
+    - aafk-mjelde-direktor-vikar
+    - aafk-arsmote-2017
+    - aafk-joore-ferdig
+    - aafk-loberto-assistenttrener
+    - aafk-kristoffer-lie-returnerer
+    - aafk-bli-kjent-marius-boe
+    - aafk-eid-assistenttrener-2023
+    - aafk-aaroy-a-lagsteamet
+    - aafk-arsmote-2024
+    - aafk-hatloy-signert-2026
+    - aafk-ny-keepertrener-2024
+    - aafk-rekdal-frigard-2024
+    - aafk-sunde-inn-i-teamet
+    - brreg-roller-aafk-as-2026
+    - wikipedia-karl-oskar-fjortoft
+    - wikipedia-trond-fredriksen
+sourceInventory:
+  - sourceId: aafk-mjelde-direktor-vikar
+    title: Mjelde blir direktør-vikar
+    year: 2016
+    reviewStatus: unknown
+  - sourceId: aafk-arsmote-2017
+    title: Nye styre- og komitémedlemmer i AaFK
+    year: 2017
+    reviewStatus: unknown
+  - sourceId: aafk-joore-ferdig
+    title: Joore ferdig som assistenttrener
+    year: 2018
+    reviewStatus: unknown
+  - sourceId: aafk-loberto-assistenttrener
+    title: Andrea Loberto ny assistenttrener
+    year: 2018
+    reviewStatus: unknown
+  - sourceId: aafk-kristoffer-lie-returnerer
+    title: Kristoffer returnerer
+    year: 2022
+    reviewStatus: unknown
+  - sourceId: aafk-bli-kjent-marius-boe
+    title: Bli bedre kjent med Marius Bøe
+    year: 2023
+    reviewStatus: unknown
+  - sourceId: aafk-eid-assistenttrener-2023
+    title: Sindre Eid blir ny assistenttrener
+    year: 2023
+    reviewStatus: unknown
+  - sourceId: aafk-aaroy-a-lagsteamet
+    title: Aarøy går inn i A-lagsteamet
+    year: 2024
+    reviewStatus: unknown
+  - sourceId: aafk-arsmote-2024
+    title: Oppsummering av årsmøtet
+    year: 2024
+    reviewStatus: unknown
+  - sourceId: aafk-hatloy-signert-2026
+    title: Hatløy har signert ut 2026
+    year: 2024
+    reviewStatus: unknown
+  - sourceId: aafk-ny-keepertrener-2024
+    title: Ny keepertrener på plass
+    year: 2024
+    reviewStatus: unknown
+  - sourceId: aafk-rekdal-frigard-2024
+    title: Rekdal og Frigård signerer ut sesongen
+    year: 2024
+    reviewStatus: unknown
+  - sourceId: aafk-sunde-inn-i-teamet
+    title: Sunde inn i teamet
+    year: 2024
+    reviewStatus: unknown
+  - sourceId: brreg-roller-aafk-as-2026
+    title: Roller i Ålesund Fotball AS, Enhetsregisteret
+    year: 2026
+    reviewStatus: unknown
+  - sourceId: wikipedia-karl-oskar-fjortoft
+    title: Karl Oskar Fjørtoft
+    year: 2026
+    reviewStatus: unknown
+  - sourceId: wikipedia-trond-fredriksen
+    title: Trond Fredriksen
+    year: 2026
+    reviewStatus: unknown
+coverage:
+  mode: pages
+  expected: 0
+  reviewed: 0
+passes:
+  facsimile_review:
+    status: pending
+    findings: 0
+    note: Visuell gjennomgang av samtlige tilgjengelige sider mot faksimile/skann.
+  explicit_results:
+    status: pending
+    findings: 0
+    note: Vurdering og avstemming av kampresultater, motstandere, datoer og mål.
+  people_and_roles:
+    status: pending
+    findings: 0
+    note: Gjennomgang av spillere, trenere, tillitsvalgte, dommere og æresmedlemmer.
+  organization:
+    status: pending
+    findings: 0
+    note: Årsmøter, styresammensetning, utvalg og organisatoriske endringer.
+  retrospectives_and_claims:
+    status: pending
+    findings: 0
+    note: Historiske tilbakeblikk og memoarer (faktum-år skilles fra utgivelsesår).
+  observations:
+    status: pending
+    findings: 0
+    note: Milepæler, anlegg, baner, arrangementer og administrative vedtak.
+reviewMethod:
+  facsimile: required
+review:
+  file: docs/data/reviews/aafk-no-ledelse-2015-2026.md
+findings: []
+unresolved: []
+createdAt: 2026-12-13
+notes:
+  - Initialisert for profil «Generisk historisk publikasjon» med 16 kilder i
+    scope.

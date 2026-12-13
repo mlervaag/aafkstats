@@ -1,0 +1,65 @@
+id: 1969-06-04-skarbovik-aalesunds-fk
+date: 1969-06-04
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1969
+  stage: regular_season
+  round: 1
+home:
+  clubId: skarbovik
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+neutralVenue: false
+referee: Reidar Nilsen
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Arnfinn Gjerde
+  - type: goal
+    team: away
+    player: Per Skotte
+  - type: goal
+    team: away
+    player: Tor Torgersen
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1969-06-05 s. 6
+    url: https://www.nb.no/items/e8138f40eb2551ccfd887504f6aec588?page=5
+    date: 1969-06-05
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e8138f40eb2551ccfd887504f6aec588?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1969-06-05, side 6 («Tre mål på frispark – ÅFK fikk to og SIF ett»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gjelder «gårsdagens kamp» og kaller SIF «heimelaget» mot «2. div.-laget». Arnfinn Gjerde ga SIF ledelsen på frispark etter 5 minutter, og SIF ledet ved pause. Etter pause nikket Skotte inn et frispark fra Rebbestad, og etter halvtimen satte Torgersen inn et indirekte frispark fra 3 meter. Dommer Reidar Nilsen, Herd. Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1969-8d82
+    fields:
+      - date
+      - home.score
+      - away.score
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: NM 1. runde. Medlemsbladet 1969 nr. 2 fører kampen som AaFK–Skarbøvik 2–1 den 4.6, men Sunnmørsposten sier at SIF var hjemmelag; banen er ikke oppgitt.

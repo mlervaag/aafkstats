@@ -97,7 +97,13 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1966-05-20, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
-sources: []
+sources:
+  - sourceId: herd-1932-1982
+    page: "0047"
+    fields:
+      - home.score
+      - away.score
+    note: Boka fører Herds mål på «Bolla» Iversen 2, «Kallen» (Johannessen) og «Laffen» Larsen; arkivet har Engvik, Iversen 2 og Espeseth fra avisreferatet. Ikke endret.
 confidence: confirmed
 conflicts: []
 tags: []

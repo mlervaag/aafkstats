@@ -1,3 +1,5 @@
 id: geir-frigard
 name: Geir Frigård
 sources: [{ sourceId: aafk-ansatte-2026, fields: [] }]
+roles:
+  - {"id": "assistenttrener-2024", "category": "coach", "title": "Assistenttrener", "organizationId": "aafk", "body": "A-laget", "from": "2024-06-30", "to": null, "sources": [{"sourceId": "aafk-rekdal-frigard-2024", "fields": ["title", "from"]}, {"sourceId": "aafk-ansatte-2026", "fields": ["title"]}]}

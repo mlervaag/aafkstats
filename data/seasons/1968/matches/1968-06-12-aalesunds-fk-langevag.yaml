@@ -1,0 +1,65 @@
+id: 1968-06-12-aalesunds-fk-langevag
+date: 1968-06-12
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1968
+  stage: regular_season
+  round: 2
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: langevag
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Robert Iversen
+events:
+  - minute: 30
+    type: goal
+    team: away
+    player: Arne Akre
+  - minute: 37
+    type: goal
+    team: home
+    player: Odd Arne Engvik
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1968-06-13 s. 6
+    url: https://www.nb.no/items/a4569c9600a2f7e016b617f0f0dc0f97?page=5
+    date: 1968-06-13
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a4569c9600a2f7e016b617f0f0dc0f97?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1968-06-13, side 6 («Langevåg holdt ÅFK til 1–1 i tåkehavet – ekstraomgangene uteble, ny kamp må til»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Dommer Robert Iversen lot ordinær tid spille ferdig i tåka, men ekstraomgangene ble ikke spilt. Arne Akre ga Langevåg ledelsen etter halvtimen, og «Odden» Engvik utlignet for heimelaget sju minutter seinere. Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1968-c2b6
+    fields:
+      - home.score
+      - away.score
+      - venueId
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: NM 2. runde på Aksla. Kampen ble spilt ferdig i ordinær tid, men tåka hindret ekstraomganger, så lagene måtte møtes til omkamp i Langevåg.
