@@ -27,6 +27,9 @@ import { getHomeVenues } from "@/lib/venues";
 import { ERAS, MILESTONES, cupEdition, eraOf } from "@/lib/club-history";
 import { getRecordMentions } from "@/lib/record-mentions";
 import { RecordMentionLinks } from "@/components/RecordMentions";
+import { getMatchInsights } from "@aafkstats/query/services/match-insights";
+import { hasInsights, insightRows } from "@/lib/match-insights";
+import { MatchInsightRows } from "@/components/MatchInsights";
 
 /**
  * Alle kampsidene forhåndsgenereres.
@@ -421,6 +424,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
   const recordMentions = getRecordMentions(`/kamp/${match.id}`);
   const cupRun = loadCupRun(match);
   const showCupRun = cupRun.length >= 2;
+  const insights = insightRows(getMatchInsights().get(match.id), match.season);
   // Kampene /historie trekker fram. Tittelen er historiesidens egen, og lenken
   // går til kapitlet kampen står i.
   const milestone = MILESTONES.find((m) => m.kind === "match" && m.id === match.id);
@@ -803,9 +807,10 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         <p className="small muted">{confidenceNote(match.confidence, played)}</p>
       </section>
 
-      {(meetings.previous || meetings.next || sameDay > 0 || recordMentions.length > 0 || milestoneEra || showCupRun) && (
+      {(meetings.previous || meetings.next || sameDay > 0 || recordMentions.length > 0 || milestoneEra || showCupRun || hasInsights(insights)) && (
         <section className="match-context" aria-label="Rundt kampen">
           <dl className="facts">
+            <MatchInsightRows rows={insights} />
             {milestone && milestone.kind === "match" && milestoneEra && (
               <>
                 <dt>Klubbens historie</dt>
