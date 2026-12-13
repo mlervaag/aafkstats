@@ -2,6 +2,7 @@ import type { SourceResult } from "@/lib/archive";
 import { formatDate } from "@/lib/date";
 import { SourceChips, type CitedRef } from "./SourceChips";
 import { publicSourceNote } from "@/lib/source-note";
+import { SourceDisagreement } from "./SourceDisagreement";
 
 export interface UnlinkedHistoricalResult {
   key: string;
@@ -99,15 +100,15 @@ function getDisputeLabel(claims: SourceResult[]): string {
   const dates = new Set(claims.map((c) => c.date).filter((d): d is string => d !== null));
 
   if (dates.size > 1 && scores.size <= 1 && rounds.size <= 1 && statuses.size <= 1) {
-    return "Kildene er uenige om datoen:";
+    return "Kildene er uenige om datoen";
   }
   if (scores.size > 1 && rounds.size <= 1 && dates.size <= 1) {
-    return "Kildene er uenige om resultatet:";
+    return "Kildene er uenige om resultatet";
   }
   if (rounds.size > 1 && scores.size <= 1 && statuses.size <= 1 && dates.size <= 1) {
-    return "Kildene er uenige om runden:";
+    return "Kildene er uenige om runden";
   }
-  return "Kildene er uenige om opplysningene:";
+  return "Kildene er uenige om opplysningene";
 }
 
 export function UnlinkedResults({
@@ -171,38 +172,42 @@ export function UnlinkedResults({
 
           if (item.agreement === "sources_disagree") {
             const disputeLabel = getDisputeLabel(item.claims);
+            // Samme rad som de andre resultatene, med uenigheten sammenfoldet under.
+            // Ulike resultater står side om side i resultatfeltet.
+            const scores = [...new Set(item.claims.map((claim) =>
+              claim.status === "walkover" ? "w.o." : `${claim.aafkScore}–${claim.opponentScore}`))];
             return (
-              <li key={item.key} style={{ display: "grid", gridTemplateColumns: "1fr", gap: "0.5rem" }}>
-                <div style={{ display: "flex", gap: "0.75rem", alignItems: "baseline" }}>
-                  {context}
-                  <strong>{opponentElement}</strong>
-                </div>
-                <div className="notice" style={{ margin: "0.25rem 0" }}>
-                  <p style={{ margin: "0 0 0.4rem", fontWeight: 600 }}>{disputeLabel}</p>
-                  <ul style={{ margin: 0, paddingLeft: "1.2rem", display: "grid", gap: "0.25rem" }}>
-                    {item.claims.map((claim) => {
-                      const scoreText = claim.status === "walkover" ? "w.o." : `${claim.aafkScore}–${claim.opponentScore}`;
-                      const sourceName = titles.get(claim.sourceId) ?? claim.sourceId;
-                      const meta = [
-                        claim.date ? formatDate(claim.date) : null,
-                        claim.round ? `${claim.round}. runde` : null,
-                        claim.replay ? "omkamp" : null,
-                        claim.afterExtraTime ? "ekstraomganger" : null,
-                        claim.note ? publicSourceNote(claim.note) : null,
-                        `s. ${claim.page}`,
-                      ]
-                        .filter(Boolean)
-                        .join(" · ");
-                      return (
-                        <li key={`${claim.sourceId}-${claim.id}`}>
-                          <strong>{scoreText}</strong> ({sourceName}, {meta})
-                        </li>
-                      );
-                    })}
-                  </ul>
-                </div>
+              <li key={item.key}>
+                {context}
+                <strong>{opponentElement}</strong>
+                <span className="source-result-score num">{scores.join(" / ")}</span>
                 <div className="source-result-notes">
                   <SourceChips refs={refs} titles={titles} />
+                  <SourceDisagreement summary={disputeLabel}>
+                    <ul className="conflict-values">
+                      {item.claims.map((claim) => {
+                        const scoreText = claim.status === "walkover" ? "w.o." : `${claim.aafkScore}–${claim.opponentScore}`;
+                        const sourceName = titles.get(claim.sourceId) ?? claim.sourceId;
+                        const meta = [
+                          claim.date ? formatDate(claim.date) : null,
+                          claim.round ? `${claim.round}. runde` : null,
+                          claim.replay ? "omkamp" : null,
+                          claim.afterExtraTime ? "ekstraomganger" : null,
+                          claim.note ? publicSourceNote(claim.note) : null,
+                          `s. ${claim.page}`,
+                        ]
+                          .filter(Boolean)
+                          .join(" · ");
+                        return (
+                          <li key={`${claim.sourceId}-${claim.id}`}>
+                            <strong className="num">{scoreText}</strong>
+                            <span className="muted"> · {sourceName}</span>
+                            <span className="small muted conflict-note">{meta}</span>
+                          </li>
+                        );
+                      })}
+                    </ul>
+                  </SourceDisagreement>
                 </div>
               </li>
             );
