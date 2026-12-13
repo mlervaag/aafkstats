@@ -215,13 +215,22 @@ export function StatRow({ stats }: { stats: Array<OgStat | null | undefined | fa
   );
 }
 
-export type ResultMark = "S" | "U" | "T" | "upcoming";
+/** «S-str»/«T-str»: uavgjort, avgjort på straffer. Tegnes som åpen rute i vinnerens farge, som merket på sidene. */
+export type ResultMark = "S" | "U" | "T" | "S-str" | "T-str" | "upcoming";
 
 const RESULT_COLOR: Record<ResultMark, string> = {
   S: OG.win,
   U: OG.draw,
   T: OG.loss,
+  "S-str": "transparent",
+  "T-str": "transparent",
   upcoming: "transparent",
+};
+
+const RESULT_BORDER: Partial<Record<ResultMark, string>> = {
+  "S-str": OG.win,
+  "T-str": OG.loss,
+  upcoming: OG.line,
 };
 
 /**
@@ -245,7 +254,7 @@ export function ResultStrip({ results, width = 1056 }: { results: ResultMark[]; 
             height: Math.max(cell, 26),
             borderRadius: 3,
             background: RESULT_COLOR[mark],
-            border: mark === "upcoming" ? `2px solid ${OG.line}` : "none",
+            border: RESULT_BORDER[mark] ? `${mark === "upcoming" ? 2 : 3}px solid ${RESULT_BORDER[mark]}` : "none",
           }}
         />
       ))}

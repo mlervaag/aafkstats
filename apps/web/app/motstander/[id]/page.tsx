@@ -4,7 +4,8 @@ import { cache } from "react";
 import { TYPE_LABELS } from "@/components/Coverage";
 import { MatchList } from "@/components/MatchList";
 import { contributionIssueUrl } from "@/lib/contribution-links";
-import { loadOpponent, loadOpponents, type OpponentRecordByType } from "@/lib/archive";
+import { loadOpponent, loadOpponents, type ArchiveMatch, type OpponentRecordByType } from "@/lib/archive";
+import { shootoutFrom, shootoutWords } from "@/lib/score";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbJsonLd } from "@/lib/jsonld";
 import { opponentDescription, opponentTitle, pageMetadata } from "@/lib/metadata";
@@ -80,6 +81,7 @@ export default async function OpponentPage({ params }: Props) {
         <Stat value={summary.losses} label="Tap" />
         <Stat value={`${summary.goalsFor}–${summary.goalsAgainst}`} label="Mål" />
       </div>
+      <ShootoutNote matches={played} />
 
       <RecordByType rows={data.byType} />
 
@@ -113,6 +115,35 @@ export default async function OpponentPage({ params }: Props) {
   );
 }
 
+
+/**
+ * Kamper avgjort på straffer står som uavgjort i tallene over, slik statistikk
+ * føres. Uten denne linja ser det ut som om AaFK aldri slo Brann før 2007,
+ * enda de slo dem ut av NM på straffer i 2002.
+ */
+function ShootoutNote({ matches }: { matches: ArchiveMatch[] }) {
+  const shootouts = matches
+    .filter((m) => shootoutFrom(m) !== null)
+    .sort((a, b) => a.date.localeCompare(b.date));
+  if (shootouts.length === 0) return null;
+  return (
+    <p className="small muted">
+      {shootouts.length === 1 ? "Kampen" : "Kampene"} avgjort på straffer står som uavgjort i tallene:{" "}
+      {shootouts.map((m, i) => (
+        <span key={m.matchId}>
+          {i > 0 ? ", " : ""}
+          <a href={m.url}>{competitionShort(m.competition)} {m.date.slice(0, 4)}</a>
+          {" "}(AaFK {shootoutWords(shootoutFrom(m))})
+        </span>
+      ))}.
+    </p>
+  );
+}
+
+/** «NM» i stedet for «Norgesmesterskapet» i en løpende linje. */
+function competitionShort(name: string): string {
+  return name === "Norgesmesterskapet" ? "NM" : name;
+}
 
 /** Samme rekkefølge som sesongsidene: det som teller mest, først. */
 const TYPE_ORDER = ["league", "national_cup", "european", "playoff", "friendly"];

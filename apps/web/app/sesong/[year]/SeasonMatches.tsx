@@ -2,6 +2,8 @@
 
 import { useState } from "react";
 import styles from "./Season.module.css";
+import { ResultBadge } from "@/components/ResultBadge";
+import type { Shootout } from "@/lib/score";
 
 /**
  * Én kamp slik lista viser den, ferdig formatert på serveren.
@@ -18,6 +20,8 @@ export interface MatchLine {
   month: string;
   monthLabel: string;
   result: "S" | "U" | "T" | null;
+  /** Avgjort på straffer. Resultatet står som uavgjort i tellingen. */
+  shootout: Shootout;
   upcoming: boolean;
   isHome: boolean;
   opponent: string;
@@ -110,7 +114,7 @@ function MatchRow({ match }: { match: MatchLine }) {
       <a className={styles.match} href={match.url}>
         <span className={styles.matchTeams}>
           {match.result
-            ? <span className={`result-badge result-${match.result}`}>{match.result}</span>
+            ? <ResultBadge result={match.result} shootout={match.shootout} />
             : <span className="result-badge result-upcoming" aria-hidden="true">·</span>}
           <span>
             <span>
@@ -143,5 +147,8 @@ function tallyText(rows: MatchLine[]): string {
   const played = rows.filter((r) => r.result !== null);
   if (played.length === 0) return "";
   const count = (r: string) => played.filter((m) => m.result === r).length;
-  return `${count("S")} S · ${count("U")} U · ${count("T")} T`;
+  // Straffekampene står som U i tellingen, men med åpent S- eller T-merke i
+  // lista. Uten forklaringen ser lista ut til å ha én seier mer enn tallet.
+  const shootouts = played.filter((m) => m.shootout !== null).length;
+  return `${count("S")} S · ${count("U")} U${shootouts > 0 ? ` (${shootouts} avgjort på straffer)` : ""} · ${count("T")} T`;
 }

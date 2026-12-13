@@ -4,7 +4,8 @@ import { useDeferredValue, useEffect, useState } from "react";
 import type { SearchMatch, SearchObservation, SearchPerson, SearchSource } from "@/lib/search";
 import { trackEvent } from "@/lib/analytics";
 import { formatDateShort, formatObservationDate } from "@/lib/date";
-import { readableScore } from "@/lib/score";
+import { readableScore, shootoutFrom } from "@/lib/score";
+import { ResultBadge } from "./ResultBadge";
 
 export interface DirectSearchData {
   matches: SearchMatch[];
@@ -232,7 +233,7 @@ function MatchResult({ match, position }: { match: SearchMatch; position: number
         <span className="num muted">{formatDateShort(match.date)}</span>
         <span className="result-opponent">
           {match.result
-            ? <span className={`result-badge result-${match.result}`}>{match.result}</span>
+            ? <ResultBadge result={match.result} shootout={shootoutFrom(match)} />
             : upcoming
               ? <span className="result-badge result-upcoming" aria-hidden="true">·</span>
               : null}
