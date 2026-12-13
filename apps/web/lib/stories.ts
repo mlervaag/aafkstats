@@ -42,6 +42,8 @@ const blockSchema = z.discriminatedUnion("type", [
     caption: z.string().min(1),
     matchIds: z.array(z.string().min(1)).min(1),
     attendance: z.boolean().optional(),
+    /** Spillere som får hver sin målkolonne, med sum nederst. */
+    scorers: z.array(z.string().min(1)).max(3).optional(),
   }).strict(),
   /** To eller flere rekker kamper side om side: kamper, S–U–T, mål. */
   z.object({
@@ -106,6 +108,24 @@ const checkSchema = z.discriminatedUnion("kind", [
   z.object({
     kind: z.literal("averageAttendance"), claim: z.string(), matchIds: z.array(z.string()).min(1),
     min: z.number().optional(), max: z.number().optional(),
+  }).strict(),
+  /** Seriemål for én spiller i én sesong, slik hendelsene i arkivet teller dem. */
+  z.object({
+    kind: z.literal("seasonGoals"), claim: z.string(), personId: z.string(), season: z.number().int(), goals: z.number().int(),
+  }).strict(),
+  /** Antall seriekamper i en sesong der alle spillerne i `personIds` scoret. */
+  z.object({
+    kind: z.literal("scoredTogether"), claim: z.string(), personIds: z.array(z.string()).min(2), season: z.number().int(), matches: z.number().int(),
+  }).strict(),
+  /** Ingen annen spiller har flere seriemål i én sesong fra `from` (utenom `except`) enn `max`. */
+  z.object({
+    kind: z.literal("bestSeasonGoals"), claim: z.string(), from: z.number().int(), to: z.number().int().optional(),
+    except: z.number().int(), max: z.number().int(),
+  }).strict(),
+  /** Lagets mål i serien en sesong. `rank` 1 betyr flest i arkivet. */
+  z.object({
+    kind: z.literal("seasonLeagueGoals"), claim: z.string(), season: z.number().int(), goalsFor: z.number().int(),
+    goalsAgainst: z.number().int().optional(), rank: z.number().int().optional(),
   }).strict(),
   z.object({
     kind: z.literal("noLossAfter"), claim: z.string(), season: z.number().int(), after: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
@@ -190,7 +210,7 @@ export function storyReferences(story: Story) {
   const observations = new Set<string>();
   const sources = new Set<string>();
   for (const block of story.blocks) {
-    if (block.type === "matches") block.matchIds.forEach((id) => matches.add(id));
+    if (block.type === "matches") { block.matchIds.forEach((id) => matches.add(id)); block.scorers?.forEach((id) => people.add(id)); }
     if (block.type === "compare") block.rows.forEach((row) => row.matchIds.forEach((id) => matches.add(id)));
     if (block.type === "player") people.add(block.personId);
     if (block.type === "attendance") block.highlight?.forEach((h) => { if (typeof h === "string") matches.add(h); });
@@ -201,6 +221,7 @@ export function storyReferences(story: Story) {
     if ("match" in check) matches.add(check.match);
     if ("matchIds" in check) check.matchIds.forEach((id) => matches.add(id));
     if ("personId" in check) people.add(check.personId);
+    if ("personIds" in check) check.personIds.forEach((id) => people.add(id));
   }
   return { matches: [...matches], people: [...people], observations: [...observations], sources: [...sources] };
 }
@@ -249,6 +270,23 @@ export function loadStoryMatches(db: DatabaseSync, ids: string[]): StoryMatch[] 
       wonOnPenalties: row.won_on_penalties === null ? null : row.won_on_penalties === 1, attendance: row.attendance,
     }] : [];
   });
+}
+
+/** Mål per kamp for hver spiller (kamp → person → antall). */
+export function loadScorerGoals(db: DatabaseSync, matchIds: string[], personIds: string[]): Map<string, Map<string, number>> {
+  const result = new Map<string, Map<string, number>>();
+  if (matchIds.length === 0 || personIds.length === 0) return result;
+  const rows = db.prepare(
+    `SELECT match_id, person_id, count(*) AS n FROM match_events
+      WHERE team = 'aafk' AND event_type IN ('goal','penalty_goal')
+        AND match_id IN (${matchIds.map(() => "?").join(",")}) AND person_id IN (${personIds.map(() => "?").join(",")})
+      GROUP BY match_id, person_id`,
+  ).all(...matchIds, ...personIds) as { match_id: string; person_id: string; n: number }[];
+  for (const row of rows) {
+    if (!result.has(row.match_id)) result.set(row.match_id, new Map());
+    result.get(row.match_id)!.set(row.person_id, row.n);
+  }
+  return result;
 }
 
 export interface MatchTotals { played: number; wins: number; draws: number; losses: number; goalsFor: number; goalsAgainst: number }
@@ -364,6 +402,49 @@ export function runChecks(db: DatabaseSync, story: Story, playerTotals: PlayerTo
         if (matches.length !== check.matchIds.length) { fail(check, "at noen av kampene mangler tilskuertall"); break; }
         const average = matches.reduce((sum, m) => sum + m.attendance!, 0) / matches.length;
         if ((check.min !== undefined && average < check.min) || (check.max !== undefined && average > check.max)) fail(check, `snitt ${Math.round(average)}`);
+        break;
+      }
+      case "seasonGoals": {
+        const row = db.prepare(
+          `SELECT count(*) AS n FROM match_events e JOIN matches m USING (match_id)
+            WHERE e.person_id = ? AND m.season = ? AND m.competition_type = 'league' AND e.team = 'aafk'
+              AND e.event_type IN ('goal','penalty_goal')`,
+        ).get(check.personId, check.season) as { n: number };
+        if (row.n !== check.goals) fail(check, `${row.n} seriemål`);
+        break;
+      }
+      case "scoredTogether": {
+        const row = db.prepare(
+          `SELECT count(*) AS n FROM (
+             SELECT e.match_id FROM match_events e JOIN matches m USING (match_id)
+              WHERE m.season = ? AND m.competition_type = 'league' AND e.team = 'aafk'
+                AND e.event_type IN ('goal','penalty_goal') AND e.person_id IN (${check.personIds.map(() => "?").join(",")})
+              GROUP BY e.match_id HAVING count(DISTINCT e.person_id) = ?)`,
+        ).get(check.season, ...check.personIds, check.personIds.length) as { n: number };
+        if (row.n !== check.matches) fail(check, `${row.n} kamper`);
+        break;
+      }
+      case "bestSeasonGoals": {
+        const row = db.prepare(
+          `SELECT m.season, e.person_id, count(*) AS n FROM match_events e JOIN matches m USING (match_id)
+            WHERE m.season >= ? AND m.season <= ? AND m.season <> ? AND m.competition_type = 'league' AND e.team = 'aafk'
+              AND e.event_type IN ('goal','penalty_goal') AND e.person_id IS NOT NULL
+            GROUP BY m.season, e.person_id ORDER BY n DESC LIMIT 1`,
+        ).get(check.from, check.to ?? 9999, check.except) as { season: number; person_id: string; n: number } | undefined;
+        if (row && row.n > check.max) fail(check, `${row.person_id} med ${row.n} i ${row.season}`);
+        break;
+      }
+      case "seasonLeagueGoals": {
+        const rows = db.prepare(
+          `SELECT season, sum(aafk_score) AS gf, sum(opponent_score) AS ga FROM matches
+            WHERE competition_type = 'league' GROUP BY season ORDER BY gf DESC`,
+        ).all() as { season: number; gf: number; ga: number }[];
+        const index = rows.findIndex((r) => r.season === check.season);
+        const row = rows[index];
+        if (!row) { fail(check, "ingen seriekamper"); break; }
+        if (row.gf !== check.goalsFor) fail(check, `${row.gf} mål for`);
+        if (check.goalsAgainst !== undefined && row.ga !== check.goalsAgainst) fail(check, `${row.ga} mål imot`);
+        if (check.rank !== undefined && index + 1 !== check.rank) fail(check, `plass ${index + 1} blant sesongene`);
         break;
       }
       case "noLossAfter": {

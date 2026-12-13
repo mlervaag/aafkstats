@@ -7,7 +7,7 @@ import { formatDayMonth } from "@/lib/date";
 import { playedSeasonSpan, totals } from "@/lib/player-career";
 import { shootoutFrom } from "@/lib/score";
 import {
-  loadHomeMatches, loadSeasonAttendance, loadStoryMatches, matchTotals, parseInline,
+  loadHomeMatches, loadScorerGoals, loadSeasonAttendance, loadStoryMatches, matchTotals, parseInline,
   type SeasonAttendance, type StoryBlock, type StoryMatch,
 } from "@/lib/stories";
 import styles from "./Stories.module.css";
@@ -38,6 +38,8 @@ export function citedRefs(block: StoryBlock, observationSources: Map<string, Cit
 /** Det en blokk trenger fra arkivet, hentet før siden tegnes. */
 export interface BlockData {
   matches?: StoryMatch[];
+  /** Målkolonnene: navn (etternavn) og mål per kamp. */
+  scorers?: { id: string; label: string; goals: Record<string, number> }[];
   rows?: { label: string; matches: StoryMatch[] }[];
   player?: { name: string; played: number; goals: number; seasons: number; span: { first: number; last: number } | null };
   seasons?: SeasonAttendance[];
@@ -53,7 +55,17 @@ export interface BlockData {
 export function resolveBlocks(db: DatabaseSync, blocks: StoryBlock[]): BlockData[] {
   return blocks.map((block) => {
     switch (block.type) {
-      case "matches": return { matches: loadStoryMatches(db, block.matchIds) };
+      case "matches": {
+        const scorerGoals = loadScorerGoals(db, block.matchIds, block.scorers ?? []);
+        const scorers = (block.scorers ?? []).map((id) => {
+          const person = db.prepare("SELECT name FROM core_people WHERE id = ?").get(id) as { name: string } | undefined;
+          const name = person?.name ?? id;
+          const goals: Record<string, number> = {};
+          for (const matchId of block.matchIds) goals[matchId] = scorerGoals.get(matchId)?.get(id) ?? 0;
+          return { id, label: name.split(" ").at(-1)!, goals };
+        });
+        return { matches: loadStoryMatches(db, block.matchIds), scorers };
+      }
       case "compare": return { rows: block.rows.map((row) => ({ label: row.label, matches: loadStoryMatches(db, row.matchIds) })) };
       case "player": {
         const matches = getPlayerMatches({ personId: block.personId });
@@ -97,7 +109,7 @@ export function StoryBlockView({ block, data, observationSources, titles }: {
       );
     }
     case "matches":
-      return <MatchTable caption={block.caption} matches={data.matches ?? []} attendance={block.attendance ?? false} />;
+      return <MatchTable caption={block.caption} matches={data.matches ?? []} attendance={block.attendance ?? false} scorers={data.scorers ?? []} />;
     case "compare":
       return <CompareTable caption={block.caption} rows={data.rows ?? []} />;
     case "player":
@@ -119,7 +131,9 @@ function where(match: StoryMatch) {
   return match.isHome ? "hjemme" : "borte";
 }
 
-function MatchTable({ caption, matches, attendance }: { caption: string; matches: StoryMatch[]; attendance: boolean }) {
+function MatchTable({ caption, matches, attendance, scorers }: {
+  caption: string; matches: StoryMatch[]; attendance: boolean; scorers: NonNullable<BlockData["scorers"]>;
+}) {
   const t = matchTotals(matches);
   return (
     <figure className={styles.figure}>
@@ -131,6 +145,7 @@ function MatchTable({ caption, matches, attendance }: { caption: string; matches
               <th scope="col">Dato</th>
               <th scope="col">Motstander</th>
               <th scope="col" className={styles.num}><span className={styles.wide}>Resultat</span><span className={styles.narrow}>Res.</span></th>
+              {scorers.map((p) => <th key={p.id} scope="col" className={styles.num}><Link href={`/personer/${p.id}`}><span className={styles.wide}>{p.label}</span><abbr className={styles.narrow} title={p.label}>{p.label.slice(0, 3)}.</abbr></Link></th>)}
               {attendance && <th scope="col" className={styles.num}><span className={styles.wide}>Tilskuere</span><span className={styles.narrow}>Tilsk.</span></th>}
             </tr>
           </thead>
@@ -154,6 +169,7 @@ function MatchTable({ caption, matches, attendance }: { caption: string; matches
                     {m.aafkScore}–{m.opponentScore}
                   </span>
                 </td>
+                {scorers.map((p) => <td key={p.id} className={`${styles.num} ${p.goals[m.id] ? "" : styles.zero}`}>{p.goals[m.id] || "·"}</td>)}
                 {attendance && <td className={styles.num}>{m.attendance === null ? "–" : count(m.attendance)}</td>}
               </tr>
             ))}
@@ -164,6 +180,7 @@ function MatchTable({ caption, matches, attendance }: { caption: string; matches
                 {t.played} kamper: {t.wins} seire, {t.draws} uavgjort, {t.losses} tap
               </th>
               <td className={styles.num}>{t.goalsFor}–{t.goalsAgainst}</td>
+              {scorers.map((p) => <td key={p.id} className={styles.num}>{Object.values(p.goals).reduce((a, b) => a + b, 0)}</td>)}
               {attendance && <td />}
             </tr>
           </tfoot>
