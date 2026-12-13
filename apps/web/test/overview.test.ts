@@ -250,7 +250,7 @@ describe("personregisteret", () => {
   it("holder oppgitte trenerperioder atskilt fra de utledede", () => {
     // Den utledede har eksakte datoer fra kampene; den oppgitte bare årstall.
     const declared = loadDeclaredCoaches(2014);
-    expect(declared).toEqual([{ name: "Jan Jönsson", fromSeason: 2013, toSeason: 2014 }]);
+    expect(declared).toEqual([{ name: "Jan Jönsson", personId: expect.any(String), fromSeason: 2013, toSeason: 2014 }]);
     expect(loadSeasonCoaches(2014)).toEqual([]);
   });
 

@@ -171,6 +171,7 @@ export function CoachMatchLog({ matches, prefix = "" }: { matches: CoachMatch[];
                 </li>
               ))}
             </ol>
+            <p className={styles.seasonLink}><a href={`/sesong/${season}`}>Hele sesongen {season} →</a></p>
           </details>
         );
       })}

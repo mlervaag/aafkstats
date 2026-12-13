@@ -24,6 +24,9 @@ import { resolveRetiredMatchId } from "@/lib/retired-match";
 import { ShareButton } from "@/components/ShareButton";
 import { dayPath } from "@/lib/day-path";
 import { getHomeVenues } from "@/lib/venues";
+import { ERAS, MILESTONES, eraOf } from "@/lib/club-history";
+import { getRecordMentions } from "@/lib/record-mentions";
+import { RecordMentionLinks } from "@/components/RecordMentions";
 
 /**
  * Alle kampsidene forhåndsgenereres.
@@ -376,6 +379,11 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
   const meetings = loadMeetings(match);
   const sameDay = loadSameDayCount(match);
   const coach = loadCoach(match.id);
+  const recordMentions = getRecordMentions(`/kamp/${match.id}`);
+  // Kampene /historie trekker fram. Tittelen er historiesidens egen, og lenken
+  // går til kapitlet kampen står i.
+  const milestone = MILESTONES.find((m) => m.kind === "match" && m.id === match.id);
+  const milestoneEra = milestone ? ERAS.find((e) => e.id === eraOf(Number(match.match_date.slice(0, 4)))) : undefined;
   const homeVenue = match.venue_id && getHomeVenues().some((venue) => venue.id === match.venue_id) ? match.venue_id : null;
   const contributions = loadContributions(match.id, "match");
   // Observasjonene har pekt på kamper siden PR 142, men ingen side viste dem.
@@ -754,9 +762,21 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         <p className="small muted">{confidenceNote(match.confidence, played)}</p>
       </section>
 
-      {(meetings.previous || meetings.next || sameDay > 0) && (
+      {(meetings.previous || meetings.next || sameDay > 0 || recordMentions.length > 0 || milestoneEra) && (
         <section className="match-context" aria-label="Rundt kampen">
           <dl className="facts">
+            {milestone && milestone.kind === "match" && milestoneEra && (
+              <>
+                <dt>Klubbens historie</dt>
+                <dd><Link href={`/historie#${milestoneEra.id}`}>{milestone.title}</Link><span className="muted"> · {milestoneEra.title}</span></dd>
+              </>
+            )}
+            {recordMentions.length > 0 && (
+              <>
+                <dt>Rekordlista</dt>
+                <dd><RecordMentionLinks path={`/kamp/${match.id}`} /></dd>
+              </>
+            )}
             {(meetings.previous || meetings.next) && (
               <>
                 <dt>Mot {match.opponent_name}</dt>

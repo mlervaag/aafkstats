@@ -38,6 +38,7 @@ import {
 } from "@aafkstats/query/services/coach-matches";
 import { ShareButton } from "@/components/ShareButton";
 import { getPlayerIntro } from "@/lib/player-register";
+import { RecordMentions } from "@/components/RecordMentions";
 
 const POSITION_LABELS: Record<string, string> = { keeper: "Keeper", forsvar: "Forsvar", midtbane: "Midtbane", angrep: "Angrep" };
 
@@ -214,6 +215,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
         </div>
       </header>
       <PlayerIntro sentences={getPlayerIntro(id, person.position)} />
+      <RecordMentions path={`/personer/${id}`} />
 
       {matches.length > 0 ? (
         <>
@@ -654,6 +656,7 @@ function DerivedPlayerPage({ player }: { player: DerivedPlayer }) {
         </div>
       </header>
       <PlayerIntro sentences={getPlayerIntro(player.id)} />
+      <RecordMentions path={`/personer/${player.id}`} />
 
       <PlayerCareer name={player.name} matches={matches} personPath={`/personer/${player.id}`} />
       <PlayerPartners
