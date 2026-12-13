@@ -147,6 +147,7 @@ data/
 │   └── rsssf/      <ekstern-id>.yaml        Hva kilden sa, før normalisering
 ├── harvests/       <batch-id>.yaml          Batchmanifest for en innhøstingsrunde
 ├── source-pages/   <kilde-id>.yaml          Sideregister: hva som står hvor, og hva det er lest for
+├── squads/         <sesong>-<kilde>.yaml    Stallister slik en publikasjon oppgir dem
 ├── discovery/                               Kø, gjennomganger og lesinger for kildeløypene
 │   └── facsimile-readings/<avis>-<år>.yaml  Faktabokser lest for hånd i NBs faksimile
 ├── preservation-exceptions.yaml             Godkjente unntak fra additivitetsvernet
@@ -1003,6 +1004,25 @@ birthPlace: Ålesund
 providers:
   - { providerId: wikidata, url: "https://www.wikidata.org/wiki/Q…", retrievedAt: "2026-12-13", fields: [birthDate, birthPlace] }
 ```
+
+### Stallister fra kildene
+
+`data/squads/<id>.yaml` er en stall slik en samtidig publikasjon oppgir den. `id` begynner
+med sesongen. `name` er kildens skrivemåte og står alltid; `personId` settes når
+spilleren er identifisert.
+
+```yaml
+id: 2006-nff-adressebok-2006
+season: 2006
+date: "2006-04-01"
+title: AaFKs spillerstall pr. 1. april 2006
+sources: [{ sourceId: nff-adressebok-2006, page: "128" }]
+players:
+  - { name: Rune Sunde, personId: rune-sunde, number: 9, position: angrep }
+```
+
+Lista er ikke bevis for at noen spilte, og et år kan ha flere lister. Viewet heter
+`declared_squads`, og sesongsiden viser lista under kampene.
 
 ### Tall fra kildene
 
