@@ -1,0 +1,163 @@
+/*
+ * Historiene er lesetekst. Uttrykket følger /historie: hårstreker, ingen
+ * skygger, serif i overskriftene, oransje bare som aksent. Teksten står i én
+ * lesbar spalte; tabeller og søyler får samme bredde og står som figurer i
+ * teksten, ikke som kort.
+ */
+
+.story,
+.index { max-width: 46rem; }
+
+.intro { margin-bottom: 2.5rem; }
+
+.body { display: flow-root; }
+
+.heading {
+  margin: 2.75rem 0 0.9rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--text);
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.4vw, 1.6rem);
+  line-height: 1.25;
+}
+
+.paragraph { margin: 0 0 1.4rem; }
+.paragraph p { margin: 0; line-height: 1.7; }
+.cited { margin-top: 0.1rem; }
+
+/* Tolkningen skilles fra faktaavsnittene med form, ikke farge: en egen etikett
+ * og spørsmålet i serif, mellom to hårstreker. */
+.question {
+  margin: 2.5rem 0 1.5rem;
+  padding: 1.1rem 0 1.2rem;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+.question p { margin: 0.6rem 0 0; line-height: 1.7; }
+.questionLabel {
+  margin: 0 !important;
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.questionText {
+  font-family: var(--font-display);
+  font-size: clamp(1.2rem, 2.2vw, 1.4rem);
+  line-height: 1.35 !important;
+  font-style: italic;
+}
+
+/* Figurene: tabeller og søyler i teksten. */
+.figure { margin: 1.6rem 0 1.8rem; }
+.caption {
+  margin: 0 0 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.matchTable { font-variant-numeric: tabular-nums; font-size: 0.9rem; }
+.matchTable th,
+.matchTable td { padding: 0.5rem 0.6rem; }
+.matchTable th:first-child,
+.matchTable td:first-child { padding-left: 0; }
+.matchTable tbody th[scope="row"] { font-weight: 450; }
+.matchTable tfoot th,
+.matchTable tfoot td { border-bottom: 0; border-top: 1px solid var(--text); font-weight: 600; }
+.num { text-align: right !important; }
+.date { color: var(--muted); }
+.where { color: var(--muted); font-size: 0.8rem; margin-left: 0.25rem; }
+.score { display: inline-flex; align-items: center; gap: 0.45rem; justify-content: flex-end; }
+
+/* Spilleren: navn og årstall, så tre tall på én linje. */
+.player {
+  margin: 1.6rem 0 1.8rem;
+  padding: 1rem 0;
+  border-top: 1px solid var(--text);
+  border-bottom: 1px solid var(--border);
+}
+.player figcaption { display: flex; align-items: baseline; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+.playerName { font-family: var(--font-display); font-size: 1.25rem; font-weight: 700; }
+.playerSpan { font-family: var(--font-mono); font-size: 0.85rem; color: var(--accent-ink); }
+.playerFacts { display: flex; gap: 2.5rem; margin: 0.8rem 0 0; }
+.playerFacts dt {
+  font-size: 0.7rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+.playerFacts dd {
+  margin: 0.15rem 0 0;
+  font-family: var(--font-display);
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1;
+  font-variant-numeric: lining-nums tabular-nums;
+}
+.playerNote { margin: 0.8rem 0 0; color: var(--muted); font-size: 0.9rem; }
+
+/* Søylene: etikett, søyle, tall. Den markerte raden har aksentfarge, resten er dempet. */
+.bars { margin: 0; padding: 0; list-style: none; }
+.bars li {
+  display: grid;
+  grid-template-columns: minmax(7rem, 13rem) minmax(0, 1fr) 4.5rem;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.28rem 0;
+  font-size: 0.85rem;
+  font-variant-numeric: tabular-nums;
+}
+.barLabel { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.barLabel a { color: var(--text); text-decoration: none; }
+.barLabel a:hover { text-decoration: underline; }
+.barOpponent { color: var(--muted); }
+.barTrack { display: block; height: 0.6rem; }
+.bar {
+  display: block;
+  height: 100%;
+  min-width: 2px;
+  border-radius: 0 4px 4px 0;
+  background: color-mix(in srgb, var(--muted) 45%, transparent);
+}
+.barValue { text-align: right; color: var(--muted); }
+.barHighlight .bar { background: var(--accent); }
+.barHighlight .barValue,
+.barHighlight .barLabel a { color: var(--text); font-weight: 600; }
+
+/* Avslutningen: grenser, kilder og forslag. */
+.endSection {
+  margin-top: 3rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--border);
+}
+.endSection h2 { font-size: 1.15rem; margin: 0 0 0.6rem; }
+.endSection p { line-height: 1.65; }
+.endSection ul { padding-left: 1.1rem; line-height: 1.65; }
+.endSection li + li { margin-top: 0.4rem; }
+
+/* Lista over historier: en innholdsfortegnelse, ikke et rutenett av kort. */
+.list { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--text); }
+.list li { padding: 1.2rem 0 1.3rem; border-bottom: 1px solid var(--border); }
+.list h2 { margin: 0.2rem 0 0.4rem; font-family: var(--font-display); font-size: clamp(1.3rem, 2.4vw, 1.55rem); }
+.list h2 a { color: var(--text); text-decoration: none; }
+.list h2 a:hover { text-decoration: underline; }
+.list p { margin: 0; line-height: 1.6; }
+.listPeriod { font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-ink); }
+
+.narrow { display: none; }
+.where abbr { text-decoration: none; }
+
+@media (max-width: 600px) {
+  .wide,
+  .wideCell { display: none; }
+  .narrow { display: inline; }
+  .matchTable tfoot th { white-space: normal; }
+  .bars li { grid-template-columns: minmax(6rem, 9.5rem) minmax(0, 1fr) 3.75rem; gap: 0.5rem; font-size: 0.8rem; }
+  .playerFacts { gap: 1.75rem; }
+  .playerFacts dd { font-size: 1.6rem; }
+  .matchTable th,
+  .matchTable td { padding: 0.45rem 0.4rem; }
+}

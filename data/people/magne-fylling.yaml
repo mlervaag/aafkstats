@@ -16,6 +16,8 @@ matchEvents:
     name: "Fylling"
     basis: "Eneste Fylling i klubben 1967; kjent med fullt navn 1959, 1961, 1967 og 1968"
 reportedTotals:
+  - { metric: appearances, value: 21, scope: all_matches, from: 1968, to: 1968, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1968-6ec3, page: "5", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (31 kamper i 1968, 14 av dem seriekamper)." }
+  - { metric: goals, value: 4, scope: all_matches, from: 1968, to: 1968, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1968-6ec3, page: "5", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (31 kamper i 1968, 14 av dem seriekamper). Målene i tabellen summerer til 75 av lagets 76." }
   - { metric: appearances, value: 29, scope: all_matches, from: 1967, to: 1967, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1967-bebf, page: "5", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (35 kamper i 1967)." }
   - { metric: goals, value: 11, scope: all_matches, from: 1967, to: 1967, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1967-bebf, page: "5", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (35 kamper i 1967)." }
 providers:
