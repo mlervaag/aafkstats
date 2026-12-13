@@ -786,6 +786,9 @@ th { font-weight: 600; }
 .facts dd { padding: 0.5rem 0; border-bottom: 1px solid var(--border); }
 .facts dt { color: var(--muted); }
 .facts dd { margin: 0; }
+/* Flere milepæler i samme kamp: én per linje, ikke en lang rekke. */
+.match-insight-line { display: block; }
+.match-insight-line + .match-insight-line { margin-top: 0.25rem; }
 .timeline {
   list-style: none;
   padding: 0;

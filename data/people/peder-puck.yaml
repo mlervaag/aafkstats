@@ -8,7 +8,12 @@ roles:
     from: "1935"
     to: "1935"
     sources:
-      - { sourceId: nff-arbok-1935, page: "14 (trykt; digital side 32)", fields: [title, from, to] }
+      - sourceId: nff-arbok-1935
+        page: 14 (trykt; digital side 32)
+        fields:
+          - title
+          - from
+          - to
     note: Dette er et dokumentert NFF-oppdrag, ikke et nytt AaFK-styreverv.
   - id: oppmann-1932
     category: sporting_staff
@@ -21,8 +26,7 @@ roles:
         fields:
           - title
           - from
-        note: "Lest maskinelt fra fulltekstsøkets kontekst (regel: name_then_year).
-          Manuelt verifisert."
+        note: "Lest maskinelt fra fulltekstsøkets kontekst (regel: name_then_year). Manuelt verifisert."
       - sourceId: medlemsblad-for-aalesunds-fotb-1954-192b
         page: "6"
         fields:
@@ -43,7 +47,7 @@ roles:
         note: "Lest maskinelt fra spalte 3 på siden (regel: name_then_year)."
       - sourceId: vi-er-75-ar-1989-aff6
         page: "8"
-        fields: &a3
+        fields: &id003
           - title
           - from
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
@@ -54,8 +58,13 @@ roles:
           - from
           - to
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+        fields:
+          - title
+          - from
+        note: Lista «Klubbens oppmenn», skann 5. Kontrollert mot faksimile 13.12.2026.
+    note: "Kontrollert på nytt 13.12.2026 mot sida i kilden. 80-årsboka: oppmann 1932–33/50."
   - id: styreleder-1945
     category: board
     title: Styreleder
@@ -68,10 +77,15 @@ roles:
           - title
           - from
           - to
-        note: "Lest maskinelt fra spalte 3 på siden (regel: name_then_year). Manuelt
-          verifisert."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
+        note: "Lest maskinelt fra spalte 3 på siden (regel: name_then_year). Manuelt verifisert."
+      - sourceId: tango-siden-1914-2013-806b
+        page: "346"
+        fields:
+          - title
+          - from
+          - to
+        note: Lista «Styreledere», skann 346 (trykt s. 348). Lest fra OCR 13.12.2026.
+    note: "Kontrollert på nytt 13.12.2026 mot sida i kilden. Styreledere i Tango: Peder Puck 1938–1941 og 1945–1946."
   - id: varaformann-1946
     category: board
     title: Varaformann
@@ -103,8 +117,7 @@ roles:
         fields:
           - title
           - from
-        note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year). Manuelt
-          verifisert."
+        note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year). Manuelt verifisert."
       - sourceId: aalesunds-fotballklubb-1914-50-1964-3815
         page: "81"
         fields:
@@ -129,8 +142,7 @@ roles:
           - title
           - from
           - to
-        note: "Lest maskinelt fra spalte 3 på siden (regel: name_then_year). Manuelt
-          verifisert."
+        note: "Lest maskinelt fra spalte 3 på siden (regel: name_then_year). Manuelt verifisert."
       - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
         page: "27"
         fields:
@@ -156,13 +168,13 @@ roles:
           - title
       - sourceId: medlemsblad-for-aalesunds-fotb-1954-cd1c
         page: "74"
-        fields: &a1
+        fields: &id001
           - title
           - from
         note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year)."
       - sourceId: vi-er-75-ar-1989-aff6
         page: "8"
-        fields: &a2
+        fields: &id002
           - title
           - from
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
@@ -173,9 +185,7 @@ roles:
           - from
           - to
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
-    note: Kildene fra 1939 og 1950 beskriver perioden 1938–1945; AaFKs nyere
-      nettliste skriver 1938–1941 og 1945–1946. Periodene er ikke slått sammen,
-      fordi nettlisten samtidig fører Sigurd Nørve fra 1946.
+    note: Kildene fra 1939 og 1950 beskriver perioden 1938–1945; AaFKs nyere nettliste skriver 1938–1941 og 1945–1946. Periodene er ikke slått sammen, fordi nettlisten samtidig fører Sigurd Nørve fra 1946.
   - id: gullmerkeinnehaver-1948
     category: honorary
     title: Gullmerkeinnehaver
@@ -191,8 +201,7 @@ roles:
         fields:
           - title
           - from
-        note: "Lest maskinelt fra spalte 2 på siden (regel: name_then_year). Manuelt
-          verifisert."
+        note: "Lest maskinelt fra spalte 2 på siden (regel: name_then_year). Manuelt verifisert."
   - id: nestformann-1951
     category: board
     title: Nestformann
@@ -212,8 +221,7 @@ roles:
           - title
           - from
         note: Nestformann i Banekomiteen for Kråmyra 1953.
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
+    note: Kontrollert på nytt 13.12.2026 mot sida i kilden. Banekomiteen konstituerte seg 6.12.1951 med nestformann Peder Puck (1952 s. 65).
   - id: aeresmedlem-1957
     category: honorary
     title: Æresmedlem
@@ -238,11 +246,11 @@ roles:
     sources:
       - sourceId: medlemsblad-for-aalesunds-fotb-1954-cd1c
         page: "74"
-        fields: *a1
+        fields: *id001
         note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year)."
       - sourceId: vi-er-75-ar-1989-aff6
         page: "8"
-        fields: *a2
+        fields: *id002
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
       - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
         page: "27"
@@ -259,13 +267,13 @@ roles:
     sources:
       - sourceId: medlemsblad-for-aalesunds-fotb-1954-cd1c
         page: "74"
-        fields: &a4
+        fields: &id004
           - title
           - from
         note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year)."
       - sourceId: vi-er-75-ar-1989-aff6
         page: "8"
-        fields: *a3
+        fields: *id003
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
       - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
         page: "27"
@@ -282,11 +290,11 @@ roles:
     sources:
       - sourceId: medlemsblad-for-aalesunds-fotb-1954-cd1c
         page: "74"
-        fields: *a4
+        fields: *id004
         note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year)."
       - sourceId: vi-er-75-ar-1989-aff6
         page: "8"
-        fields: *a3
+        fields: *id003
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
       - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
         page: "27"
@@ -345,9 +353,23 @@ roles:
     sources:
       - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
         page: "10"
+  - id: nestformann-1947-1949
+    category: board
+    title: Nestformann
+    body: Hovedstyret
+    from: "1947"
+    to: "1949"
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1977-fbae
+        page: "13"
+        fields:
+          - title
+          - from
+          - to
+        note: "Omtalen av Peder Puck: nestformann 1947–48 og 1949. Lest fra OCR 13.12.2026."
 sources:
   - sourceId: nff-arbok-1935
-    page: "14 (trykt; digital side 32)"
+    page: 14 (trykt; digital side 32)
     fields: []
     note: Ført som rådgiver for NFFs komité for uttaking av landslag.
   - sourceId: aalesunds-fotballklubb-1914-50-1964-3815

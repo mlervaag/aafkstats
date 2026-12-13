@@ -182,8 +182,10 @@ describe("Medlemsblad 1953–1956 (PR #156)", () => {
       const aas = archive.people.find((p) => p.id === "einar-aas");
       expect(aas).toBeDefined();
       expect(aas?.roles?.some((r) => r.id === "trener-1960")).toBe(true);
-      expect(aas?.roles?.some((r) => r.id === "trener-1966")).toBe(true);
-      expect(aas?.roles?.some((r) => r.id === "oppmann-1961")).toBe(true);
+      // trener-1966 og oppmann-1961 ble fjernet ved etterkontrollen 13.12.2026 (unntak i #601):
+      // trenerlista i Tango har Oddvar Aarø i 1966, og oppmann 1961 står i oppmann-1961-1962.
+      expect(aas?.roles?.some((r) => r.id === "trener-1966")).toBe(false);
+      expect(aas?.roles?.some((r) => r.id === "oppmann-1961-1962")).toBe(true);
       expect(aas?.roles?.some((r) => r.id === "oppmann-1962")).toBe(true);
       expect(aas?.roles?.some((r) => r.id === "oppmann-1963")).toBe(true);
       expect(aas?.roles?.some((r) => r.id === "oppmann-1964")).toBe(true);
@@ -226,7 +228,8 @@ describe("Medlemsblad 1953–1956 (PR #156)", () => {
       expect(giske).toBeDefined();
       expect(giske?.roles?.some((r) => r.id === "formann-1953-1954")).toBe(true);
       expect(giske?.roles?.some((r) => r.id === "nestformann-hovedstyret-1956")).toBe(true);
-      expect(giske?.roles?.some((r) => r.id === "nestformann-1955")).toBe(true);
+      // nestformann-1955 lå feilaktig på arrangementskomiteen og er erstattet av hovedstyrets verv (#601).
+      expect(giske?.roles?.some((r) => r.id === "nestformann-hovedstyret-1955")).toBe(true);
       expect(giske?.roles?.some((r) => r.id === "gullmerkeinnehaver-1972")).toBe(true);
     });
 
@@ -252,7 +255,7 @@ describe("Medlemsblad 1953–1956 (PR #156)", () => {
       expect(korsnes?.roles?.some((r) => r.id === "nestformann-1957")).toBe(true);
       expect(korsnes?.roles?.some((r) => r.id === "spillemerke-solv-150-kamper")).toBe(true);
       expect(korsnes?.roles?.some((r) => r.id === "gullmerkeinnehaver-1976")).toBe(true);
-      expect(korsnes?.roles?.some((r) => r.id === "styreleder-1979")).toBe(true);
+      // styreleder-1979 var dobbeltført og er slått sammen med formann-1979 (#601).
       expect(korsnes?.roles?.some((r) => r.id === "formann-1979")).toBe(true);
     });
 

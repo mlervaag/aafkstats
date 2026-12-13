@@ -24,8 +24,7 @@ roles:
         fields:
           - title
           - from
-        note: "Lest maskinelt fra fulltekstsøkets kontekst (regel: name_then_year).
-          Manuelt verifisert."
+        note: "Lest maskinelt fra fulltekstsøkets kontekst (regel: name_then_year). Manuelt verifisert."
       - sourceId: vi-er-80-ar-1914-1994-1994-5e91
         page: "7"
         fields:
@@ -51,8 +50,13 @@ roles:
           - from
           - to
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+        fields:
+          - title
+          - from
+        note: Lista «Klubbens oppmenn», skann 5. Kontrollert mot faksimile 13.12.2026.
+    note: "Kontrollert på nytt 13.12.2026 mot sida i kilden. 80-årsboka: Anders Mogstad oppmann 1921."
 sources:
   - sourceId: aalesunds-fotballklubb-1914-50-1964-3815
     page: "13"
@@ -61,8 +65,7 @@ sources:
   - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
     page: "27"
     fields: []
-    note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
-      Manuelt verifisert.
+    note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret. Manuelt verifisert.
   - sourceId: medlemsblad-for-aalesunds-fotb-1950-1573
     page: "11"
     fields: []
