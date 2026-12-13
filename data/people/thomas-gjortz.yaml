@@ -1,5 +1,9 @@
 id: thomas-gjortz
 name: Thomas Gjørtz
+birthDate: "1984-06-07"
+squadNumbers:
+  - season: 2006
+    number: 14
 wikidata: Q7790053
 providers:
   - providerId: wikidata
@@ -9,3 +13,9 @@ providers:
       - wikidata
     note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
 note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+sources:
+  - sourceId: nff-adressebok-2006
+    page: "128"
+    fields:
+      - birthDate
+      - squadNumbers

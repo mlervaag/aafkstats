@@ -1,9 +1,12 @@
 id: tor-hogne-aaroy
 name: Tor Hogne Aarøy
+birthDate: "1977-03-20"
 names: []
 nationality: Norge
 wikidata: Q167167
-squadNumbers: []
+squadNumbers:
+  - season: 2006
+    number: 8
 coachSpells: []
 roles: []
 providers:
@@ -20,7 +23,12 @@ providers:
     fields:
       - wikidata
     note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
-sources: []
+sources:
+  - sourceId: nff-adressebok-2006
+    page: "128"
+    fields:
+      - birthDate
+      - squadNumbers
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 reportedTotals:
