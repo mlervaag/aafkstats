@@ -53,6 +53,16 @@ sources:
     fields: []
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
 transfers:
+  - id: inn-valerenga-2009
+    direction: in
+    kind: loan
+    club: Vålerenga
+    clubId: valerenga
+    date: "2009"
+    sources:
+      - sourceId: rekdal-mitt-liv-som-i-2012
+        page: "340"
+    note: Lånt fra Vålerenga foran 2009 (Rekdal).
   - id: ut-retired-2022
     direction: out
     kind: retired
