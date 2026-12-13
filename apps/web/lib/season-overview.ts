@@ -547,10 +547,12 @@ function describeOutcome(
   }
   if (lead.scheduled > 0) {
     return {
+      // Et avgjort opp- eller nedrykk er det viktigste å si om en sesong som
+      // ikke er ferdig spilt. 2026 sa bare «pågår» etter at nedrykket var sikkert.
       sentence: lead.final_position
-        ? `${lead.competition} pågår. AaFK ligger på ${lead.final_position}. plass.`
+        ? `${lead.competition} pågår. AaFK ligger på ${lead.final_position}. plass${moved ? `, og ${moved === "up" ? "opprykket" : "nedrykket"} er avgjort` : ""}.`
         : `${lead.competition} pågår.`,
-      move: null, short: null, nextLeague, previousLeague,
+      move: moved, short: moved ? (moved === "up" ? "opprykk avgjort" : "nedrykk avgjort") : null, nextLeague, previousLeague,
     };
   }
   const position = lead.final_position

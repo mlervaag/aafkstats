@@ -2,4 +2,7 @@ year: 2026
 competitionId: eliteserien
 finalPosition: null
 promoted: false
-relegated: false
+# Avgjort før siste runde: 25 poeng etter 29 kamper gir høyst 28, og nr. 14
+# har 30 (data/standings/eliteserien/2026.yaml). Både 15. og 16. plass
+# rykker rett ned.
+relegated: true

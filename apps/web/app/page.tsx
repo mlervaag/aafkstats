@@ -5,6 +5,7 @@ import { CoverageNote } from "@/components/CoverageNote";
 import { MatchList } from "@/components/MatchList";
 import { NextMatch } from "@/components/NextMatch";
 import { OnThisDay } from "@/components/OnThisDay";
+import { HomePlayers } from "@/components/people/HomePlayers";
 import { dayPath } from "@/lib/day-path";
 import { nowInOslo } from "@/lib/date";
 import { getOnThisDay } from "@aafkstats/query";
@@ -133,7 +134,9 @@ export default function Home() {
           <h2>Gå rett i arkivet</h2>
           <a href="/sesonger"><strong>Sesonger</strong><span>Resultater og alle kamper, år for år</span></a>
           <a href="/motstandere"><strong>Motstandere</strong><span>Innbyrdes statistikk gjennom historien</span></a>
-          <a href="/personer"><strong>Personer</strong><span>Spillere, trenere, ledere og æresmedlemmer</span></a>
+          <a href="/spillere"><strong>Spillere</strong><span>Alle som har spilt, tiår for tiår</span></a>
+          <a href="/trenere"><strong>Trenere</strong><span>Hver trener med kamper og resultater</span></a>
+          <a href="/personer"><strong>Personer</strong><span>Hele registeret, også styret og æresmedlemmene</span></a>
           <a href="/organisasjon"><strong>Organisasjon</strong><span>Styrer og verv, kildeført over tid</span></a>
           <a href="/hjemmebaner"><strong>Hjemmebaner</strong><span>Nørvebana, Aksla, Kråmyra og Color Line</span></a>
           <a href="/etterlyst"><strong>Etterlyst</strong><span>Målscorere og trenerbytter arkivet ikke kjenner</span></a>
@@ -143,6 +146,8 @@ export default function Home() {
       </section>
 
       {onThisDay && <OnThisDay day={onThisDay} today={today} sharePath={dayPath(today.slice(5))} />}
+
+      <HomePlayers />
 
       <section className="public-access content-section" aria-labelledby="public-access-title">
         <div className="section-heading">

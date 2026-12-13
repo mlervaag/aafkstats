@@ -121,11 +121,10 @@ export function SquadList({ players, transfers, season, lineupMatches, playedMat
               <th scope="col" className="num col-number">#</th>
               <th scope="col">Spiller</th>
               <th scope="col" className="col-position">Posisjon</th>
-              {/* «Kamper» leses som spilte kamper, og tallet er noe annet: ganger
-                  spilleren sto i den oppsatte troppen, benken medregnet.
-                  Forklaringen under tabellen sto der allerede, men da har
-                  leseren rukket å lære feil tall først. */}
-              <th scope="col" className="num">I kamptropp</th>
+              {/* Kamper spilt, ikke kamptropper. Kolonnen het «I kamptropp» og talte
+                  benken med, mens spillersiden en lenke unna viser kamper
+                  spilt. Nå er det samme tall begge steder. */}
+              <th scope="col" className="num">Spilte</th>
               <th scope="col" className="num">Fra start</th>
               <th scope="col" className="num">Mål</th>
             </tr>
@@ -152,7 +151,7 @@ export function SquadList({ players, transfers, season, lineupMatches, playedMat
                   {player.position && <span className="squad-position-inline">{player.position}</span>}
                 </th>
                 <td className="muted small col-position">{player.position ?? ""}</td>
-                <td className="num">{player.appearances}</td>
+                <td className="num">{player.played}</td>
                 <td className="num">{player.starts}</td>
                 {/* Null mål er en opplysning for en spiss og ingen for en
                     keeper. Streken sier «ingen», tallet sier «så mange». */}
@@ -169,9 +168,9 @@ export function SquadList({ players, transfers, season, lineupMatches, playedMat
         Tallene er talt opp fra lagoppstillingene arkivet har for {season}
         {lineupMatches !== undefined && playedMatches !== undefined && playedMatches > 0 && (
           <>, som dekker {lineupMatches === playedMatches ? `alle ${playedMatches}` : `${lineupMatches} av ${playedMatches}`} kampene</>
-        )}. «I kamptropp» betyr at spilleren sto i laguttaket, fra start eller på
-        benken. Det er ikke det samme som å ha spilt, for en innbytter som ble
-        sittende, teller også med. «Ny» betyr at spilleren ikke var i troppen året
+        )}. «Spilte» er kamper der spilleren startet eller kom inn, talt som på
+        spillersidene. En innbytter teller når byttet eller en annen hendelse er
+        registrert; fra 1999 til 2008 mangler de fleste byttene. «Ny» betyr at spilleren ikke var i troppen året
         før, ikke nødvendigvis at spilleren ble hentet.
         {withRegister > 0 && (
           <> Draktnummer eller posisjon er kjent for {withRegister} av dem.</>

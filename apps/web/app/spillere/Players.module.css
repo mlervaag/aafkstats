@@ -1,0 +1,35 @@
+.header { max-width: 60rem; }
+.header h1 { line-height: 1.05; }
+.header :global(.lead) { max-width: 60ch; }
+/* Andre linje i overskriften i dempet farge, som på forsida. */
+.headSecond { color: var(--muted); }
+.related { margin: 1.1rem 0 0; color: var(--muted); font-size: 0.88rem; }
+.intro { max-width: 62ch; margin: 0 0 1.4rem; color: var(--muted); }
+
+/* ---------- Toppene ---------- */
+
+.tops { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(1.5rem, 5vw, 4rem); }
+.top h3 { margin: 0 0 0.6rem; font-size: 1.15rem; }
+.top ol { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--text); }
+.top li {
+  position: relative;
+  display: grid;
+  grid-template-columns: 2.2rem minmax(0, 1fr) auto;
+  gap: 0.75rem;
+  align-items: baseline;
+  padding: 0.6rem 0 0.75rem;
+  border-bottom: 1px solid var(--border);
+}
+.rank { color: var(--accent-ink); font-family: var(--font-display); font-size: 1.35rem; font-weight: 750; font-variant-numeric: tabular-nums; line-height: 1; }
+.topWho { display: flex; flex-wrap: wrap; gap: 0.15rem 0.6rem; align-items: baseline; min-width: 0; }
+.topWho a { color: var(--text); font-family: var(--font-display); font-size: 1.05rem; font-weight: 700; text-decoration: none; }
+.topWho a:hover { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.topWho span { color: var(--muted); font-family: var(--font-mono); font-size: 0.74rem; }
+.topValue { font-family: var(--font-mono); font-size: 1.05rem; font-weight: 700; font-variant-numeric: tabular-nums; }
+/* Lengden på streken under raden er tallet, målt mot nummer én. */
+.topBar { position: absolute; bottom: -1px; left: 0; height: 2px; background: var(--accent-2); opacity: 0.75; }
+.note { max-width: 70ch; margin: 1rem 0 0; color: var(--muted); font-size: 0.82rem; }
+
+@media (max-width: 760px) {
+  .tops { grid-template-columns: 1fr; }
+}
