@@ -16,4 +16,1254 @@
 # `pnpm data:historical-preservation -- --base origin/main --consume`.
 # Fila skal derfor være tom når ingen endring venter. Står et unntak her, er det
 # en dør som står åpen.
-exceptions: []
+exceptions:
+  - entity: person
+    id: alf-mogstad
+    path: sources/tango-siden-1914-2013-806b:52
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 50, ikke på skann 52. Henvisningen flyttes til side 50.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "50"
+  - entity: person
+    id: anders-mogstad
+    path: sources/tango-siden-1914-2013-806b:131
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 129, ikke på skann 131. Henvisningen flyttes til side 129.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "129"
+  - entity: person
+    id: anders-mogstad
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: andreas-lie
+    path: sources/aalesund-fra-blabaer-til-beton-2013-91b5:64
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Blåbær til betong er skannet side = trykt side pluss 2, og
+      ALTO-teksten hos NB har navnet på skann 66, ikke på skann 64. Henvisningen flyttes til side 66.
+    sources:
+      - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+        page: "66"
+  - entity: person
+    id: andreas-lie
+    path: sources/tango-siden-1914-2013-806b:340
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 338, ikke på skann 340. Henvisningen flyttes til side 338.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "338"
+  - entity: person
+    id: andreas-ringdal
+    path: sources/aalesunds-fotballklubb-90-ar-1-2004-ad1d:11
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 90-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 9, ikke på skann 11. Henvisningen flyttes til side 9.
+    sources:
+      - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
+        page: "9"
+  - entity: person
+    id: arne-aambakk
+    path: sources/aalesunds-fotballklubb-90-ar-1-2004-ad1d:3
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 90-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 1, ikke på skann 3. Henvisningen flyttes til side 1.
+    sources:
+      - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
+        page: "1"
+  - entity: person
+    id: arne-aambakk
+    path: sources/tango-siden-1914-2013-806b:20
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 18, ikke på skann 20. Henvisningen flyttes til side 18.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "18"
+  - entity: person
+    id: arne-hansen
+    path: sources/aalesunds-fotballklubb-90-ar-1-2004-ad1d:28
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 90-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 26, ikke på skann 28. Henvisningen flyttes til side 26.
+    sources:
+      - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
+        page: "26"
+  - entity: person
+    id: arne-hansen
+    path: sources/tango-siden-1914-2013-806b:24
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 22, ikke på skann 24. Henvisningen flyttes til side 22.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "22"
+  - entity: person
+    id: arne-hansen
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: arnstein-johansen
+    path: sources/tango-siden-1914-2013-806b:114
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 112, ikke på skann 114. Henvisningen flyttes til side 112.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "112"
+  - entity: person
+    id: asbjorn-korsnes
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: bernt-sulebust
+    path: sources/tango-siden-1914-2013-806b:331
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 329, ikke på skann 331. Henvisningen flyttes til side 329.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "329"
+  - entity: person
+    id: bjarne-haagensen
+    path: sources/aalesund-fra-blabaer-til-beton-2013-91b5:111
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Blåbær til betong er skannet side = trykt side pluss 2, og
+      ALTO-teksten hos NB har navnet på skann 113, ikke på skann 111. Henvisningen flyttes til side 113.
+    sources:
+      - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+        page: "113"
+  - entity: person
+    id: bjarne-haagensen
+    path: sources/tango-siden-1914-2013-806b:31
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 29, ikke på skann 31. Henvisningen flyttes til side 29.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "29"
+  - entity: person
+    id: bjorn-drablos
+    path: sources/tango-siden-1914-2013-806b:69
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 67, ikke på skann 69. Henvisningen flyttes til side 67.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "67"
+  - entity: person
+    id: bjorn-drablos
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: bjorn-helge-riise
+    path: sources/tango-siden-1914-2013-806b:114
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 112, ikke på skann 114. Henvisningen flyttes til side 112.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "112"
+  - entity: person
+    id: bjorn-riise
+    path: sources/aalesunds-fotballklubb-90-ar-1-2004-ad1d:28
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 90-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 26, ikke på skann 28. Henvisningen flyttes til side 26.
+    sources:
+      - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
+        page: "26"
+  - entity: person
+    id: bjorn-riise
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: edvard-skagestad
+    path: sources/aalesund-fra-blabaer-til-beton-2013-91b5:12
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Blåbær til betong er skannet side = trykt side pluss 2, og
+      ALTO-teksten hos NB har navnet på skann 14, ikke på skann 12. Henvisningen flyttes til side 14.
+    sources:
+      - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+        page: "14"
+  - entity: person
+    id: edvard-skagestad
+    path: sources/tango-siden-1914-2013-806b:349
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 347, ikke på skann 349. Henvisningen flyttes til side 347.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "347"
+  - entity: person
+    id: edvard-skugvik
+    path: sources/tango-siden-1914-2013-806b:175
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 173, ikke på skann 175. Henvisningen flyttes til side 173.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "173"
+  - entity: person
+    id: edvard-skugvik
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: einar-aas
+    path: sources/tango-siden-1914-2013-806b:14
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 12, ikke på skann 14. Henvisningen flyttes til side 12.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "12"
+  - entity: person
+    id: einar-with
+    path: sources/tango-siden-1914-2013-806b:132
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 130, ikke på skann 132. Henvisningen flyttes til side 130.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "130"
+  - entity: person
+    id: einar-with
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:6
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 4, ikke på skann 6. Henvisningen flyttes til side 4.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "4"
+  - entity: person
+    id: emil-mogstad
+    path: sources/tango-siden-1914-2013-806b:52
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 50, ikke på skann 52. Henvisningen flyttes til side 50.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "50"
+  - entity: person
+    id: emil-sando
+    path: sources/aalesunds-fotballklubb-90-ar-1-2004-ad1d:17
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 90-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 15, ikke på skann 17. Henvisningen flyttes til side 15.
+    sources:
+      - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
+        page: "15"
+  - entity: person
+    id: emil-sando
+    path: sources/tango-siden-1914-2013-806b:176
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 174, ikke på skann 176. Henvisningen flyttes til side 174.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "174"
+  - entity: person
+    id: emil-sando
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: erling-bjorge
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: fredrik-carlsen
+    path: sources/aalesund-fra-blabaer-til-beton-2013-91b5:12
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Blåbær til betong er skannet side = trykt side pluss 2, og
+      ALTO-teksten hos NB har navnet på skann 14, ikke på skann 12. Henvisningen flyttes til side 14.
+    sources:
+      - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+        page: "14"
+  - entity: person
+    id: fredrik-carlsen
+    path: sources/tango-siden-1914-2013-806b:191
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 189, ikke på skann 191. Henvisningen flyttes til side 189.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "189"
+  - entity: person
+    id: georg-haller
+    path: sources/aalesunds-fotballklubb-90-ar-1-2004-ad1d:9
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 90-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 7, ikke på skann 9. Henvisningen flyttes til side 7.
+    sources:
+      - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
+        page: "7"
+  - entity: person
+    id: hans-j-henriksen
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: harald-aabrekk
+    path: sources/tango-siden-1914-2013-806b:217
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 215, ikke på skann 217. Henvisningen flyttes til side 215.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "215"
+  - entity: person
+    id: harald-hagen
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: harald-riise-hansen
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: helge-amdam
+    path: sources/tango-siden-1914-2013-806b:284
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 282, ikke på skann 284. Henvisningen flyttes til side 282.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "282"
+  - entity: person
+    id: helge-myklebust
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: hugo-hamre
+    path: sources/aalesunds-fotballklubb-90-ar-1-2004-ad1d:9
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 90-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 7, ikke på skann 9. Henvisningen flyttes til side 7.
+    sources:
+      - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
+        page: "7"
+  - entity: person
+    id: ivar-morten-normark
+    path: sources/aalesund-fra-blabaer-til-beton-2013-91b5:14
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Blåbær til betong er skannet side = trykt side pluss 2, og
+      ALTO-teksten hos NB har navnet på skann 16, ikke på skann 14. Henvisningen flyttes til side 16.
+    sources:
+      - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+        page: "16"
+  - entity: person
+    id: ivar-morten-normark
+    path: sources/aalesunds-fotballklubb-90-ar-1-2004-ad1d:29
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 90-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 27, ikke på skann 29. Henvisningen flyttes til side 27.
+    sources:
+      - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
+        page: "27"
+  - entity: person
+    id: ivar-morten-normark
+    path: sources/cupminner-2009-30c4:8
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Cupminner er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 6, ikke på skann 8. Henvisningen flyttes til side 6.
+    sources:
+      - sourceId: cupminner-2009-30c4
+        page: "6"
+  - entity: person
+    id: ivar-morten-normark
+    path: sources/tango-siden-1914-2013-806b:19
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 17, ikke på skann 19. Henvisningen flyttes til side 17.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "17"
+  - entity: person
+    id: jan-with
+    path: sources/tango-siden-1914-2013-806b:158
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 156, ikke på skann 158. Henvisningen flyttes til side 156.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "156"
+  - entity: person
+    id: jan-with
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: jarle-kristoffersen
+    path: sources/tango-siden-1914-2013-806b:112
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 110, ikke på skann 112. Henvisningen flyttes til side 110.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "110"
+  - entity: person
+    id: jarle-kristoffersen
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: joakim-barstad
+    path: sources/tango-siden-1914-2013-806b:349
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 347, ikke på skann 349. Henvisningen flyttes til side 347.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "347"
+  - entity: person
+    id: johan-keller
+    path: sources/aalesunds-fotballklubb-90-ar-1-2004-ad1d:35
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 90-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 33, ikke på skann 35. Henvisningen flyttes til side 33.
+    sources:
+      - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
+        page: "33"
+  - entity: person
+    id: johan-keller
+    path: sources/tango-siden-1914-2013-806b:65
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 63, ikke på skann 65. Henvisningen flyttes til side 63.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "63"
+  - entity: person
+    id: jon-ketil-gjortz
+    path: sources/aalesunds-fotballklubb-90-ar-1-2004-ad1d:23
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 90-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 21, ikke på skann 23. Henvisningen flyttes til side 21.
+    sources:
+      - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
+        page: "21"
+  - entity: person
+    id: karsten-eriksen
+    path: sources/aalesunds-fotballklubb-90-ar-1-2004-ad1d:28
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 90-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 26, ikke på skann 28. Henvisningen flyttes til side 26.
+    sources:
+      - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
+        page: "26"
+  - entity: person
+    id: karsten-eriksen
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: karsten-nedregard
+    path: sources/aalesunds-fotballklubb-90-ar-1-2004-ad1d:28
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 90-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 26, ikke på skann 28. Henvisningen flyttes til side 26.
+    sources:
+      - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
+        page: "26"
+  - entity: person
+    id: karsten-nedregard
+    path: sources/tango-siden-1914-2013-806b:199
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 197, ikke på skann 199. Henvisningen flyttes til side 197.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "197"
+  - entity: person
+    id: karsten-nedregard
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: karsten-vadseth
+    path: sources/tango-siden-1914-2013-806b:185
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 183, ikke på skann 185. Henvisningen flyttes til side 183.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "183"
+  - entity: person
+    id: karsten-vadseth
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: kjell-berentzen
+    path: sources/tango-siden-1914-2013-806b:65
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 63, ikke på skann 65. Henvisningen flyttes til side 63.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "63"
+  - entity: person
+    id: kjell-berentzen
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: kjell-tennfjord
+    path: sources/aalesund-fra-blabaer-til-beton-2013-91b5:9
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Blåbær til betong er skannet side = trykt side pluss 2, og
+      ALTO-teksten hos NB har navnet på skann 11, ikke på skann 9. Henvisningen flyttes til side 11.
+    sources:
+      - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+        page: "11"
+  - entity: person
+    id: kjell-tennfjord
+    path: sources/tango-siden-1914-2013-806b:124
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 122, ikke på skann 124. Henvisningen flyttes til side 122.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "122"
+  - entity: person
+    id: kjetil-rekdal
+    path: sources/aalesund-fra-blabaer-til-beton-2013-91b5:21
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Blåbær til betong er skannet side = trykt side pluss 2, og
+      ALTO-teksten hos NB har navnet på skann 23, ikke på skann 21. Henvisningen flyttes til side 23.
+    sources:
+      - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+        page: "23"
+  - entity: person
+    id: kjetil-rekdal
+    path: sources/cupminner-2009-30c4:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Cupminner er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: cupminner-2009-30c4
+        page: "5"
+  - entity: person
+    id: kjetil-rekdal
+    path: sources/tango-siden-1914-2013-806b:124
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 122, ikke på skann 124. Henvisningen flyttes til side 122.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "122"
+  - entity: person
+    id: knut-gaaseide
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: konrad-korsnes
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: lauritz-giske
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: lillian-hansen
+    path: sources/tango-siden-1914-2013-806b:24
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 22, ikke på skann 24. Henvisningen flyttes til side 22.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "22"
+  - entity: person
+    id: lillian-hansen
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: nils-jangaard
+    path: sources/tango-siden-1914-2013-806b:31
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 29, ikke på skann 31. Henvisningen flyttes til side 29.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "29"
+  - entity: person
+    id: nils-jangaard
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: oddbjorn-lie
+    path: sources/aalesund-fra-blabaer-til-beton-2013-91b5:30
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Blåbær til betong er skannet side = trykt side pluss 2, og
+      ALTO-teksten hos NB har navnet på skann 32, ikke på skann 30. Henvisningen flyttes til side 32.
+    sources:
+      - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+        page: "32"
+  - entity: person
+    id: oddbjorn-lie
+    path: sources/tango-siden-1914-2013-806b:225
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 223, ikke på skann 225. Henvisningen flyttes til side 223.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "223"
+  - entity: person
+    id: oddvar-krogen
+    path: sources/tango-siden-1914-2013-806b:25
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 23, ikke på skann 25. Henvisningen flyttes til side 23.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "23"
+  - entity: person
+    id: oivind-haagensen
+    path: sources/tango-siden-1914-2013-806b:9
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 7, ikke på skann 9. Henvisningen flyttes til side 7.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "7"
+  - entity: person
+    id: oivind-haagensen
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: ola-hodder
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: olaf-ingebrigtsen
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: ole-jangaard
+    path: sources/aalesunds-fotballklubb-90-ar-1-2004-ad1d:28
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 90-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 26, ikke på skann 28. Henvisningen flyttes til side 26.
+    sources:
+      - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
+        page: "26"
+  - entity: person
+    id: ole-jangaard
+    path: sources/tango-siden-1914-2013-806b:45
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 43, ikke på skann 45. Henvisningen flyttes til side 43.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "43"
+  - entity: person
+    id: ole-jangaard
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:4
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 2, ikke på skann 4. Henvisningen flyttes til side 2.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "2"
+  - entity: person
+    id: ole-marius-ringdal
+    path: sources/tango-siden-1914-2013-806b:363
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 361, ikke på skann 363. Henvisningen flyttes til side 361.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "361"
+  - entity: person
+    id: paul-urke
+    path: sources/tango-siden-1914-2013-806b:108
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 106, ikke på skann 108. Henvisningen flyttes til side 106.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "106"
+  - entity: person
+    id: peder-kongshaug
+    path: sources/aalesund-fra-blabaer-til-beton-2013-91b5:15
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Blåbær til betong er skannet side = trykt side pluss 2, og
+      ALTO-teksten hos NB har navnet på skann 17, ikke på skann 15. Henvisningen flyttes til side 17.
+    sources:
+      - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+        page: "17"
+  - entity: person
+    id: peder-kongshaug
+    path: sources/tango-siden-1914-2013-806b:284
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 282, ikke på skann 284. Henvisningen flyttes til side 282.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "282"
+  - entity: person
+    id: peder-puck
+    path: sources/aalesunds-fotballklubb-90-ar-1-2004-ad1d:17
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 90-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 15, ikke på skann 17. Henvisningen flyttes til side 15.
+    sources:
+      - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
+        page: "15"
+  - entity: person
+    id: peder-puck
+    path: sources/tango-siden-1914-2013-806b:62
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 60, ikke på skann 62. Henvisningen flyttes til side 60.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "60"
+  - entity: person
+    id: peder-puck
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: per-anker-eriksen
+    path: sources/tango-siden-1914-2013-806b:67
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 65, ikke på skann 67. Henvisningen flyttes til side 65.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "65"
+  - entity: person
+    id: per-anker-eriksen
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: per-joar-hansen
+    path: sources/aalesund-fra-blabaer-til-beton-2013-91b5:118
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Blåbær til betong er skannet side = trykt side pluss 2, og
+      ALTO-teksten hos NB har navnet på skann 120, ikke på skann 118. Henvisningen flyttes til side 120.
+    sources:
+      - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+        page: "120"
+  - entity: person
+    id: per-mogstad
+    path: sources/aalesunds-fotballklubb-90-ar-1-2004-ad1d:11
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 90-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 9, ikke på skann 11. Henvisningen flyttes til side 9.
+    sources:
+      - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
+        page: "9"
+  - entity: person
+    id: per-mogstad
+    path: sources/tango-siden-1914-2013-806b:198
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 196, ikke på skann 198. Henvisningen flyttes til side 196.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "196"
+  - entity: person
+    id: per-mogstad
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: perry-ystenes
+    path: sources/aalesunds-fotballklubb-90-ar-1-2004-ad1d:28
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 90-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 26, ikke på skann 28. Henvisningen flyttes til side 26.
+    sources:
+      - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
+        page: "26"
+  - entity: person
+    id: perry-ystenes
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: peter-orry-larsen
+    path: sources/aalesund-fra-blabaer-til-beton-2013-91b5:12
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Blåbær til betong er skannet side = trykt side pluss 2, og
+      ALTO-teksten hos NB har navnet på skann 14, ikke på skann 12. Henvisningen flyttes til side 14.
+    sources:
+      - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+        page: "14"
+  - entity: person
+    id: peter-orry-larsen
+    path: sources/tango-siden-1914-2013-806b:32
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 30, ikke på skann 32. Henvisningen flyttes til side 30.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "30"
+  - entity: person
+    id: rasmus-eck-olsen
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: reidar-mjelde
+    path: sources/tango-siden-1914-2013-806b:125
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 123, ikke på skann 125. Henvisningen flyttes til side 123.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "123"
+  - entity: person
+    id: reidar-skarbovik
+    path: sources/aalesunds-fotballklubb-90-ar-1-2004-ad1d:28
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 90-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 26, ikke på skann 28. Henvisningen flyttes til side 26.
+    sources:
+      - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
+        page: "26"
+  - entity: person
+    id: reidar-skarbovik
+    path: sources/tango-siden-1914-2013-806b:199
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 197, ikke på skann 199. Henvisningen flyttes til side 197.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "197"
+  - entity: person
+    id: reidar-skarbovik
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: reidar-tryggestad
+    path: sources/aalesunds-fotballklubb-90-ar-1-2004-ad1d:4
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 90-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 2, ikke på skann 4. Henvisningen flyttes til side 2.
+    sources:
+      - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
+        page: "2"
+  - entity: person
+    id: reidar-tryggestad
+    path: sources/tango-siden-1914-2013-806b:112
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 110, ikke på skann 112. Henvisningen flyttes til side 110.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "110"
+  - entity: person
+    id: rolf-annaniassen
+    path: sources/tango-siden-1914-2013-806b:273
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 271, ikke på skann 273. Henvisningen flyttes til side 271.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "271"
+  - entity: person
+    id: rolf-annaniassen
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: rolf-mittet
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: rolf-muriaas
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:3
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 1, ikke på skann 3. Henvisningen flyttes til side 1.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "1"
+  - entity: person
+    id: sigurd-norve
+    path: sources/tango-siden-1914-2013-806b:235
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 233, ikke på skann 235. Henvisningen flyttes til side 233.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "233"
+  - entity: person
+    id: sigurd-norve
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: sverre-mogstad
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: sverre-volstad
+    path: sources/tango-siden-1914-2013-806b:181
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 179, ikke på skann 181. Henvisningen flyttes til side 179.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "179"
+  - entity: person
+    id: sverre-volstad
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: terje-andersen
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: torbjorn-aaro
+    path: sources/tango-siden-1914-2013-806b:135
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 133, ikke på skann 135. Henvisningen flyttes til side 133.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "133"
+  - entity: person
+    id: torbjorn-aaro
+    path: sources/vi-er-80-ar-1914-1994-1994-5e91:7
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I 80-årsboka er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 5, ikke på skann 7. Henvisningen flyttes til side 5.
+    sources:
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+  - entity: person
+    id: torill-hole-standal
+    path: sources/tango-siden-1914-2013-806b:110
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 108, ikke på skann 110. Henvisningen flyttes til side 108.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "108"
+  - entity: person
+    id: trond-fredriksen
+    path: sources/aalesund-fra-blabaer-til-beton-2013-91b5:60
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Blåbær til betong er skannet side = trykt side pluss 2, og
+      ALTO-teksten hos NB har navnet på skann 62, ikke på skann 60. Henvisningen flyttes til side 62.
+    sources:
+      - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+        page: "62"
+  - entity: person
+    id: trond-fredriksen
+    path: sources/tango-siden-1914-2013-806b:119
+    change: remove
+    reason: >
+      Den maskinelle navnehenvisningen brukte trykt sidetall. I Tango er skannet side = trykt side minus 2, og
+      ALTO-teksten hos NB har navnet på skann 117, ikke på skann 119. Henvisningen flyttes til side 117.
+    sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "117"
