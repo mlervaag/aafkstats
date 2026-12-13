@@ -1042,6 +1042,16 @@ reportedTotals:
 Viewet `person_reported_totals` setter arkivets egen telling (`archive_value`) ved siden
 av. Personsiden viser begge, slik at hullet i arkivet blir synlig.
 
+Når tallene er ulike, regner `computeReportedGap` i
+`packages/query/src/services/reported-gaps.ts` ut hvor mye av forskjellen hullene i
+kampene arkivet *har* kan forklare, sesong for sesong i sesongene spilleren står i
+arkivet: AaFK-mål uten kjent målscorer (for mål), og kamper uten oppstilling og
+benkeplasser i kamper uten registrerte bytter (for kamper). Summen er et tak. Det som
+er igjen (`unexplained`) må ligge i kamper arkivet ikke har, som treningskamper, eller
+i at kilden teller annerledes. Personsiden viser dette under tallet og lar avviket stå
+åpent; et avvik lukkes bare ved at arkivet får kampene eller en kilde forklarer
+tellingen (da i `note`).
+
 ### Overganger
 
 `transfers` er kildeførte overganger inn til og ut av klubben. AaFK er alltid den ene

@@ -1,5 +1,13 @@
 id: karl-johan-johannessen
 name: Karl Johan Johannessen
+names:
+  - Kallen Johannessen
+# «Kallen» er kallenavnet hans (Wikipedia). Avisene skriver Kallen Johannessen i
+# AaFKs kamper 1971 og 1974–75, de årene Wikipedia har ham i klubben. En
+# Kallen Johannessen scorer også i 1980; den kampen står på kallen-johannessen
+# til en kilde sier om det er samme mann.
+matchSeasons: { from: 1971, to: 1975 }
+birthDate: "1943-04-28"
 roles:
   [
     {
@@ -20,5 +28,10 @@ roles:
       }
   ]
 coachSpells: [ { fromSeason: 1975, toSeason: 1975 } ]
+providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Karl_Johan_Johannessen
+    retrievedAt: 2026-12-13
+    fields: [names, birthDate]
 reportedTotals:
   - { metric: goals, value: 53, scope: all_matches, from: 1965, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }] }
