@@ -347,6 +347,13 @@ export const season = z
     /** Antall serierunder, når det er kjent og ikke er lik antall kamper. */
     expectedRounds: z.number().int().positive().optional(),
     headCoach: z.string().optional(),
+    /**
+     * Snittet av tilskuere på hjemmekampene i serien slik en publikasjon oppgir det.
+     * Arkivet regner også ut sitt eget snitt fra kampene, men for mange eldre
+     * sesonger mangler tilskuertallet på de fleste kampene. Tallet her er kildens
+     * egen oppgave og må ha en kilde med feltet i `fields`.
+     */
+    reportedAverageHomeAttendance: z.number().int().nonnegative().optional(),
     /** Publikasjoner som dokumenterer sesongen som helhet, ikke bare én kamp. */
     sources: z.array(sourceRef).default([]),
     promoted: z.boolean().default(false),
@@ -364,6 +371,16 @@ export const season = z
         code: z.ZodIssueCode.custom,
         path: ["note"],
         message: "expectedMatches krever en eksplisitt kilde eller en note som sier hvor tallet kommer fra",
+      });
+    }
+    if (
+      value.reportedAverageHomeAttendance !== undefined
+      && !value.sources.some((ref) => ref.fields.includes("reportedAverageHomeAttendance"))
+    ) {
+      ctx.addIssue({
+        code: z.ZodIssueCode.custom,
+        path: ["sources"],
+        message: "reportedAverageHomeAttendance krever en kilde med feltet i fields",
       });
     }
     if (value.expectedRounds && !sourcedExpectedRounds && !value.note) {

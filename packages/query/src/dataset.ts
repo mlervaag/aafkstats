@@ -266,6 +266,7 @@ export const views: ViewDoc[] = [
       { name: "goals_against", type: "integer", description: "Mål sluppet inn." },
       { name: "goal_difference", type: "integer", description: "Målforskjell." },
       { name: "avg_home_attendance", type: "real", description: "Snitt tilskuertall på hjemmekamper." },
+      { name: "reported_avg_home_attendance", type: "integer", description: "Snittet en publikasjon oppgir for hjemmekampene i serien, f.eks. jubileumsboka Tango. Kildens tall, ikke regnet ut; avviker fra avg_home_attendance når arkivet mangler tilskuertall eller kamper. NULL når ingen kilde oppgir det. Bare på serieraden." },
       { name: "url", type: "text", description: "Lenke til sesongsiden." },
     ],
   },

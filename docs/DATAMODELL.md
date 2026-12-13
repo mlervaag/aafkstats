@@ -500,6 +500,22 @@ sesongen være merket, og en sesong kan ikke være merket med opprykk uten at ni
 seg. Nivået for et år er nivået til serien `competitionId` peker på, eller den høyeste
 serien AaFK spilte seriekamper i når fila peker på cupen.
 
+### Publikumssnitt fra kildene
+
+`reportedAverageHomeAttendance` er snittet av tilskuere på hjemmekampene i serien slik
+en publikasjon oppgir det, for eksempel tabellen «Tilskuertall» bak i Tango. Feltet krever
+en kilde med `reportedAverageHomeAttendance` i `fields`:
+
+```yaml
+reportedAverageHomeAttendance: 3171
+sources:
+  - { sourceId: tango-siden-1914-2013-806b, page: "345", fields: [reportedAverageHomeAttendance] }
+```
+
+`seasons.avg_home_attendance` er arkivets eget snitt over kampene som har tilskuertall.
+For mange sesonger før 1980 har bare én eller to kamper tall, så de to kan avvike mye.
+Kildens tall overskriver aldri arkivets; viewet viser begge.
+
 ### Når er en sesong komplett?
 
 `seasons.coverage` svarer per konkurranse, og bare serien får et svar: cup og

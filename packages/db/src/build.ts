@@ -396,8 +396,9 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
     const insertSeason = db.prepare(
       `INSERT INTO core_seasons
          (year, competition_id, competition_name, final_position, teams_in_league,
-          expected_matches, expected_rounds, head_coach, promoted, relegated, sources, note)
-       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+          expected_matches, expected_rounds, head_coach, reported_avg_home_attendance,
+          promoted, relegated, sources, note)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
     );
     for (const s of archive.seasons) {
       // Midt i sesongen som referansedato — et navnebytte skjer mellom sesonger,
@@ -409,7 +410,7 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
       insertSeason.run(
         s.year, s.competitionId, competitionName, s.finalPosition, s.teamsInLeague ?? null,
         s.expectedMatches ?? null, s.expectedRounds ?? null,
-        s.headCoach ?? null, bool(s.promoted), bool(s.relegated), json(s.sources), s.note ?? null,
+        s.headCoach ?? null, s.reportedAverageHomeAttendance ?? null, bool(s.promoted), bool(s.relegated), json(s.sources), s.note ?? null,
       );
     }
 
