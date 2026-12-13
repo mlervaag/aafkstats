@@ -19,7 +19,19 @@ away:
 venueId: aksla-stadion
 neutralVenue: false
 referee: Ole Venås
-events: []
+events:
+  - type: penalty_goal
+    team: away
+  - type: goal
+    team: home
+    player: Helge Nøstdahl
+  - type: goal
+    team: home
+    player: Svein Slinning
+  - minute: 88
+    type: goal
+    team: away
+    player: Knut Spydevold
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/4168abf2efb85c783876940384be99fd?page=5
@@ -43,6 +55,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1976-06-14, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4168abf2efb85c783876940384be99fd?page=6
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: "Målene lest 13. des 2026: Sarpsborg på straffe før halvtimen (skytter ikke nevnt), Helge Nøstdahl utliknet fem minutter senere, Svein Slinning 2–1 i siste kvarter, Knut Spydevold 2–2 to minutter før slutt."
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1976-2c84
     page: "4"

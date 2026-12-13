@@ -19,7 +19,19 @@ away:
 venueId: aksla-stadion
 neutralVenue: false
 referee: Einar Nervik
-events: []
+events:
+  - minute: 29
+    type: goal
+    team: home
+    player: Arnulf Klausen
+  - minute: 67
+    type: goal
+    team: home
+    player: Arnulf Klausen
+  - minute: 79
+    type: goal
+    team: home
+    player: Arnulf Klausen
 externalReports:
   - publisher: Arbeiderbladet
     url: https://www.nb.no/items/1af2884162a25c0222fe7a050bc3cd2f?page=18
@@ -61,6 +73,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Asker og Bærums Budstikke 1971-05-24, side 4, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1af2884162a25c0222fe7a050bc3cd2f?page=18
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: "Målene lest på nytt 13. des 2026: Arnulf Klausen scoret alle tre, i 29. minutt og i 22. og 34. minutt av andre omgang (67 og 79)."
 sources: []
 confidence: confirmed
 conflicts: []
