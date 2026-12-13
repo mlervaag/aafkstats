@@ -39,6 +39,7 @@ import {
 import { ShareButton } from "@/components/ShareButton";
 import { getPlayerIntro } from "@/lib/player-register";
 import { RecordMentions } from "@/components/RecordMentions";
+import { StoryMentions } from "@/components/StoryMentions";
 import { SourceDisagreement } from "@/components/SourceDisagreement";
 import { getAgainstAafk } from "@aafkstats/query/services/against-aafk";
 import { AgainstAafk } from "@/components/people/AgainstAafk";
@@ -220,6 +221,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
       </header>
       <PlayerIntro sentences={getPlayerIntro(id, person.position)} />
       <RecordMentions path={`/personer/${id}`} />
+      <StoryMentions path={`/personer/${id}`} />
 
       {matches.length > 0 ? (
         <>
@@ -678,6 +680,7 @@ function DerivedPlayerPage({ player }: { player: DerivedPlayer }) {
       </header>
       <PlayerIntro sentences={getPlayerIntro(player.id)} />
       <RecordMentions path={`/personer/${player.id}`} />
+      <StoryMentions path={`/personer/${player.id}`} />
 
       <PlayerCareer name={player.name} matches={matches} personPath={`/personer/${player.id}`} />
       <PlayerPartners

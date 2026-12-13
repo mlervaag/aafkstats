@@ -159,6 +159,7 @@ export default function Home() {
           <a href="/personer"><strong>Personer</strong><span>Hele registeret, også styret og æresmedlemmene</span></a>
           <h3 className="subsection-heading">Klubben</h3>
           <a href="/historie"><strong>Klubbens historie</strong><span>Fra 1914 til i dag, med titler og hjemmebaner</span></a>
+          <a href="/historier"><strong>Historier fra arkivet</strong><span>Sesonger og kamprekker fortalt i dybden</span></a>
           <a href="/organisasjon"><strong>Organisasjon</strong><span>Styrer og verv, kildeført over tid</span></a>
           <a href="/hjemmebaner"><strong>Hjemmebaner</strong><span>Nørvebana, Aksla, Kråmyra og Color Line</span></a>
           <h3 className="subsection-heading">Hjelp arkivet</h3>

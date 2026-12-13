@@ -1,3 +1,4 @@
+import { loadStories } from "@/lib/stories";
 import { statSync } from "node:fs";
 import type { MetadataRoute } from "next";
 import { archivePath } from "@aafkstats/db";
@@ -42,7 +43,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // fører den opp som «Side med omdirigering». Selve omdirigeringen skal bli
   // stående — gamle lenker utenfra skal fortsatt virke — men den hører ikke
   // hjemme i en liste over adresser vi ber om å få indeksert.
-  const staticPages = ["", "/sesonger", "/spillere", "/motstandere", "/rekorder", "/klubben", "/historie", "/personer", "/trenere", "/organisasjon", "/hjemmebaner", "/kilder", "/nytt", "/mangler", "/etterlyst", "/mangler/saker", "/mangler/oversikt", "/data", "/utviklere", "/om", "/bidra"];
+  const staticPages = ["", "/sesonger", "/spillere", "/motstandere", "/rekorder", "/klubben", "/historie", "/historier", "/personer", "/trenere", "/organisasjon", "/hjemmebaner", "/kilder", "/nytt", "/mangler", "/etterlyst", "/mangler/saker", "/mangler/oversikt", "/data", "/utviklere", "/om", "/bidra"];
 
   return [
     ...staticPages.map((path) => ({
@@ -58,6 +59,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: built,
       changeFrequency: "monthly" as const,
       priority: 0.5,
+    })),
+    ...loadStories().map((story) => ({
+      url: `${base}/historier/${story.slug}`,
+      lastModified: built,
+      changeFrequency: "yearly" as const,
+      priority: 0.6,
     })),
     // Ett år, én adresse. /sesong/1998 viser alle konkurransene det året.
     ...loadSeasonYears().map((year) => ({

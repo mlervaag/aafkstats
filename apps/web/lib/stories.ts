@@ -212,6 +212,11 @@ const storySchema = z.object({
   /** Datoen historien sorteres etter. */
   date: z.string().regex(/^\d{4}(-\d{2}(-\d{2})?)?$/),
   lede: z.string().min(1).max(400),
+  /**
+   * Nøkkeltallet på delingsbildet: tallet og hva det teller. Tallet må stå i
+   * ingressen eller et avsnitt, så det er dekket av kontrollene der.
+   */
+  card: z.object({ value: z.string().min(1).max(8), label: z.string().min(1).max(60) }).strict(),
   blocks: z.array(blockSchema).min(1),
   checks: z.array(checkSchema).default([]),
   /** Det arkivet ikke vet, eller der kildene og dataene spriker. */

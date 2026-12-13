@@ -99,6 +99,7 @@ export default function HistoryPage() {
       <section className={`content-section ${styles.further}`} aria-labelledby="videre">
         <h2 id="videre">Les videre</h2>
         <ul>
+          <li><Link href="/historier">Historier fra arkivet</Link> <span>Enkeltsesonger og rekker av kamper fortalt i dybden, med kontrollerte tall.</span></li>
           <li><Link href="/sesonger">Sesongene</Link> <span>Alle sesongene, med tabell, kamper og målscorere.</span></li>
           <li><Link href="/trenere">Trenerne</Link> <span>Hovedtrenerne og kampene under hver av dem.</span></li>
           <li><Link href="/organisasjon">Organisasjonen</Link> <span>Formenn, styrer og æresmedlemmer fra 1914.</span></li>

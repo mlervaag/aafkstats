@@ -18,7 +18,7 @@ const primary: NavigationLink[] = [
   { href: "/spillere", label: "Spillere", active: (path) => path === "/spillere" || path.startsWith("/personer/") },
   { href: "/motstandere", label: "Motstandere", active: (path) => path === "/motstandere" || path.startsWith("/motstander/") },
   { href: "/rekorder", label: "Rekorder", active: (path) => path === "/rekorder" },
-  { href: "/klubben", label: "Klubben", active: (path) => path === "/personer" || ["/klubben", "/historie", "/trenere", "/organisasjon", "/hjemmebaner"].some((root) => path === root || path.startsWith(`${root}/`)) },
+  { href: "/klubben", label: "Klubben", active: (path) => path === "/personer" || ["/klubben", "/historie", "/historier", "/trenere", "/organisasjon", "/hjemmebaner"].some((root) => path === root || path.startsWith(`${root}/`)) },
   { href: "/kilder", label: "Kilder", active: (path) => path === "/kilder" || path.startsWith("/kilder/") },
   { href: "/bidra", label: "Bidra", active: (path) => path === "/bidra", className: "nav-cta" },
 ];

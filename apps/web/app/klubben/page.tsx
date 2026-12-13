@@ -4,6 +4,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { getPeople, getPersonRoles } from "@/lib/people";
 import { derivedAsSummaries } from "@/lib/derived-players";
 import { getHomeVenues } from "@/lib/venues";
+import { loadStories } from "@/lib/stories";
 import { getCoachOverview } from "@aafkstats/query/services/coach-matches";
 import styles from "./Club.module.css";
 
@@ -42,6 +43,14 @@ export default function ClubPage() {
         </span>
         <span className={styles.storyArrow} aria-hidden="true">→</span>
       </Link>
+      <Link className={styles.story} href="/historier">
+        <span className={styles.storyYears}>{loadStories().length} historier</span>
+        <span className={styles.storyTitle}>Historier fra arkivet</span>
+        <span className={styles.storyText}>
+          Enkeltsesonger og rekker av kamper fortalt i dybden, med tallene kontrollert mot kampene.
+        </span>
+        <span className={styles.storyArrow} aria-hidden="true">→</span>
+      </Link>
 
       <nav className={styles.grid} aria-label="Utforsk klubben">
         <Link className={styles.entry} href="/personer">
@@ -68,6 +77,7 @@ export default function ClubPage() {
           <p>Nørvebana, Aksla, Kråmyra og Color Line med perioder, dekke og milepæler.</p>
           <dl><div><dt>Kildeførte milepæler</dt><dd>{milestones}</dd></div></dl>
         </Link>
+
       </nav>
 
       <p className={`${styles.note} muted`}>

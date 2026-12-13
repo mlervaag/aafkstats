@@ -1,17 +1,16 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ContributionButton } from "@/components/ContributionButton";
+import { pageMetadata } from "@/lib/metadata";
 import { loadStories } from "@/lib/stories";
 import styles from "./Stories.module.css";
 
-export const metadata: Metadata = {
-  title: "Historier fra arkivet",
-  description: "Sammensatte historier der kampdata, spillerhistorikk og kildene peker på noe mer enn hver opplysning for seg.",
-  alternates: { canonical: "/historier" },
-  // Skjult til det finnes en bank med historier: kan åpnes med lenke, men skal
-  // ikke indekseres, og står verken i menyen eller i sitemapet.
-  robots: { index: false, follow: false },
-};
+export const metadata: Metadata = pageMetadata(
+  "Historier fra arkivet",
+  "Sammensatte historier der kampdata, spillerhistorikk og kildene peker på noe mer enn hver opplysning for seg.",
+  "/historier",
+  "website",
+);
 
 export default function StoriesPage() {
   const stories = loadStories();
