@@ -27,6 +27,8 @@ import { getHomeVenues } from "@/lib/venues";
 import { ERAS, MILESTONES, cupEdition, eraOf } from "@/lib/club-history";
 import { getRecordMentions } from "@/lib/record-mentions";
 import { RecordMentionLinks } from "@/components/RecordMentions";
+import { StoryMentionLinks } from "@/components/StoryMentions";
+import { getStoryMentions } from "@/lib/story-mentions";
 import { SourceDisagreement } from "@/components/SourceDisagreement";
 import { getMatchInsights } from "@aafkstats/query/services/match-insights";
 import { hasInsights, insightRows } from "@/lib/match-insights";
@@ -473,6 +475,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
   const sameDay = loadSameDayCount(match);
   const coach = loadCoach(match.id);
   const recordMentions = getRecordMentions(`/kamp/${match.id}`);
+  const storyMentions = getStoryMentions(`/kamp/${match.id}`);
   const cupRun = loadCupRun(match);
   const showCupRun = cupRun.length >= 2;
   const insights = insightRows(getMatchInsights().get(match.id), match.season);
@@ -885,7 +888,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         <p className="small muted">{confidenceNote(match.confidence, played)}</p>
       </section>
 
-      {(meetings.previous || meetings.next || sameDay > 0 || recordMentions.length > 0 || milestoneEra || showCupRun || hasInsights(insights)) && (
+      {(meetings.previous || meetings.next || sameDay > 0 || recordMentions.length > 0 || storyMentions.length > 0 || milestoneEra || showCupRun || hasInsights(insights)) && (
         <section className="match-context" aria-label="Rundt kampen">
           <dl className="facts">
             <MatchInsightRows rows={insights} />
@@ -893,6 +896,12 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
               <>
                 <dt>Klubbens historie</dt>
                 <dd><Link href={`/historie#${milestoneEra.id}`}>{milestone.title}</Link><span className="muted"> · {milestoneEra.title}</span></dd>
+              </>
+            )}
+            {storyMentions.length > 0 && (
+              <>
+                <dt>{storyMentions.length === 1 ? "Historie" : "Historier"}</dt>
+                <dd><StoryMentionLinks path={`/kamp/${match.id}`} /></dd>
               </>
             )}
             {showCupRun && (

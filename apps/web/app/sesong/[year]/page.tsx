@@ -2,6 +2,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { ERAS, eraOf } from "@/lib/club-history";
 import { RecordMentions } from "@/components/RecordMentions";
+import { StoryMentions } from "@/components/StoryMentions";
 import { notFound } from "next/navigation";
 import { CoverageTag, SeasonCoverageTag, SeasonMeasure } from "@/components/Coverage";
 import { Contributions } from "@/components/Contributions";
@@ -145,6 +146,7 @@ export default async function SeasonPage({ params }: Props) {
           </p>
         ) : null}
         <RecordMentions path={`/sesong/${year}`} />
+        <StoryMentions path={`/sesong/${year}`} />
         <div className={styles.headerMeta}>
           {/* Merket for året står ved årstallet. Merket ved hver konkurranse
               under sier hva den ene konkurransen har. */}

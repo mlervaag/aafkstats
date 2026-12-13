@@ -22,6 +22,12 @@ i søkemotorene (`robots: noindex`). Lenk ikke til dem fra andre sider før det 
    `limits`. Bruk ikke en påstand som går lenger enn det som kan belegges.
 5. **Tekststilen er arkivets.** Overskriften sier hva historien handler om, uten slagord. Ingen
    «Visste du?», ingen superlativer som ikke er kontrollert.
+6. **Delingsbildet har ett nøkkeltall.** `card: { value, label }` står på bildet for historien.
+   Tallet må stå ordrett i ingressen eller et avsnitt (testen sjekker det), så det er dekket av
+   kontrollene der.
+
+Historiene vises også på sidene de handler om: kamper og personer som teksten lenker til eller
+som står i en kamptabell eller et spillerkort, og sesongen i `date` (`lib/story-mentions.ts`).
 
 ## Blokkene
 

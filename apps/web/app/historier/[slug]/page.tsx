@@ -3,6 +3,8 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { open } from "@aafkstats/db";
 import { ContributionButton } from "@/components/ContributionButton";
+import { ShareButton } from "@/components/ShareButton";
+import { pageMetadata } from "@/lib/metadata";
 import { SourceChips, type CitedRef } from "@/components/SourceChips";
 import { getSourceTitles } from "@/lib/people";
 import { getStory, loadStories, storyReferences } from "@/lib/stories";
@@ -19,14 +21,7 @@ export async function generateMetadata({ params }: { params: Promise<{ slug: str
   const { slug } = await params;
   const story = getStory(slug);
   if (!story) return {};
-  return {
-    title: story.title,
-    description: story.lede.trim(),
-    alternates: { canonical: `/historier/${story.slug}` },
-    // Skjult til det finnes en bank med historier: kan åpnes med lenke, men skal
-    // ikke indekseres. Testen holder linja på plass.
-    robots: { index: false, follow: false },
-  };
+  return pageMetadata(story.title, story.lede.trim(), `/historier/${story.slug}`, "article");
 }
 
 /** Kildene til observasjonene historien bygger på, slik de står i arkivet. */
@@ -66,6 +61,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
           <p className="eyebrow">{story.period}</p>
           <h1>{story.title}</h1>
           <p className="lede"><Inline text={story.lede} /></p>
+          <div className="share-row"><ShareButton path={`/historier/${story.slug}`} title={story.title} text={story.lede.trim()} /></div>
         </header>
 
         <div className={styles.body}>

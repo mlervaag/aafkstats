@@ -4,6 +4,7 @@ import { join, resolve } from "node:path";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { loadValidateAndBuild } from "@aafkstats/db/build";
 import { open } from "@aafkstats/db";
+import { getStoryMentions } from "../lib/story-mentions";
 import { getPlayerMatches } from "@aafkstats/query/services/player-matches";
 import { archivePathExists } from "../lib/archive-link.js";
 import { playedSeasonSpan, totals } from "../lib/player-career.js";
@@ -78,20 +79,30 @@ describe("historiene mot hele arkivet", () => {
   });
 });
 
-/**
- * Siden er skjult til det finnes nok historier: den kan åpnes med lenke, men
- * står ikke i menyen, i sitemapet eller i søkemotorene.
- */
-describe("historiesidene er skjult", () => {
-  it("står ikke i sitemapet eller i menyen", () => {
-    expect(readFileSync(join(appDir, "sitemap.ts"), "utf8")).not.toContain("/historier");
-    expect(readFileSync(resolve(appDir, "../components/SiteNavigation.tsx"), "utf8")).not.toContain("/historier");
+/** Historiene er åpne: i sitemapet, uten noindex, og med et nøkkeltall som står i teksten. */
+describe("historiesidene er åpne", () => {
+  it("står i sitemapet og ber ikke søkemotorene la dem være", () => {
+    expect(readFileSync(join(appDir, "sitemap.ts"), "utf8")).toContain("/historier");
+    for (const file of ["historier/page.tsx", "historier/[slug]/page.tsx"]) {
+      expect(readFileSync(join(appDir, file), "utf8"), file).not.toMatch(/index: false/);
+    }
   });
 
-  it("ber søkemotorene la sidene være", () => {
-    for (const file of ["historier/page.tsx", "historier/[slug]/page.tsx"]) {
-      expect(readFileSync(join(appDir, file), "utf8"), file).toMatch(/robots: \{ index: false, follow: false \}/);
+  it("har et nøkkeltall på delingsbildet som står i ingressen eller et avsnitt", () => {
+    for (const story of stories) {
+      const texts = [story.lede, ...story.blocks.flatMap((block) => ("text" in block ? [block.text] : []))].map((t) => t.replace(/\s+/g, " "));
+      expect(texts.some((t) => t.includes(story.card.value)), story.slug).toBe(true);
     }
+  });
+});
+
+describe("historiene på andre sider", () => {
+  it("knytter kamper, personer og sesonger til historiene som handler om dem", () => {
+    expect(getStoryMentions("/kamp/2026-08-16-aalesunds-fk-valerenga").map((m) => m.slug)).toContain("nedrykket-2026");
+    expect(getStoryMentions("/personer/marcus-haagensen-reed").map((m) => m.slug)).toContain("reed-2026");
+    expect(getStoryMentions("/sesong/1994").map((m) => m.slug)).toEqual(["klausen-og-ytterland-1994"]);
+    // Kamper som bare står i kontrollene, gjør ikke det.
+    expect(getStoryMentions("/kamp/2026-04-12-aalesunds-fk-kfum")).toEqual([]);
   });
 });
 
