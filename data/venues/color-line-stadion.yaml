@@ -27,6 +27,9 @@ attendanceRecords:
     opponent: HamKam
     year: 2005
     sources:
+      - sourceId: din-stadion-pa-sunnmore-2008
+        page: "20"
+        fields: [attendance, opponent, year]
       - sourceId: aafk-historie-hjemmebaner
         fields: [attendance, opponent, year]
       - sourceId: aafk-historie-color-line-stadion
@@ -52,7 +55,9 @@ events:
       - { name: Olivier Occean, affiliation: Odd }
       - { name: Lasse Olsen, affiliation: AaFK }
       - { name: Eirik Hoseth, affiliation: AaFK }
-    sources: [{ sourceId: aafk-historie-color-line-stadion }]
+    sources:
+      - { sourceId: aafk-historie-color-line-stadion }
+      - { sourceId: din-stadion-pa-sunnmore-2008, page: "21", fields: [date, title, score] }
   - id: forste-konsert-2006
     date: 2006-08
     kind: other
