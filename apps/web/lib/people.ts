@@ -1,4 +1,5 @@
 import { all, one, open } from "@aafkstats/db";
+import { computeReportedGap, type ReportedGap } from "@aafkstats/query/services/reported-gaps";
 import { cache } from "react";
 
 export interface PersonSummary {
@@ -217,19 +218,33 @@ export interface PersonReportedTotal {
   archive_value: number;
   sources: PersonRoleSource[];
   note: string | null;
+  /** Hvor mye av forskjellen hullene i arkivets egne kamper kan forklare. */
+  gap: ReportedGap;
 }
 
 /** Summer en publikasjon oppgir for personen, med arkivets egen telling ved siden av. */
 export function getPersonReportedTotals(personId: string): PersonReportedTotal[] {
   const db = open();
   try {
-    const rows = all<Omit<PersonReportedTotal, "sources"> & { sources: string }>(
+    const rows = all<Omit<PersonReportedTotal, "sources" | "gap"> & { sources: string }>(
       db,
       `SELECT metric, value, scope, year_from, year_to, archive_value, sources, note
          FROM person_reported_totals WHERE person_id = ?`,
       personId,
     );
-    return rows.map((row) => ({ ...row, sources: parseRoleSources(row.sources) }));
+    return rows.map((row) => ({
+      ...row,
+      sources: parseRoleSources(row.sources),
+      gap: computeReportedGap(db, {
+        personId,
+        metric: row.metric,
+        scope: row.scope,
+        yearFrom: row.year_from,
+        yearTo: row.year_to,
+        value: row.value,
+        archiveValue: row.archive_value,
+      }),
+    }));
   } finally {
     db.close();
   }

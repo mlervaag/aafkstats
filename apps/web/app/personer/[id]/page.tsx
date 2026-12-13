@@ -728,10 +728,82 @@ function ReportedTotals({ totals, titles }: { totals: PersonReportedTotal[]; tit
               ? <span className="small muted"> · arkivet har det samme</span>
               : <span className="small muted"> · arkivet har {total.archive_value}</span>}
             {total.note ? <p className="small muted">{total.note}</p> : null}
+            {total.archive_value !== total.value ? <GapExplanation total={total} /> : null}
             <SourceChips refs={total.sources} titles={titles} />
           </li>
         ))}
       </ul>
     </section>
+  );
+}
+
+function seasonSpan(seasons: number[]): string {
+  if (seasons.length === 0) return "";
+  const first = seasons[0]!;
+  const last = seasons.at(-1)!;
+  return first === last ? `${first}` : `${first}–${last}`;
+}
+
+/**
+ * Hva arkivet selv kan si om forskjellen. Hullene i kampene arkivet har, gir et
+ * tak for hvor mye av den som kan ligge der; resten må ligge i kamper arkivet ikke
+ * har, eller i at kilden teller annerledes. Avviket står åpent til en kilde lukker
+ * det: siden velger aldri ett av tallene.
+ */
+function GapExplanation({ total }: { total: PersonReportedTotal }) {
+  const { gap } = total;
+  const span = seasonSpan(gap.seasons.map((s) => s.season));
+  if (gap.gap < 0) {
+    return (
+      <p className="small muted">
+        Arkivet har {-gap.gap} flere enn kilden. Kilden kan ha telt færre kamper, eller arkivet har noe for mye.
+        Avviket er ikke avklart.
+      </p>
+    );
+  }
+  const goals = total.metric === "goals";
+  const anonymous = gap.seasons.reduce((n, s) => n + s.anonymousGoals, 0);
+  const noLineup = gap.seasons.reduce((n, s) => n + s.matchesWithoutLineup, 0);
+  const bench = gap.seasons.reduce((n, s) => n + s.benchUnknown, 0);
+  const holes: string[] = [];
+  if (goals && anonymous > 0) holes.push(`${anonymous} AaFK-mål uten kjent målscorer`);
+  if (!goals && noLineup > 0) holes.push(`${noLineup} kamper uten kjent oppstilling`);
+  if (!goals && bench > 0) holes.push(`${bench} kamper med spilleren på benken der byttene ikke er registrert`);
+  const holesText = holes.length > 0
+    ? `I sesongene arkivet har spilleren${span ? ` (${span})` : ""} har kampene ${holes.join(" og ")}.`
+    : `I sesongene arkivet har spilleren${span ? ` (${span})` : ""} er det ingen kjente hull i kampene.`;
+  let verdict: string;
+  if (gap.seasons.length === 0) {
+    verdict = "Arkivet knytter ikke spilleren til noen kamper i perioden, så hele forskjellen er åpen.";
+  } else if (gap.unexplained === 0) {
+    verdict = "Det er nok til å forklare hele forskjellen, og den kan lukkes med flere referater fra de kampene.";
+  } else if (gap.explainable === 0) {
+    verdict = `Forskjellen på ${gap.gap} må derfor ligge i kamper arkivet ikke har, eller i at kilden teller annerledes.`;
+  } else {
+    verdict = `Det forklarer høyst ${gap.explainable} av forskjellen på ${gap.gap}. Minst ${gap.unexplained} må ligge i kamper arkivet ikke har, eller i at kilden teller annerledes.`;
+  }
+  const noFriendlies = gap.unexplained > 0 && gap.seasons.length > 0 &&
+    gap.seasonsWithoutFriendlies.length === gap.seasons.length && total.scope === "all_matches"
+    ? " Arkivet har ingen treningskamper fra disse sesongene."
+    : "";
+  return (
+    <>
+      <p className="small muted">{holesText} {verdict}{noFriendlies} Avviket er ikke avklart.</p>
+      {gap.seasons.length > 1 ? (
+        <details className="small muted">
+          <summary>Per sesong</summary>
+          <ul>
+            {gap.seasons.map((s) => (
+              <li key={s.season}>
+                {s.season}: arkivet har {s.archive}
+                {goals && s.anonymousGoals > 0 ? `, ${s.anonymousGoals} AaFK-mål uten målscorer` : ""}
+                {!goals && s.matchesWithoutLineup > 0 ? `, ${s.matchesWithoutLineup} kamper uten oppstilling` : ""}
+                {!goals && s.benchUnknown > 0 ? `, ${s.benchUnknown} på benken uten kjente bytter` : ""}
+              </li>
+            ))}
+          </ul>
+        </details>
+      ) : null}
+    </>
   );
 }
