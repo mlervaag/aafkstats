@@ -25,3 +25,14 @@ sources:
     fields:
       - birthDate
       - squadNumbers
+transfers:
+  - id: inn-molde-2006
+    direction: in
+    kind: transfer
+    club: Molde
+    clubId: molde-fk
+    date: "2006"
+    sources:
+      - sourceId: nff-adressebok-2006
+        page: "128"
+    note: Toårskontrakt, ifølge klubbsiden foran 2006.

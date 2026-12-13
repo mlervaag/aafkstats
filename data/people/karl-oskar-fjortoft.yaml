@@ -29,3 +29,14 @@ sources:
     fields:
       - birthDate
       - squadNumbers
+transfers:
+  - id: inn-hammarby-2005
+    direction: in
+    kind: transfer
+    club: Hammarby
+    clubId: hammarby
+    date: "2005"
+    sources:
+      - sourceId: nff-adressebok-2005
+        page: "92"
+    note: Omtalt av Normark som en klar forsterkning foran 2005.

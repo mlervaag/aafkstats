@@ -27,3 +27,14 @@ sources:
     fields:
       - birthDate
       - squadNumbers
+transfers:
+  - id: inn-lillestrom-2005
+    direction: in
+    kind: transfer
+    club: Lillestrøm
+    clubId: lillestrom
+    date: "2005"
+    sources:
+      - sourceId: nff-adressebok-2005
+        page: "92"
+    note: Nevnt blant spillerne AaFK hadde hentet foran 2005.
