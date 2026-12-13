@@ -8,3 +8,16 @@ reportedTotals:
   - { metric: goals, value: 4, scope: all_matches, from: 1974, to: 1974, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1974-6d28, page: "17", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (42 kamper i 1974, 19 av dem private)." }
   - { metric: appearances, value: 25, scope: all_matches, from: 1966, to: 1966, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1966-42a2, page: "3", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (28 kamper i 1966, 10 av dem private). Kilden skriver «J. Kleive»." }
   - { metric: appearances, value: 16, scope: all_matches, from: 1970, to: 1970, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1970-bb31, page: "7", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (30 kamper i 1970, 15 av dem private, tippe- eller jubileumskamper)." }
+roles:
+  - id: spillemerke-gull-200-kamper
+    category: honorary
+    title: Spillemerket i gull (200 A-kamper)
+    from: "1971"
+    to: null
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1971-e55d
+        page: "6"
+        fields:
+          - title
+          - from
+    note: "Den 200. kampen var treningskampen mot Hødd på Vigra våren 1971. Han var den 16. AaFK-spilleren med merket."

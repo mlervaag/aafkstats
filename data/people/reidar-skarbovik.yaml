@@ -1,5 +1,6 @@
 id: reidar-skarbovik
 name: Reidar Skarbøvik
+birthDate: "1915-06-09"
 roles:
   - id: gullmerkeinnehaver-1959
     category: honorary
@@ -332,6 +333,10 @@ sources:
     page: "54"
   - sourceId: medlemsblad-for-aalesunds-fotb-1951-b0e6
     page: "81"
+  - sourceId: medlemsblad-for-aalesunds-fotb-1975-78b5
+    page: "5"
+    fields:
+      - birthDate
 transfers:
   - id: ut-frigg-1950
     direction: out
@@ -351,3 +356,5 @@ transfers:
       midlertidig. Kilden oppgir høsten, ikke en dag. Samme opplysning står også
       som rollen «overgang-frigg-1950»; den blir stående til den kan fjernes
       gjennom bevaringsunntak.
+reportedTotals:
+  - { metric: appearances, value: 220, scope: all_matches, from: 1935, to: 1954, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1975-78b5, page: "5", fields: [reportedTotals] }], note: "Kamper på A-laget i alt, etter medlemsbladet da han fylte 60 år." }
