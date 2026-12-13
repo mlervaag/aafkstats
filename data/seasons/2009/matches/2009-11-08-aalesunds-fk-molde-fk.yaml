@@ -20,6 +20,39 @@ extraTime:
 penaltyShootout:
   home: 5
   away: 4
+  kicks:
+    - team: away
+      player: José Mota
+      outcome: saved
+      note: Reddet av Anders Lindegaard.
+    - team: home
+      player: Khari Stephenson
+      outcome: scored
+    - team: away
+      player: Makhtar Thioune
+      outcome: scored
+    - team: home
+      player: Johan Arneng
+      outcome: scored
+    - team: away
+      player: Vegard Forren
+      outcome: scored
+    - team: home
+      player: Pablo Herrera
+      outcome: scored
+    - team: away
+      player: Christian Steen
+      outcome: scored
+    - team: home
+      player: Demar Phillips
+      outcome: scored
+    - team: away
+      player: Pape Pate Diouf
+      outcome: scored
+    - team: home
+      player: Amund Skiri
+      outcome: scored
+      note: Avgjørende spark.
 venueId: ullevaal
 neutralVenue: true
 attendance: 25109
@@ -170,6 +203,12 @@ providers:
       - away.score
       - extraTime
     note: Lest i faksimile av Sunnmørsposten 2009-11-09, side 29, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ab22d006f1661c0dc0a0bbbb2c1653e9?page=28
+    retrievedAt: 2026-12-13
+    fields:
+      - penaltyShootout.kicks
+    note: Skytterne i rekkefølge fra faktaboksen «Straffer» i Sunnmørsposten 9. november 2009, side 29, lest i faksimile. Avisa fører Molde først og stillingen fra Moldes side; sparkene er snudd til arkivets hjemme/borte.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2009
     page: "38"

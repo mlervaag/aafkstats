@@ -21,6 +21,30 @@ extraTime:
 penaltyShootout:
   home: 3
   away: 0
+  kicks:
+    - team: home
+      player: Kjetil Byfuglien
+      outcome: missed
+    - team: away
+      player: Erlend Holm
+      outcome: saved
+    - team: home
+      player: John Reidar Jensen
+      outcome: scored
+    - team: away
+      player: Bjørn Erik Melland
+      outcome: saved
+    - team: home
+      player: Jaakko Nyberg
+      outcome: scored
+    - team: away
+      player: Christian Steen
+      outcome: missed
+      note: Utenfor høyre hjørne.
+    - team: home
+      player: Kim Roger Strand
+      outcome: scored
+      note: Avgjørende spark.
 venueId: gjemselund-stadion
 neutralVenue: false
 attendance: 952
@@ -142,6 +166,12 @@ providers:
     fields:
       - events
     note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7d58a94ca6935702ba68232dc2d789d0?page=23
+    retrievedAt: 2026-12-13
+    fields:
+      - penaltyShootout.kicks
+    note: 'Rekkefølgen er fra referatet i Glåmdalen 10. juni 2004, side 24, lest i faksimile: Byfuglien bommet på Kongsvingers første, André Ulla reddet fra Holm og Melland, Steen skjøt utenfor, og faktaboksen gir målene 3–2 Jensen, 4–2 Nyberg og 5–2 Strand. Sunnmørsposten samme dag, side 24, oppgir de samme tre AaFK-skytterne i samme rekkefølge.'
 sources: []
 confidence: probable
 conflicts:

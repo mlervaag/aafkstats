@@ -76,3 +76,14 @@ transfers:
         note: Vetle Fiskerstrand til Florø
     note: "Kilden fotnoten peker på: Vetle Fiskerstrand til Florø (Aalesunds FK, 2021-03-23)
       https://www.aafk.no/nyheter/vetle-fiskerstrand-til-floro"
+opponentSpells:
+  - clubId: langevag
+    from: 2023
+    to: 2026
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Vetle_Fiskerstrand&oldid=25071171
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

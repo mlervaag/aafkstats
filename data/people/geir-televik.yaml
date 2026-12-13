@@ -1,18 +1,29 @@
 id: geir-televik
 name: Geir Televik
 transfers:
-  - id: inn-lan-hodd-1999
-    direction: in
-    kind: loan
-    club: Hødd
-    clubId: hodd
-    date: "1999"
-    sources:
-      - sourceId: aalesunds-fk-quiz-2008-fd43
-        page: "42"
-        fields:
-          - direction
-          - kind
-          - club
-          - date
-    note: Høsten 1999.
+- id: inn-lan-hodd-1999
+  direction: in
+  kind: loan
+  club: Hødd
+  clubId: hodd
+  date: '1999'
+  sources:
+  - sourceId: aalesunds-fk-quiz-2008-fd43
+    page: '42'
+    fields:
+    - direction
+    - kind
+    - club
+    - date
+  note: Høsten 1999.
+opponentSpells:
+- clubId: hodd
+  from: 1999
+  to: 2005
+  providers:
+  - providerId: wikipedia
+    url: https://no.wikipedia.org/w/index.php?title=Geir_Televik&oldid=23893104
+    retrievedAt: 2026-12-13
+    fields:
+    - opponentSpells
+    note: Klubb og årstall fra karriereoversikten i artikkelen.

@@ -47,3 +47,34 @@ transfers:
         note: Thomas Grøgaard til AaFK
     note: "Kilden fotnoten peker på: Thomas Grøgaard til AaFK (Aalesunds FK, 2024-02-27)
       https://www.aafk.no/nyheter/thomas-grogaard-til-aafk"
+opponentSpells:
+  - clubId: odds-ballklubb
+    from: 2012
+    to: 2018
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Thomas_Gr%C3%B8gaard&oldid=24712603
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: sk-brann
+    from: 2018
+    to: 2021
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Thomas_Gr%C3%B8gaard&oldid=24712603
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: stromsgodset
+    from: 2021
+    to: 2023
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Thomas_Gr%C3%B8gaard&oldid=24712603
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

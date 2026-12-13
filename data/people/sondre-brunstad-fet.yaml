@@ -82,3 +82,24 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Brunstad Fet til Glimt permanent (NRK, 2020-10-27)
       https://www.nrk.no/sport/brunstad-fet-til-glimt-permanent-1.15218104"
+opponentSpells:
+  - clubId: bodo-glimt
+    from: 2020
+    to: 2020
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Sondre_Brunstad_Fet&oldid=24714231
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: bodo-glimt
+    from: 2021
+    to: 2026
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Sondre_Brunstad_Fet&oldid=24714231
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

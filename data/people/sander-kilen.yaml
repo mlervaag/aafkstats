@@ -76,3 +76,24 @@ transfers:
         note: Kilen solgt til KBK
     note: "Kilden fotnoten peker på: Kilen solgt til KBK (Aalesunds FK, 2025-03-04)
       https://www.aafk.no/nyheter/kilen-solgt-til-kbk"
+opponentSpells:
+  - clubId: kristiansund
+    from: 2025
+    to: 2026
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Sander_Kilen&oldid=26038081
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: molde-fk
+    from: 2026
+    to: 2026
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Sander_Kilen&oldid=26038081
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

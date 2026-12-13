@@ -1,28 +1,52 @@
 id: kim-deinoff
 name: Kim Deinoff
 names:
-  - Kim Deinhoff
+- Kim Deinhoff
 wikidata: Q374784
 providers:
-  - providerId: wikidata
-    url: https://www.wikidata.org/wiki/Q374784
-    retrievedAt: 2026-12-08
-    fields:
-      - wikidata
-    note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
-note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+- providerId: wikidata
+  url: https://www.wikidata.org/wiki/Q374784
+  retrievedAt: 2026-12-08
+  fields:
+  - wikidata
+  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot
+    årene i laguttakene, ikke kopiert hit.
+note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene
+  i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
+  ikke av denne personfila.
 transfers:
-  - id: inn-raufoss-2005
-    direction: in
-    kind: transfer
-    club: Raufoss
-    clubId: raufoss-il
-    date: "2005"
-    sources:
-      - sourceId: aalesunds-fk-quiz-2008-fd43
-        page: "58"
-        fields:
-          - direction
-          - kind
-          - club
-          - date
+- id: inn-raufoss-2005
+  direction: in
+  kind: transfer
+  club: Raufoss
+  clubId: raufoss-il
+  date: '2005'
+  sources:
+  - sourceId: aalesunds-fk-quiz-2008-fd43
+    page: '58'
+    fields:
+    - direction
+    - kind
+    - club
+    - date
+opponentSpells:
+- clubId: raufoss-il
+  from: 2001
+  to: 2003
+  providers:
+  - providerId: wikipedia
+    url: https://no.wikipedia.org/w/index.php?title=Kim_Deinoff&oldid=24060776
+    retrievedAt: 2026-12-13
+    fields:
+    - opponentSpells
+    note: Klubb og årstall fra karriereoversikten i artikkelen.
+- clubId: hodd
+  from: 2005
+  to: 2007
+  providers:
+  - providerId: wikipedia
+    url: https://no.wikipedia.org/w/index.php?title=Kim_Deinoff&oldid=24060776
+    retrievedAt: 2026-12-13
+    fields:
+    - opponentSpells
+    note: Klubb og årstall fra karriereoversikten i artikkelen.

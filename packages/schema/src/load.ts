@@ -987,6 +987,14 @@ export function crossValidate(archive: Archive): LoadIssue[] {
         at(`transfers.${t.id}.clubId`, `ukjent klubb «${t.clubId}» — la feltet stå tomt når klubben ikke finnes i data/clubs/`);
       }
     }
+    for (const [index, spell] of (p.opponentSpells ?? []).entries()) {
+      if (!clubIds.has(spell.clubId)) at(`opponentSpells.${index}.clubId`, `ukjent klubb «${spell.clubId}»`);
+      for (const pr of spell.providers) {
+        if (!providerIds.has(pr.providerId)) {
+          at(`opponentSpells.${index}.providers`, `ukjent kilde «${pr.providerId}» — mangler data/providers/${pr.providerId}.yaml`);
+        }
+      }
+    }
   }
 
   // `matchEvents` på en personfil gjør krav på én hendelse i én kamp. Kravet

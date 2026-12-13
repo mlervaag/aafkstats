@@ -68,3 +68,24 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Fredrik Haugen er tilbake: -Hadde en fin prat med Bohinen (Stabæk
       Fotball, 2022-11-15) https://www.stabak.no/nyheter/fredrik-haugen-er-tilbake"
+opponentSpells:
+  - clubId: sk-brann
+    from: 2011
+    to: 2020
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Fredrik_Haugen&oldid=25544473
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: stabaek
+    from: 2023
+    to: 2023
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Fredrik_Haugen&oldid=25544473
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

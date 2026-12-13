@@ -1,103 +1,112 @@
 id: andreas-lie
 name: Andreas Lie
-birthDate: "1987-08-31"
-birthPlace: "Ålesund"
+birthDate: '1987-08-31'
+birthPlace: Ålesund
 names: []
 nationality: Norge
 position: keeper
 wikidata: Q3616169
 squadNumbers:
-  - season: 2006
-    number: 12
-  - season: 2007
-    number: 12
-  - season: 2016
-    number: 1
-  - season: 2017
-    number: 1
-  - season: 2018
-    number: 1
-  - season: 2019
-    number: 1
-  - season: 2020
-    number: 1
+- season: 2006
+  number: 12
+- season: 2007
+  number: 12
+- season: 2016
+  number: 1
+- season: 2017
+  number: 1
+- season: 2018
+  number: 1
+- season: 2019
+  number: 1
+- season: 2020
+  number: 1
 coachSpells: []
 roles: []
 providers:
+- providerId: wikipedia
+  url: https://en.wikipedia.org/wiki/Andreas_Lie
+  retrievedAt: 2026-12-13
+  fields:
+  - birthDate
+  - birthPlace
+- providerId: wikipedia
+  url: https://no.wikipedia.org/w/index.php?title=Aalesunds%20Fotballklubb&oldid=21041395
+  retrievedAt: 2020-12-31
+  fields:
+  - name
+  - position
+  - nationality
+  - squadNumbers
+  note: Fakta fra stallmalen. Artikkelteksten er CC BY-SA og er ikke gjengitt.
+- providerId: wikidata
+  url: https://www.wikidata.org/wiki/Q3616169
+  retrievedAt: 2026-08-04
+  fields:
+  - wikidata
+  note: Bare ID-en. Dataene bak den er CC0, men de hentes ikke hit.
+sources:
+- sourceId: nff-fotballboka-2007
+  page: '66'
+  fields:
+  - squadNumbers
+- sourceId: nff-adressebok-2006
+  page: '128'
+  fields:
+  - birthDate
+  - squadNumbers
+- sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+  page: '64'
+  fields: []
+  note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
+- sourceId: tango-siden-1914-2013-806b
+  page: '340'
+  fields: []
+  note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
+transfers:
+- id: ut-retired-2022
+  direction: out
+  kind: retired
+  club: null
+  date: 2021-09-20
+  season: 2022
+  sources: []
+  providers:
   - providerId: wikipedia
-    url: https://en.wikipedia.org/wiki/Andreas_Lie
+    url: https://en.wikipedia.org/w/index.php?oldid=1369178074
+    retrievedAt: 2026-09-02
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+    note: Lest fra «List of Norwegian football transfers winter 2021–22». Wikipedia er registeret, ikke
+      kilden — meldingen står i notatet.
+  note: 'Kilden fotnoten peker på: Legger opp og blir sportsjournalist: – Det frister mye mer for meg
+    (Eurosport, 2021-09-20) https://www.eurosport.no/fotball/obos-ligaen/2020/legger-opp-og-blir-sportsjournalist-det-frister-mye-mer-for-meg_sto8550607/story.shtml'
+- id: inn-herd-2004
+  direction: in
+  kind: transfer
+  club: Herd
+  clubId: herd
+  date: '2004'
+  sources:
+  - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+    page: '66'
+    fields:
+    - direction
+    - kind
+    - club
+    - date
+    note: Som 16-åring foran sesongen 2004, rett inn i A-stallen (s. 68).
+opponentSpells:
+- clubId: odds-ballklubb
+  from: 2010
+  to: 2012
+  providers:
+  - providerId: wikipedia
+    url: https://no.wikipedia.org/w/index.php?title=Andreas_Lie&oldid=25872258
     retrievedAt: 2026-12-13
     fields:
-      - birthDate
-      - birthPlace
-  - providerId: wikipedia
-    url: https://no.wikipedia.org/w/index.php?title=Aalesunds%20Fotballklubb&oldid=21041395
-    retrievedAt: 2020-12-31
-    fields:
-      - name
-      - position
-      - nationality
-      - squadNumbers
-    note: Fakta fra stallmalen. Artikkelteksten er CC BY-SA og er ikke gjengitt.
-  - providerId: wikidata
-    url: https://www.wikidata.org/wiki/Q3616169
-    retrievedAt: 2026-08-04
-    fields:
-      - wikidata
-    note: Bare ID-en. Dataene bak den er CC0, men de hentes ikke hit.
-sources:
-  - sourceId: nff-fotballboka-2007
-    page: "66"
-    fields:
-      - squadNumbers
-  - sourceId: nff-adressebok-2006
-    page: "128"
-    fields:
-      - birthDate
-      - squadNumbers
-  - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
-    page: "64"
-    fields: []
-    note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
-  - sourceId: tango-siden-1914-2013-806b
-    page: "340"
-    fields: []
-    note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
-transfers:
-  - id: ut-retired-2022
-    direction: out
-    kind: retired
-    club: null
-    date: 2021-09-20
-    season: 2022
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/w/index.php?oldid=1369178074
-        retrievedAt: 2026-09-02
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-        note: Lest fra «List of Norwegian football transfers winter 2021–22». Wikipedia er registeret, ikke
-          kilden — meldingen står i notatet.
-    note: "Kilden fotnoten peker på: Legger opp og blir sportsjournalist: – Det frister mye mer for meg
-      (Eurosport, 2021-09-20)
-      https://www.eurosport.no/fotball/obos-ligaen/2020/legger-opp-og-blir-sportsjournalist-det-fri\
-      ster-mye-mer-for-meg_sto8550607/story.shtml"
-  - id: inn-herd-2004
-    direction: in
-    kind: transfer
-    club: Herd
-    clubId: herd
-    date: "2004"
-    sources:
-      - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
-        page: "66"
-        fields:
-          - direction
-          - kind
-          - club
-          - date
-        note: Som 16-åring foran sesongen 2004, rett inn i A-stallen (s. 68).
+    - opponentSpells
+    note: Klubb og årstall fra karriereoversikten i artikkelen.

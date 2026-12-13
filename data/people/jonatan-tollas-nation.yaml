@@ -55,3 +55,14 @@ transfers:
       ass-i-spillerstall-2015"
 reportedTotals:
   - { metric: appearances, value: 103, scope: eliteserien, from: 2003, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }] }
+opponentSpells:
+  - clubId: valerenga
+    from: 2015
+    to: 2022
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Jonatan_Toll%C3%A5s&oldid=23098034
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

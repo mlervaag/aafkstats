@@ -19,6 +19,35 @@ away:
 penaltyShootout:
   home: 1
   away: 3
+  kicks:
+    - team: away
+      player: Quint Jansen
+      outcome: scored
+    - team: home
+      player: Erik Tønne
+      outcome: missed
+    - team: away
+      player: Simen Bolkan Nordli
+      outcome: missed
+    - team: home
+      player: Daniel Kvande
+      outcome: missed
+    - team: away
+      player: Niklas Castro
+      outcome: missed
+    - team: home
+      player: Vegard Østraat Erlien
+      outcome: missed
+    - team: away
+      player: Nikolai Hopland
+      outcome: scored
+    - team: home
+      player: Jakob Tromsdal
+      outcome: scored
+    - team: away
+      player: David Kristjan Olafsson
+      outcome: scored
+      note: Avgjørende spark.
 venueId: extra-arena
 neutralVenue: false
 attendance: 650
@@ -126,6 +155,12 @@ providers:
     fields:
       - referee
     note: Lest fra NFFs kampside på fotball.no (Kampdetaljer og Dommere) i nettleser, etter beslutning fra prosjekteier 2026-12-11. Bare felt som sto tomme er fylt.
+  - providerId: fotmob
+    url: https://www.fotmob.com/matches/ranheim-vs-aalesund/1up0ag#3689988
+    retrievedAt: 2026-12-13
+    fields:
+      - penaltyShootout.kicks
+    note: Skytterne i rekkefølge fra FotMobs liste over straffesparkkonkurransen, lest i nettleser. Kilden skiller ikke mellom redning og bom, så spark uten mål er ført som missed.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2021
     page: "41"

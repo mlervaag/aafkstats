@@ -16,6 +16,12 @@ away:
   clubId: aalesunds-fk
   score: 1
   halfTimeScore: 1
+extraTime:
+  home: 0
+  away: 0
+penaltyShootout:
+  home: 4
+  away: 5
 neutralVenue: false
 attendance: 5122
 referee: Ola Hobber Nilsen
@@ -164,6 +170,13 @@ providers:
       - venueId
     note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Spillestedet
       er NFFs anleggsregister, som bruker dagens navn på anlegget.
+  - providerId: fotmob
+    url: https://www.fotmob.com/matches/aalesund-vs-rosenborg/2caf6d#3065515
+    retrievedAt: 2026-12-13
+    fields:
+      - extraTime
+      - penaltyShootout
+    note: FotMob fører kampen som 1–1 etter ekstraomganger og 4–5 på straffer. NFFs kampside (fiksId 7357944) gir sluttresultatet 5–6 med straffene, og innbytter i 110. og 111. minutt. Kildene navngir ikke skytterne.
 sources: []
 confidence: probable
 conflicts: []

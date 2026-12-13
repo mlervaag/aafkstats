@@ -96,3 +96,24 @@ transfers:
         note: Noah Solskjær lånes ut til Brattvåg
     note: "Kilden fotnoten peker på: Noah Solskjær lånes ut til Brattvåg (Aalesunds FK, 2025-02-28)
       https://www.aafk.no/nyheter/noah-solskjaer-lanes-ut-til-brattvag"
+opponentSpells:
+  - clubId: sogndal
+    from: 2021
+    to: 2021
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Noah_Solskj%C3%A6r&oldid=26077371
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: stjordals-blink
+    from: 2025
+    to: 2026
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Noah_Solskj%C3%A6r&oldid=26077371
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

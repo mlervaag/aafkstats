@@ -149,9 +149,10 @@ const checks: Check[] = [
   {
     page: "kamp/1998-08-16-aalesunds-fk-sk-brann",
     must: [
-      "16. august 1998", "Kilder", "Kildene er uenige", "arkivet bruker denne",
-      // Den diskrete merknaden øverst, med lenke til seksjonen lenger nede.
-      "er uenige om tilskuertallet",
+      "16. august 1998", "Kilder", "arkivet bruker denne",
+      // Den sammenfoldede linja under kampfaktaene. Uenigheten er avgjort, så
+      // den står i fortid.
+      "Kildene var uenige om tilskuertallet",
     ],
     mustNot: ["Kampen er ikke spilt"],
   },

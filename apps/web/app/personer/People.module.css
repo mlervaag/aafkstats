@@ -50,28 +50,9 @@
  */
 .roleBody { font-weight: 600; }
 
-/* Uenighet mellom kilder står øverst, og skal se ut som noe å stoppe ved. */
-.conflicts { padding: 1.1rem 1.2rem; background: var(--surface-2); border: 1px solid var(--accent); border-radius: var(--radius-lg); }
-.conflicts h2 { font-size: 1.05rem; }
-.conflictList { margin: 0.9rem 0 0; padding: 0; list-style: none; display: grid; gap: 0.8rem; }
-.conflictList > li { padding-top: 0.8rem; border-top: 1px solid var(--border); }
-.conflictList > li:first-child { padding-top: 0; border-top: 0; }
-.conflictField { display: flex; gap: 0.6rem; align-items: baseline; margin: 0; }
-.conflictOffice { font-family: var(--font-display); font-weight: 750; }
-.conflictField .num { color: var(--accent); font-family: var(--font-mono); font-size: 0.85rem; }
-.conflictList ul { display: grid; gap: 0.3rem; margin: 0.45rem 0 0; padding: 0; list-style: none; }
-.conflictList ul li { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: baseline; }
-
-/*
- * En avgjort uenighet er kildehistorikk, ikke en advarsel. Den skal ikke ta
- * plassen til .conflicts øverst på siden — bare en linje man kan åpne, uten
- * en overskrift som gir den samme vekten som et ordentlig avsnitt.
- */
-.resolvedConflicts { margin-top: 1.5rem; }
-.resolvedConflict + .resolvedConflict { margin-top: 0.6rem; }
-.resolvedConflict summary { cursor: pointer; color: var(--muted); }
-.resolvedConflict summary strong { color: var(--accent); }
-.resolvedConflict p { margin: 0.4rem 0 0; max-width: 62ch; }
+/* Uenige kilder om vervene: sammenfoldede linjer under rollene (SourceDisagreement). */
+.conflicts { margin-top: 1rem; }
+.conflicts > * + * { margin-top: 0.1rem; }
 
 .mentionList { display: flex; flex-wrap: wrap; gap: 0.35rem; margin: 0.9rem 0 0; padding: 0; list-style: none; }
 .mentionList a { display: inline-block; padding: 0.2rem 0.5rem; border: 1px solid var(--border); border-radius: var(--radius); font-size: 0.78rem; text-decoration: none; }
@@ -114,3 +95,12 @@
 
 .reportedTotals { margin: 0.9rem 0 0; padding: 0; list-style: none; display: grid; gap: 0.75rem; }
 .reportedTotals p { margin: 0.2rem 0 0; }
+
+/* Kampene mot AaFK: dato og kamp på samme linje også på telefon, ellers blir
+   lista dobbelt så lang som den trenger. */
+.againstList > li { grid-template-columns: 6.9rem minmax(0, 1fr); gap: 0.6rem; padding: 0.5rem 0; }
+.againstList time { white-space: nowrap; }
+@media (max-width: 720px) {
+  .againstList > li { grid-template-columns: 6.9rem minmax(0, 1fr); gap: 0.6rem; }
+  .againstList time { padding-top: 0.12rem; }
+}

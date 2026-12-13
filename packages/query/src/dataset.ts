@@ -705,7 +705,7 @@ export const views: ViewDoc[] = [
       { name: "player", type: "text", description: "Skytteren. NULL når kilden ikke navngir ham." },
       { name: "person_key", type: "text", description: "Navnenøkkelen til AaFK-skytteren, den samme som i squad. NULL for motstanderen." },
       { name: "person_id", type: "text", description: "Personfila AaFK-skytteren hører til. NULL for motstanderen og navn uten personfil." },
-      { name: "outcome", type: "text", description: "'scored', 'saved' (reddet) eller 'missed' (utenfor, i stolpen eller tverrliggeren)." },
+      { name: "outcome", type: "text", description: "'scored', 'saved' (reddet, når kilden sier det) eller 'missed' (ethvert annet spark uten mål, også når kilden ikke skiller redning fra bom)." },
       { name: "note", type: "text", description: "Merknad til sparket." },
       { name: "url", type: "text", description: "Lenke til kampsiden." },
     ],
