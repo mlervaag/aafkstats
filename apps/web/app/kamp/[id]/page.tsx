@@ -27,6 +27,7 @@ import { getHomeVenues } from "@/lib/venues";
 import { ERAS, MILESTONES, cupEdition, eraOf } from "@/lib/club-history";
 import { getRecordMentions } from "@/lib/record-mentions";
 import { RecordMentionLinks } from "@/components/RecordMentions";
+import { SourceDisagreement } from "@/components/SourceDisagreement";
 
 /**
  * Alle kampsidene forhåndsgenereres.
@@ -581,15 +582,6 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         {/* Forbehold som hører til kampen selv. Typisk fra eldre kilder som bare
             oppgir sluttresultatet. Lagres det uten å vises, er det like borte. */}
         {match.note && <p className="small muted match-note">{match.note}</p>}
-        {/* En diskret merknad, ikke en advarsel. At Sunnmørsposten og RSSSF oppgir
-            forskjellig tilskuertall er en opplysning om kildene, ikke en feil i
-            arkivet — men den som leser tallet lenger nede bør vite at det finnes en
-            uenighet bak, uten å måtte lete etter seksjonen selv. */}
-        {conflicts.length > 0 && (
-          <p className="small muted">
-            <a href="#kildekonflikter">{conflictSummary(conflicts)}</a>
-          </p>
-        )}
         {newspaperArticles.length > 0 ? (
           <div style={{ marginTop: "0.9rem" }}>
             <NewspaperArticleBadge
@@ -646,6 +638,39 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
             label="Vet du det?"
           />
         </p>
+      )}
+
+      {/* Uenigheten står rett under kampfaktaene den gjelder, sammenfoldet til én
+          linje. Den er en opplysning om kildene: den som vil etterprøve, åpner
+          den, mens resten av siden handler om kampen. */}
+      {conflicts.length > 0 && (
+        <SourceDisagreement id="kildekonflikter" summary={conflictSummary(conflicts)}>
+          {conflicts.map((conflict, index) => (
+            <div key={`${conflict.field}-${index}`} className="conflict">
+              <p className="conflict-field">{conflictHeading(conflict.field, events, match.home_name, match.away_name)}</p>
+              <ul className="conflict-values">
+                {conflict.values.map((entry, valueIndex) => {
+                  const chosen = conflict.resolved &&
+                    entry.providerId === conflict.chosenProviderId &&
+                    entry.value === conflict.chosen;
+                  return (
+                    <li key={`${entry.providerId}-${String(entry.value)}-${valueIndex}`}>
+                      <strong className="num">{entry.value === null ? "ingen verdi" : String(entry.value)}</strong>
+                      <span className="muted"> · {providerInfos.get(entry.providerId) ?? sourceInfos.get(entry.providerId) ?? entry.providerId}</span>
+                      {chosen && <span className="conflict-chosen"> · arkivet bruker denne</span>}
+                      {entry.note && <span className="small muted conflict-note">{entry.note}</span>}
+                    </li>
+                  );
+                })}
+              </ul>
+              <p className="small muted">
+                {conflict.resolved
+                  ? <>{decisionText(conflict.decision)}{conflict.decidedAt ? `, ${formatDate(conflict.decidedAt)}` : ""}. {conflict.reason}{conflict.locked ? " Verdien er låst mot ny innhøsting." : ""}</>
+                  : <>Ingen har tatt stilling ennå. Begge verdiene står, og arkivet velger ikke etter kildeprioritet av seg selv.{conflict.note ? ` ${conflict.note}` : ""}</>}
+              </p>
+            </div>
+          ))}
+        </SourceDisagreement>
       )}
 
       <MatchNewspaperArticles articles={newspaperArticles} />
@@ -712,42 +737,6 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         <section>
           <h2>Statistikk</h2>
           <StatsTable homeName={match.home_name} awayName={match.away_name} home={stats.home} away={stats.away} />
-        </section>
-      )}
-
-      {conflicts.length > 0 && (
-        <section id="kildekonflikter">
-          <h2>Kildene er uenige</h2>
-          {/* Sto tidligere bare som et flagg i datasettet, og kampsiden viste
-              ingenting. For et historisk arkiv er «Sunnmørsposten skriver 3–2,
-              RSSSF skriver 3–1» en opplysning i seg selv, og den som leser skal
-              kunne se hva uenigheten gjelder framfor å måtte stole på at vi
-              valgte riktig. */}
-          {conflicts.map((conflict) => (
-            <div key={conflict.field} className="conflict">
-              <h3 className="conflict-field"><code>{conflict.field}</code></h3>
-              <ul className="conflict-values">
-                {conflict.values.map((entry) => {
-                  const chosen = conflict.resolved &&
-                    entry.providerId === conflict.chosenProviderId &&
-                    entry.value === conflict.chosen;
-                  return (
-                    <li key={`${entry.providerId}-${String(entry.value)}`} className={chosen ? "is-chosen" : undefined}>
-                      <strong className="num">{entry.value === null ? "ingen verdi" : String(entry.value)}</strong>
-                      <span className="muted"> · {providerInfos.get(entry.providerId) ?? sourceInfos.get(entry.providerId) ?? entry.providerId}</span>
-                      {chosen && <span className="conflict-chosen"> arkivet bruker denne</span>}
-                      {entry.note && <span className="small muted conflict-note">{entry.note}</span>}
-                    </li>
-                  );
-                })}
-              </ul>
-              <p className="small muted">
-                {conflict.resolved
-                  ? <>{decisionText(conflict.decision)}{conflict.decidedAt ? `, ${formatDate(conflict.decidedAt)}` : ""}. {conflict.reason}{conflict.locked ? " Verdien er låst mot ny innhøsting." : ""}</>
-                  : <>Ingen har tatt stilling ennå. Begge verdiene står, og arkivet velger ikke etter kildeprioritet av seg selv.{conflict.note ? ` ${conflict.note}` : ""}</>}
-              </p>
-            </div>
-          ))}
         </section>
       )}
 
@@ -881,43 +870,66 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
 }
 
 /**
- * Feltnavnene i en konflikt, slik en leser sier dem.
- *
- * Seksjonen under viser feltet som `<code>attendance</code>`, og det er riktig der:
- * det er kolonnenavnet, og siden handler om etterprøvbarhet. I en setning øverst på
- * sida hører navnet hjemme på norsk.
+ * Feltet i en konflikt, slik en leser sier det i en setning: «Kildene er uenige
+ * om tilskuertallet». Kolonnenavnet (`attendance`) er en intern nøkkel og står
+ * ikke på siden.
  */
-const CONFLICT_FIELD_NAMES: Record<string, string> = {
-  attendance: "tilskuertallet",
-  referee: "dommeren",
-  "home.score": "resultatet",
-  "away.score": "resultatet",
-  date: "datoen",
-  venueId: "stadion",
-};
+function conflictFieldName(field: string): string {
+  if (field === "attendance") return "tilskuertallet";
+  if (field === "referee") return "dommeren";
+  if (field === "date") return "datoen";
+  if (field === "venueId") return "stadion";
+  if (field === "status") return "om kampen ble spilt";
+  if (field === "competition.round") return "runden";
+  if (/^(home|away)\.score$/.test(field)) return "resultatet";
+  if (/^(home|away)\.halfTimeScore$/.test(field)) return "pausestillingen";
+  if (/^(home|away)\.clubId$/.test(field)) return "lagene";
+  if (field.startsWith("lineups")) return "lagoppstillingen";
+  if (field.startsWith("events")) return "kamphendelsene";
+  return field;
+}
 
 /**
- * Én setning om at kildene er uenige, med hva uenigheten gjelder.
- *
- * Antallet er antall kilder som har oppgitt en verdi for feltet, ikke antall
- * konflikter: «2 kilder er uenige om tilskuertallet» er den opplysningen som betyr
- * noe. Gjelder uenigheten flere felt, nevnes feltene framfor et tall som ville
- * summert kilder på tvers av dem.
+ * Overskriften over verdiene til ett felt inne i den åpnede uenigheten. Her er
+ * det plass til å si nøyaktig hva det gjelder, også hvilken hendelse.
+ */
+function conflictHeading(field: string, events: EventRow[], homeName: string, awayName: string): string {
+  const team = (side: string) => (side === "home" ? homeName : awayName);
+  const side = /^(home|away)\./.exec(field)?.[1];
+  if (side && field.endsWith(".score")) return `Mål for ${team(side)}`;
+  if (side && field.endsWith(".halfTimeScore")) return `Pausestilling for ${team(side)}`;
+  if (side && field.endsWith(".clubId")) return side === "home" ? "Hjemmelaget" : "Bortelaget";
+  const lineup = /^lineups\.(home|away)/.exec(field);
+  if (lineup) return `Lagoppstillingen til ${team(lineup[1]!)}`;
+  if (field === "events") return "Kamphendelsene";
+  const event = /^events\[(\d+)\]\.(\w+)$/.exec(field);
+  if (event) {
+    const row = events[Number(event[1])];
+    const part = event[2]!;
+    if (!row) return "En av kamphendelsene";
+    const kind = (eventNames[row.type] ?? "hendelse").toLowerCase();
+    const at = row.minute === undefined ? "" : ` i ${row.minute}. minutt`;
+    const who = row.player && !isPlaceholderName(row.player) ? ` av ${row.player}` : "";
+    if (part === "minute") return `Minuttet for ${kind}${who}`;
+    if (part === "player") return `Spilleren bak ${kind}${at}`;
+    if (part === "assist") return `Målgivende til ${kind}${who || at}`;
+    if (part === "type") return `Hendelsen${at}${who}`;
+    return `En opplysning om ${kind}${who || at}`;
+  }
+  const name = conflictFieldName(field);
+  return name[0]!.toUpperCase() + name.slice(1);
+}
+
+/**
+ * Én setning om hva kildene er uenige om. Står synlig når uenigheten er lukket.
+ * Er alle avgjort, står den i fortid: arkivet har da valgt, og uenigheten er
+ * kildehistorikk.
  */
 function conflictSummary(conflicts: ConflictRow[]): string {
-  const names = [
-    ...new Set(conflicts.map((conflict) => CONFLICT_FIELD_NAMES[conflict.field] ?? conflict.field)),
-  ];
-  if (names.length === 1) {
-    const providers = new Set(
-      conflicts
-        .filter((conflict) => (CONFLICT_FIELD_NAMES[conflict.field] ?? conflict.field) === names[0])
-        .flatMap((conflict) => conflict.values.map((value) => value.providerId)),
-    );
-    return `${providers.size} kilder er uenige om ${names[0]}`;
-  }
-  const last = names.at(-1);
-  return `Kildene er uenige om ${names.slice(0, -1).join(", ")} og ${last}`;
+  const names = [...new Set(conflicts.map((conflict) => conflictFieldName(conflict.field)))];
+  const what = names.length === 1 ? names[0] : `${names.slice(0, -1).join(", ")} og ${names.at(-1)}`;
+  const open = conflicts.some((conflict) => !conflict.resolved);
+  return `Kildene ${open ? "er" : "var"} uenige om ${what}`;
 }
 
 /** Hva slags avgjørelse som ble tatt. Grunnlaget hører til begrunnelsen. */
@@ -947,7 +959,7 @@ function confidenceNote(confidence: string, played: boolean): string {
     case "confirmed":
       return "Opplysningene er bekreftet mot kilden over.";
     case "disputed":
-      return "Kildene er uenige om denne kampen. Se hva uenigheten gjelder over.";
+      return "Kildene er uenige om noe i denne kampen. Se hva det gjelder lenger opp på siden.";
     default:
       return "Opplysningene er foreløpige, og hentet fra én kilde.";
   }

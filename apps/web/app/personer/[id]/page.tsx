@@ -39,6 +39,7 @@ import {
 import { ShareButton } from "@/components/ShareButton";
 import { getPlayerIntro } from "@/lib/player-register";
 import { RecordMentions } from "@/components/RecordMentions";
+import { SourceDisagreement } from "@/components/SourceDisagreement";
 
 const POSITION_LABELS: Record<string, string> = { keeper: "Keeper", forsvar: "Forsvar", midtbane: "Midtbane", angrep: "Angrep" };
 
@@ -251,10 +252,6 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
             </section>
           ) : null}
 
-          {unresolvedConflicts.length > 0 ? (
-            <Conflicts conflicts={unresolvedConflicts} titles={sourceTitles} personName={person.name} personId={id} />
-          ) : null}
-
           {roles.length > 0 ? (
             <section className={styles.section}>
               <h2>Roller og verv</h2>
@@ -264,7 +261,16 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
             </section>
           ) : null}
 
-          {resolvedConflicts.length > 0 ? <ResolvedConflictNotes conflicts={resolvedConflicts} /> : null}
+          {/* Uenige kilder om vervene står under rollene som én sammenfoldet linje.
+              De åpne først, så de avgjorte, som bare er kildehistorikk. */}
+          {person.conflicts.length > 0 ? (
+            <div className={styles.conflicts}>
+              {unresolvedConflicts.length > 0 ? (
+                <Conflicts conflicts={unresolvedConflicts} titles={sourceTitles} personName={person.name} personId={id} />
+              ) : null}
+              {resolvedConflicts.length > 0 ? <ResolvedConflictNotes conflicts={resolvedConflicts} /> : null}
+            </div>
+          ) : null}
 
           {transfers.length > 0 ? (
             <section className={styles.section}>
@@ -330,9 +336,6 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
             {observations.length > 0 ? <div><dt>Historiske observasjoner</dt><dd>{observations.length}</dd></div> : null}
             {person.mentions.length > 0 ? (
               <div><dt>Omtalt i</dt><dd>{person.mentions.length} {person.mentions.length === 1 ? "publikasjon" : "publikasjoner"}</dd></div>
-            ) : null}
-            {unresolvedConflicts.length > 0 ? (
-              <div><dt>Uavklarte verv</dt><dd>{unresolvedConflicts.length}</dd></div>
             ) : null}
           </dl>
           {person.wikidata ? <p className="small"><a href={`https://www.wikidata.org/wiki/${person.wikidata}`}>Åpne Wikidata →</a></p> : null}
@@ -448,11 +451,37 @@ function Role({ role, titles }: { role: PersonRole; titles: Map<string, string> 
   );
 }
 
+/** Vervnøklene i konfliktfeltene, slik de skrives i en setning. */
+const CONFLICT_OFFICES: Record<string, string> = {
+  aeresmedlem: "æresmedlemskapet",
+  "formann-dameavdelingen": "formann i dameavdelingen",
+};
+
+/**
+ * Feltet som det står i en setning: `formann.1968` blir «formann 1968», og
+ * `aeresmedlem.from` blir «startåret for æresmedlemskapet».
+ */
+function conflictLabel(field: string): string {
+  const [office, detail] = field.replace(/^roles\./, "").split(".");
+  if (!office) return field;
+  const name = CONFLICT_OFFICES[office] ?? office.replace(/-/g, " ");
+  if (detail === "from") return `startåret for ${name}`;
+  if (detail === "to") return `sluttåret for ${name}`;
+  return detail ? `${name} ${detail}` : name;
+}
+
+/** Hva kildene er uenige om, kort nok til å stå på én linje. */
+function conflictWhat(conflicts: PersonConflict[]): string {
+  const labels = conflicts.map((conflict) => conflictLabel(conflict.field));
+  if (labels.length > 3) return `${labels.length} verv`;
+  return labels.length === 1 ? labels[0]! : `${labels.slice(0, -1).join(", ")} og ${labels.at(-1)}`;
+}
+
 /**
  * Verv der kildene oppgir ulike navn.
  *
- * Står øverst med vilje. En leser som ser «Formann 1968» lenger nede skal vite
- * at en annen kilde sier noe annet før hen tar tallet med seg videre.
+ * Arkivet velger ikke mellom dem, og det skal leseren kunne se. Men det er en
+ * opplysning om kildene, ikke om personen, og står derfor sammenfoldet.
  */
 function Conflicts({ conflicts, titles, personName, personId }: {
   conflicts: PersonConflict[];
@@ -472,8 +501,24 @@ function Conflicts({ conflicts, titles, personName, personId }: {
   };
 
   return (
-    <section className={`${styles.section} ${styles.conflicts}`}>
-      <h2>Kildene er uenige</h2>
+    <SourceDisagreement summary={`Kildene er uenige om ${conflictWhat(conflicts)}`}>
+      {conflicts.map((conflict) => {
+        const label = conflictLabel(conflict.field);
+        return (
+          <div key={conflict.field} className="conflict">
+            <p className="conflict-field">{label[0]!.toUpperCase() + label.slice(1)}</p>
+            <ul className="conflict-values">
+              {conflict.values.map((value) => (
+                <li key={`${value.providerId}-${String(value.value)}`}>
+                  <strong>{String(value.value)}</strong>
+                  <span className="muted"> · {PROVIDER_LABELS[value.providerId] ?? value.providerId}</span>
+                  {value.note ? <span className="small muted conflict-note">{readable(value.note)}</span> : null}
+                </li>
+              ))}
+            </ul>
+          </div>
+        );
+      })}
       <p className="small muted">
         Arkivet velger ikke mellom dem. Vet du hvilken som stemmer,{" "}
         <ContributionButton
@@ -486,61 +531,32 @@ function Conflicts({ conflicts, titles, personName, personId }: {
           label="si fra"
         />.
       </p>
-      <ul className={styles.conflictList}>
-        {conflicts.map((conflict) => {
-          const [office, year] = conflict.field.split(".");
-          return (
-            <li key={conflict.field}>
-              <p className={styles.conflictField}>
-                <span className={styles.conflictOffice}>{office ? office[0]!.toUpperCase() + office.slice(1) : conflict.field}</span>
-                {year ? <span className="num">{year}</span> : null}
-              </p>
-              <ul>
-                {conflict.values.map((value) => (
-                  <li key={`${value.providerId}-${String(value.value)}`}>
-                    <strong>{String(value.value)}</strong>
-                    <span className="small muted">
-                      {PROVIDER_LABELS[value.providerId] ?? value.providerId}
-                      {value.note ? ` · ${readable(value.note)}` : ""}
-                    </span>
-                  </li>
-                ))}
-              </ul>
-            </li>
-          );
-        })}
-      </ul>
-    </section>
+    </SourceDisagreement>
   );
 }
 
 /**
- * Avgjorte uenigheter, som ren kildehistorikk.
- *
- * En løst konflikt er ikke lenger noe leseren må vurdere før hen stoler på
- * rollene over — den er en anekdote om hvordan tallet ble fastslått, og skal
- * ikke ta samme plass som en åpen advarsel. Skjult bak <details> i bunnen av
- * siden, ikke det første man ser om personen.
+ * Avgjorte uenigheter, som ren kildehistorikk: hvordan verdien ble fastslått.
  */
 function ResolvedConflictNotes({ conflicts }: { conflicts: PersonConflict[] }) {
   return (
-    <div className={styles.resolvedConflicts}>
+    <SourceDisagreement summary={`Kildene var uenige om ${conflictWhat(conflicts)}`}>
       {conflicts.map((conflict) => {
-        const [office, year] = conflict.field.split(".");
-        const label = office ? office[0]!.toUpperCase() + office.slice(1) : conflict.field;
+        const label = conflictLabel(conflict.field);
         return (
-          <details key={conflict.field} className={styles.resolvedConflict}>
-            <summary className="small muted">
-              Kildene var uenige om {label}{year ? ` ${year}` : ""} — arkivet bruker <strong>{String(conflict.chosen)}</strong>
-            </summary>
-            <p className="small muted">
-              {decisionText(conflict.decision)}{conflict.decidedAt ? `, ${formatDate(conflict.decidedAt)}` : ""}. {conflict.reason}
-              {conflict.locked ? " Verdien er låst mot ny innhøsting." : ""}
+          <div key={conflict.field} className="conflict">
+            <p className="conflict-field">{label[0]!.toUpperCase() + label.slice(1)}</p>
+            <p className="small">
+              Arkivet bruker <strong>{String(conflict.chosen)}</strong>.{" "}
+              <span className="muted">
+                {decisionText(conflict.decision)}{conflict.decidedAt ? `, ${formatDate(conflict.decidedAt)}` : ""}. {conflict.reason}
+                {conflict.locked ? " Verdien er låst mot ny innhøsting." : ""}
+              </span>
             </p>
-          </details>
+          </div>
         );
       })}
-    </div>
+    </SourceDisagreement>
   );
 }
 
@@ -731,7 +747,11 @@ function ReportedTotals({ totals, titles }: { totals: PersonReportedTotal[]; tit
               ? <span className="small muted"> · arkivet har det samme</span>
               : <span className="small muted"> · arkivet har {total.archive_value}</span>}
             {total.note ? <p className="small muted">{total.note}</p> : null}
-            {total.archive_value !== total.value ? <GapExplanation total={total} /> : null}
+            {total.archive_value !== total.value ? (
+              <SourceDisagreement summary="Hvorfor tallene er ulike">
+                <GapExplanation total={total} />
+              </SourceDisagreement>
+            ) : null}
             <SourceChips refs={total.sources} titles={titles} />
           </li>
         ))}
