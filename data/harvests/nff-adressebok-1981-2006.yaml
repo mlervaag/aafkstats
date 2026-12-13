@@ -1,0 +1,131 @@
+version: 1
+id: nff-adressebok-1981-2006
+title: "NFFs adressebøker 1981–2006: klubbens ledere"
+profile: yearbook
+mode: initial
+status: discovered
+scope:
+  years:
+    from: 1981
+    to: 2006
+  sourceIds:
+    - nff-adressebok-1981
+    - nff-adressebok-1982
+    - nff-adressebok-1987
+    - nff-adressebok-1988
+    - nff-adressebok-1991
+    - nff-adressebok-1992
+    - nff-adressebok-1993
+    - nff-adressebok-1998
+    - nff-adressebok-1999
+    - nff-adressebok-2000
+    - nff-adressebok-2001
+    - nff-adressebok-2002
+    - nff-adressebok-2003
+    - nff-adressebok-2004
+    - nff-adressebok-2005
+    - nff-adressebok-2006
+  parentSourceId: nff-adressebok
+sourceInventory:
+  - sourceId: nff-adressebok-1981
+    title: Adressebok for Norges fotballforbund. 1981
+    year: 1981
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1982
+    title: Adressebok for Norges fotballforbund. 1982
+    year: 1982
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1987
+    title: Adressebok for Norges fotballforbund. 1987
+    year: 1987
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1988
+    title: Adressebok for Norges fotballforbund. 1988
+    year: 1988
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1991
+    title: Adressebok for Norges fotballforbund. 1991
+    year: 1991
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1992
+    title: Adressebok for Norges fotballforbund. 1992
+    year: 1992
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1993
+    title: Adressebok for Norges fotballforbund. 1993
+    year: 1993
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1998
+    title: Adressebok for Norges fotballforbund. 1998
+    year: 1998
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-1999
+    title: Adressebok for Norges fotballforbund. 1999
+    year: 1999
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-2000
+    title: Adressebok for Norges fotballforbund. 2000
+    year: 2000
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-2001
+    title: Adressebok for Norges fotballforbund. 2001
+    year: 2001
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-2002
+    title: Adressebok for Norges fotballforbund. 2002
+    year: 2002
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-2003
+    title: Adressebok for Norges fotballforbund. 2003
+    year: 2003
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-2004
+    title: Adressebok for Norges fotballforbund. 2004
+    year: 2004
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-2005
+    title: Adressebok for Norges fotballforbund. 2005
+    year: 2005
+    reviewStatus: unknown
+  - sourceId: nff-adressebok-2006
+    title: Adressebok for Norges fotballforbund. 2006
+    year: 2006
+    reviewStatus: unknown
+coverage:
+  mode: pages
+  expected: 0
+  reviewed: 0
+passes:
+  facsimile_review:
+    status: pending
+    findings: 0
+    note: Visuell gjennomgang av samtlige tilgjengelige sider mot faksimile/skann.
+  explicit_results:
+    status: pending
+    findings: 0
+    note: Vurdering og avstemming av kampresultater, motstandere, datoer og mål.
+  people_and_roles:
+    status: pending
+    findings: 0
+    note: Gjennomgang av spillere, trenere, tillitsvalgte, dommere og æresmedlemmer.
+  organization:
+    status: pending
+    findings: 0
+    note: Årsmøter, styresammensetning, utvalg og organisatoriske endringer.
+  retrospectives_and_claims:
+    status: pending
+    findings: 0
+    note: Historiske tilbakeblikk og memoarer (faktum-år skilles fra utgivelsesår).
+  observations:
+    status: pending
+    findings: 0
+    note: Milepæler, anlegg, baner, arrangementer og administrative vedtak.
+reviewMethod:
+  facsimile: required
+review:
+  file: docs/data/reviews/nff-adressebok-1981-2006.md
+findings: []
+unresolved: []
+createdAt: 2026-12-13
+notes:
+  - Initialisert for profil «NFF Årbok» med 16 kilder i scope.
