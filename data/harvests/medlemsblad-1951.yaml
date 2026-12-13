@@ -2407,6 +2407,32 @@ findings:
     text: 'Nils «Lillen» Ringdal: Gavedukke fra Hong Kong utloddet til inntekt for Kråmyra'
   disposition: no_structured_action
   status: normalized
+- id: role-222
+  source:
+    sourceId: medlemsblad-for-aalesunds-fotb-1951-b0e6
+    page: '82'
+  type: person_role
+  claim:
+    text: 'Bernt Sulebust: Sekretær i hovedstyret (styrelista sist i 1951, samme som i 1952)'
+  disposition: role_created
+  targets:
+  - entity: person
+    id: bernt-sulebust
+    path: roles/sekretaer-hovedstyret-1952
+  status: normalized
+- id: role-223
+  source:
+    sourceId: medlemsblad-for-aalesunds-fotb-1951-b0e6
+    page: '82'
+  type: person_role
+  claim:
+    text: 'Karsten Eriksen: Nestformann i hovedstyret (styrelista sist i 1951, samme som i 1952)'
+  disposition: role_created
+  targets:
+  - entity: person
+    id: karsten-eriksen
+    path: roles/nestformann-hovedstyret-1952
+  status: normalized
 unresolved: []
 createdAt: 2026-08-16
 notes:

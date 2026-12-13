@@ -210,7 +210,8 @@ describe("Medlemsblad 1957–1960 (PR #155)", () => {
       expect(aas).toBeDefined();
 
       // Eksisterende roller fra main
-      expect(aas?.roles?.some((r) => r.id === "trener-1966")).toBe(true);
+      // trener-1966 ble fjernet ved etterkontrollen 13.12.2026 (unntak i #601): Tango har Oddvar Aarø i 1966.
+      expect(aas?.roles?.some((r) => r.id === "trener-1966")).toBe(false);
       expect(aas?.roles?.some((r) => r.id === "oppmann-1962")).toBe(true);
       expect(aas?.roles?.some((r) => r.id === "oppmann-1963")).toBe(true);
       expect(aas?.roles?.some((r) => r.id === "oppmann-1964")).toBe(true);
