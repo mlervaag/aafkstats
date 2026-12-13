@@ -33,10 +33,12 @@ export const fotmobPageUrl = {
   league: (leagueId: string, season: string) =>
     `${SITE}/leagues/${encodeURIComponent(leagueId)}?season=${encodeURIComponent(season)}`,
   /** `/matchDetails`: sidens `general`, `header` og `content`. */
+  /** `/teams/<id>` omdirigerer til lagets side med riktig navn. */
+  team: (teamId: string) => `${SITE}/teams/${encodeURIComponent(teamId)}`,
   match: (matchId: string) => `${SITE}/match/${encodeURIComponent(matchId)}`,
 };
 
-const denied = (error: unknown) => error instanceof Error && /^40[13] /.test(error.message);
+export const isDenied = (error: unknown) => error instanceof Error && /^40[13] /.test(error.message);
 
 let warned = false;
 
@@ -58,7 +60,7 @@ export async function fetchFotmobWithPageFallback<T>(
   try {
     return await fetchJson<T>(apiUrl, options);
   } catch (error) {
-    if (!denied(error)) throw error;
+    if (!isDenied(error)) throw error;
     if (!warned) {
       warned = true;
       console.error("NB: FotMob-API-et nekter tilgang (401/403). Leser de offentlige sidene i stedet.");

@@ -1,6 +1,6 @@
 import type { TimedMatchEvent } from "@aafkstats/schema";
-import { fetchJson } from "../http.js";
-import { fetchFotmobWithPageFallback, fotmobPageUrl } from "./fotmob-pages.js";
+import { fetchJson, fetchText } from "../http.js";
+import { fetchFotmobWithPageFallback, fotmobPageUrl, isDenied, parsePageProps } from "./fotmob-pages.js";
 import type {
   FetchResult,
   SeasonFetchOptions,
@@ -61,7 +61,17 @@ export async function fetchFotmobTeamCountry(
   id: string,
   options: { refresh?: boolean } = {},
 ): Promise<string | undefined> {
-  const raw = await fetchJson<RawTeamDetails>(`${BASE}/teams?id=${id}`, options);
+  let raw: RawTeamDetails | null | undefined;
+  try {
+    raw = await fetchJson<RawTeamDetails>(`${BASE}/teams?id=${id}`, options);
+  } catch (error) {
+    if (!isDenied(error)) throw error;
+    // Samme reserve som for tabell og kamp: den offentlige lagsiden har
+    // samme opplysninger, under `fallback["team-<id>"]`.
+    const url = fotmobPageUrl.team(id);
+    const props = parsePageProps<{ fallback?: Record<string, RawTeamDetails | null> }>(await fetchText(url, options), url);
+    raw = props.fallback?.[`team-${id}`];
+  }
   // FotMob svarer med null for en ID som ikke finnes, ikke med en feil.
   const code = raw?.details?.country?.toUpperCase();
   return code ? FOTMOB_COUNTRIES[code] : undefined;
