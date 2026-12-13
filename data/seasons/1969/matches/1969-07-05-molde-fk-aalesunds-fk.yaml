@@ -1,0 +1,63 @@
+id: 1969-07-05-molde-fk-aalesunds-fk
+date: 1969-07-05
+dateConfidence: exact
+status: played
+competition:
+  id: tippecupen
+  season: 1969
+  stage: regular_season
+home:
+  clubId: molde-fk
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+venueId: molde-idrettspark
+neutralVenue: false
+referee: Bjarne Frostad
+attendance: 800
+events:
+  - minute: 25
+    type: goal
+    team: home
+    player: Roy Høyer
+  - type: goal
+    team: away
+    player: Odd Arne Engvik
+  - type: goal
+    team: away
+    player: Olav Rebbestad
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1969-07-07 s. 6
+    url: https://www.nb.no/items/5009549889101adadcde9480ac000359?page=5
+    date: 1969-07-07
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5009549889101adadcde9480ac000359?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - attendance
+      - events
+      - externalReports
+    note: "Lest i faksimile av Sunnmørsposten 1969-07-07, side 6 («ÅFK et hakk bedre enn Molde, vant 2–1 etter 0–1 ved pause»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir tippekampen på Molde stadion lørdag kveld, 800 tilskuere, Roy Høyers 1–0 i det 25. minutt, og i andre omgang utlikning ved Odd Arne Engvik «i det 18. min.» og Olav Rebbestads vinnermål «i det 23. min.». Dommer Bjarne Frostad. Ingen avistekst er lagret utover ordene i anførselstegn."
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: "Tippekamp i sommeropphold. Referatet oppgir målminuttene i andre omgang som «18. min.» og «23. min.» uten å si om de telles fra start eller fra pause, så minuttene er ikke ført. Medlemsbladet 1969 omtaler seieren i Molde."

@@ -1,0 +1,57 @@
+id: 1970-07-18-falken-aalesunds-fk
+date: 1970-07-18
+dateConfidence: exact
+status: played
+competition:
+  id: tippecupen
+  season: 1970
+  stage: regular_season
+home:
+  clubId: falken
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+venueId: lerkendal-stadion
+neutralVenue: false
+referee: Alf Staurset
+events:
+  - type: goal
+    team: away
+    player: Leif Havnevik
+  - type: goal
+    team: home
+    player: Svein Fakshaug
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1970-07-20 s. 3
+    url: https://www.nb.no/items/0d094d446f8a2077b5572da1f74af604?page=2
+    date: 1970-07-20
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0d094d446f8a2077b5572da1f74af604?page=2
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: "Lest i faksimile av Sunnmørsposten 1970-07-20, side 3 («Falken kjempet seg til uavgjort. Falken–ÅFK 1–1»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet fra Smp.s medarbeider gir tippekampen på Lerkendal lørdag, Leif Havneviks 1–0 tidlig i kampen og Svein Fakshaugs utlikning før pause, pauseresultat 1–1. Dommer Alf Staurset, Freidig. Ingen avistekst er lagret utover ordene i anførselstegn."
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: "Tippekamp i sommeropphold. Medlemsbladet 1970 nevner to tippekamper, i Molde og Trondheim. Ingen målminutter i referatet."

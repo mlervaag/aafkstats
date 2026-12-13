@@ -1,0 +1,64 @@
+id: 1974-07-06-aalesunds-fk-vard-haugesund
+date: 1974-07-06
+dateConfidence: exact
+status: played
+competition:
+  id: tippecupen
+  season: 1974
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: vard-haugesund
+  score: 2
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Asmund Godø
+events:
+  - type: goal
+    team: away
+    player: Tron Grønås
+  - type: goal
+    team: home
+    player: Svein Løvold
+  - type: goal
+    team: home
+    player: Svein Rødland
+  - minute: 87
+    type: goal
+    team: away
+    player: J. M. Thuestad
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1974-07-08 s. 7
+    url: https://www.nb.no/items/94156a233a79594d3581d262859646f3?page=6
+    date: 1974-07-08
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/94156a233a79594d3581d262859646f3?page=6
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: "Lest i faksimile av Sunnmørsposten 1974-07-08, side 7 («ÅFK burde ha slått Vard etter god 2. omg.»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir tippekampen på Aksla lørdag, 0–1 ved pause etter Tron Grønås. I andre omgang headet Svein Løvold inn utlikningen, og to minutter senere satte «Boble» Rødland returen i mål. Tre minutter før full tid utliknet Vards midtstopper J. M. Thuestad fra 25 meter. Dommer Asmund Godø, Valder. Ingen avistekst er lagret utover ordene i anførselstegn."
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: "Tippekamp i sommeropphold. «Boble» er Svein Rødland."
