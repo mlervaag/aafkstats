@@ -1,3 +1,4 @@
+import type { Shootout } from "@aafkstats/query";
 import type { ArchiveMatch } from "@/lib/archive";
 
 /**
@@ -73,4 +74,60 @@ export function readableScore(match: ScorableMatch): ReadableScore {
   }
 
   return { score, qualifier: null, label: score };
+}
+
+export type Result = "S" | "U" | "T";
+export type { Shootout };
+
+/** Les straffeutfallet fra radfeltene `ArchiveMatch` og lignende typer bruker. */
+export function shootoutFrom(match: { decidedOnPenalties: boolean; wonOnPenalties: boolean | null }): Shootout {
+  if (!match.decidedOnPenalties || match.wonOnPenalties === null) return null;
+  return match.wonOnPenalties ? "won" : "lost";
+}
+
+/**
+ * Merket en kamp får i lister: bokstav, farge og forklaring.
+ *
+ * En kamp avgjort på straffer står som uavgjort i tellingen (S–U–T, poeng,
+ * seiersprosent og rekker), slik statistikk vanligvis føres. Men et grått «U»
+ * på raden sa at ingen vant, og da så det ut som første seier mot Brann kom i
+ * 2007, enda AaFK slo dem ut av cupen på straffer i 2002. Merket viser derfor
+ * hvem som gikk videre, med bokstaven og fargen til utfallet, men som et åpent
+ * merke: det skiller seg fra en vanlig seier, og forklaringen står i
+ * tittelen og for skjermlesere.
+ */
+export interface ResultMark {
+  letter: Result;
+  /** true: avgjort på straffer, tegnes som åpent merke. */
+  penalties: boolean;
+  label: string;
+}
+
+const RESULT_LABELS: Record<Result, string> = { S: "Seier", U: "Uavgjort", T: "Tap" };
+
+export function resultMark(result: Result | string | null, shootout: Shootout): ResultMark | null {
+  if (result !== "S" && result !== "U" && result !== "T") return null;
+  if (result === "U" && shootout) {
+    return shootout === "won"
+      ? { letter: "S", penalties: true, label: "Uavgjort, AaFK vant på straffer" }
+      : { letter: "T", penalties: true, label: "Uavgjort, AaFK tapte på straffer" };
+  }
+  return { letter: result, penalties: false, label: RESULT_LABELS[result] };
+}
+
+/** «vant på straffer» / «tapte på straffer», til bruk etter et resultat. */
+export function shootoutWords(shootout: Shootout): string | null {
+  if (shootout === "won") return "vant på straffer";
+  if (shootout === "lost") return "tapte på straffer";
+  return null;
+}
+
+/**
+ * Stillingen sett fra AaFK i løpende tekst: «2–1», eller «2–2 (vant på
+ * straffer)». Rekordene, motstandersidene og delingsbildene skriver resultatet
+ * slik. Uten merknaden står cupfinalen i 2009 som et nakent «2–2».
+ */
+export function aafkScoreText(m: { aafkScore: number; opponentScore: number; shootout: Shootout }): string {
+  const words = shootoutWords(m.shootout);
+  return `${m.aafkScore}–${m.opponentScore}${words ? ` (${words})` : ""}`;
 }

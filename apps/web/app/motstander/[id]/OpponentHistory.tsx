@@ -1,6 +1,7 @@
 import type { OpponentInsights, OpponentStreak, RecordMatch, Tally } from "@aafkstats/query";
 import { formatDateShort } from "@/lib/date";
 import styles from "./OpponentHistory.module.css";
+import { shootoutWords } from "@/lib/score";
 
 /** Under dette blir tiår, rekker og toppscorere mer støy enn historie. */
 const MIN_MATCHES = 4;
@@ -14,7 +15,6 @@ const STREAK_TEXT: Record<OpponentStreak["kind"], (n: number) => string> = {
   losses: (n) => `${n} tap på rad`,
 };
 
-const score = (m: RecordMatch) => `${m.aafkScore}–${m.opponentScore}`;
 const where = (m: RecordMatch) => (m.isHome ? "hjemme" : "borte");
 
 function MatchFact({ label, match }: { label: string; match: RecordMatch | null }) {
@@ -22,8 +22,14 @@ function MatchFact({ label, match }: { label: string; match: RecordMatch | null 
   return (
     <div className={styles.fact}>
       <span className={styles.factLabel}>{label}</span>
-      <a className={styles.factValue} href={match.url}>{score(match)}</a>
-      <span className={styles.factMeta}>{where(match)}, {formatDateShort(match.date)} · {match.competition}</span>
+      <a className={styles.factValue} href={match.url}>
+        {match.aafkScore}–{match.opponentScore}
+        {match.shootout ? <span className="score-qualifier"> str.</span> : null}
+      </a>
+      <span className={styles.factMeta}>
+        {match.shootout ? `${shootoutWords(match.shootout)}, ` : ""}
+        {where(match)}, {formatDateShort(match.date)} · {match.competition}
+      </span>
     </div>
   );
 }

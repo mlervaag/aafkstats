@@ -1,6 +1,7 @@
 import { PLAYED_SQL, all, one, open, type Db } from "@aafkstats/db";
 import { slugify } from "@aafkstats/schema";
 import { computePlayerIndex } from "./player-index.js";
+import { SHOOTOUT_COLUMNS, shootoutOf, type Shootout } from "./shootout.js";
 
 /**
  * Klubbens rekorder, regnet ut av arkivet.
@@ -37,6 +38,8 @@ export interface RecordMatch {
   opponentScore: number;
   competition: string;
   url: string;
+  /** Avgjort på straffer: AaFK vant eller tapte konkurransen. Resultatet står som uavgjort. */
+  shootout: Shootout;
 }
 
 export interface Streak {
@@ -126,9 +129,11 @@ interface MatchRow {
   opponent_score: number;
   competition: string;
   url: string;
+  decided_on_penalties: number | null;
+  won_on_penalties: number | null;
 }
 
-const MATCH_COLUMNS = "match_id, date, season, opponent, is_home, aafk_score, opponent_score, competition, url";
+const MATCH_COLUMNS = `match_id, date, season, opponent, is_home, aafk_score, opponent_score, competition, url, ${SHOOTOUT_COLUMNS}`;
 
 function toMatch(row: MatchRow): RecordMatch {
   return {
@@ -141,6 +146,7 @@ function toMatch(row: MatchRow): RecordMatch {
     opponentScore: row.opponent_score,
     competition: row.competition,
     url: row.url,
+    shootout: shootoutOf(row.decided_on_penalties, row.won_on_penalties),
   };
 }
 
@@ -433,6 +439,7 @@ export function computeRecords(db: Db): Records {
   const perMatch = all<MatchRow & { person_id: string | null; person_key: string; name: string; goals: number }>(
     db,
     `SELECT m.match_id, m.date, m.season, m.opponent, m.is_home, m.aafk_score, m.opponent_score, m.competition, m.url,
+            m.decided_on_penalties, m.won_on_penalties,
             ep.person_id, ep.person_key,
             coalesce((SELECT p.name FROM people p WHERE p.id = ep.person_id), min(ep.name)) AS name, count(*) AS goals
        FROM core_event_people ep

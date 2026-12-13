@@ -2,8 +2,7 @@ import type { DayMatch, OnThisDay as Day } from "@aafkstats/query";
 import { formatDayMonth } from "@/lib/date";
 import { ShareButton } from "@/components/ShareButton";
 import styles from "./OnThisDay.module.css";
-
-const RESULT_WORDS = { S: "Seier", U: "Uavgjort", T: "Tap" } as const;
+import { ResultBadge } from "@/components/ResultBadge";
 
 function yearsAgo(date: string, today: string): string {
   const years = Number(today.slice(0, 4)) - Number(date.slice(0, 4));
@@ -20,12 +19,11 @@ function Match({ match, today }: { match: DayMatch; today: string }) {
         </span>
         <span className={styles.body}>
           <span className={styles.line}>
-            {match.result && (
-              <span className={`result-badge result-${match.result}`} title={RESULT_WORDS[match.result]}>
-                {match.result}
-              </span>
-            )}
-            <strong className={styles.score}>{match.aafkScore}–{match.opponentScore}</strong>
+            <ResultBadge result={match.result} shootout={match.shootout} />
+            <strong className={styles.score}>
+              {match.aafkScore}–{match.opponentScore}
+              {match.shootout ? <span className="score-qualifier"> str.</span> : null}
+            </strong>
             <span>{match.isHome ? "hjemme mot" : "borte mot"} {match.opponent}</span>
           </span>
           <span className={styles.meta}>

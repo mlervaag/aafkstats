@@ -19,6 +19,7 @@ import { breadcrumbJsonLd } from "@/lib/jsonld";
 import { pageMetadata } from "@/lib/metadata";
 import { formatDateShort } from "@/lib/date";
 import styles from "./Records.module.css";
+import { aafkScoreText } from "@/lib/score";
 
 const DESCRIPTION =
   "AaFKs rekorder regnet ut av arkivet: største seire og tap, lengste rekker, toppscorere, flest kamper og publikumsrekorder. Hvert tall viser hvilke år det er regnet over.";
@@ -33,7 +34,7 @@ const STREAK_LABEL: Record<Streak["kind"], string> = {
 };
 
 const number = (n: number) => n.toLocaleString("nb-NO");
-const score = (m: RecordMatch) => `${m.aafkScore}–${m.opponentScore}`;
+const score = (m: RecordMatch) => aafkScoreText(m);
 const venueWord = (m: RecordMatch) => (m.isHome ? "hjemme mot" : "borte mot");
 const years = (from: number, to: number) => (from === to ? `${from}` : `${from}–${to}`);
 

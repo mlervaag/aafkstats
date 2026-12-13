@@ -43,7 +43,7 @@ import { loadSeasonOverview, type CompetitionGroup, type KeyFacts, type SeasonMa
 import { PositionChart } from "./PositionChart";
 import { SeasonMatches, type MatchFilter, type MatchLine } from "./SeasonMatches";
 import { formatDayMonth, formatMonthYear, formatWeekdayShort } from "@/lib/date";
-import { readableScore } from "@/lib/score";
+import { readableScore, shootoutFrom } from "@/lib/score";
 import { CollapsibleTable } from "./CollapsibleTable";
 import styles from "./Season.module.css";
 
@@ -481,7 +481,7 @@ function SeasonShape({ overview, standings, year, summaries }: {
           <p className={styles.label}>{path.label}, runde for runde</p>
           <ol className={styles.cup}>
             {path.steps.map((step, index) => (
-              <li key={`${step.url}-${index}`} className={step.result === "S" ? styles.cupS : step.result === "T" ? styles.cupT : undefined}>
+              <li key={`${step.url}-${index}`} className={step.advanced === true ? styles.cupS : step.advanced === false ? styles.cupT : undefined}>
                 <a href={step.url}>
                   <span className={styles.cupRound}>{step.roundLabel} · {step.neutral ? "nøytral bane" : step.isHome ? "hjemme" : "borte"}</span>
                   <span>{step.opponent} <strong className="num">{step.score}</strong></span>
@@ -578,6 +578,7 @@ function matchLine(match: SeasonMatchRow, groupLabel: string): MatchLine {
     month: match.date.slice(0, 7),
     monthLabel: formatMonthYear(`${match.date.slice(0, 7)}-01`),
     result: match.result,
+    shootout: shootoutFrom(match),
     upcoming,
     isHome: match.isHome,
     opponent: match.opponent,

@@ -65,6 +65,12 @@ export interface CupStep {
   /** Stillingen sett fra AaFK, med «e.e.o.» eller straffer. */
   score: string;
   result: Result | null;
+  /**
+   * Om AaFK vant kampen eller gikk videre: seier, eller seier på straffer.
+   * Fargen på cupveien følger dette, ikke `result`, der straffekampen står
+   * som uavgjort. null: uavgjort uten straffer (omkamp eller tolagsoppgjør).
+   */
+  advanced: boolean | null;
   isHome: boolean;
   neutral: boolean;
   url: string;
@@ -442,6 +448,11 @@ function build(db: Db, year: number): SeasonOverview {
         opponent: r.opponent,
         score: aafkScore(r),
         result: r.result,
+        advanced: r.result === "S" || (r.decided_on_penalties === 1 && r.won_on_penalties === 1)
+          ? true
+          : r.result === "T" || (r.decided_on_penalties === 1 && r.won_on_penalties === 0)
+            ? false
+            : null,
         isHome: r.is_home === 1,
         neutral: r.neutral_venue === 1,
         url: r.url,

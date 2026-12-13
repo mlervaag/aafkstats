@@ -1,5 +1,6 @@
 import { PLAYED_SQL, all, open, type Db } from "@aafkstats/db";
 import { RECORD_COMPETITION_TYPES, type RecordMatch } from "./records.js";
+import { shootoutOf } from "./shootout.js";
 
 /**
  * Hvordan kampene har utviklet seg: hvem scoret først, hvem snudde dem, og når
@@ -172,6 +173,8 @@ interface FlowRow {
   aafk_score: number;
   opponent_score: number;
   result: "S" | "U" | "T";
+  decided_on_penalties: number | null;
+  won_on_penalties: number | null;
   competition: string;
   url: string;
   goals: string;
@@ -186,7 +189,7 @@ export function computeMatchFlow(db: Db, where = "1 = 1", ...params: (string | n
   const rows = all<FlowRow>(
     db,
     `SELECT m.match_id, m.date, m.season, m.opponent, m.is_home, m.aafk_score, m.opponent_score,
-            m.result, m.competition, m.url,
+            m.result, m.competition, m.url, m.decided_on_penalties, m.won_on_penalties,
             (SELECT json_group_array(json_object(
                       'minute', e.minute, 'stoppage', coalesce(e.stoppage, 0),
                       'side', CASE WHEN e.team = 'aafk' THEN 1 ELSE -1 END))
@@ -218,6 +221,7 @@ export function computeMatchFlow(db: Db, where = "1 = 1", ...params: (string | n
         opponentScore: row.opponent_score,
         competition: row.competition,
         url: row.url,
+        shootout: shootoutOf(row.decided_on_penalties, row.won_on_penalties),
         result: row.result,
       },
       goals: goals.map((g) => ({ minute: g.minute!, stoppage: g.stoppage, side: g.side })),

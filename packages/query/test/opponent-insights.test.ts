@@ -5,13 +5,29 @@ import { describe, expect, it } from "vitest";
 import { buildArchive } from "@aafkstats/db/build";
 import { openForBuild } from "@aafkstats/db";
 import { loadArchive } from "@aafkstats/schema/load";
-import { computeOpponentInsights, currentRunOf } from "../src/services/opponent-insights.js";
+import { computeOpponentInsights, currentRunOf, streakResult } from "../src/services/opponent-insights.js";
 
 describe("currentRunOf", () => {
   it("velger det mest presise vilkåret som gir minst tre kamper", () => {
     expect(currentRunOf(["T", "S", "S", "S"])).toEqual({ kind: "wins", length: 3 });
     expect(currentRunOf(["T", "S", "U", "S"])).toEqual({ kind: "unbeaten", length: 3 });
     expect(currentRunOf(["S", "T", "U", "T", "T"])).toEqual({ kind: "winless", length: 4 });
+  });
+
+  it("lar en straffeseier avbryte en rekke uten seier, og et straffetap en rekke uten tap", () => {
+    // Brann: tap, tap, slått ut av NM på straffer, tap, tap. Ikke fem uten seier.
+    expect(currentRunOf(["T", "T", "SP", "T", "T"])).toBeNull();
+    expect(currentRunOf(["T", "T", "T", "SP", "T", "T", "T"])).toEqual({ kind: "losses", length: 3 });
+    expect(currentRunOf(["S", "TP", "U", "S"])).toBeNull();
+    // Den forlenger ingen rekke med seire på rad, men holder en rekke uten tap.
+    expect(currentRunOf(["S", "S", "SP", "S"])).toEqual({ kind: "unbeaten", length: 4 });
+  });
+
+  it("leser straffeutfallet bare på uavgjorte kamper", () => {
+    expect(streakResult("U", "won")).toBe("SP");
+    expect(streakResult("U", "lost")).toBe("TP");
+    expect(streakResult("U", null)).toBe("U");
+    expect(streakResult("S", null)).toBe("S");
   });
 
   it("sier ingenting om en rekke under tre kamper", () => {
