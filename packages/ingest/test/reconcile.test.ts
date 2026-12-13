@@ -222,6 +222,55 @@ describe("reconcile", () => {
       { providerId: "fotball-no", retrievedAt: "2026-08-01", fields: ["date"] },
     ]);
   });
+  /**
+   * 2026-12-13 kjørte etter-kamp over 2026-sesongen på nytt. Molde–AaFK hadde en
+   * ekstra fotmob-oppføring for tilskuertallet (lest fra FotMob i nettleser), og
+   * HamKam–AaFK hadde tallet fra fotball.no. Sammenslåingen erstattet begge
+   * fotmob-oppføringene med den nye, tok bare vare på feltene i den første, og
+   * begge kampene mistet tilskuertallet sitt.
+   */
+  it("lar andre kildeoppføringer stå, også en ekstra fra samme kilde, og beholder feltene de dekker", () => {
+    const initial = reconcile(archive, [{ ...source, venueName: undefined }], {
+      providerId: "fotmob", competitionId: "forstedivisjon", retrievedAt: "2026-11-29",
+    });
+    const created = initial.files.find((file) => file.relativePath.includes("/matches/"))?.value as Match;
+    const handRead = {
+      providerId: "fotmob",
+      retrievedAt: "2026-12-11",
+      fields: ["attendance"],
+      note: "Tilskuertallet lest fra FotMobs kampside i nettleser.",
+    };
+    const nff = { providerId: "fotball-no", retrievedAt: "2026-12-11", fields: ["referee"], note: "Lest fra NFFs kampside." };
+    const existing: Match & { file: string } = {
+      ...created,
+      attendance: 6706,
+      referee: "Rohit Saggi",
+      providers: [...created.providers, handRead, nff],
+      file: `seasons/2024/matches/${created.id}.yaml`,
+    };
+    const stabaek = initial.files.find((file) => file.relativePath === "clubs/stabaek.yaml")?.value;
+    const withExisting: Archive = {
+      ...archive,
+      clubs: [...archive.clubs, stabaek as Archive["clubs"][number]],
+      seasons: [{ year: 2024, competitionId: "forstedivisjon", finalPosition: null, promoted: false, relegated: false, file: "seasons/2024/season.yaml" }],
+      matches: [existing],
+    };
+
+    const update = reconcile(withExisting, [{ ...source, venueName: undefined }], {
+      providerId: "fotmob", competitionId: "forstedivisjon", retrievedAt: "2026-12-13",
+    });
+    const updated = update.files.find((file) => file.relativePath.includes("/matches/"))?.value as Match;
+
+    expect(updated.attendance).toBe(6706);
+    expect(updated.referee).toBe("Rohit Saggi");
+    expect(updated.providers).toEqual([
+      expect.objectContaining({ providerId: "fotmob", retrievedAt: "2026-12-13" }),
+      handRead,
+      nff,
+    ]);
+    // Innhøstingens egen oppføring skal ikke ta over feltet den ekstra står bak.
+    expect(updated.providers[0]!.fields).not.toContain("attendance");
+  });
 });
 
 /**

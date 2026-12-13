@@ -33,12 +33,15 @@ export const fotmobPageUrl = {
   league: (leagueId: string, season: string) =>
     `${SITE}/leagues/${encodeURIComponent(leagueId)}?season=${encodeURIComponent(season)}`,
   /** `/matchDetails`: sidens `general`, `header` og `content`. */
-  /** `/teams/<id>` omdirigerer til lagets side med riktig navn. */
-  team: (teamId: string) => `${SITE}/teams/${encodeURIComponent(teamId)}`,
   match: (matchId: string) => `${SITE}/match/${encodeURIComponent(matchId)}`,
+  /**
+   * `/teams`: lagprofilen ligger under `fallback["team-<id>"]`, ikke rett i
+   * pageProps. Adressen uten navn omdirigerer til lagets egen side.
+   */
+  team: (teamId: string) => `${SITE}/teams/${encodeURIComponent(teamId)}`,
 };
 
-export const isDenied = (error: unknown) => error instanceof Error && /^40[13] /.test(error.message);
+const denied = (error: unknown) => error instanceof Error && /^40[13] /.test(error.message);
 
 let warned = false;
 
@@ -51,21 +54,27 @@ export function parsePageProps<T>(html: string, url: string): T {
   return props;
 }
 
-/** API først. Nekter det (401/403), leses den offentlige siden med samme innhold. */
-export async function fetchFotmobWithPageFallback<T>(
+/**
+ * API først. Nekter det (401/403), leses den offentlige siden med samme innhold.
+ *
+ * `fromPage` trengs der siden pakker innholdet inn et annet sted enn API-et gjør
+ * (lagprofilen). Uten den er pageProps selve API-svaret.
+ */
+export async function fetchFotmobWithPageFallback<T, P = T>(
   apiUrl: string,
   pageUrl: string,
   options: FetchJsonOptions = {},
+  fromPage: (props: P) => T = (props) => props as unknown as T,
 ): Promise<T> {
   try {
     return await fetchJson<T>(apiUrl, options);
   } catch (error) {
-    if (!isDenied(error)) throw error;
+    if (!denied(error)) throw error;
     if (!warned) {
       warned = true;
       console.error("NB: FotMob-API-et nekter tilgang (401/403). Leser de offentlige sidene i stedet.");
     }
-    return parsePageProps<T>(await fetchText(pageUrl, options), pageUrl);
+    return fromPage(parsePageProps<P>(await fetchText(pageUrl, options), pageUrl));
   }
 }
 

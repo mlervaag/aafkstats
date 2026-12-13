@@ -1,6 +1,6 @@
 import type { TimedMatchEvent } from "@aafkstats/schema";
-import { fetchJson, fetchText } from "../http.js";
-import { fetchFotmobWithPageFallback, fotmobPageUrl, isDenied, parsePageProps } from "./fotmob-pages.js";
+import { fetchJson } from "../http.js";
+import { fetchFotmobWithPageFallback, fotmobPageUrl } from "./fotmob-pages.js";
 import type {
   FetchResult,
   SeasonFetchOptions,
@@ -41,6 +41,11 @@ interface RawTeamDetails {
   details?: { country?: string };
 }
 
+/** Lagsiden har profilen under `fallback`, med lag-ID-en i nøkkelen. */
+interface RawTeamPage {
+  fallback?: Record<string, RawTeamDetails | null>;
+}
+
 /**
  * Hjemlandet til ett FotMob-lag, hentet fra lagets egen profil.
  *
@@ -61,17 +66,14 @@ export async function fetchFotmobTeamCountry(
   id: string,
   options: { refresh?: boolean } = {},
 ): Promise<string | undefined> {
-  let raw: RawTeamDetails | null | undefined;
-  try {
-    raw = await fetchJson<RawTeamDetails>(`${BASE}/teams?id=${id}`, options);
-  } catch (error) {
-    if (!isDenied(error)) throw error;
-    // Samme reserve som for tabell og kamp: den offentlige lagsiden har
-    // samme opplysninger, under `fallback["team-<id>"]`.
-    const url = fotmobPageUrl.team(id);
-    const props = parsePageProps<{ fallback?: Record<string, RawTeamDetails | null> }>(await fetchText(url, options), url);
-    raw = props.fallback?.[`team-${id}`];
-  }
+  // Samme reserve som for tabell og kamp. Uten den stoppet hele etter-kamp på
+  // 401 her 2026-12-13, etter at kampen og tabellen alt var lest fra sidene.
+  const raw = await fetchFotmobWithPageFallback<RawTeamDetails | null | undefined, RawTeamPage>(
+    `${BASE}/teams?id=${id}`,
+    fotmobPageUrl.team(id),
+    options,
+    (page) => page.fallback?.[`team-${id}`],
+  );
   // FotMob svarer med null for en ID som ikke finnes, ikke med en feil.
   const code = raw?.details?.country?.toUpperCase();
   return code ? FOTMOB_COUNTRIES[code] : undefined;

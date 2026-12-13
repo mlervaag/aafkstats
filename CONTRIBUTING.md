@@ -229,6 +229,12 @@ ny hentedato alene teller ikke som en endring. Er en kamp ikke ferdigspilt hos k
 hopper rutinen over den og sier fra. En kamp kilden har meldt som utsatt blir stående i
 etterslepet til den er spilt, avlyst eller dømt.
 
+Rutinen skriver bare kampene den ventet på. Kilden sender hele sesongen i ett svar, men
+kampene arkivet allerede har resultatet for, rører den ikke. Står en kilde flere ganger på
+en kamp, for eksempel en ekstra `fotmob`-oppføring for et tilskuertall som er lest i
+nettleser, erstattes bare innhøstingens egen oppføring. Andre oppføringer og feltene de
+dekker blir stående.
+
 Kampen kjennes igjen på kildens ID, ikke på datoen. Blir en kamp flyttet etter at
 terminlista er arkivert, finner rutinen den likevel — og siden kamp-ID-en er bygget av
 datoen, skrives kampen på ny fil og den gamle datofila fjernes i samme kjøring.

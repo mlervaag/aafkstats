@@ -8,7 +8,7 @@ import { fetchFotmobSeason, FOTMOB_ADAPTER } from "../adapters/fotmob.js";
 import { assertMayFetch, assertMayPublish } from "../policy.js";
 import { reconcile, writePlan } from "../reconcile.js";
 import type { ReconcilePlan } from "../reconcile.js";
-import { matchesDue, ongoingLeagues, plannedMatches, sourceForDue, todayInOslo } from "../etter-kamp.js";
+import { matchesDue, ongoingLeagues, plannedMatches, splitRound, todayInOslo } from "../etter-kamp.js";
 import type { Due } from "../etter-kamp.js";
 import { updateStandings } from "../standings-update.js";
 import { fetchTransferArticles } from "../wikipedia-transfer-articles.js";
@@ -163,30 +163,27 @@ async function main(): Promise<void> {
       onProgress: (line) => console.log(`  ${line}`),
     });
 
-    // Kilden er fasit på om kampen er over. Er den ikke det, er det ingenting å
-    // arkivere ennå, og rutinen skal si det framfor å skrive en tom kamp.
-    const notYet: Due[] = [];
     // En sesong som ikke lot seg lese gir en tom kampliste, og det må ikke
     // forveksles med en kamp som ikke er over: 2026-12-05 sto en ferdigspilt
     // kamp som «ikke sluttresultat ennå» fordi FotMob svarte 401.
     for (const failure of fetched.failures.filter((entry) => entry.scope === "season")) {
       console.error(`FEIL kilden kunne ikke leses (${failure.message}) — kampene under er IKKE sjekket mot et sluttresultat`);
     }
-    for (const match of matches) {
-      const source = sourceForDue(match, fetched.matches);
-      if (source?.status === "played" && source.homeScore !== undefined) {
-        if (source.date !== match.date) {
-          console.log(`  ${match.date}: kilden har kampen på ${source.date} — flyttet, arkivet oppdateres`);
-        }
-        continue;
+    // Kilden er fasit på om kampen er over. Er den ikke det, er det ingenting å
+    // arkivere ennå, og rutinen skal si det framfor å skrive en tom kamp.
+    const { played, notYet } = splitRound(matches, fetched.matches);
+    for (const { due: match, source } of played) {
+      if (source.date !== match.date) {
+        console.log(`  ${match.date}: kilden har kampen på ${source.date} — flyttet, arkivet oppdateres`);
       }
-      console.log(`  ${match.date}: kilden har ikke sluttresultat ennå — hoppet over`);
-      notYet.push(match);
     }
+    for (const match of notYet) console.log(`  ${match.date}: kilden har ikke sluttresultat ennå — hoppet over`);
     stillOpen.push(...notYet);
-    if (notYet.length === matches.length) continue;
+    if (played.length === 0) continue;
 
-    const plan = reconcile(archive, fetched.matches, {
+    // Bare kampene runden gjelder. Kilden gir hele sesongen, men de andre kampene
+    // har arkivet allerede, og de er ikke hentet med detaljer nå (se splitRound).
+    const plan = reconcile(archive, played.map(({ source }) => source), {
       providerId: "fotmob",
       competitionId,
       retrievedAt: args.retrievedAt,
@@ -198,13 +195,13 @@ async function main(): Promise<void> {
     plans.push(plan);
 
     if (!args.write) {
-      pending.push(...matches.filter((match) => !notYet.includes(match)).map((match) => `kamp: ${match.matchId}`));
+      pending.push(...played.map(({ due: match }) => `kamp: ${match.matchId}`));
       continue;
     }
     if (plan.issues.length > 0) throw new Error(`uløste reconcile-problemer for ${competitionId} ${season}; skriver ikke`);
     if (fetched.failures.length > 0) throw new Error(`ufullstendig høsting for ${competitionId} ${season}; skriver ikke`);
     await writePlan(root, plan);
-    written.push(...matches.filter((match) => !notYet.includes(match)).map((match) => match.matchId));
+    written.push(...played.map(({ due: match }) => match.matchId));
   }
 
   // Tabellen, uavhengig av om vi spilte. Den flytter seg av andre lags kamper.

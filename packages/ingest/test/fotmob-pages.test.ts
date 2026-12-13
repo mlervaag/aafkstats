@@ -18,5 +18,6 @@ describe("FotMob-sidene som reserve", () => {
   it("bygger sideadressene uten API-stien", () => {
     expect(fotmobPageUrl.league("59", "2026")).toBe("https://www.fotmob.com/leagues/59?season=2026");
     expect(fotmobPageUrl.match("5105066")).toBe("https://www.fotmob.com/match/5105066");
+    expect(fotmobPageUrl.team("8476")).toBe("https://www.fotmob.com/teams/8476");
   });
 });

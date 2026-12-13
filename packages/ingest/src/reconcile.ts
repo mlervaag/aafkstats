@@ -428,20 +428,46 @@ function compact(values: Record<string, ObservationValue | undefined>): Record<s
   ) as Record<string, ObservationValue>;
 }
 
+/**
+ * Legger en ny innhøsting oppå kampen arkivet har fra før.
+ *
+ * ## Feilen dette retter
+ *
+ * Bare én kildeoppføring er innhøstingens egen: den første med samme kilde-ID.
+ * Andre oppføringer er lagt til for hånd. Det kan være NFFs kampside
+ * (`fotball-no`), eller en ny `fotmob`-oppføring for et tilskuertall som er lest
+ * fra FotMobs side i nettleser. Her sto en sammenslåing som erstattet *alle*
+ * oppføringene med samme kilde-ID med den nye, og som bare tok vare på feltene
+ * den første oppføringen dekket. 2026-12-13 kjørte etter-kamp over 2026-sesongen
+ * på nytt. Da forsvant tilskuertallet fra Molde–AaFK (lest fra FotMob i
+ * nettleser) og fra HamKam–AaFK (lest fra fotball.no), sammen med notatene som
+ * forklarte hvor tallene kom fra. Ingenting feilet, for en kamp uten
+ * tilskuertall er gyldig.
+ *
+ * Nå erstattes bare innhøstingens egen oppføring. Alle andre oppføringer står.
+ * Et felt som en av dem dekker, og som den nye innhøstingen ikke sier noe om,
+ * beholder verdien det har.
+ */
 function mergeExisting(existingWithFile: Match & { file: string }, fresh: Match): Match {
   const { file: _file, ...existing } = existingWithFile;
   const freshProvider = fresh.providers[0];
-  const existingSource = freshProvider
-    ? existing.providers.find((source) => source.providerId === freshProvider.providerId)
-    : undefined;
+  const ownIndex = freshProvider
+    ? existing.providers.findIndex((source) => source.providerId === freshProvider.providerId)
+    : -1;
   const freshFields = new Set(freshProvider?.fields ?? []);
-  const preservedFields = (existingSource?.fields ?? []).filter((field) => !freshFields.has(field));
+  const notFresh = (field: string) => !freshFields.has(field);
+  const keptOwnFields = (existing.providers[ownIndex]?.fields ?? []).filter(notFresh);
+  const documentedElsewhere = existing.providers
+    .filter((_, index) => index !== ownIndex)
+    .flatMap((source) => source.fields)
+    .filter(notFresh);
+  const preservedFields = [...new Set([...keptOwnFields, ...documentedElsewhere])];
   const mergedProvider = freshProvider
-    ? { ...freshProvider, fields: [...new Set([...freshProvider.fields, ...preservedFields])] }
+    ? { ...freshProvider, fields: [...new Set([...freshProvider.fields, ...keptOwnFields])] }
     : undefined;
   const providers = mergedProvider
-    ? existing.providers.some((source) => source.providerId === mergedProvider.providerId)
-      ? existing.providers.map((source) => source.providerId === mergedProvider.providerId ? mergedProvider : source)
+    ? ownIndex >= 0
+      ? existing.providers.map((source, index) => index === ownIndex ? mergedProvider : source)
       : [...existing.providers, mergedProvider]
     : existing.providers;
   const merged: Match = {

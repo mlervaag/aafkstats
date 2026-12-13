@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { Archive } from "@aafkstats/schema/load";
-import { matchesDue, ongoingLeagues, plannedMatches, sourceForDue } from "../src/etter-kamp.js";
+import { matchesDue, ongoingLeagues, plannedMatches, sourceForDue, splitRound } from "../src/etter-kamp.js";
 import type { ReconcilePlan } from "../src/reconcile.js";
 
 function match(date: string, status: "played" | "scheduled" | "postponed", opponent = "hamarkameratene") {
@@ -95,6 +95,48 @@ describe("sourceForDue", () => {
 
   it("sier fra seg når kilden ikke har kampen ennå", () => {
     expect(sourceForDue(due({ externalId: "5104991" }), [{ externalId: "5104999", date: "2026-09-04" }])).toBeUndefined();
+  });
+});
+
+describe("splitRound", () => {
+  // Kilden gir hele sesongen: kampene arkivet har fra før, kampen som ble
+  // spilt i dag, og kampene som gjenstår.
+  const season = [
+    { externalId: "5105061", date: "2026-11-29", status: "played", homeScore: 4 },
+    { externalId: "5105066", date: "2026-12-05", status: "played", homeScore: 1 },
+    { externalId: "5105074", date: "2026-12-13", status: "played", homeScore: 0 },
+    { externalId: "5105080", date: "2026-12-20", status: "scheduled" },
+  ];
+  const waiting = (date: string, externalId: string) => matchesDue(
+    archive([{ ...match(date, "scheduled", "sk-brann"), aliases: { fotmob: externalId } }]),
+    date,
+  )[0]!;
+
+  it("gir bare kampen arkivet ventet på, ikke resten av sesongen", () => {
+    // 2026-12-13 sendte rutinen alle 30 kampene i sesongen videre til
+    // skrivingen. 29 gamle kamper fikk ny hentedato, observasjonene deres mistet
+    // detaljene, og to kamper mistet tilskuertall som var ført inn for hånd.
+    const brann = waiting("2026-12-13", "5105074");
+    const { played, notYet } = splitRound([brann], season);
+    expect(played.map(({ source }) => source.externalId)).toEqual(["5105074"]);
+    expect(played[0]!.due).toBe(brann);
+    expect(notYet).toEqual([]);
+  });
+
+  it("holder igjen en kamp kilden ikke har sluttresultat for", () => {
+    const later = waiting("2026-12-20", "5105080");
+    expect(splitRound([later], season)).toEqual({ played: [], notYet: [later] });
+  });
+
+  it("regner ikke en ferdig status uten resultat som spilt", () => {
+    const brann = waiting("2026-12-13", "5105074");
+    const utenResultat = [{ externalId: "5105074", date: "2026-12-13", status: "played" }];
+    expect(splitRound([brann], utenResultat)).toEqual({ played: [], notYet: [brann] });
+  });
+
+  it("holder igjen kampen når kilden ikke har den i det hele tatt", () => {
+    const brann = waiting("2026-12-13", "5105074");
+    expect(splitRound([brann], [])).toEqual({ played: [], notYet: [brann] });
   });
 });
 

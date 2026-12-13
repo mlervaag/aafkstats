@@ -113,6 +113,54 @@ export function sourceForDue<T extends SourceKey>(due: Due, sources: T[]): T | u
 }
 
 
+/** Så mye rutinen må vite om en kildekamp for å avgjøre om den er ferdigspilt. */
+export interface SourceResult extends SourceKey {
+  status: string;
+  homeScore?: number;
+}
+
+/** Hvordan kampene arkivet venter på, svarer mot kilden. */
+export interface RoundSplit<T> {
+  /** Ferdigspilte kamper, med kildekampen som skal skrives inn. */
+  played: { due: Due; source: T }[];
+  /** Kamper kilden ikke har et sluttresultat for ennå. */
+  notYet: Due[];
+}
+
+/**
+ * Deler kampene arkivet venter på i ferdigspilte og ikke ferdigspilte, og gir
+ * kildekampene som skal skrives.
+ *
+ * ## Feilen dette retter
+ *
+ * Kilden gir hele sesongen i ett svar, og hele sesongen ble sendt videre til
+ * skrivingen. Hver kjøring skrev derfor om hver kamp AaFK hadde spilt i sesongen,
+ * ikke bare den nye. For de gamle kampene hentet ikke rutinen kampdetaljer, så
+ * observasjonene deres ble skrevet om med bare oversiktsdata. 2026-12-13 fikk
+ * én ny kamp en PR med 61 filer: ny hentedato på 29 gamle kamper, observasjoner
+ * som mistet tilskuertall, dommer og bane, og to kamper som mistet tilskuertall
+ * som var ført inn for hånd.
+ *
+ * En kamp arkivet allerede har resultatet for, er ikke rutinens sak. Bare kampene
+ * den ventet på, og som kilden har ferdigspilt, skal skrives.
+ */
+export function splitRound<T extends SourceResult>(due: Due[], sources: T[]): RoundSplit<T> {
+  const played: RoundSplit<T>["played"] = [];
+  const notYet: Due[] = [];
+  const taken = new Set<T>();
+  for (const match of due) {
+    const source = sourceForDue(match, sources);
+    if (source && !taken.has(source) && source.status === "played" && source.homeScore !== undefined) {
+      taken.add(source);
+      played.push({ due: match, source });
+    } else {
+      notYet.push(match);
+    }
+  }
+  return { played, notYet };
+}
+
+
 /** En seriesesong som ikke er ferdigspilt, og som derfor har en tabell som endrer seg. */
 export interface OngoingLeague {
   competitionId: string;
