@@ -75,12 +75,6 @@ sources:
   fields:
   - birthDate
   - squadNumbers
-- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
-  page: '100'
-  fields:
-  - birthDate
-  - position
-  note: Spillerpresentasjonen 2002, lest i faksimile.
 - sourceId: footballsquads-aalesund-2003
   fields:
   - squadNumbers
@@ -102,6 +96,12 @@ sources:
 - sourceId: footballsquads-aalesund-2014
   fields:
   - squadNumbers
+- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+  page: '100'
+  fields:
+  - birthDate
+  - position
+  note: Spillerpresentasjonen 2002, lest i faksimile.
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 reportedTotals:
@@ -116,7 +116,9 @@ reportedTotals:
     fields:
     - reportedTotals
   note: Tango sier ikke hva lista teller. Klubbens egen statistikk i medlemsbladene 1967–1979 talte også
-    private kamper og treningskamper, så lista teller trolig dem også.
+    private kamper og treningskamper, så lista teller trolig dem også. Arkivet har navn på alle AaFK-mål
+    i seriekampene og cupkampene hans 2001–2010 (114 mål). De fire målene Tango har i tillegg er ikke
+    funnet, og treningskamper fra de årene mangler i arkivet. Avviket står åpent.
 - metric: appearances
   value: 145
   scope: eliteserien
@@ -137,6 +139,8 @@ reportedTotals:
     page: '351'
     fields:
     - reportedTotals
+  note: Avviket er de fire målene i kvalifiseringen mot Sogndal i november 2008, som arkivet fører under
+    eliteserien. Uten dem har arkivet 43, som Tango. Tango teller altså ikke kvalikmålene her.
 transfers:
 - id: inn-lan-rosenborg-2001
   direction: in
