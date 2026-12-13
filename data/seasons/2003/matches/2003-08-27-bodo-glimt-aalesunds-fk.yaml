@@ -27,10 +27,25 @@ events:
     type: goal
     team: home
     player: Christian Berg
+  - minute: 43
+    type: substitution
+    team: away
+    player: Adam Skumawitz
+    playerOff: Erlend Holm
+  - minute: 68
+    type: substitution
+    team: away
+    player: Tor Hogne Aarøy
+    playerOff: Eirik Hoseth
   - minute: 85
     type: penalty_goal
     team: home
     player: Runar Berg
+  - minute: 85
+    type: substitution
+    team: away
+    player: Nils Ottar Sandø
+    playerOff: Frode Fagermo
 lineups:
   home:
     formation: 4-3-3
@@ -105,6 +120,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2003-08-28, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3482736
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
     page: "15"

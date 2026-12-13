@@ -24,10 +24,25 @@ events:
     type: goal
     team: home
     player: Pablo Herrera Barrantes
+  - minute: 46
+    type: substitution
+    team: home
+    player: Alexander Mathisen
+    playerOff: Pablo Herrera
   - minute: 49
     type: goal
     team: home
     player: Alexander Mathisen
+  - minute: 84
+    type: substitution
+    team: home
+    player: Peter Orry Larsen
+    playerOff: Magnus Sylling Olsen
+  - minute: 90
+    type: substitution
+    team: home
+    player: Khari Stephenson
+    playerOff: Tor Hogne Aarøy
 lineups:
   home:
     starters:
@@ -81,6 +96,12 @@ providers:
     fields:
       - lineups.home
     note: AaFKs startende elleve og benk er lest fra kampsiden og koblet til fulle navn fra AaFKs laguttak i 2010. Innbytterne står på benken, men byttene er ikke ført, fordi siden ikke viser sikkert hvilket minutt som hører til hvilket bytte. Tilskuertall og dommer på siden stemmer med det arkivet har fra før.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3355386
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

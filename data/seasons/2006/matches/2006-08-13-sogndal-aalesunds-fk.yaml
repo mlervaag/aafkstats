@@ -24,14 +24,29 @@ events:
     type: goal
     team: away
     player: Joakim Austnes
+  - minute: 46
+    type: substitution
+    team: away
+    player: Bjørn Erik Melland
+    playerOff: Gustave Bahoken
   - minute: 61
     type: goal
     team: home
     player: Ahyee Aye Elvis
+  - minute: 68
+    type: substitution
+    team: away
+    player: Stian Johnsen
+    playerOff: Trond Fredriksen
   - minute: 73
     type: goal
     team: home
     player: Henrik Furebotn
+  - minute: 80
+    type: substitution
+    team: away
+    player: Joakim Alexandersson
+    playerOff: Mattias Nylund
   - minute: 86
     type: goal
     team: away
@@ -114,6 +129,12 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Sogn Avis 2006-08-14, side 16, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om minuttene for Ayes og Furebotns mål. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3486959
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts:

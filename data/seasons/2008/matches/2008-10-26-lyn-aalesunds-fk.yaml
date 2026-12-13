@@ -24,10 +24,25 @@ events:
     type: goal
     team: home
     player: Tomasz Sokolowski
+  - minute: 52
+    type: substitution
+    team: away
+    player: Peter Orry Larsen
+    playerOff: Khari Stephenson
   - minute: 62
     type: goal
     team: home
     player: Kim Holmen
+  - minute: 67
+    type: substitution
+    team: away
+    player: Alexander Mathisen
+    playerOff: Trond Fredriksen
+  - minute: 70
+    type: substitution
+    team: away
+    player: Glenn Roberts
+    playerOff: Lasse Olsen
   - minute: 83
     type: penalty_goal
     team: home
@@ -109,6 +124,12 @@ providers:
     retrievedAt: 2026-12-07
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3490714
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts:

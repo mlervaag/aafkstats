@@ -22,6 +22,21 @@ neutralVenue: false
 attendance: 6000
 referee: Tom Henning Øvrebø
 events:
+  - minute: 46
+    type: substitution
+    team: home
+    player: Joakim Austnes
+    playerOff: Jonny Hansen
+  - minute: 66
+    type: substitution
+    team: home
+    player: Eirik Hoseth
+    playerOff: Nils Ottar Sandø
+  - minute: 83
+    type: substitution
+    team: home
+    player: Johnny Vattøy
+    playerOff: Hans Jørgen Andersen
   - minute: 97
     type: goal
     team: home
@@ -106,6 +121,12 @@ providers:
       - home.score
       - extraTime
     note: Lest i faksimile av Sunnmørsposten 2002-08-29, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3462643
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
     page: "15"

@@ -36,6 +36,11 @@ events:
     type: goal
     team: away
     player: Aasmund Bjørkan
+  - minute: 80
+    type: substitution
+    team: home
+    player: Hans Jørgen Andersen
+    playerOff: Nils Ottar Sandø
 lineups:
   home:
     starters:
@@ -115,6 +120,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Aftenposten 2001-05-21, side 29, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3459331
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

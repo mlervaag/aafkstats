@@ -24,6 +24,21 @@ events:
     type: goal
     team: away
     player: Joakim Austnes
+  - minute: 66
+    type: substitution
+    team: away
+    player: Morten Moldskred
+    playerOff: Paulo dos Santos
+  - minute: 83
+    type: substitution
+    team: away
+    player: Nils Ottar Sandø
+    playerOff: Joakim Austnes
+  - minute: 88
+    type: substitution
+    team: away
+    player: Fredrik Klock
+    playerOff: Eirik Hoseth
 lineups:
   home:
     formation: 4-3-3
@@ -102,6 +117,12 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Glåmdalen 2004-06-28, side 16, som tredje kilde der Dagsavisen og Sunnmørsposten er uenige om målminuttet. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484035
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"

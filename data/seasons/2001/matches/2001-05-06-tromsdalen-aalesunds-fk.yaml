@@ -33,11 +33,26 @@ events:
     team: home
     player: Stein Berg-Johansen
     playerOff: Rudi Thomassen
+  - minute: 75
+    type: substitution
+    team: away
+    player: Hans Jørgen Andersen
+    playerOff: Erling Ytterland
+  - minute: 75
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Nils Ottar Sandø
   - minute: 85
     type: substitution
     team: home
     player: Aragorn Olof Bjørnar Appelbom
     playerOff: Håvard Karlsen
+  - minute: 87
+    type: substitution
+    team: away
+    player: Erlend Holm
+    playerOff: Paulo dos Santos
 lineups:
   home:
     starters:
@@ -120,6 +135,12 @@ providers:
       er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
       skrevet slik arkivet skriver dem. Spillestedet er NFFs anleggsregister, som bruker dagens navn på
       anlegget.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3459309
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

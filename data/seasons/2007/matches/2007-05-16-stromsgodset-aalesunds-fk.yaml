@@ -32,10 +32,25 @@ events:
     type: goal
     team: away
     player: Trond Fredriksen
+  - minute: 75
+    type: substitution
+    team: away
+    player: Lasse Olsen
+    playerOff: Tor Hogne Aarøy
+  - minute: 85
+    type: substitution
+    team: away
+    player: Enar Jääger
+    playerOff: Gustave Bahoken
   - minute: 86
     type: goal
     team: away
     player: Joakim Austnes
+  - minute: 90
+    type: substitution
+    team: away
+    player: Thomas Pedersen
+    playerOff: Joakim Austnes
 lineups:
   home:
     formation: 4-3-3
@@ -108,6 +123,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2007-05-18, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3488441
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

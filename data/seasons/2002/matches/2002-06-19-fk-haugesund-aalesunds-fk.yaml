@@ -24,6 +24,11 @@ events:
     type: goal
     team: home
     player: Jostein Grindhaug
+  - minute: 39
+    type: substitution
+    team: away
+    player: Frode Fagermo
+    playerOff: Erlend Holm
   - minute: 45
     stoppage: 2
     type: goal
@@ -37,6 +42,16 @@ events:
     type: goal
     team: away
     player: Amund Skiri
+  - minute: 57
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Paulo dos Santos
+  - minute: 81
+    type: substitution
+    team: away
+    player: Øystein Esjeholm
+    playerOff: Nils Ottar Sandø
 lineups:
   home:
     formation: 4-4-2
@@ -119,6 +134,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Haugesunds Avis 2002-06-20, side 23, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3461204
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

@@ -24,10 +24,25 @@ events:
     type: goal
     team: home
     player: Odd Helge Bygnes
+  - minute: 46
+    type: substitution
+    team: away
+    player: Herman Ekeberg
+    playerOff: Nils Ottar Sandø
   - minute: 51
     type: penalty_goal
     team: away
     player: Rune Johansen
+  - minute: 53
+    type: substitution
+    team: away
+    player: Erlend Holm
+    playerOff: Jonny Hansen
+  - minute: 78
+    type: substitution
+    team: away
+    player: Christian Simonsen
+    playerOff: Eirik Hoseth
   - minute: 84
     type: goal
     team: away
@@ -104,6 +119,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2004-09-20, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484109
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

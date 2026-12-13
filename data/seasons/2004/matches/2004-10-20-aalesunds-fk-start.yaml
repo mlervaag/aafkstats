@@ -32,6 +32,21 @@ events:
     type: goal
     team: away
     player: Kristofer Hæstad
+  - minute: 75
+    type: substitution
+    team: home
+    player: Erlend Holm
+    playerOff: Morten Moldskred
+  - minute: 75
+    type: substitution
+    team: home
+    player: Christian Simonsen
+    playerOff: Eirik Hoseth
+  - minute: 85
+    type: substitution
+    team: home
+    player: Jonny Hansen
+    playerOff: Bjørn Erik Melland
 lineups:
   home:
     starters:
@@ -102,6 +117,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2004-10-21, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484138
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

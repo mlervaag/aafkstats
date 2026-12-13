@@ -28,10 +28,25 @@ events:
     type: goal
     team: home
     player: Samuel Isaksen
+  - minute: 76
+    type: substitution
+    team: away
+    player: Jonathan Parr
+    playerOff: Lasse Olsen
+  - minute: 82
+    type: substitution
+    team: away
+    player: Dag Roar Ørsal
+    playerOff: Trond Fredriksen
   - minute: 87
     type: goal
     team: home
     player: Tommy Knarvik
+  - minute: 89
+    type: substitution
+    team: away
+    player: Mattias Nylund
+    playerOff: Erlend Holm
 lineups:
   home:
     formation: 4-4-2
@@ -109,6 +124,12 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2007-04-16, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3488403
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

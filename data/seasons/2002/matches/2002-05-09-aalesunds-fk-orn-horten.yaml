@@ -40,10 +40,25 @@ events:
     type: goal
     team: home
     player: Tor Hogne Aarøy
+  - minute: 67
+    type: substitution
+    team: home
+    player: Erlend Holm
+    playerOff: Frode Fagermo
   - minute: 70
     type: goal
     team: home
     player: Joakim Austnes
+  - minute: 70
+    type: substitution
+    team: home
+    player: Nils Ottar Sandø
+    playerOff: Tor Hogne Aarøy
+  - minute: 75
+    type: substitution
+    team: home
+    player: Jonny Hansen
+    playerOff: Paulo dos Santos
   - minute: 88
     type: goal
     team: home
@@ -119,6 +134,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2002-05-10, side 22, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3461139
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "90"

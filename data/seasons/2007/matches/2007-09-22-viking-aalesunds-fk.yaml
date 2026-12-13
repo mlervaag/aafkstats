@@ -28,10 +28,25 @@ events:
     type: goal
     team: home
     player: Peter Ijeh
+  - minute: 57
+    type: substitution
+    team: away
+    player: Diego Silva
+    playerOff: Jonathan Parr
   - minute: 68
     type: goal
     team: home
     player: Allan Gaarde
+  - minute: 81
+    type: substitution
+    team: away
+    player: Lasse Olsen
+    playerOff: Tor Hogne Aarøy
+  - minute: 88
+    type: substitution
+    team: away
+    player: Peter Orry Larsen
+    playerOff: Trond Fredriksen
 lineups:
   home:
     formation: 4-5-1
@@ -104,6 +119,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2007-09-24, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3488538
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

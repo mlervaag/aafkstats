@@ -28,10 +28,25 @@ events:
     type: goal
     team: home
     player: Ronny Deila
+  - minute: 61
+    type: substitution
+    team: away
+    player: Paulo dos Santos
+    playerOff: Erlend Holm
+  - minute: 69
+    type: substitution
+    team: away
+    player: Jonny Hansen
+    playerOff: Adam Skumawitz
   - minute: 76
     type: goal
     team: home
     player: Christian Flindt Bjerg
+  - minute: 82
+    type: substitution
+    team: away
+    player: Øyvind Gjerde
+    playerOff: Frode Fagermo
 lineups:
   home:
     formation: 4-3-3
@@ -109,6 +124,12 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2003-09-22, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3481139
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

@@ -45,6 +45,16 @@ events:
     type: goal
     team: home
     player: Tor Hogne Aarøy
+  - minute: 89
+    type: substitution
+    team: home
+    player: Nils Ottar Sandø
+    playerOff: Hans Jørgen Andersen
+  - minute: 90
+    type: substitution
+    team: home
+    player: Eirik Hoseth
+    playerOff: Tor Hogne Aarøy
 lineups:
   home:
     starters:
@@ -124,6 +134,12 @@ providers:
     note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
       er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
       skrevet slik arkivet skriver dem.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3459429
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

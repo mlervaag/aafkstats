@@ -28,10 +28,25 @@ events:
     type: goal
     team: away
     player: Trygve Nygaard
+  - minute: 61
+    type: substitution
+    team: home
+    player: Lasse Olsen
+    playerOff: Joakim Austnes
+  - minute: 65
+    type: substitution
+    team: home
+    player: Eirik Hoseth
+    playerOff: Tor Hogne Aarøy
   - minute: 69
     type: goal
     team: away
     player: Allan Gaarde
+  - minute: 85
+    type: substitution
+    team: home
+    player: Frode Fagermo
+    playerOff: Paulo dos Santos
 lineups:
   home:
     starters:
@@ -109,6 +124,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2005-07-04, side 17, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484814
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

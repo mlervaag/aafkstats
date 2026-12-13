@@ -28,6 +28,11 @@ events:
     type: goal
     team: away
     player: Dag Roar Ørsal
+  - minute: 45
+    type: substitution
+    team: away
+    player: Lasse Olsen
+    playerOff: Thomas Pedersen
   - minute: 49
     type: goal
     team: away
@@ -40,6 +45,16 @@ events:
     type: goal
     team: home
     player: Johan Nås
+  - minute: 61
+    type: substitution
+    team: away
+    player: Christian Negouai
+    playerOff: Joakim Austnes
+  - minute: 77
+    type: substitution
+    team: away
+    player: Trond Fredriksen
+    playerOff: Dedé Anderson
   - minute: 88
     type: goal
     team: home
@@ -121,6 +136,12 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2006-09-25, side 23, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3487007
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

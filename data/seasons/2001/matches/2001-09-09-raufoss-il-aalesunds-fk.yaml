@@ -24,6 +24,11 @@ events:
     type: penalty_goal
     team: home
     player: John Anders Bjørkøy
+  - minute: 60
+    type: substitution
+    team: away
+    player: Tor Hogne Aarøy
+    playerOff: Joakim Austnes
   - minute: 63
     type: goal
     team: away
@@ -35,6 +40,16 @@ events:
   - minute: 75
     type: own_goal
     team: home
+  - minute: 78
+    type: substitution
+    team: away
+    player: Nils Ottar Sandø
+    playerOff: Hans Jørgen Andersen
+  - minute: 85
+    type: substitution
+    team: away
+    player: Bjørn Erik Melland
+    playerOff: Erlend Holm
 lineups:
   home:
     formation: 4-4-2
@@ -126,6 +141,12 @@ providers:
     fields:
       - lineups.away
     note: Lest i faksimile av Sunnmørsposten 2001-09-10, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3459466
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []

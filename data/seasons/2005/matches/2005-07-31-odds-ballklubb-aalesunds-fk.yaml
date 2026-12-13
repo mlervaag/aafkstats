@@ -28,10 +28,25 @@ events:
     type: goal
     team: home
     player: Olivier Occean
+  - minute: 58
+    type: substitution
+    team: away
+    player: Erlend Holm
+    playerOff: Karl Oskar Fjørtoft
   - minute: 73
     type: goal
     team: home
     player: Patrick Suffo
+  - minute: 83
+    type: substitution
+    team: away
+    player: Stian Johnsen
+    playerOff: Gustave Bahoken
+  - minute: 89
+    type: substitution
+    team: away
+    player: Tor Hogne Aarøy
+    playerOff: Joakim Austnes
 lineups:
   home:
     starters:
@@ -114,6 +129,12 @@ providers:
     fields:
       - events
     note: Lest i faksimile av Telemarksavisa 2005-08-01, side 27, som tredje kilde der RSSSF og Sunnmørsposten er uenige om minuttet for Suffos mål. Lest én gang av en assistent og ikke kontrollert av et menneske. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3484828
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts:

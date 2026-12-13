@@ -20,6 +20,11 @@ neutralVenue: false
 attendance: 1047
 referee: Hans Christian Stormoen
 events:
+  - minute: 22
+    type: substitution
+    team: away
+    player: Joakim Austnes
+    playerOff: Eirik Hoseth
   - minute: 28
     type: goal
     team: away
@@ -28,6 +33,16 @@ events:
     type: goal
     team: home
     player: Odd Karl Stangnes
+  - minute: 70
+    type: substitution
+    team: away
+    player: Øystein Esjeholm
+    playerOff: Frode Fagermo
+  - minute: 84
+    type: substitution
+    team: away
+    player: Erlend Holm
+    playerOff: Pål Stadsnes
 lineups:
   home:
     formation: 4-4-2
@@ -99,6 +114,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2002-09-25, side 20, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3461307
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "94"

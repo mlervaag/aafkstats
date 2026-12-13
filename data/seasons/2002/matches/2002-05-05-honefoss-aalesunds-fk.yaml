@@ -25,6 +25,21 @@ events:
     team: home
     player: Kamal Saaliti
     playerOff: Kenneth Dokken
+  - minute: 77
+    type: substitution
+    team: away
+    player: Eirik Hoseth
+    playerOff: Pål Stadsnes
+  - minute: 87
+    type: substitution
+    team: away
+    player: Frode Fagermo
+    playerOff: Paulo dos Santos
+  - minute: 90
+    type: substitution
+    team: away
+    player: Marius Aam
+    playerOff: Herman Ekeberg
 lineups:
   home:
     formation: 4-4-2
@@ -104,6 +119,12 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Ringerikes Blad 2002-05-06, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3461127
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "90"

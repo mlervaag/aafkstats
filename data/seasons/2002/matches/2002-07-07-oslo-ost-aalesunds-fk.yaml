@@ -20,6 +20,11 @@ neutralVenue: false
 attendance: 450
 referee: Kristoffer Helgerud
 events:
+  - minute: 63
+    type: substitution
+    team: away
+    player: Paulo dos Santos
+    playerOff: Jonny Hansen
   - minute: 66
     type: goal
     team: away
@@ -32,6 +37,11 @@ events:
     type: goal
     team: away
     player: Paulo dos Santos
+  - minute: 88
+    type: substitution
+    team: away
+    player: Øystein Esjeholm
+    playerOff: Nils Ottar Sandø
 lineups:
   home:
     starters:
@@ -105,6 +115,12 @@ providers:
     fields:
       - venueId
     note: Lest i faksimile av Sunnmørsposten 2002-07-08, side 16, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3461227
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "92"

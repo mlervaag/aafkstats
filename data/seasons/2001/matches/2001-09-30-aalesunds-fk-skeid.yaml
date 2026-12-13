@@ -24,10 +24,20 @@ events:
     type: goal
     team: home
     player: Frode Fagermo
+  - minute: 89
+    type: substitution
+    team: home
+    player: Fredrik Klock
+    playerOff: Nils Ottar Sandø
   - minute: 90
     type: goal
     team: home
     player: Erling Ytterland
+  - minute: 90
+    type: substitution
+    team: home
+    player: Joakim Austnes
+    playerOff: Erling Ytterland
 lineups:
   home:
     starters:
@@ -107,6 +117,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Aftenposten 2001-10-01, side 18, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=3459494
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
 sources: []
 confidence: probable
 conflicts: []
