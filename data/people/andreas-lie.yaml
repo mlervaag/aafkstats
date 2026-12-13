@@ -8,6 +8,8 @@ wikidata: Q3616169
 squadNumbers:
   - season: 2006
     number: 12
+  - season: 2007
+    number: 12
   - season: 2016
     number: 1
   - season: 2017
@@ -37,6 +39,10 @@ providers:
       - wikidata
     note: Bare ID-en. Dataene bak den er CC0, men de hentes ikke hit.
 sources:
+  - sourceId: nff-fotballboka-2007
+    page: "66"
+    fields:
+      - squadNumbers
   - sourceId: nff-adressebok-2006
     page: "128"
     fields:

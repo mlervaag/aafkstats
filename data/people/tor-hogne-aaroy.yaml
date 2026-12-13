@@ -7,6 +7,8 @@ wikidata: Q167167
 squadNumbers:
   - season: 2006
     number: 8
+  - season: 2007
+    number: 8
 coachSpells: []
 roles: []
 providers:
@@ -24,6 +26,10 @@ providers:
       - wikidata
     note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
 sources:
+  - sourceId: nff-fotballboka-2007
+    page: "66"
+    fields:
+      - squadNumbers
   - sourceId: nff-adressebok-2006
     page: "128"
     fields:
