@@ -1,0 +1,79 @@
+id: 1975-08-05-aalesunds-fk-west-ham-united
+date: 1975-08-05
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1975
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: west-ham-united
+  score: 5
+  halfTimeScore: 3
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 3000
+referee: Robert Iversen
+events:
+  - minute: 5
+    type: goal
+    team: away
+    player: Graham Paddon
+  - type: goal
+    team: away
+    player: Alan Taylor
+  - minute: 45
+    type: goal
+    team: away
+    player: Bobby Gould
+  - minute: 50
+    type: penalty_goal
+    team: home
+    player: Kallen Johannessen
+  - type: goal
+    team: away
+    player: Bobby Gould
+  - type: goal
+    team: away
+    player: Tommy Taylor
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/6373c080cfbbd93c0ab0d67a853b12c3?page=5
+    date: 1975-08-06
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6373c080cfbbd93c0ab0d67a853b12c3?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - events
+      - externalReports
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+    note: "Lest i faksimile av Sunnmørsposten 6.8.1975 s. 6 hos Nasjonalbiblioteket 13. desember 2026. Et forsterket AaFK tapte 1–5 for cupmester West Ham på Aksla tirsdag 5. august, 0–3 ved pause, foran ca. 3000. Graham Paddon scoret etter 5 minutter, Alan Taylor headet inn 2–0 og Bobby Gould gjorde 3–0 i pausens siste sekunder. Fem minutter ut i andre omgang ble Bjarte Steinsbu felt, og Kallen Johannessen satte straffen. Kort etter headet Gould inn 4–1, og stopperen Tommy Taylor headet inn 5–1 på corner. Minuttene 45 og 50 er regnet ut av referatet. Dommer Robert Iversen. Ingen avistekst er lagret."
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1975-5323
+    page: "6"
+    fields:
+      - date
+      - home.score
+      - away.score
+      - attendance
+    note: "Medlemsbladet fører kampen som AaFK (forsterket)–West Ham United 1–5 på Aksla tirsdag 5. august med 3000 tilskuere og gjengir laget."
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
