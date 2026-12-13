@@ -1,0 +1,62 @@
+id: 1974-06-18-aalesunds-fk-orsta
+date: 1974-06-18
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1974
+  stage: regular_season
+  round: 2
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: orsta
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Tor Olsen
+events:
+  - minute: 42
+    type: goal
+    team: away
+    player: Jon Kåre Storås
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1974-06-19 s. 6
+    url: https://www.nb.no/items/5be89806a7cfec2e9f27f45a742cdc86?page=5
+    date: 1974-06-19
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5be89806a7cfec2e9f27f45a742cdc86?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1974-06-19, side 6 («Ørsta til 3. runde etter 1–0 mot ÅFK»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. ÅFK tapte «på Aksla i går». Stein Aam slo inn et innlegg fra cornerflagget, og Jon Kåre Storås nikket inn da det gjensto 3 minutter til pause; referatet sier at det var da 3. rundebilletten ble sikret. Dommer Tor Olsen, Volda. Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1974-6d28
+    page: "7"
+    fields:
+      - home.score
+      - away.score
+      - venueId
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: Omkamp i NM 2. runde. Medlemsbladet 1974 nr. 3 s. 7 har samme resultat på Aksla.

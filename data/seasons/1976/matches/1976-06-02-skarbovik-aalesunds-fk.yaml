@@ -1,0 +1,81 @@
+id: 1976-06-02-skarbovik-aalesunds-fk
+date: 1976-06-02
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1976
+  stage: regular_season
+  round: 1
+home:
+  clubId: skarbovik
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+extraTime:
+  home: 0
+  away: 0
+venueId: skarbovik-stadion
+neutralVenue: false
+attendance: 700
+referee: Godø
+events:
+  - minute: 2
+    type: own_goal
+    team: away
+    player: Skog
+  - minute: 25
+    type: goal
+    team: home
+    player: Harald Drønnen
+  - minute: 51
+    type: goal
+    team: home
+    player: Rune Solvåg
+  - minute: 84
+    type: penalty_goal
+    team: away
+    player: Jan Refsnes
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1976-06-03 s. 6
+    url: https://www.nb.no/items/422bd96593d661a2ea40179b29cc0c7f?page=5
+    date: 1976-06-03
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/422bd96593d661a2ea40179b29cc0c7f?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - extraTime
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1976-06-03, side 6 («SIF og ÅFK like langt etter 2–2»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. «Om lag 700» så kampen på SIF stadion «i går»; det sto 2–2 etter ordinær tid og etter ekstraomgangene. ÅFK ledet etter 2 minutter da Torgeir Skauviks corner smatt inn via SIF-keeper «Caramba» Skog, Harald Drønnen utlignet snaue 20 minutter før pause, Rune Solvåg ga SIF ledelsen i det 6. minutt etter pause, og Jan Refsnæs satte inn straffe da 6 minutter gjensto. Dommeren nevnes bare som Godø. Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1976-e3df
+    page: "5"
+    fields:
+      - home.score
+      - away.score
+      - extraTime
+      - venueId
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: NM 1. runde, uavgjort etter ekstraomganger og omkamp på Aksla. Medlemsbladet 1976 nr. 2 dater kampen 6. juni og gir Torgeir Skauvik ÅFKs første mål; Sunnmørsposten gir onsdag 2. juni og selvmål av SIF-keeperen. Svein Viddal spilte sin 200. A-kamp.

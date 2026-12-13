@@ -1,0 +1,71 @@
+id: 1968-05-30-velledalen-ringen-aalesunds-fk
+date: 1968-05-30
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1968
+  stage: regular_season
+  round: 1
+home:
+  clubId: velledalen-ringen
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+extraTime:
+  home: 0
+  away: 0
+neutralVenue: false
+referee: Robert Iversen
+events:
+  - type: goal
+    team: home
+    player: Jon Johansen
+  - minute: 46
+    type: goal
+    team: away
+    player: Leif Bugge Aarøe
+  - type: goal
+    team: away
+    player: Olav Rebbestad
+  - type: goal
+    team: home
+    player: Svein Velle
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1968-05-31 s. 6
+    url: https://www.nb.no/items/3302d9ffdd26bfe088769c1b41f46530?page=5
+    date: 1968-05-31
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/3302d9ffdd26bfe088769c1b41f46530?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - extraTime
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1968-05-31, side 6 («Omkamp må til mellom VRF–ÅFK – 2–2 etter i går»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Lagene spilte uavgjort etter ekstraomganger på Straumgjerde «i går», og det skjedde ikke mer i ekstraomgangene. Venstreback Jon Johansen ga VRF ledelsen i 1. omgang, Leif Bugge Aarøe utlignet 45 sekunder ut i 2. omgang, Olav Rebbestad la på 2–1, og Svein Velle utlignet «i det 32. min.», trolig regnet fra pause. Dommer Robert Iversen, Rollon. Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1968-c2b6
+    fields:
+      - home.score
+      - away.score
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: NM 1. runde på Straumgjerde, uavgjort etter ekstraomganger og omkamp på Aksla 6. juni.

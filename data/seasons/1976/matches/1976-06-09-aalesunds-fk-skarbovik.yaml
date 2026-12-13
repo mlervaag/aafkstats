@@ -1,0 +1,70 @@
+id: 1976-06-09-aalesunds-fk-skarbovik
+date: 1976-06-09
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1976
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+away:
+  clubId: skarbovik
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Robert Iversen
+events:
+  - minute: 8
+    type: goal
+    team: away
+    player: Rune Solvåg
+  - type: goal
+    team: home
+    player: Helge Nøstdahl
+  - minute: 86
+    type: goal
+    team: home
+    player: Helge Nøstdahl
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1976-06-10 s. 6
+    url: https://www.nb.no/items/9bb93f0eb76ddbe4a26c6f54f32612f5?page=5
+    date: 1976-06-10
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9bb93f0eb76ddbe4a26c6f54f32612f5?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1976-06-10, side 6 («To Nøstdahl-skudd sendte ÅFK til 2. runde med 2–1»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Omkampen gikk «på Aksla i går». Rune Solvåg nikket inn et frispark fra Kaurin etter 8 minutter, Helge Nøstdahl utlignet etter drøyt en halvtime, og Nøstdahl avgjorde fire minutter før slutt. Robert Iversen dømte. Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1976-e3df
+    page: "5"
+    fields:
+      - home.score
+      - away.score
+      - venueId
+      - events
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: Omkamp i NM 1. runde. Medlemsbladet 1976 nr. 2 har samme resultat og Helge Nøstdahl som scorer av begge AaFK-målene.

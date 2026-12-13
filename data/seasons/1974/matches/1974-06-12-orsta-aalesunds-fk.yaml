@@ -1,0 +1,87 @@
+id: 1974-06-12-orsta-aalesunds-fk
+date: 1974-06-12
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1974
+  stage: regular_season
+  round: 2
+home:
+  clubId: orsta
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+extraTime:
+  home: 1
+  away: 1
+venueId: orsta-stadion
+neutralVenue: false
+referee: Åsmund Godø
+events:
+  - minute: 11
+    type: goal
+    team: away
+    player: Svein Rødland
+  - minute: 55
+    type: goal
+    team: home
+    player: Brautaset
+  - minute: 60
+    type: goal
+    team: away
+    player: Kallen Johannessen
+  - minute: 88
+    type: own_goal
+    team: home
+    player: Nils Skuggen
+  - minute: 94
+    type: goal
+    team: away
+    player: Svein Løvold
+  - minute: 103
+    type: goal
+    team: home
+    player: Stein Aam
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1974-06-13 s. 6
+    url: https://www.nb.no/items/77987260883a131acc80d338a3f9c2d3?page=5
+    date: 1974-06-13
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/77987260883a131acc80d338a3f9c2d3?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - extraTime
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1974-06-13, side 6 («Ørsta utlikna tre gonger mot ÅFK – dermed omkamp i 2. runde»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Kampen gikk på Ørsta stadion «i går» foran «7–800 tilskodarar». Svein Rødland scoret i det 11. minutt, Brautaset nikket inn utligningen 10 minutter etter pause, Kallen scoret fem minutter seinere, og to minutter før slutt styrte «Akken» Skuggen et innlegg i eget nett. I ekstraomgangene scoret Svein Løvold etter 4 minutter og Stein Aam på frispark 13 minutter ut i 1. ekstraomgang. Dommer Åsmund Godø, Valder. Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1974-2d3d
+    page: "5"
+    fields:
+      - home.score
+      - away.score
+      - extraTime
+      - venueId
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: NM 2. runde, uavgjort etter ekstraomganger og omkamp på Aksla. Medlemsbladet 1974 nr. 2 s. 5 har de samme tre AaFK-skytterne. Brautaset er trolig Erik Brautaset, som referatet roser for midtbanespillet.
