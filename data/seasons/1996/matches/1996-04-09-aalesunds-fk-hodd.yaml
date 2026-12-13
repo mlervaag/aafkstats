@@ -1,0 +1,123 @@
+id: 1996-04-09-aalesunds-fk-hodd
+date: '1996-04-09'
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1996
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 2
+away:
+  clubId: hodd
+  score: 1
+  halfTimeScore: 1
+neutralVenue: false
+attendance: 300
+referee: Njål Rønning
+events:
+- minute: 5
+  type: goal
+  team: home
+  player: Ola Engvik
+- minute: 14
+  type: penalty_goal
+  team: home
+  player: Erling Ytterland
+- minute: 13
+  type: substitution
+  team: away
+  player: Torgeir Sundgot
+  playerOff: Geir Televik
+- minute: 20
+  type: substitution
+  team: away
+  player: Georg Aursnes
+  playerOff: Harald Aasland Riise
+- minute: 23
+  type: substitution
+  team: home
+  player: Brian Strømsholm
+  playerOff: Tor Oddvar Torve
+- minute: 23
+  type: substitution
+  team: home
+  player: Remi Hansen
+  playerOff: Arnt Vidar Fiskerstrand
+- minute: 41
+  type: goal
+  team: away
+  player: Erik Rudi
+- minute: 57
+  type: substitution
+  team: away
+  player: Ole Petter Fjørtoft
+  playerOff: Trond Helgesen
+lineups:
+  home:
+    formation: 4-3-3
+    starters:
+    - Frank Mathiesen
+    - Christian Busæt
+    - Tor Oddvar Torve
+    - Bjarne Austrheim
+    - Pål Stadsnes
+    - Ola Engvik
+    - Erling Ytterland
+    - Arnt Vidar Fiskerstrand
+    - Dag Petter Breivik
+    - Johnny Vattøy
+    - Kristian Klausen
+    subs:
+    - Brian Strømsholm
+    - Remi Hansen
+  away:
+    formation: 4-5-1
+    starters:
+    - Trond Hjelle
+    - Trond Helgesen
+    - Even Blakstad
+    - Sindre Eid
+    - Hans Jørgen Brandal
+    - Tor Arild Haddal
+    - Andre Nevstad
+    - Harald Aasland Riise
+    - Tarje Nordstrand Jacobsen
+    - Stein Holsvik
+    - Geir Televik
+    subs:
+    - Ole Petter Fjørtoft
+    - Georg Aursnes
+    - Erik Rudi
+    - Torgeir Sundgot
+externalReports:
+- publisher: Sunnmørsposten
+  url: https://www.nb.no/items/9666335f0237af4f913dd81e9b29987d?page=21
+  date: '1996-04-10'
+providers:
+- providerId: nasjonalbiblioteket
+  url: https://www.nb.no/items/9666335f0237af4f913dd81e9b29987d?page=21
+  retrievedAt: '2026-12-13'
+  fields:
+  - date
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - home.halfTimeScore
+  - away.halfTimeScore
+  - attendance
+  - referee
+  - events
+  - lineups.home
+  - lineups.away
+  - externalReports
+  note: 'Lest i faksimile av Sunnmørsposten 10.4.1996 s. 22 hos Nasjonalbiblioteket 13. desember 2026. Treningskamp på Giske stadion «i går», tirsdag 9. april, 300 tilskuere, dommer Njål Rønning, Valder. Gult kort: Arnt Vidar Fiskerstrand (AaFK), Sindre Eid, Trond Helgesen, Torgeir Sundgot og Andre Nevstad (Hødd), uten minutter. Faktaboksen gir Erik Rudi Hødds mål i 41. minutt, men oppgir også at han kom inn for Stein Holsvik etter 56 minutter; det byttet er derfor ikke ført som hendelse. Ingen avistekst er lagret.'
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -1,0 +1,61 @@
+id: 1994-03-19-andalsnes-aalesunds-fk
+date: '1994-03-19'
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1994
+  stage: friendly
+home:
+  clubId: andalsnes
+  score: 2
+  halfTimeScore: 2
+away:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 0
+neutralVenue: true
+events:
+- type: penalty_goal
+  team: home
+  player: Even Østigård
+- type: goal
+  team: home
+  player: Johan Høgseth
+- type: goal
+  team: away
+  player: Erling Ytterland
+- type: goal
+  team: away
+  player: Johnny Vattøy
+- type: penalty_goal
+  team: away
+  player: Terje Halvorsen
+- type: goal
+  team: away
+  player: Arnt Vidar Fiskerstrand
+externalReports:
+- publisher: Sunnmørsposten
+  url: https://www.nb.no/items/a4c36ec45544791538c2d8521730e7b4?page=20
+  date: '1994-03-21'
+providers:
+- providerId: nasjonalbiblioteket
+  url: https://www.nb.no/items/a4c36ec45544791538c2d8521730e7b4?page=20
+  retrievedAt: '2026-12-13'
+  fields:
+  - date
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - home.halfTimeScore
+  - away.halfTimeScore
+  - events
+  - externalReports
+  note: Lest i faksimile av Sunnmørsposten 21.3.1994 s. 21 hos Nasjonalbiblioteket 13. desember 2026. Kampen var i kunstgressturneringen i Molde lørdag 19. mars. Åndalsnes ledet 2–0 ved pause på straffe ved Even Østigård og mål av Johan Høgseth. AaFK snudde til 4–2 med mål av Erling Ytterland, Johnny Vattøy, Terje Halvorsen (straffe) og Arnt Vidar Fiskerstrand. Minuttene står ikke i avisen. Ingen avistekst er lagret.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
