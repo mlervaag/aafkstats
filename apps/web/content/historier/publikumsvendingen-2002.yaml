@@ -1,0 +1,122 @@
+slug: publikumsvendingen-2002
+title: Publikumsvendingen på Kråmyra i 2002
+period: Juni–oktober 2002
+date: 2002-06-26
+lede: >
+  Jubileumsboka Tango legger vendepunktet for publikum til en cupkamp med 670 tilskuere. Tilskuertallene i
+  arkivet viser hvordan Kråmyra fyltes kamp for kamp den sommeren, og hva som fulgte de neste årene.
+
+blocks:
+  - type: heading
+    text: Det Tango forteller
+
+  - type: text
+    text: >
+      Tango peker på cupkampen mot eliteserielaget Sogndal 26. juni 2002 som vendepunktet. AaFK vant
+      [5–0](/kamp/2002-06-26-aalesunds-fk-sogndal) foran 670. To uker senere så over 2 300 seieren over
+      serielederen [Tromsø](/kamp/2002-07-10-aalesunds-fk-tromso), og
+      [cupkvartfinalen mot de samme](/kamp/2002-08-28-aalesunds-fk-tromso) i august ble sett av 6 000.
+      Boka oppgir at de seks første hjemmekampene hadde rundt 1 500 i snitt, og de ni siste over 3 000.
+    observations: [tango-2002-publikumsvendingen]
+
+  - type: attendance
+    caption: Tilskuere på hjemmekampene i 2002
+    season: 2002
+    highlight: [2002-06-26-aalesunds-fk-sogndal]
+
+  - type: heading
+    text: Det tallene viser
+
+  - type: text
+    text: >
+      Arkivets tall stemmer med boka. De seks første seriekampene hjemme hadde 1 556 tilskuere i snitt, de ni
+      siste hjemmekampene, medregnet cupkvartfinalen, 3 530. Sogndal-kampen hadde likevel færre tilskuere enn
+      noen av seriekampene hjemme den våren. Kampen etter, mot Tromsø, var den første med over 2 000 siden
+      [derbyet mot Hødd](/kamp/2002-05-16-aalesunds-fk-hodd) i mai, og fra da av holdt tallet seg der.
+
+  - type: matches
+    caption: Seriekampene hjemme fra juli 2002
+    attendance: true
+    matchIds:
+      - 2002-07-10-aalesunds-fk-tromso
+      - 2002-07-14-aalesunds-fk-raufoss-il
+      - 2002-08-11-aalesunds-fk-honefoss
+      - 2002-08-18-aalesunds-fk-tromsdalen
+      - 2002-09-01-aalesunds-fk-tollnes
+      - 2002-09-15-aalesunds-fk-asane
+      - 2002-09-29-aalesunds-fk-stromsgodset
+      - 2002-10-06-aalesunds-fk-fk-haugesund
+      - 2002-10-27-aalesunds-fk-sandefjord
+
+  - type: text
+    text: >
+      AaFK vant alle de ni seriekampene hjemme fra Tromsø-kampen og ut sesongen, med 40–6 samlet. Den siste,
+      [5–1 mot Sandefjord](/kamp/2002-10-27-aalesunds-fk-sandefjord) 27. oktober, ga klubbens første opprykk til
+      Tippeligaen, foran 8 700 på Kråmyra. AaFK ble nummer to i [1. divisjon](/sesong/2002), tre poeng bak Tromsø.
+    observations: [tango-2002-opprykkskampen-mot-sandefjord, oppframyra-2002-kampdagen-pa-kramyra]
+
+  - type: heading
+    text: Årene etter
+
+  - type: attendance
+    caption: Tilskuere i snitt på seriekampene hjemme
+    seasons: { from: 1998, to: 2007 }
+    highlight: [2002]
+
+  - type: text
+    text: >
+      I [2003](/sesong/2003) var snittet 6 629. Kråmyra hadde én inngang og én adkomstvei og måtte leve på
+      dispensasjon i eliteserien. [Molde-kampen i oktober 2003](/kamp/2003-10-18-aalesunds-fk-molde-fk) hadde
+      9 667 tilskuere; Tango skriver om nesten 10 000 på tribunene og i fjellsida. Etter flyttingen til
+      Color Line Stadion i [2005](/sesong/2005) var snittet 10 622, og bortsett fra 2006 i 1. divisjon holdt
+      det seg over 10 000 til og med 2010, ifølge Tango.
+    observations: [tango-2003-kramyra-pa-dispensasjon, tango-2005-2013-color-line-stadion-i-drift]
+
+  - type: question
+    text: Var det cupkampen, resultatene eller tabellen som fikk folk til Kråmyra?
+    body: >
+      Arkivet kan si når folk kom, ikke hvorfor. Tango peker på Sogndal-kampen. Tallene viser at økningen fulgte
+      med en rekke hjemmeseire og et lag som kjempet om opprykk.
+
+checks:
+  - { kind: match, claim: "5–0 foran 670", match: 2002-06-26-aalesunds-fk-sogndal, score: "5-0", attendance: 670 }
+  - { kind: match, claim: "over 2 300 så seieren over Tromsø", match: 2002-07-10-aalesunds-fk-tromso, score: "4-2", attendance: 2356 }
+  - { kind: match, claim: "cupkvartfinalen ble sett av 6 000", match: 2002-08-28-aalesunds-fk-tromso, attendance: 6000 }
+  - kind: averageAttendance
+    claim: "De seks første seriekampene hjemme hadde 1 556 tilskuere i snitt"
+    min: 1555.5
+    max: 1556.5
+    matchIds: [2002-04-14-aalesunds-fk-oslo-ost, 2002-04-28-aalesunds-fk-lorenskog, 2002-05-09-aalesunds-fk-orn-horten, 2002-05-16-aalesunds-fk-hodd, 2002-05-26-aalesunds-fk-hamarkameratene, 2002-06-09-aalesunds-fk-skeid]
+  - kind: averageAttendance
+    claim: "de ni siste hjemmekampene, medregnet cupkvartfinalen, 3 530"
+    min: 3529.5
+    max: 3530.5
+    matchIds: [2002-07-14-aalesunds-fk-raufoss-il, 2002-08-11-aalesunds-fk-honefoss, 2002-08-18-aalesunds-fk-tromsdalen, 2002-08-28-aalesunds-fk-tromso, 2002-09-01-aalesunds-fk-tollnes, 2002-09-15-aalesunds-fk-asane, 2002-09-29-aalesunds-fk-stromsgodset, 2002-10-06-aalesunds-fk-fk-haugesund, 2002-10-27-aalesunds-fk-sandefjord]
+  - kind: averageAttendance
+    claim: "Sogndal-kampen hadde færre tilskuere enn noen av seriekampene hjemme den våren (minst 976)"
+    min: 976
+    matchIds: [2002-06-09-aalesunds-fk-skeid]
+  - { kind: match, claim: "derbyet mot Hødd i mai (over 2 000)", match: 2002-05-16-aalesunds-fk-hodd, attendance: 2839 }
+  - kind: averageAttendance
+    claim: "ingen hjemmekamp mellom Hødd og Tromsø hadde over 2 000 (Ham-Kam)"
+    max: 2000
+    matchIds: [2002-05-26-aalesunds-fk-hamarkameratene]
+  - kind: matches
+    claim: "vant alle de ni seriekampene hjemme fra Tromsø-kampen, med 40–6 samlet"
+    record: "9-0-0"
+    goals: "40-6"
+    matchIds: [2002-07-10-aalesunds-fk-tromso, 2002-07-14-aalesunds-fk-raufoss-il, 2002-08-11-aalesunds-fk-honefoss, 2002-08-18-aalesunds-fk-tromsdalen, 2002-09-01-aalesunds-fk-tollnes, 2002-09-15-aalesunds-fk-asane, 2002-09-29-aalesunds-fk-stromsgodset, 2002-10-06-aalesunds-fk-fk-haugesund, 2002-10-27-aalesunds-fk-sandefjord]
+  - { kind: match, claim: "5–1 mot Sandefjord foran 8 700", match: 2002-10-27-aalesunds-fk-sandefjord, score: "5-1", attendance: 8700 }
+  - { kind: standing, claim: "AaFK ble nummer to, med 64 poeng", season: 2002, club: aalesunds-fk, position: 2, points: 64 }
+  - { kind: standing, claim: "tre poeng bak Tromsø", season: 2002, club: tromso, position: 1, points: 67 }
+  - { kind: seasonAttendance, claim: "I 2003 var snittet 6 629", season: 2003, average: 6629 }
+  - { kind: match, claim: "Molde-kampen i oktober 2003 hadde 9 667 tilskuere", match: 2003-10-18-aalesunds-fk-molde-fk, attendance: 9667 }
+  - { kind: seasonAttendance, claim: "snittet 10 622 i 2005", season: 2005, average: 10622 }
+
+limits:
+  - >
+    Tilskuertallene er slik kildene til hver kamp oppgir dem. Tango runder av (2 350 mot Tromsø), arkivet har
+    2 356.
+  - >
+    Snittet per sesong gjelder seriekampene hjemme. Cupkampene er med i grafen over hjemmekampene i 2002, men
+    ikke i sesongsnittet.

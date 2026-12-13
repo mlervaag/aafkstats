@@ -102,13 +102,13 @@ interface EventProperties {
   /** Bidragsskjemaet ble åpnet. `has_prompt` når det kom fra et konkret spørsmål på siden. */
   "contribution-opened": {
     scope: "match" | "season" | "person" | "archive";
-    kind: "memory" | "correction" | "missing";
+    kind: "memory" | "correction" | "missing" | "story";
     has_prompt: boolean;
   };
   /** Et bidrag ble sendt, eller forsøket feilet. Innhold og mål-ID sendes aldri. */
   "contribution-submitted": {
     scope: "match" | "season" | "person" | "archive";
-    kind: "memory" | "correction" | "missing";
+    kind: "memory" | "correction" | "missing" | "story";
     status: "ok" | "error";
     has_source: boolean;
     has_prompt: boolean;
