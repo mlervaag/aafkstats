@@ -231,6 +231,8 @@ export interface ArchiveTotals {
   matches: number;
   /** Kamper som følger arkivets felles definisjon av «spilt». */
   played: number;
+  /** AaFKs mål i spilte kamper (samme utvalg som `played`). */
+  goalsFor: number;
   /** Kamper på terminlista som ikke er spilt ennå. */
   upcoming: number;
   /** Avlyste, utsatte og andre registrerte oppføringer som verken er spilt eller planlagt. */
@@ -368,10 +370,11 @@ export function loadOverview(): { recent: ArchiveMatch[]; totals: ArchiveTotals 
               (SELECT min(date) FROM matches WHERE ${SPILT}) AS first,
               (SELECT max(date) FROM matches WHERE ${SPILT}) AS last,
               (SELECT count(*) FROM matches WHERE ${SPILT}) AS played,
+              (SELECT coalesce(sum(aafk_score), 0) FROM matches WHERE ${SPILT}) AS goalsFor,
               (SELECT count(*) FROM matches WHERE status = 'scheduled') AS upcoming
        FROM matches`,
     );
-    const fallback = { matches: 0, played: 0, upcoming: 0, otherStatus: 0, seasons: 0, opponents: 0, first: null, last: null };
+    const fallback = { matches: 0, played: 0, goalsFor: 0, upcoming: 0, otherStatus: 0, seasons: 0, opponents: 0, first: null, last: null };
     if (!totals) return { recent: recent.map(mapMatch), totals: fallback };
     return {
       recent: recent.map(mapMatch),
