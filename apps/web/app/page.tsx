@@ -105,7 +105,9 @@ export default function Home() {
             opplysningen som endrer seg mellom besøkene. */}
         <div className="hero-side">
           <dl className="hero-stats">
-            <div><dt>Registrert</dt><dd>{count(totals.matches)}</dd></div>
+            {/* Hver etikett sier hva tallet teller. «Kamper» teller alle registrerte
+                kamper; linja under boksen skiller ut de spilte. */}
+            <div><dt>Kamper</dt><dd>{count(totals.matches)}</dd></div>
             {/* «Sesonger» leses som hele sesonger, og tallet er noe annet: år
                 med minst én registrert kamp. Ordet er byttet, ikke tallet. */}
             <div><dt>År</dt><dd>{totals.seasons}</dd></div>
@@ -116,7 +118,7 @@ export default function Home() {
             <div><dt>Mål scoret</dt><dd>{count(totals.goalsFor)}</dd></div>
             <div><dt>Kilder</dt><dd>{count(sources)}</dd></div>
           </dl>
-          {/* «Registrert» teller alt som er registrert, dekningsnotisen lenger
+          {/* «Kamper» teller alt som er registrert, dekningsnotisen lenger
               nede teller bare det som er spilt. To tall om det samme uten noe
               som binder dem sammen leses som en feil. Her står forskjellen. */}
           {(totals.upcoming > 0 || totals.otherStatus > 0) && (
