@@ -156,7 +156,9 @@ export default {
   // inn i funksjonsbunten, og den finnes ikke i produksjon.
   outputFileTracingIncludes: {
     // Skriftene til delingsbildene leses fra disk på samme måte; se lib/og/fonts.ts.
-    "/**": [".data/aafkstats.sqlite", "assets/og-fonts/*.woff"],
+    // Historiene (content/historier) leses av delingsbildene og av «Står i historien»
+    // på kamp-, sesong- og personsidene, som kan tegnes ved kjøring.
+    "/**": [".data/aafkstats.sqlite", "assets/og-fonts/*.woff", "content/historier/*.yaml"],
   },
 
   turbopack: {
