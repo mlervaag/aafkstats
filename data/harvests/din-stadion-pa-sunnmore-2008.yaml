@@ -1,0 +1,56 @@
+version: 1
+id: din-stadion-pa-sunnmore-2008
+title: "Din stadion på Sunnmøre (2008): AaFK-baner og spillerprofiler"
+profile: generic_publication
+mode: initial
+status: discovered
+scope:
+  years:
+    from: 1915
+    to: 2008
+  sourceIds:
+    - din-stadion-pa-sunnmore-2008
+sourceInventory:
+  - sourceId: din-stadion-pa-sunnmore-2008
+    title: Din stadion på Sunnmøre
+    year: 2008
+    reviewStatus: unknown
+coverage:
+  mode: pages
+  expected: 0
+  reviewed: 0
+passes:
+  facsimile_review:
+    status: pending
+    findings: 0
+    note: Visuell gjennomgang av samtlige tilgjengelige sider mot faksimile/skann.
+  explicit_results:
+    status: pending
+    findings: 0
+    note: Vurdering og avstemming av kampresultater, motstandere, datoer og mål.
+  people_and_roles:
+    status: pending
+    findings: 0
+    note: Gjennomgang av spillere, trenere, tillitsvalgte, dommere og æresmedlemmer.
+  organization:
+    status: pending
+    findings: 0
+    note: Årsmøter, styresammensetning, utvalg og organisatoriske endringer.
+  retrospectives_and_claims:
+    status: pending
+    findings: 0
+    note: Historiske tilbakeblikk og memoarer (faktum-år skilles fra utgivelsesår).
+  observations:
+    status: pending
+    findings: 0
+    note: Milepæler, anlegg, baner, arrangementer og administrative vedtak.
+reviewMethod:
+  facsimile: required
+review:
+  file: docs/data/reviews/din-stadion-pa-sunnmore-2008.md
+findings: []
+unresolved: []
+createdAt: 2026-12-13
+notes:
+  - Initialisert for profil «Generisk historisk publikasjon» med 1 kilder i
+    scope.
