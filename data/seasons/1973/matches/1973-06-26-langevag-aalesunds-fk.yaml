@@ -1,0 +1,65 @@
+id: 1973-06-26-langevag-aalesunds-fk
+date: 1973-06-26
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1973
+  stage: regular_season
+  round: 2
+home:
+  clubId: langevag
+  score: 3
+  halfTimeScore: 1
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+neutralVenue: false
+events:
+  - minute: 37
+    type: goal
+    team: home
+    player: Arne Akre
+  - minute: 49
+    type: goal
+    team: home
+    player: Kjell Bjørn Røssevoll
+  - minute: 60
+    type: goal
+    team: home
+    player: Arne Akre
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1973-06-27 s. 6
+    url: https://www.nb.no/items/6e49cfbd491d389eefacd86c37b59d10?page=5
+    date: 1973-06-27
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6e49cfbd491d389eefacd86c37b59d10?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1973-06-27, side 6 («Langevåg fikk hull på ÅFK-forsvaret, vant 3–0»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Langevåg vant omkampen heime «i går» 3–0 etter 1–0 ved pause. Arne Akre scoret 8 minutter før pause, Kjell Bjørn Røssevold etter 4 minutter av 2. omgang og Akre igjen i det 15. minutt etter pause. Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1973-0d5e
+    page: "4"
+    fields:
+      - home.score
+      - away.score
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: Omkamp i NM 2. runde, spilt i Langevåg. Langevåg møtte Tornado i 3. runde.

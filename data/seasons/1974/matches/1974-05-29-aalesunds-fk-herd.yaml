@@ -1,0 +1,74 @@
+id: 1974-05-29-aalesunds-fk-herd
+date: 1974-05-29
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1974
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 4
+  halfTimeScore: 3
+away:
+  clubId: herd
+  score: 0
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Åsmund Godø
+events:
+  - type: goal
+    team: home
+    player: Tor Solvang
+  - type: penalty_goal
+    team: home
+    player: Kallen Johannessen
+  - minute: 40
+    type: goal
+    team: home
+    player: Nils Skuggen
+  - type: goal
+    team: home
+    player: Arne Grønvik
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1974-05-30 s. 6
+    url: https://www.nb.no/items/5952b46dd96c5f16e7f34e0ba4653f29?page=5
+    date: 1974-05-30
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5952b46dd96c5f16e7f34e0ba4653f29?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1974-05-30, side 6 («ÅFK lett 4–0-seier – Herds Jan Refsnes brakk beinet»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. 1. runde ble avgjort «i de første 6 minuttene på Aksla i griseværet i går». Tor Solvang scoret før det var gått 4 minutter, Kallen økte på straffe et par minutter seinere, Skuggen satte inn 3–0 etter 40 minutter, og innbytter Arne Grønvik scoret i 2. omgang. «Et hundretalls tilskuere», dommer Åsmund Godø. Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1974-2d3d
+    page: "5"
+    fields:
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: NM 1. runde. Medlemsbladet 1974 nr. 2 s. 5 har samme resultat og pause, men skriver «Jan Solvang»; Sunnmørsposten har Tor Solvang.

@@ -1,0 +1,70 @@
+id: 1967-05-28-aalesunds-fk-skarbovik
+date: 1967-05-28
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1967
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: skarbovik
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Harry Elvsås
+events:
+  - minute: 43
+    type: goal
+    team: away
+    player: Konrad Hole
+  - minute: 50
+    type: goal
+    team: home
+    player: Leif Bugge Aarøe
+  - minute: 86
+    type: penalty_goal
+    team: home
+    player: Bror Johansen
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1967-05-29 s. 2
+    url: https://www.nb.no/items/162c3fb83c31221a623353e4a1592467?page=1
+    date: 1967-05-29
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/162c3fb83c31221a623353e4a1592467?page=1
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1967-05-29, side 2 («Straffe-mål berget 2. runde for ÅFK – 2–1 over SIF»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen i avisa 27.5 s. 11 gir NM 1. runde ÅFK–SIF på Aksla stadion søndag 28. mai kl. 16. SIF ledet ved c.f. Konrad Hole to minutter før pause, Bugge Aarøe utlignet fem minutter ut i 2. omgang, og Bror Johansen avgjorde på straffe fire minutter før slutt. Dommer Harry Elvsås, Molde FK. Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1967-e6ab
+    page: "3"
+    fields:
+      - home.score
+      - away.score
+      - events
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: NM 1. runde. Medlemsbladet 1967 har samme resultat, SIF-ledelse ved pause og de samme AaFK-skytterne.
