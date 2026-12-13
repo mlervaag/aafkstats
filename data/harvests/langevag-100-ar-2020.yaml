@@ -1,0 +1,60 @@
+version: 1
+id: langevag-100-ar-2020
+title: "Langevåg IL 100 år (2020): oppgjør med AaFK og spillere fra Langevåg"
+profile: anniversary_book
+mode: initial
+status: discovered
+scope:
+  years:
+    from: 1920
+    to: 2020
+  sourceIds:
+    - langevag-100-ar-2020
+sourceInventory:
+  - sourceId: langevag-100-ar-2020
+    title: "Glede, vilje, styrke : Langevåg I.L. 100 år : 1920–2020"
+    year: 2020
+    reviewStatus: unknown
+coverage:
+  mode: pages
+  expected: 0
+  reviewed: 0
+passes:
+  facsimile_review:
+    status: pending
+    findings: 0
+    note: Visuell gjennomgang av samtlige tilgjengelige sider mot faksimile/skann.
+  explicit_results:
+    status: pending
+    findings: 0
+    note: Vurdering og avstemming av kampresultater, motstandere, datoer og mål.
+  people_and_roles:
+    status: pending
+    findings: 0
+    note: Gjennomgang av spillere, trenere, tillitsvalgte, dommere og æresmedlemmer.
+  organization:
+    status: pending
+    findings: 0
+    note: Årsmøter, styresammensetning, utvalg og organisatoriske endringer.
+  retrospectives_and_claims:
+    status: pending
+    findings: 0
+    note: Historiske tilbakeblikk og memoarer (faktum-år skilles fra utgivelsesår).
+  observations:
+    status: pending
+    findings: 0
+    note: Milepæler, anlegg, baner, arrangementer og administrative vedtak.
+  chronology_audit:
+    status: pending
+    findings: 0
+    note: Verifisere at alle påstander er tidfestet til historisk faktum-år, ikke
+      bokens utgivelsesår.
+reviewMethod:
+  facsimile: required
+review:
+  file: docs/data/reviews/langevag-100-ar-2020.md
+findings: []
+unresolved: []
+createdAt: 2026-12-13
+notes:
+  - Initialisert for profil «Jubileumsbok / Historiebok» med 1 kilder i scope.
