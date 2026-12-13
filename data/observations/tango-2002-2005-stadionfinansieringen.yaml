@@ -1,35 +1,42 @@
 id: tango-2002-2005-stadionfinansieringen
 title: Kjøkkensamtalen som ga Color Line Stadion
-text: >
-  En sommerdag i 2002 satt Jon Ketil Gjørtz på Olav Nils Sundes kjøkken i Oslo, og praten
-  gikk over til ny stadion. Prosjektet vokste fra 30 til nesten 200 millioner, og
-  sprengningen på Volsdalsneset startet sommeren 2003. Prislappen ble 182 millioner,
-  finansiert med 56 millioner fra Sunde og Color Group, 10 millioner for navnet, 10
-  millioner fra salget av Kråmyra, Guards andel og et lån på 102 millioner i Sparebanken
-  Møre. Byggeleder var Bjarne Haagensen. Color Line Stadion ble Norges første
-  eliteseriearena med navnesponsor.
-  Ifølge Opp fra myra skjedde kjøkkensamtalen etter bortekampen mot Hønefoss. Uka etter
-  ringte Sunde og foreslo ti millioner for navnet, mens Gjørtz selv hadde tenkt to til fem;
-  avtalen med Sunde og Color Line var klar i juli 2002.
-seasonYears: [2002, 2003, 2005]
-personIds: [jon-ketil-gjortz, bjarne-haagensen]
-venueIds: [color-line-stadion, kramyra-stadion]
+text: 'En sommerdag i 2002 satt Jon Ketil Gjørtz på Olav Nils Sundes kjøkken i Oslo, og praten gikk over
+  til ny stadion. Prosjektet vokste fra 30 til nesten 200 millioner, og sprengningen på Volsdalsneset
+  startet sommeren 2003. Prislappen ble 182 millioner, finansiert med 56 millioner fra Sunde og Color
+  Group, 10 millioner for navnet, 10 millioner fra salget av Kråmyra, Guards andel og et lån på 102 millioner
+  i Sparebanken Møre. Byggeleder var Bjarne Haagensen. Color Line Stadion ble Norges første eliteseriearena
+  med navnesponsor.
+
+  '
+seasonYears:
+- 2002
+- 2003
+- 2005
+personIds:
+- jon-ketil-gjortz
+- bjarne-haagensen
+venueIds:
+- color-line-stadion
+- kramyra-stadion
 sources:
-  - sourceId: tango-siden-1914-2013-806b
-    page: "243"
-    fields: [title, text, seasonYears, personIds]
-  - sourceId: tango-siden-1914-2013-806b
-    page: "245"
-    fields: [text]
-  - sourceId: tango-siden-1914-2013-806b
-    page: "248"
-    fields: [text, personIds, venueIds]
-  - sourceId: tango-siden-1914-2013-806b
-    page: "249"
-    fields: [text]
-  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
-    page: "84"
-    fields: [text, personIds]
-  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
-    page: "85"
-    fields: [text, personIds]
+- sourceId: tango-siden-1914-2013-806b
+  page: '243'
+  fields:
+  - title
+  - text
+  - seasonYears
+  - personIds
+- sourceId: tango-siden-1914-2013-806b
+  page: '245'
+  fields:
+  - text
+- sourceId: tango-siden-1914-2013-806b
+  page: '248'
+  fields:
+  - text
+  - personIds
+  - venueIds
+- sourceId: tango-siden-1914-2013-806b
+  page: '249'
+  fields:
+  - text

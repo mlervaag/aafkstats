@@ -1,22 +1,26 @@
 id: tango-1994-1995-eggen-og-den-nye-starten
 title: Opprykk og overskudd under Eggen
-text: >
-  I sin første sesong som trener førte Knut Torbjørn Eggen laget til direkte opprykk til
-  1. divisjon i 1994, og i 1995 ble det 6. plass. Henrik Hoff ble ansatt som daglig leder i
-  1994, og regnskapet for 1995 viste over 110 000 kroner i overskudd. Kampene trakk
-  sjelden mer enn 500–600 tilskuere.
-  Med Eivind Syversen som assistent lå laget på topp i 2. divisjon fra sommerferien, og
-  etter 22–1 i målforskjell på de tre siste kampene var opprykket sikret to runder før
-  slutt.
-seasonYears: [1994, 1995]
-personIds: [knut-thorbjorn-eggen, henrik-hoff]
+text: 'I sin første sesong som trener førte Knut Torbjørn Eggen laget til direkte opprykk til 1. divisjon
+  i 1994, og i 1995 ble det 6. plass. Henrik Hoff ble ansatt som daglig leder i 1994, og regnskapet for
+  1995 viste over 110 000 kroner i overskudd. Kampene trakk sjelden mer enn 500–600 tilskuere.
+
+  '
+seasonYears:
+- 1994
+- 1995
+personIds:
+- knut-thorbjorn-eggen
+- henrik-hoff
 sources:
-  - sourceId: tango-siden-1914-2013-806b
-    page: "109"
-    fields: [title, text, seasonYears, personIds]
-  - sourceId: tango-siden-1914-2013-806b
-    page: "110"
-    fields: [text, personIds]
-  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
-    page: "24"
-    fields: [text]
+- sourceId: tango-siden-1914-2013-806b
+  page: '109'
+  fields:
+  - title
+  - text
+  - seasonYears
+  - personIds
+- sourceId: tango-siden-1914-2013-806b
+  page: '110'
+  fields:
+  - text
+  - personIds
