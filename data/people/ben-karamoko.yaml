@@ -16,3 +16,14 @@ providers:
 sources: []
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+opponentSpells:
+  - clubId: fk-haugesund
+    from: 2018
+    to: 2020
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Benjamin_Karamoko&oldid=25512145
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

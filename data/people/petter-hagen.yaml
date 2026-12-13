@@ -15,3 +15,14 @@ roles:
           - to
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
 sources: []
+opponentSpells:
+  - clubId: hodd
+    from: 1994
+    to: 1996
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Petter_Hagen&oldid=23493670
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

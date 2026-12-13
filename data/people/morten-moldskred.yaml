@@ -12,3 +12,44 @@ note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnm
 reportedTotals:
   - { metric: goals, value: 44, scope: all_matches, from: 1965, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }] }
   - { metric: appearances, value: 50, scope: eliteserien, from: 2003, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }] }
+opponentSpells:
+  - clubId: hodd
+    from: 1999
+    to: 2001
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Morten_Moldskred&oldid=25978836
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: tromso
+    from: 2006
+    to: 2010
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Morten_Moldskred&oldid=25978836
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: tromso
+    from: 2013
+    to: 2015
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Morten_Moldskred&oldid=25978836
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: rosenborg-bk
+    from: 2010
+    to: 2012
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Morten_Moldskred&oldid=25978836
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

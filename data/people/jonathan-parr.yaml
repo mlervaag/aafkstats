@@ -52,3 +52,14 @@ transfers:
       - sourceId: rekdal-mitt-liv-som-i-2012
         page: "356"
     note: Dro til Crystal Palace sommeren 2011 (Rekdal).
+opponentSpells:
+  - clubId: stromsgodset
+    from: 2016
+    to: 2021
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Jonathan_Parr&oldid=24371597
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

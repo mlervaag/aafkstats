@@ -79,3 +79,34 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Castro klar for Brann
       https://www.brann.no/nyheter/castro-klar-for-brann"
+opponentSpells:
+  - clubId: valerenga
+    from: 2016
+    to: 2016
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Niklas_Castro&oldid=26087049
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: kongsvinger
+    from: 2017
+    to: 2018
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Niklas_Castro&oldid=26087049
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: sk-brann
+    from: 2022
+    to: 2026
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Niklas_Castro&oldid=26087049
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

@@ -60,3 +60,34 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Moses Ebiye arrives in ML1 (Motherwell FC, 2024-03-05)
       https://www.motherwellfc.co.uk/2024/03/05/moses-ebiye-arrives-in-ml1/"
+opponentSpells:
+  - clubId: lillestrom
+    from: 2017
+    to: 2020
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Moses_Ebiye&oldid=26019789
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: strommen
+    from: 2018
+    to: 2018
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Moses_Ebiye&oldid=26019789
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: tromso
+    from: 2021
+    to: 2022
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Moses_Ebiye&oldid=26019789
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

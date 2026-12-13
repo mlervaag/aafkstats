@@ -69,3 +69,14 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Sandvik tilbake for å løfte Vard (Haugesunds Avis, 2015-07-13)
       https://www.h-avis.no/sport/vard/haugesund/sandvik-tilbake-for-a-lofte-vard/s/5-62-80179"
+opponentSpells:
+  - clubId: fk-haugesund
+    from: 2016
+    to: 2021
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Helge_Sandvik&oldid=26085237
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

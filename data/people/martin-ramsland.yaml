@@ -61,3 +61,24 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Større enn Jesus - klar for Arendal Fotball (Arendal Fotball,
       2025-02-28) https://www.arendalfotball.no/nyheter/storre-enn-jesus-klar-for-arendal-fotball"
+opponentSpells:
+  - clubId: sogndal
+    from: 2015
+    to: 2019
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Martin_Ramsland&oldid=25991832
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: start
+    from: 2019
+    to: 2021
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Martin_Ramsland&oldid=25991832
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

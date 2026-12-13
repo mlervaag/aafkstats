@@ -88,3 +88,24 @@ transfers:
         note: "- Kristensen solgt til KFUM Oslo"
     note: "Kilden fotnoten peker på: - Kristensen solgt til KFUM Oslo (Aalesunds FK, 2024-12-19)
       https://www.aafk.no/nyheter/kristensen-solgt-til-kfum"
+opponentSpells:
+  - clubId: grorud
+    from: 2021
+    to: 2022
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Bj%C3%B8rn_Martin_Kristensen&oldid=25994662
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: kfum
+    from: 2025
+    to: 2026
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Bj%C3%B8rn_Martin_Kristensen&oldid=25994662
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

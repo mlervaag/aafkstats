@@ -39,3 +39,14 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Stølås leies ut til Aalesunds FK. (Sandnes Ulf, 2023-04-01)
       https://www.sandnesulf.no/nyheter/stolas-leies-ut-til-aalesunds-fk"
+opponentSpells:
+  - clubId: fk-haugesund
+    from: 2014
+    to: 2022
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Alexander_St%C3%B8l%C3%A5s&oldid=24163463
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
