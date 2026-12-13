@@ -5,6 +5,7 @@ import { crossValidate, loadArchive } from "@aafkstats/schema/load";
 import {
   attributeCoaches,
   completeness,
+  eventStaffRole,
   missingFields,
   nameAt,
   ourEventPeople,
@@ -560,7 +561,12 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
         p.result, bool(p.afterExtraTime), bool(p.decidedOnPenalties),
         p.wonOnPenalties === null ? null : bool(p.wonOnPenalties),
         competitionName, opponentName, venueName,
-        json(m.events), m.lineups ? json(m.lineups) : null, m.stats ? json(m.stats) : null,
+        // Kort til treneren får `staff` også når kilden ikke merket det, så
+        // kampsida og match_events viser hvem det gjaldt.
+        json(m.events.map((e) => {
+          const staff = eventStaffRole(m, e);
+          return staff && !e.staff ? { ...e, staff } : e;
+        })), m.lineups ? json(m.lineups) : null, m.stats ? json(m.stats) : null,
         m.report?.summary ?? null, m.report?.body ?? null, m.report?.byline ?? null,
         json(m.externalReports ?? []), json(m.providers ?? []), json(m.sources ?? []), m.confidence, json(m.conflicts ?? []),
         json(m.tags ?? []), json(m.aliases ?? {}),

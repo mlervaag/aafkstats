@@ -54,6 +54,14 @@ export const eventType = z.enum([
   "var_decision",
 ]);
 
+/**
+ * Hvem i lagets støtteapparat en hendelse gjelder, når den ikke gjelder en
+ * spiller. Dommeren kan gi kort til treneren og andre på benken som ikke er i
+ * kamptroppen. Et slikt kort hører til kampen, men gir ingen spilt kamp.
+ */
+export const staffRole = z.enum(["coach", "assistant_coach", "team_official"]);
+export type StaffRole = z.infer<typeof staffRole>;
+
 /** Hendelsene som kan stå uten minutt: målene. */
 export const GOAL_EVENT_TYPES: ReadonlySet<string> = new Set(["goal", "own_goal", "penalty_goal"]);
 
@@ -76,6 +84,12 @@ const matchEvent = z
     assist: z.string().optional(),
     /** Ved innbytte: spilleren som går ut. */
     playerOff: z.string().optional(),
+    /**
+     * Satt når `player` er trener, assistenttrener eller lagleder og ikke spiller.
+     * Byggesteget utleder `coach` selv når navnet er kampens trener og ikke står
+     * i troppen (se `eventStaffRole`); feltet trengs for de andre på benken.
+     */
+    staff: staffRole.optional(),
     note: z.string().optional(),
   })
   .strict()

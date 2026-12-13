@@ -1,7 +1,7 @@
 import { toAafkPerspective } from "./derive.js";
 import { isLongerNameForm, personKey, preferredPersonName } from "./identity.js";
 import type { Archive } from "./load.js";
-import type { Match, MatchEvent } from "./match.js";
+import type { Match, MatchEvent, StaffRole } from "./match.js";
 import { personIndex } from "./person-index.js";
 import type { Person } from "./person.js";
 
@@ -53,6 +53,34 @@ export function isOurEvent(match: Match, event: MatchEvent): boolean {
   return event.type === "own_goal" ? event.team !== ourSide : event.team === ourSide;
 }
 
+const CARDS = new Set<MatchEvent["type"]>(["yellow_card", "second_yellow_card", "red_card"]);
+
+/**
+ * Om hendelsen gjelder noen i støtteapparatet og ikke en spiller.
+ *
+ * Dommeren kan gi kort til treneren. Kilden fører kortet som andre kort, med
+ * trenerens navn som `player`, og uten denne regelen fikk Kjetil Rekdal spilte
+ * kamper for AaFK i 2025 og 2026 fordi han fikk gult kort på sidelinja.
+ *
+ * Det eksplisitte `staff`-feltet går foran. Uten det regnes et kort som
+ * trenerens når navnet er lagets `coach` i oppstillingen, og ikke står blant
+ * de elleve, på benken eller som innbytter. Kravet om at troppen er kjent
+ * holder spillende trenere (som Hallgeir Austnes på 1980-tallet) utenfor: står
+ * de i troppen, var det spilleren som fikk kortet.
+ */
+export function eventStaffRole(match: Match, event: MatchEvent): StaffRole | undefined {
+  if (event.staff) return event.staff;
+  if (!CARDS.has(event.type) || !event.player) return undefined;
+  const lineup = match.lineups?.[event.team];
+  if (!lineup?.coach || lineup.starters.length === 0) return undefined;
+  const key = personKey(event.player);
+  if (personKey(lineup.coach) !== key) return undefined;
+  const inSquad = [...lineup.starters, ...lineup.subs].some((name) => personKey(name) === key)
+    || match.events.some((other) => other.type === "substitution" && other.team === event.team
+      && other.player !== undefined && personKey(other.player) === key);
+  return inSquad ? undefined : "coach";
+}
+
 /**
  * Alle navngitte AaFK-spillere i kampens hendelser, i hendelsesrekkefølge.
  * Med `links` (fra {@link eventLinkIndex}) får hendelser en personfil har
@@ -62,6 +90,9 @@ export function ourEventPeople(match: Match, links?: Map<string, string>): Event
   const out: EventPerson[] = [];
   match.events.forEach((event, eventIndex) => {
     if (!isOurEvent(match, event)) return;
+    // Trenere og andre på benken er ikke spillere, og et kort til dem skal ikke
+    // gi spilte kamper. Kortet står fortsatt på kampen.
+    if (eventStaffRole(match, event)) return;
     const base = { matchId: match.id, season: match.competition.season, date: match.date, eventIndex, type: event.type };
     const push = (field: EventPersonField, name: string | undefined) => {
       if (!name) return;

@@ -48,6 +48,8 @@ interface EventRow {
   player?: string;
   assist?: string;
   playerOff?: string;
+  /** Satt når kortet gikk til treneren eller andre på benken, ikke en spiller. */
+  staff?: "coach" | "assistant_coach" | "team_official";
 }
 
 interface Lineup {
@@ -350,6 +352,12 @@ function json<T>(value: string | null, fallback: T): T {
   if (!value) return fallback;
   try { return JSON.parse(value) as T; } catch { return fallback; }
 }
+
+const staffNames: Record<NonNullable<EventRow["staff"]>, string> = {
+  coach: "trener",
+  assistant_coach: "assistenttrener",
+  team_official: "lagleder",
+};
 
 const eventNames: Record<string, string> = {
   goal: "Mål",
@@ -685,7 +693,10 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
                   <strong>{eventNames[event.type] ?? event.type}</strong>{" "}
                   {isPlaceholderName(event.player)
                     ? "Ukjent spiller"
-                    : <PlayerName name={event.player!} links={event.team === aafkSide ? playerLinks : noLinks} />}
+                    : event.staff
+                      // Ikke lenket som spiller: kortet ga ingen spilt kamp.
+                      ? <>{event.player} <span className="muted">({staffNames[event.staff]})</span></>
+                      : <PlayerName name={event.player!} links={event.team === aafkSide ? playerLinks : noLinks} />}
                   {event.playerOff ? <> for <PlayerName name={event.playerOff} links={event.team === aafkSide ? playerLinks : noLinks} /></> : null}
                   {event.assist ? <span className="muted"> · <PlayerName name={event.assist} links={event.team === aafkSide ? playerLinks : noLinks} /></span> : null}
                   <span className="small muted"> · {event.team === "home" ? match.home_name : match.away_name}</span>
