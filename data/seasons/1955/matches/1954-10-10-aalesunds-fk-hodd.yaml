@@ -19,7 +19,10 @@ away:
 venueId: aksla-stadion
 neutralVenue: false
 referee: Olav Bigset
-events: []
+events:
+  - type: goal
+    team: away
+    player: Joakim Hofseth
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/6274f6817ef666fcf4a3875a2eab32b1?page=1
@@ -56,6 +59,12 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1954 (s. 14) fører «ÅFK—Hødd 2—1» under «1. divisjon», uten stjerne.
+  - sourceId: heia-hodd-1919-1994
+    page: "0237"
+    fields:
+      - home.score
+      - away.score
+      - events
 confidence: confirmed
 conflicts: []
 tags: []

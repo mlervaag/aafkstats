@@ -54,6 +54,14 @@ export const eventType = z.enum([
   "var_decision",
 ]);
 
+/**
+ * Hvem i lagets støtteapparat en hendelse gjelder, når den ikke gjelder en
+ * spiller. Dommeren kan gi kort til treneren og andre på benken som ikke er i
+ * kamptroppen. Et slikt kort hører til kampen, men gir ingen spilt kamp.
+ */
+export const staffRole = z.enum(["coach", "assistant_coach", "team_official"]);
+export type StaffRole = z.infer<typeof staffRole>;
+
 /** Hendelsene som kan stå uten minutt: målene. */
 export const GOAL_EVENT_TYPES: ReadonlySet<string> = new Set(["goal", "own_goal", "penalty_goal"]);
 
@@ -76,6 +84,12 @@ const matchEvent = z
     assist: z.string().optional(),
     /** Ved innbytte: spilleren som går ut. */
     playerOff: z.string().optional(),
+    /**
+     * Satt når `player` er trener, assistenttrener eller lagleder og ikke spiller.
+     * Byggesteget utleder `coach` selv når navnet er kampens trener og ikke står
+     * i troppen (se `eventStaffRole`); feltet trengs for de andre på benken.
+     */
+    staff: staffRole.optional(),
     note: z.string().optional(),
   })
   .strict()
@@ -136,6 +150,37 @@ const scorePair = z
   .object({
     home: z.number().int().min(0).nullable().default(null),
     away: z.number().int().min(0).nullable().default(null),
+  })
+  .strict();
+
+/** Utfallet av ett spark i en straffesparkkonkurranse. */
+export const shootoutOutcome = z.enum(["scored", "saved", "missed"]);
+
+/**
+ * Ett spark i straffesparkkonkurransen. Sparkene står i den rekkefølgen de ble
+ * tatt. `saved` er reddet av keeperen, og brukes bare når kilden sier det.
+ * `missed` er ethvert annet spark uten mål: utenfor, i treverket, eller en kilde
+ * som bare skiller mellom mål og ikke mål.
+ */
+const shootoutKick = z
+  .object({
+    team: side,
+    player: z.string().optional(),
+    outcome: shootoutOutcome,
+    note: z.string().optional(),
+  })
+  .strict();
+
+/**
+ * Straffesparkkonkurransen. `home` og `away` er antall scorede spark. Sparkene i
+ * `kicks` er ikke mål: de teller ikke i kampens resultat eller i spillernes
+ * måltotaler, og står derfor her og ikke blant `events`.
+ */
+const penaltyShootout = z
+  .object({
+    home: z.number().int().min(0).nullable().default(null),
+    away: z.number().int().min(0).nullable().default(null),
+    kicks: z.array(shootoutKick).optional(),
   })
   .strict();
 
@@ -207,7 +252,7 @@ export const match = z
      * her, og kampens `note` sier at fordelingen er ukjent.
      */
     extraTime: scorePair.optional(),
-    penaltyShootout: scorePair.optional(),
+    penaltyShootout: penaltyShootout.optional(),
     venueId: slug.optional(),
     neutralVenue: z.boolean().default(false),
     attendance: z.number().int().min(0).optional(),
@@ -308,6 +353,23 @@ export const match = z
       }
     }
 
+    // Sparkene må gå opp i konkurransens resultat. Et spark for mye eller for lite
+    // er nesten alltid en feillesing av kilden.
+    const kicks = value.penaltyShootout?.kicks;
+    if (kicks && kicks.length > 0) {
+      for (const sideName of ["home", "away"] as const) {
+        const total = value.penaltyShootout?.[sideName];
+        const scored = kicks.filter((kick) => kick.team === sideName && kick.outcome === "scored").length;
+        if (total !== null && total !== undefined && scored !== total) {
+          ctx.addIssue({
+            code: z.ZodIssueCode.custom,
+            path: ["penaltyShootout", "kicks"],
+            message: `${scored} scorede spark for ${sideName === "home" ? "hjemmelaget" : "bortelaget"}, men konkurransen står ${total}`,
+          });
+        }
+      }
+    }
+
     // «disputed» uten registrert konflikt etterlater ingen spor av hva uenigheten var.
     if (value.confidence === "disputed" && value.conflicts.length === 0) {
       ctx.addIssue({
@@ -320,5 +382,6 @@ export const match = z
 
 export type Match = z.infer<typeof match>;
 export type MatchEvent = z.infer<typeof matchEvent>;
+export type ShootoutKick = z.infer<typeof shootoutKick>;
 /** En hendelse med kjent minutt. Kildene som alltid gir minuttet, bygger og sorterer slike. */
 export type TimedMatchEvent = MatchEvent & { minute: number };

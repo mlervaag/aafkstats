@@ -73,3 +73,24 @@ transfers:
       midtbanen (Fredrikstad FK, 2024-03-12)
       https://www.fredrikstadfk.no/nyheter/segberg-klar-for-ffk-gir-oss-en-skjerpet-konkurranse-pa-\
       midtbanen"
+opponentSpells:
+  - clubId: start
+    from: 2015
+    to: 2020
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Erlend_Segberg&oldid=25761754
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: start
+    from: 2026
+    to: 2026
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Erlend_Segberg&oldid=25761754
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

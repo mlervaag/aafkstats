@@ -48,3 +48,24 @@ transfers:
         note: Rutinert keeper har skrevet under for AaFK
     note: "Kilden fotnoten peker på: Rutinert keeper har skrevet under for AaFK (Aalesunds FK,
       2020-01-29) https://www.aafk.no/nyheter/rutinert-keeper-har-skrevet-under-for-aafk"
+opponentSpells:
+  - clubId: valerenga
+    from: 2009
+    to: 2014
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Gudmund_Kongshavn&oldid=25785141
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: tromso
+    from: 2015
+    to: 2019
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Gudmund_Kongshavn&oldid=25785141
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

@@ -74,3 +74,14 @@ transfers:
           - kind
         note: A-laget
     note: "Kilden fotnoten peker på: A-laget (Aalesunds FK) https://www.aafk.no/lag"
+opponentSpells:
+  - clubId: molde-fk
+    from: 2026
+    to: 2026
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Kristian_Lonebu&oldid=26037919
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

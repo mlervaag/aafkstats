@@ -23,15 +23,13 @@ roles:
           - title
           - from
           - to
-        note: "Lest maskinelt fra spalte 3 på siden (regel: name_then_year). Manuelt
-          verifisert."
+        note: "Lest maskinelt fra spalte 3 på siden (regel: name_then_year). Manuelt verifisert."
       - sourceId: vi-er-75-ar-1989-aff6
         page: "8"
         fields:
           - title
           - from
-        note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year). Manuelt
-          verifisert."
+        note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year). Manuelt verifisert."
       - sourceId: aalesunds-fotballklubb-1914-50-1964-3815
         page: "81"
         fields:
@@ -57,20 +55,12 @@ roles:
           - from
           - to
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
-  - id: formann-1948
-    category: board
-    title: Formann
-    from: "1948"
-    to: null
-    sources:
       - sourceId: tango-siden-1914-2013-806b
         page: "235"
         fields:
           - title
           - from
-        note: "Lest maskinelt fra spalte 2 på siden (regel: role_then_name)."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
+        note: "Lest maskinelt fra spalte 2 på siden (regel: role_then_name). Flyttet hit fra den dobbeltførte rollen formann-1948 13.12.2026."
   - id: sekretaer-1951
     category: administration
     title: Sekretær
@@ -90,8 +80,7 @@ roles:
           - title
           - from
         note: Sekretær i Banekomiteen for Kråmyra 1953.
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
+    note: Kontrollert på nytt 13.12.2026 mot sida i kilden. Banekomiteen konstituerte seg 6.12.1951 med sekretær Sigurd Nørve (1952 s. 65).
   - id: gullmerkeinnehaver-1957
     category: honorary
     title: Gullmerkeinnehaver
@@ -107,8 +96,7 @@ roles:
         fields:
           - title
           - from
-        note: "Lest maskinelt fra spalte 2 på siden (regel: name_then_year). Manuelt
-          verifisert."
+        note: "Lest maskinelt fra spalte 2 på siden (regel: name_then_year). Manuelt verifisert."
       - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
         page: "81"
         fields:
@@ -140,8 +128,7 @@ sources:
   - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
     page: "27"
     fields: []
-    note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
-      Manuelt verifisert.
+    note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret. Manuelt verifisert.
   - sourceId: medlemsblad-for-aalesunds-fotb-1950-083e
     page: "25"
     fields: []

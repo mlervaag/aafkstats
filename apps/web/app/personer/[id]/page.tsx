@@ -39,6 +39,8 @@ import {
 import { ShareButton } from "@/components/ShareButton";
 import { getPlayerIntro } from "@/lib/player-register";
 import { RecordMentions } from "@/components/RecordMentions";
+import { getAgainstAafk } from "@aafkstats/query/services/against-aafk";
+import { AgainstAafk } from "@/components/people/AgainstAafk";
 
 const POSITION_LABELS: Record<string, string> = { keeper: "Keeper", forsvar: "Forsvar", midtbane: "Midtbane", angrep: "Angrep" };
 
@@ -151,6 +153,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
   const roles = mergeRoleSpells(getPersonRoles(id)).reverse();
   const seasons = getPersonSeasons(id);
   const transfers = getPersonTransfers(id);
+  const against = getAgainstAafk(id);
   const reportedTotals = getPersonReportedTotals(id);
   const sourceTitles = getSourceTitles();
   const contributions = loadContributions(id, "person");
@@ -265,6 +268,8 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
           ) : null}
 
           {resolvedConflicts.length > 0 ? <ResolvedConflictNotes conflicts={resolvedConflicts} /> : null}
+
+          {against ? <AgainstAafk name={person.name} data={against} /> : null}
 
           {transfers.length > 0 ? (
             <section className={styles.section}>

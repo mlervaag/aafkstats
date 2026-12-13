@@ -122,11 +122,13 @@ describe("person- og organisasjonsarkivet", () => {
     expect(snapshots.some((s) => s.snapshot_date === "1962" && s.person_id === "einar-aas" && s.observed_title === "Oppmann")).toBe(true);
   });
 
-  it("bevarer Rolf Annaniassens parallelle sekretærverv i Hovedstyret og Guttegruppen i 1962", () => {
+  it("fører Rolf Annaniassen som sekretær i Hovedstyret 1962, ikke i guttegruppen", () => {
+    // Etterkontrollen 13.12.2026 (#601): «Å.F.K.s styre 1962» i medlemsbladet 1963 s. 24 har
+    // ham som hovedstyrets sekretær. Det andre vervet var en feillesing og er slått sammen.
     const roles = getPersonRoles("rolf-annaniassen");
     const sec1962 = roles.filter((r) => r.from_date === "1962" && r.title === "Sekretær");
-    expect(sec1962).toHaveLength(2);
-    expect(sec1962.map((r) => r.body)).toEqual(expect.arrayContaining(["Hovedstyret", "Guttegruppen"]));
+    expect(sec1962).toHaveLength(1);
+    expect(sec1962[0]?.body).toBe("Hovedstyret");
   });
 
   it("fører Jarle Kristoffersen som oppmann i 1967, ikke formann, og holder Erling Bjørges formannsverv unna konflikten", () => {

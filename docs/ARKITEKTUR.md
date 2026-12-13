@@ -151,7 +151,7 @@ Bibliografien på en `source` — `urn`, `author` og `description` — er valgfr
 Personroller er egne, kildeførte relasjoner i personfila og bygges til
 `core_person_roles`, `person_roles` og `people`. Overganger ligger samme sted, men er en
 egen modell og bygges til `core_transfers` og `transfers`: en rolle er en periode i et verv,
-en overgang er en hendelse med retning og motpart, og de to lar seg ikke uttrykke i hverandre. Det lar `/personer` samle kampaktivitet
+en overgang er en hendelse med retning og motpart, og de to lar seg ikke uttrykke i hverandre. Perioder i motstanderklubber (`opponentSpells`) bygges til `core_opponent_spells` og brukes bare til å koble personen til motstandernes oppstillinger. Det lar `/personer` samle kampaktivitet
 og organisasjonsverv på samme identitet, mens `/organisasjon` kan gruppere de samme
 rollene som styrer og tidslinjer uten å kopiere data. Sesonger og kamper peker direkte
 på historiske publikasjoner med `sourceRef`; kildesiden viser koblingen tilbake.

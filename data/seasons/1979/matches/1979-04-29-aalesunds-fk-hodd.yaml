@@ -18,6 +18,7 @@ away:
   halfTimeScore: 1
 venueId: kramyra-stadion
 neutralVenue: false
+attendance: 2500
 referee: Per Bjørn Aspehaug
 events:
   - minute: 30
@@ -60,6 +61,12 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - sourceId: heia-hodd-1919-1994
+    page: "0242"
+    fields:
+      - home.score
+      - away.score
+      - attendance
 confidence: confirmed
 conflicts: []
 tags: []

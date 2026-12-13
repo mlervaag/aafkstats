@@ -1,35 +1,6 @@
 id: paul-urke
 name: Paul Urke
 roles:
-  - id: trener-1976
-    category: coach
-    title: Trener
-    from: "1976"
-    to: null
-    sources:
-      - sourceId: medlemsblad-for-aalesunds-fotb-1974-ab1b
-        page: "6"
-        fields:
-          - title
-          - from
-        note: "Lest maskinelt fra spalte 2 på siden (regel: year_row)."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
-  - id: formann-1980
-    category: board
-    title: Formann
-    body: Valgkomiteen
-    from: "1980"
-    to: null
-    sources:
-      - sourceId: tango-siden-1914-2013-806b
-        page: "108"
-        fields:
-          - title
-          - from
-        note: "Lest maskinelt fra spalte 2 på siden (regel: role_then_name)."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
   - id: formann-1988-1989
     category: board
     title: Formann
@@ -47,16 +18,14 @@ roles:
         fields:
           - title
           - from
-        note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year). Manuelt
-          verifisert."
+        note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year). Manuelt verifisert."
       - sourceId: tango-siden-1914-2013-806b
         page: "348"
         fields:
           - title
           - from
           - to
-        note: "Lest maskinelt fra spalte 3 på siden (regel: name_then_year). Manuelt
-          verifisert."
+        note: "Lest maskinelt fra spalte 3 på siden (regel: name_then_year). Manuelt verifisert."
       - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
         page: "27"
         fields:
@@ -77,12 +46,24 @@ roles:
           - from
           - to
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
+  - id: redaktor-medlemsbladet-1967
+    category: administration
+    title: Redaktør
+    body: Medlemsbladet
+    from: "1967"
+    to: "1967"
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1974-ab1b
+        page: "6"
+        fields:
+          - title
+          - from
+        note: "Oversikten over redaktørene av medlemsbladet: Paul Urke 1967 (OCR leser «1976»). Lest fra OCR 13.12.2026."
 sources:
   - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
     page: "27"
     fields: []
-    note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
-      Manuelt verifisert.
+    note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret. Manuelt verifisert.
   - sourceId: tango-siden-1914-2013-806b
     page: "108"
     fields: []
@@ -97,15 +78,7 @@ sources:
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "34"
-    note: >-
-      Uttatt som reserve på Norges ungdomslandslag mot Finland i Porsgrunn
-      8. august 1965, og redaktør for ungdomssidene «Vi unge» i medlemsbladet.
-      Kilden er eldre enn personens første registrerte rolle (trener fra 1976),
-      og «kilde for gammel» i data:contradictions vil derfor slå ut. Koblingen er
-      likevel vurdert som samme mann: en keeper og ungdomsredaktør i 1965 som
-      blir trener i 1976, valgkomitéformann i 1980 og formann i hovedstyret
-      1988–1989 er én sammenhengende klubbkarriere, og navneformen er uvanlig.
-      Ingen rolle er ført på 1965 — bare omtalen.
+    note: "Uttatt som reserve på Norges ungdomslandslag mot Finland i Porsgrunn 8. august 1965, og redaktør for ungdomssidene «Vi unge» i medlemsbladet. Kilden er eldre enn personens første registrerte rolle (trener fra 1976), og «kilde for gammel» i data:contradictions vil derfor slå ut. Koblingen er likevel vurdert som samme mann: en keeper og ungdomsredaktør i 1965 som blir trener i 1976, valgkomitéformann i 1980 og formann i hovedstyret 1988–1989 er én sammenhengende klubbkarriere, og navneformen er uvanlig. Ingen rolle er ført på 1965 — bare omtalen."
 reportedTotals:
   - { metric: appearances, value: 16, scope: all_matches, from: 1967, to: 1967, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1967-bebf, page: "5", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (35 kamper i 1967)." }
   - { metric: goals, value: 2, scope: all_matches, from: 1967, to: 1967, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1967-bebf, page: "5", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (35 kamper i 1967)." }

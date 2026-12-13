@@ -5,6 +5,7 @@ import { crossValidate, loadArchive } from "@aafkstats/schema/load";
 import {
   attributeCoaches,
   completeness,
+  eventStaffRole,
   missingFields,
   nameAt,
   ourEventPeople,
@@ -347,6 +348,10 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
          (person_id, transfer_id, direction, kind, club, club_id, date, season, sources, providers, note)
        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
     );
+    const insertOpponentSpell = db.prepare(
+      `INSERT INTO core_opponent_spells (person_id, club_id, from_season, to_season, providers, note)
+       VALUES (?, ?, ?, ?, ?, ?)`,
+    );
     const insertReportedTotal = db.prepare(
       `INSERT INTO core_person_reported_totals
          (person_id, total_no, metric, value, scope, year_from, year_to, sources, note)
@@ -368,6 +373,9 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
         );
       }
       for (const entry of p.squadNumbers) insertSquadNumber.run(p.id, entry.season, entry.number);
+      for (const spell of p.opponentSpells ?? []) {
+        insertOpponentSpell.run(p.id, spell.clubId, spell.from, spell.to, json(spell.providers), spell.note ?? null);
+      }
       for (const spell of p.coachSpells) {
         insertDeclaredSpell.run(p.id, spell.fromSeason, spell.toSeason, spell.fromDate ?? null, spell.toDate ?? null);
       }
@@ -560,7 +568,12 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
         p.result, bool(p.afterExtraTime), bool(p.decidedOnPenalties),
         p.wonOnPenalties === null ? null : bool(p.wonOnPenalties),
         competitionName, opponentName, venueName,
-        json(m.events), m.lineups ? json(m.lineups) : null, m.stats ? json(m.stats) : null,
+        // Kort til treneren får `staff` også når kilden ikke merket det, så
+        // kampsida og match_events viser hvem det gjaldt.
+        json(m.events.map((e) => {
+          const staff = eventStaffRole(m, e);
+          return staff && !e.staff ? { ...e, staff } : e;
+        })), m.lineups ? json(m.lineups) : null, m.stats ? json(m.stats) : null,
         m.report?.summary ?? null, m.report?.body ?? null, m.report?.byline ?? null,
         json(m.externalReports ?? []), json(m.providers ?? []), json(m.sources ?? []), m.confidence, json(m.conflicts ?? []),
         json(m.tags ?? []), json(m.aliases ?? {}),
@@ -679,6 +692,29 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
         e.matchId, e.eventIndex, e.field, e.season, key,
         person?.id ?? null, display.get(key) ?? person?.name ?? e.name,
       );
+    }
+
+    // Sparkene i straffesparkkonkurransene. De er ikke mål og holdes utenfor
+    // core_event_people, ellers ville de telt i måltotalene. AaFKs skyttere får
+    // samme personoppslag som oppstillingene.
+    const insertShootoutKick = db.prepare(
+      `INSERT INTO core_shootout_kicks
+         (match_id, kick_index, side, is_aafk, season, player, person_key, person_id, outcome, note)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+    );
+    for (const m of archive.matches) {
+      const kicks = m.penaltyShootout?.kicks;
+      if (!kicks || kicks.length === 0) continue;
+      const ourSide = toAafkPerspective(m).isHome ? "home" : "away";
+      kicks.forEach((kick, index) => {
+        const ours = kick.team === ourSide;
+        const person = ours && kick.player ? people.find(kick.player, m.competition.season) : undefined;
+        const key = ours && kick.player ? personKey(kick.player) : null;
+        insertShootoutKick.run(
+          m.id, index, kick.team, bool(ours), m.competition.season, kick.player ?? null,
+          key, person?.id ?? null, kick.outcome, kick.note ?? null,
+        );
+      });
     }
 
     const insertCoachMatch = db.prepare(

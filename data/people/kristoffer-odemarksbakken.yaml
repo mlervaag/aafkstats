@@ -71,3 +71,14 @@ transfers:
         note: Takket av flere spillere
     note: "Kilden fotnoten peker på: Takket av flere spillere (Aalesunds FK, 2023-12-08)
       https://www.aafk.no/nyheter/takket-av-flere-spillere"
+opponentSpells:
+  - clubId: skeid
+    from: 2025
+    to: 2026
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Kristoffer_%C3%98demarksbakken&oldid=24945586
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

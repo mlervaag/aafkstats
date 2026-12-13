@@ -36,3 +36,14 @@ transfers:
       - sourceId: nff-adressebok-2006
         page: "128"
     note: Toårskontrakt, ifølge klubbsiden foran 2006.
+opponentSpells:
+  - clubId: molde-fk
+    from: 2004
+    to: 2005
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Dag_Roar_%C3%98rsal&oldid=25584818
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

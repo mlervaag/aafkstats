@@ -64,3 +64,14 @@ transfers:
       - sourceId: nff-adressebok-2005
         page: "92"
     note: Intervjuet før 2005 sier at han har forlatt klubben etter opprykkssesongen 2004.
+opponentSpells:
+  - clubId: valerenga
+    from: 2005
+    to: 2006
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Amund_Skiri&oldid=26094535
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

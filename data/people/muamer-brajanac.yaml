@@ -37,3 +37,14 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Bekrefter at AaFK-spillere er ferdige i klubben
       https://www.smp.no/sport/aafk/i/wOVxyn/bekrefter-at-aafk-spillere-er-ferdige-i-klubben"
+opponentSpells:
+  - clubId: valerenga
+    from: 2024
+    to: 2025
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Muamer_Brajanac&oldid=25647597
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

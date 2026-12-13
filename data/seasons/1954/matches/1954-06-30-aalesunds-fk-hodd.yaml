@@ -1,0 +1,75 @@
+id: 1954-06-30-aalesunds-fk-hodd
+date: 1954-06-30
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1954
+  stage: regular_season
+  round: 2
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 2
+away:
+  clubId: hodd
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 1500
+referee: Olav Bigset
+events:
+  - minute: 2
+    type: goal
+    team: away
+    player: O. Seljeseth
+  - type: goal
+    team: home
+    player: Jan Larsen
+  - minute: 30
+    type: goal
+    team: home
+    player: Karsten Nedregård
+  - type: goal
+    team: home
+    player: Trygve Olsen
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/38a7ceca8b0010d97f1836ccfb1570d3?page=2
+    date: 1954-07-01
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/38a7ceca8b0010d97f1836ccfb1570d3?page=2
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten torsdag 1.7.1954 s. 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet «AaFK til 3. runde – 3–1 over Hødd i går» sier at 2. runde-kampen ble spilt på Aksla stadion «i går kveld», onsdag 30. juni. Hødds ytre høyre ga Hødd ledelsen etter to minutter, AaFK brant et straffespark etter ti minutter, Larsen headet inn utligningen etter forarbeid av Olsen, Nedregaard satte 2–1 ved halvtimen, og Trygve Olsen satte 3–1 før det var gått fem minutter av 2. omgang. Dommer Olav Bigseth, Aksla, «om lag 1500» tilskuere. Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: heia-hodd-1919-1994
+    page: "0237"
+    fields:
+      - competition
+      - home.score
+      - away.score
+      - events
+    note: Boka fører kampen under «Cupen 1954» som Hødd–ÅFK borte 1–3 med O. Seljeseth som Hødds scorer, uten dato.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: Kampen manglet i arkivet og ble funnet gjennom kamplista i «Heia Hødd 1919–1994».

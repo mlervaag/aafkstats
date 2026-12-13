@@ -68,3 +68,24 @@ transfers:
     note: "Kilden fotnoten peker på: Var usikker på framtida: Nå er avgjørelsen tatt (Sunnmørsposten,
       2025-01-03)
       https://www.smp.no/sport/i/PpqgP0/var-usikker-paa-framtida-naa-er-avgjoerelsen-tatt"
+opponentSpells:
+  - clubId: fredrikstad
+    from: 2018
+    to: 2024
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Mads_Nielsen_%28fotballspiller%29&oldid=25522617
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: stabaek
+    from: 2025
+    to: 2025
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Mads_Nielsen_%28fotballspiller%29&oldid=25522617
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

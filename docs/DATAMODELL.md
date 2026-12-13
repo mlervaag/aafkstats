@@ -242,11 +242,18 @@ motstander hører hjemme i arkivet med `confidence: probable`, ikke utenfor det.
 | `home.halfTimeScore`, `away.halfTimeScore` | heltall eller `null` | Pauseresultat. |
 | `extraTime.home`, `extraTime.away` | heltall | Mål scoret *i* ekstraomgangene, i tillegg til `score`. |
 | `penaltyShootout.home`, `penaltyShootout.away` | heltall | Straffesparkkonkurranse. Forutsetter uavgjort etter ordinær tid og eventuell ekstraomgang. |
+| `penaltyShootout.kicks[]` | liste | Sparkene i den rekkefølgen de ble tatt: `team` (`home`/`away`), `player`, `outcome` (`scored`, `saved` = reddet etter kilden, `missed` = ethvert annet spark uten mål, også når kilden ikke skiller redning fra bom) og `note`. Antallet scorede spark per lag må gå opp i `home`/`away`. |
 
 Sluttresultatet er `score` + `extraTime`. Det er summen `toAafkPerspective()` gir som
 `aafk_score` og `opponent_score`, og den straffesparkkonkurransen kontrolleres mot. En cupkamp
 som sto 3–3 etter 90 minutter og endte 5–3, føres altså med 3–3 i `score` og 2–0 i
 `extraTime`, ikke med 5–3 i begge.
+
+**Straffemål og straffesparkkonkurranse er to forskjellige ting.** Et mål på straffespark i
+ordinær tid eller ekstraomgangene er en hendelse av typen `penalty_goal`, og en bom eller
+redning er `missed_penalty`. Det teller som mål i resultatet og i spillerens måltotal.
+Sparkene i en straffesparkkonkurranse er ikke mål. De står i `penaltyShootout.kicks`, ikke
+blant `events`, og teller verken i resultatet, i `goalscorers` eller i `people.goals`.
 
 Noen kilder, som RSSSF, oppgir bare sluttresultatet. Da føres sluttresultatet i `score` og
 0–0 i `extraTime`, og `note` sier at fordelingen mellom ordinær tid og ekstraomganger er
@@ -285,6 +292,23 @@ events:
 
 `type` er én av `goal`, `own_goal`, `penalty_goal`, `missed_penalty`, `yellow_card`,
 `second_yellow_card`, `red_card`, `substitution`, `var_decision`.
+
+**Kort til treneren.** Dommeren kan gi kort til treneren og andre på benken som ikke er i
+kamptroppen. Kortet føres som andre kort, med personens navn i `player`, og `staff` sier
+hvem det gjaldt: `coach`, `assistant_coach` eller `team_official` (lagleder o.l.). Slike
+hendelser kobles ikke til noen person og gir ingen spilt kamp. Byggesteget setter `coach`
+selv når navnet er lagets `coach` i oppstillingen og ikke står blant de elleve, på benken
+eller som innbytter (`eventStaffRole` i `packages/schema/src/event-people.ts`), så feltet
+trengs bare for de andre på benken. En spillende trener som står i troppen, regnes som
+spiller. `match_events.staff` viser verdien.
+
+```yaml
+  - minute: 21
+    type: yellow_card
+    team: home
+    player: Kari Leder
+    staff: team_official
+```
 
 Et mål kan stå uten `minute`. Eldre referater gir ofte bare målscorerne («Mål: Hansen 2,
 Olsen»), og en målscorer uten minutt er bedre enn ingen. Da står målene i den rekkefølgen
@@ -374,7 +398,8 @@ Ut over feltyper sjekker `pnpm validate` dette, og feiler med filnavn og feltsti
 1. `id` starter med `date`, og filnavnet er `<id>.yaml`.
 2. Nøyaktig én av sidene er `aalesunds-fk`, og AaFK spiller ikke mot seg selv.
 3. `status: played` krever resultat på begge lag.
-4. `penaltyShootout` krever uavgjort etter ordinær tid og eventuell ekstraomgang.
+4. `penaltyShootout` krever uavgjort etter ordinær tid og eventuell ekstraomgang, og
+   scorede spark i `penaltyShootout.kicks` må gå opp i konkurransens resultat.
 5. `confidence: disputed` krever minst én oppføring i `conflicts`.
 6. Alle `clubId`, `venueId`, `competition.id` og `sourceId` finnes.
 7. Ingen duplikate ID-er, og ingen to kamper med samme dato og samme motstander.
@@ -1098,6 +1123,33 @@ finnes: en spiller som bare er kjent fra oppstillingene, kan ikke ha en overgang
 før noen skriver fila. Det er riktig utfall — en kildeført overgang er en sterkere grunn til
 en fil enn et draktnummer er.
 
+### Perioder i motstanderklubber
+
+`opponentSpells` sier at en person var i en motstanderklubb i et sett med sesonger. Feltet
+finnes for én ting: å koble navnet i motstandernes lagoppstillinger til personen, slik at
+personsiden kan vise kampene vedkommende spilte mot AaFK.
+
+```yaml
+opponentSpells:
+  - clubId: odd              # må finnes i data/clubs/
+    from: 2020
+    to: 2022
+    providers:
+      - { providerId: wikipedia, url: "https://no.wikipedia.org/w/index.php?title=…&oldid=…", retrievedAt: "2026-12-13" }
+    note: Klubb og årstall fra karriereoversikten i artikkelen.
+```
+
+| Regel | Hvorfor |
+|---|---|
+| Aldri koblet på navnet alene | Arkivet har 168 navn som står både i AaFK- og motstanderoppstillinger. Mange er samme spiller, men flere er det ikke (to Trond Olsen, to Thomas Pedersen). Kampen kobles bare når navnet står hos `clubId` i en sesong mellom `from` og `to` |
+| Minst én kilde | Samme krav som overgangene. Wikipedias karriereoversikt er nok; en revisjons-ID (`oldid`) i adressen gjør påstanden etterprøvbar |
+| Bare klubber AaFK har møtt | Feltet har ingen verdi for en klubb uten kamper mot AaFK, og da er det ingenting å koble |
+| Ikke en overgang | En periode i en annen klubb sier ingenting om når eller hvordan spilleren kom eller gikk. `transfers` er fortsatt stedet for det |
+
+Bygget legger radene i `core_opponent_spells`. Kampene regnes ut i
+`packages/query/src/services/against-aafk.ts`: start i oppstillingen, eller innbytter når kampen
+har et bytte eller et mål på personen, og bare i tellende kamper.
+
 **Hvorfor filene finnes.** `personKey()` slår sammen skrivemåter som er samme bokstav
 skrevet på to måter. Det den ikke kan, er å avgjøre om «Mathias Kristensen» og «Mathias
 Christensen» er samme mann. Wikipedia svarer: begge står i samme stall, med hvert sitt
@@ -1136,7 +1188,13 @@ referatene; uten koblingen telte ikke Arne Finsnes' mål på Arne Finsnes. Viewe
 samme per personfil. Et selvmål står på laget som fikk målet, så et selvmål ført på
 motstanderen var en av våre. Et etternavn alene («Nedregård») kobles ikke, fordi det kan
 høre til flere. `pnpm data:unlinked-scorers` lister målscorerne ingen personfil dekker,
-flest mål først, med mulige personfiler og beslektede skrivemåter.
+flest mål først, med mulige personfiler og beslektede skrivemåter. Kort til trenere og
+andre i støtteapparatet (`staff`) kobles ikke; se «Kort til treneren» under Hendelser.
+
+**Straffesparkkonkurranser holdes utenfor.** Sparkene i `penaltyShootout.kicks` legges i
+`core_shootout_kicks` og vises i viewet `shootout_kicks`, med samme personoppslag for AaFKs
+skyttere. De står med vilje ikke i `core_event_people`, fordi alt som leser den tabellen
+teller mål.
 
 **Tre ting tallene ikke sier.** `appearances` teller oppsatte tropper, ikke spilletid, fordi
 kilden ikke skiller mellom en som satt på benken og en som kom inn. «Ny» betyr at spilleren

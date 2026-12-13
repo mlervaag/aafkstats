@@ -51,3 +51,14 @@ transfers:
         note: Henrik til engelsk fotball
     note: "Kilden fotnoten peker på: Henrik til engelsk fotball (Aalesunds FK, 2016-01-27)
       http://www.aafk.no/news/article/cr1rbq8vp8o1557bgswtnxa0/title/henrik-til-engelsk-fotball"
+opponentSpells:
+  - clubId: valerenga
+    from: 2020
+    to: 2026
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Henrik_Bj%C3%B8rdal&oldid=26095058
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

@@ -75,3 +75,14 @@ transfers:
     note: "Kilden fotnoten peker på: Her er Branns nye midtstopper (SK Brann, 2016-12-19)
       http://www.brann.no/news/article/1cdg2ofzuxrq61996knsljcwoz/title/her-er-branns-nye-midtstopp\
       er"
+opponentSpells:
+  - clubId: sk-brann
+    from: 2017
+    to: 2019
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Vito_Wormgoor&oldid=24816069
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

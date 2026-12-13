@@ -19,48 +19,25 @@ roles:
         fields:
           - title
           - to
-    note: Nestformann i Hovedstyret 1953 og 1954.
-  - id: nestformann-1944
-    category: board
-    title: Nestformann
-    from: "1944"
-    to: null
-    sources:
       - sourceId: medlemsblad-for-aalesunds-fotb-1954-cd1c
         page: "56"
         fields:
           - title
           - from
-        note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name)."
+        note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name). Flyttet hit fra den dobbeltførte rollen nestformann-1944 13.12.2026."
       - sourceId: medlemsblad-for-aalesunds-fotb-1954-cd1c
         page: "68"
         fields:
           - title
           - from
-        note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name)."
+        note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name). Flyttet hit fra den dobbeltførte rollen nestformann-1944 13.12.2026."
       - sourceId: medlemsblad-for-aalesunds-fotb-1953-3e9d
         page: "60"
         fields:
           - title
           - from
-        note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name)."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
-  - id: nestformann-1951
-    category: board
-    title: Nestformann
-    body: Old boys
-    from: "1951"
-    to: null
-    sources:
-      - sourceId: medlemsblad-for-aalesunds-fotb-1951-b0e6
-        page: "82"
-        fields:
-          - title
-          - from
-        note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name)."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
+        note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name). Flyttet hit fra den dobbeltførte rollen nestformann-1944 13.12.2026."
+    note: Nestformann i Hovedstyret 1953 og 1954.
   - id: sekretaer-1951
     category: administration
     title: Sekretær
@@ -79,23 +56,8 @@ roles:
           - title
           - from
         note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name)."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
-  - id: nestformann-1952
-    category: board
-    title: Nestformann
-    body: Banekomiteen
-    from: "1952"
-    to: null
-    sources:
-      - sourceId: medlemsblad-for-aalesunds-fotb-1952-7c90
-        page: "60"
-        fields:
-          - title
-          - from
-        note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name)."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
+    note: Kontrollert på nytt 13.12.2026 mot sida i kilden. Styrelista «Å.F.K.s styre 1951», 1951 s. 48 og 60.
+    body: Hovedstyret
   - id: gullmerkeinnehaver-1957
     category: honorary
     title: Gullmerkeinnehaver
@@ -111,13 +73,30 @@ roles:
         fields:
           - title
           - from
-        note: "Lest maskinelt fra spalte 2 på siden (regel: name_then_year). Manuelt
-          verifisert."
+        note: "Lest maskinelt fra spalte 2 på siden (regel: name_then_year). Manuelt verifisert."
       - sourceId: medlemsblad-for-aalesunds-fotb-1957-7672
         page: "81"
         fields:
           - title
           - from
+  - id: nestformann-hovedstyret-1952
+    category: board
+    title: Nestformann
+    body: Hovedstyret
+    from: "1952"
+    to: "1952"
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1952-7c90
+        page: "60"
+        fields:
+          - title
+          - from
+        note: Styrelista i 1952. Lest fra OCR 13.12.2026.
+      - sourceId: medlemsblad-for-aalesunds-fotb-1951-b0e6
+        page: "82"
+        fields:
+          - title
+        note: Samme styreliste i siste nummer av 1951. Lest fra OCR 13.12.2026.
 sources:
   - sourceId: aalesunds-fotballklubb-1914-50-1964-3815
     page: "2"

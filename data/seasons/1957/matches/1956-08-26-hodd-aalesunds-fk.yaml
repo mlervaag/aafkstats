@@ -19,7 +19,25 @@ away:
 venueId: hoddvoll-stadion
 neutralVenue: false
 referee: Jakob Foss
-events: []
+events:
+  - type: goal
+    team: home
+    player: Olav K. Saunes
+  - type: goal
+    team: home
+    player: Olav K. Saunes
+  - type: goal
+    team: home
+    player: Olav K. Saunes
+  - type: goal
+    team: home
+    player: Pella Gjerde
+  - type: goal
+    team: home
+    player: Pella Gjerde
+  - type: goal
+    team: home
+    player: Magnar Vik
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/39ef6e99637307607ff8dc849828ef71?page=1
@@ -67,6 +85,12 @@ sources:
       - home.score
       - away.score
     note: Oversikten over 1956 (s. 14) fører «ÅFK—Hødd* 1—6» blant høstkampene, merket som bortekamp.
+  - sourceId: heia-hodd-1919-1994
+    page: "0237"
+    fields:
+      - home.score
+      - away.score
+      - events
 confidence: confirmed
 conflicts: []
 tags: []

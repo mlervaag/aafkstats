@@ -49,3 +49,14 @@ transfers:
         note: Osenbroch har signert for AaFK!
     note: "Kilden fotnoten peker på: Osenbroch har signert for AaFK! (Aalesunds FK, 2025-11-02)
       https://www.aafk.no/nyheter/osenbroch-har-signert-for-aafk"
+opponentSpells:
+  - clubId: sandnes-ulf
+    from: 2023
+    to: 2025
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Endre_Osenbroch&oldid=25908369
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

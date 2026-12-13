@@ -27,6 +27,9 @@ import { getHomeVenues } from "@/lib/venues";
 import { ERAS, MILESTONES, cupEdition, eraOf } from "@/lib/club-history";
 import { getRecordMentions } from "@/lib/record-mentions";
 import { RecordMentionLinks } from "@/components/RecordMentions";
+import { getMatchInsights } from "@aafkstats/query/services/match-insights";
+import { hasInsights, insightRows } from "@/lib/match-insights";
+import { MatchInsightRows } from "@/components/MatchInsights";
 
 /**
  * Alle kampsidene forhåndsgenereres.
@@ -48,6 +51,8 @@ interface EventRow {
   player?: string;
   assist?: string;
   playerOff?: string;
+  /** Satt når kortet gikk til treneren eller andre på benken, ikke en spiller. */
+  staff?: "coach" | "assistant_coach" | "team_official";
 }
 
 interface Lineup {
@@ -319,6 +324,36 @@ interface MatchCoach {
   basis: "registered" | "adjacent" | "period";
 }
 
+interface ShootoutKickRow {
+  kick_number: number;
+  team: "aafk" | "opponent";
+  player: string | null;
+  person_id: string | null;
+  outcome: "scored" | "saved" | "missed";
+  note: string | null;
+}
+
+/** Sparkene i straffesparkkonkurransen, i den rekkefølgen de ble tatt. */
+function loadShootoutKicks(matchId: string): ShootoutKickRow[] {
+  const db = open();
+  try {
+    return all<ShootoutKickRow>(
+      db,
+      `SELECT kick_number, team, player, person_id, outcome, note
+         FROM shootout_kicks WHERE match_id = ? ORDER BY kick_number`,
+      matchId,
+    );
+  } finally {
+    db.close();
+  }
+}
+
+const shootoutOutcomeNames: Record<ShootoutKickRow["outcome"], string> = {
+  scored: "Scoret",
+  saved: "Reddet",
+  missed: "Bom",
+};
+
 /**
  * AaFKs trener i kampen, slik trenersidene fordeler kampene.
  *
@@ -350,6 +385,12 @@ function json<T>(value: string | null, fallback: T): T {
   if (!value) return fallback;
   try { return JSON.parse(value) as T; } catch { return fallback; }
 }
+
+const staffNames: Record<NonNullable<EventRow["staff"]>, string> = {
+  coach: "trener",
+  assistant_coach: "assistenttrener",
+  team_official: "lagleder",
+};
 
 const eventNames: Record<string, string> = {
   goal: "Mål",
@@ -421,6 +462,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
   const recordMentions = getRecordMentions(`/kamp/${match.id}`);
   const cupRun = loadCupRun(match);
   const showCupRun = cupRun.length >= 2;
+  const insights = insightRows(getMatchInsights().get(match.id), match.season);
   // Kampene /historie trekker fram. Tittelen er historiesidens egen, og lenken
   // går til kapitlet kampen står i.
   const milestone = MILESTONES.find((m) => m.kind === "match" && m.id === match.id);
@@ -432,6 +474,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
   const observations = getMatchObservations(match.id);
 
   const events = json<EventRow[]>(match.events, []);
+  const shootoutKicks = loadShootoutKicks(match.id);
   // Bare AaFKs side lenkes; se loadMatchPlayerLinks.
   const aafkSide = match.is_home ? "home" : "away";
   const playerLinks = loadMatchPlayerLinks(match.id);
@@ -685,7 +728,10 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
                   <strong>{eventNames[event.type] ?? event.type}</strong>{" "}
                   {isPlaceholderName(event.player)
                     ? "Ukjent spiller"
-                    : <PlayerName name={event.player!} links={event.team === aafkSide ? playerLinks : noLinks} />}
+                    : event.staff
+                      // Ikke lenket som spiller: kortet ga ingen spilt kamp.
+                      ? <>{event.player} <span className="muted">({staffNames[event.staff]})</span></>
+                      : <PlayerName name={event.player!} links={event.team === aafkSide ? playerLinks : noLinks} />}
                   {event.playerOff ? <> for <PlayerName name={event.playerOff} links={event.team === aafkSide ? playerLinks : noLinks} /></> : null}
                   {event.assist ? <span className="muted"> · <PlayerName name={event.assist} links={event.team === aafkSide ? playerLinks : noLinks} /></span> : null}
                   <span className="small muted"> · {event.team === "home" ? match.home_name : match.away_name}</span>
@@ -694,6 +740,41 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
               </li>
             ))}
           </ol>
+        )}
+        {/* Sparkene i straffesparkkonkurransen er ikke mål og står ikke i
+            hendelseslista over. Stillingen i venstre kolonne er konkurransens
+            egen, fra hjemmelagets side som resultatet ellers. */}
+        {shootoutKicks.length > 0 && (
+          <>
+            <h3 id="straffesparkkonkurranse">Straffesparkkonkurransen</h3>
+            <ol className="timeline">
+              {(() => {
+                let home = 0;
+                let away = 0;
+                return shootoutKicks.map((kick) => {
+                  const side = (kick.team === "aafk") === (aafkSide === "home") ? "home" : "away";
+                  if (kick.outcome === "scored") {
+                    if (side === "home") home += 1;
+                    else away += 1;
+                  }
+                  return (
+                    <li key={kick.kick_number}>
+                      <span className="event-time num">{kick.outcome === "scored" ? `${home}–${away}` : "–"}</span>
+                      <span>
+                        <strong>{shootoutOutcomeNames[kick.outcome]}</strong>{" "}
+                        {kick.player
+                          ? kick.person_id ? <Link href={`/personer/${kick.person_id}`}>{kick.player}</Link> : kick.player
+                          : "Ukjent skytter"}
+                        <span className="small muted"> · {side === "home" ? match.home_name : match.away_name}</span>
+                        {kick.note ? <span className="small muted"> · {kick.note}</span> : null}
+                      </span>
+                    </li>
+                  );
+                });
+              })()}
+            </ol>
+            <p className="small muted">Sparkene i straffesparkkonkurransen teller ikke som mål i spillernes statistikk.</p>
+          </>
         )}
       </section>
       )}
@@ -803,9 +884,10 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         <p className="small muted">{confidenceNote(match.confidence, played)}</p>
       </section>
 
-      {(meetings.previous || meetings.next || sameDay > 0 || recordMentions.length > 0 || milestoneEra || showCupRun) && (
+      {(meetings.previous || meetings.next || sameDay > 0 || recordMentions.length > 0 || milestoneEra || showCupRun || hasInsights(insights)) && (
         <section className="match-context" aria-label="Rundt kampen">
           <dl className="facts">
+            <MatchInsightRows rows={insights} />
             {milestone && milestone.kind === "match" && milestoneEra && (
               <>
                 <dt>Klubbens historie</dt>

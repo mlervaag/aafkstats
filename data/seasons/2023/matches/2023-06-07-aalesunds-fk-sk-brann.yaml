@@ -22,6 +22,55 @@ extraTime:
 penaltyShootout:
   home: 5
   away: 6
+  kicks:
+    - team: away
+      player: Bård Finne
+      outcome: scored
+    - team: home
+      player: Erlend Segberg
+      outcome: scored
+    - team: away
+      player: Ole Blomberg
+      outcome: missed
+    - team: home
+      player: Markus Seehusen Karlsbakk
+      outcome: missed
+    - team: away
+      player: Felix Horn Myhre
+      outcome: scored
+    - team: home
+      player: Kasper Lunding
+      outcome: scored
+    - team: away
+      player: Elias Heggland Myrlid
+      outcome: scored
+    - team: home
+      player: Nikolai Hopland
+      outcome: scored
+    - team: away
+      player: Mathias Rasmussen
+      outcome: missed
+    - team: home
+      player: Alexander Juel Andersen
+      outcome: missed
+    - team: away
+      player: Ruben Kristiansen
+      outcome: scored
+    - team: home
+      player: Kristoffer Ødemarksbakken
+      outcome: scored
+    - team: away
+      player: David Møller Wolfe
+      outcome: scored
+    - team: home
+      player: Ole Kolskogen
+      outcome: scored
+    - team: away
+      player: Isak Hjorteseth
+      outcome: scored
+    - team: home
+      player: Amidou Diop
+      outcome: missed
 venueId: color-line-stadion
 neutralVenue: false
 referee: Mohammad Usman Aslam
@@ -130,6 +179,12 @@ providers:
       - referee
       - attendance
     note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt.
+  - providerId: fotmob
+    url: https://www.fotmob.com/matches/aalesund-vs-brann/2cr19k#4182983
+    retrievedAt: 2026-12-13
+    fields:
+      - penaltyShootout.kicks
+    note: Skytterne i rekkefølge fra FotMobs liste over straffesparkkonkurransen, lest i nettleser. Kilden skiller ikke mellom redning og bom, så spark uten mål er ført som missed.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2023
     page: "48"

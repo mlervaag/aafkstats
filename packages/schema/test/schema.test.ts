@@ -64,6 +64,20 @@ describe("kampskjema", () => {
     expect(r.success).toBe(false);
   });
 
+  it("krever at sparkene i straffekonkurransen går opp i resultatet", () => {
+    const drawn = { ...base, home: { clubId: "aalesunds-fk", score: 1 }, away: { clubId: "molde-fk", score: 1 } };
+    const kicks = [
+      { team: "home", player: "A", outcome: "scored" },
+      { team: "away", player: "B", outcome: "saved" },
+      { team: "home", player: "C", outcome: "scored" },
+      { team: "away", player: "D", outcome: "scored" },
+    ];
+    expect(match.safeParse({ ...drawn, penaltyShootout: { home: 2, away: 1, kicks } }).success).toBe(true);
+    const r = match.safeParse({ ...drawn, penaltyShootout: { home: 2, away: 2, kicks } });
+    expect(r.success).toBe(false);
+    if (!r.success) expect(r.error.issues[0]?.path).toEqual(["penaltyShootout", "kicks"]);
+  });
+
   it("krever en registrert konflikt når confidence er «disputed»", () => {
     const r = match.safeParse({ ...base, confidence: "disputed" });
     expect(r.success).toBe(false);
