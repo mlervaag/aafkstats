@@ -29,6 +29,11 @@ og et kort tema: `2026-12-10-sunnmorsposten-1996.yaml`.
 - `thanks` er valgfri: navnet eller aliaset til den som meldte inn opplysningen gjennom
   skjemaet på nettstedet, slik hen skrev det. Siden viser «Takk til …» etter linja. Bruk
   feltet bare når innsenderen oppga et navn; «Anonym» får ingen takk med navn.
+- `link` er valgfri, men skal være med når linja handler om én side i arkivet: en
+  sesong (`/sesong/1958`), en kamp (`/kamp/1971-05-01-molde-fk-aalesunds-fk`), en person,
+  `/organisasjon`, `/spillere` og så videre. Hele linja blir da en lenke dit. Folk kommer
+  til /nytt fra delte innlegg og vil se det som er lagt inn. Gjelder linja flere sesonger
+  eller kamper uten ett naturlig sted, sløyfes feltet. Testen sjekker at adressen finnes.
 - Fila er en liste. Gjør PR-en to ting som ikke lar seg si i én setning, kan den ha to
   linjer, men det er unntaket.
 

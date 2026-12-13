@@ -1,6 +1,6 @@
 import { mkdtempSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
-import { join } from "node:path";
+import { join, resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { nowInOslo } from "../lib/date.js";
 import { INTERNAL_TERMS, groupByMonth, loadNews, sortNews, type NewsEntry } from "../lib/nytt.js";
@@ -105,4 +105,26 @@ describe("groupByMonth", () => {
       ["November 2026", 1],
     ]);
   });
+});
+
+describe("lenkene i content/nytt", () => {
+  // En kamp-ID eller personside som endres i data/, ville ellers gitt en død
+  // lenke på siden folk kommer til fra delte innlegg.
+  it("peker på sider som finnes i arkivet", async () => {
+    const { loadValidateAndBuild } = await import("@aafkstats/db/build");
+    const { open } = await import("@aafkstats/db");
+    const { archivePathExists } = await import("../lib/archive-link.js");
+    const dbPath = join(mkdtempSync(join(tmpdir(), "nytt-lenker-")), "archive.sqlite");
+    await loadValidateAndBuild(resolve(import.meta.dirname, "../../../data"), dbPath);
+    const db = open(dbPath);
+    try {
+      const appDir = resolve(import.meta.dirname, "../app");
+      const dead = loadNews()
+        .filter((entry) => entry.link && !archivePathExists(db, entry.link, appDir))
+        .map((entry) => `${entry.date}: ${entry.link}`);
+      expect(dead).toEqual([]);
+    } finally {
+      db.close();
+    }
+  }, 60_000);
 });

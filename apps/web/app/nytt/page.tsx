@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { pageMetadata } from "@/lib/metadata";
 import { formatDayMonth } from "@/lib/date";
 import { groupByMonth, loadNews } from "@/lib/nytt";
@@ -42,7 +43,9 @@ export default function NewsPage() {
               <li className={styles.entry} key={`${entry.date}-${entry.pr ?? "x"}-${index}`}>
                 <time className={styles.date} dateTime={entry.date}>{formatDayMonth(entry.date)}</time>
                 <p className={styles.text}>
-                  {entry.text}
+                  {/* Hele linja er lenken: den sier allerede hva som er nytt, og en
+                      egen «Se her»-lenke ville bare gjentatt den. */}
+                  {entry.link ? <Link className={styles.link} href={entry.link}>{entry.text}</Link> : entry.text}
                   {entry.thanks ? <> <span className={styles.thanks}>Takk til {entry.thanks}.</span></> : null}
                   {entry.pr ? (
                     <>

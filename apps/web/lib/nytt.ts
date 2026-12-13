@@ -44,6 +44,17 @@ const entrySchema = z
      * der innsenderen ikke ville nevnes, får ikke feltet.
      */
     thanks: z.string().trim().min(2).max(100).optional(),
+    /**
+     * Siden i arkivet der det nye kan ses, f.eks. `/sesong/1958` eller en kamp.
+     *
+     * Folk kommer til denne siden fra delte lenker og vil se det som er lagt
+     * inn. Uten lenke må de lete det opp selv, og de fleste gjør det ikke.
+     * Testen sjekker at adressen finnes i arkivet.
+     */
+    link: z
+      .string()
+      .regex(/^\/[a-z0-9/-]*(#[a-z0-9-]+)?$/, "Lenken skal være en sti i arkivet, f.eks. /sesong/1958.")
+      .optional(),
   })
   .strict();
 

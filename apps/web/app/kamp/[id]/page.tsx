@@ -1,10 +1,10 @@
 import type { Metadata } from "next";
 import { publicSourceNote } from "@/lib/source-note";
-import { all, one, open } from "@aafkstats/db";
+import { PLAYED_SQL, all, one, open } from "@aafkstats/db";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { cache } from "react";
-import { formatDate, formatDateShort } from "@/lib/date";
+import { formatDate, formatDateShort, formatDayMonth } from "@/lib/date";
 import { ContributionButton } from "@/components/ContributionButton";
 import { isPlaceholderName, joinNorwegian, missingFacts, missingScorersPrompt, scorerGap, scorerPrompt, unknownAafkGoals } from "@/lib/match-asks";
 import { Contributions } from "@/components/Contributions";
@@ -22,6 +22,8 @@ import type { NewspaperReport } from "@/lib/newspaper-articles";
 import { getSourceTitles } from "@/lib/people";
 import { resolveRetiredMatchId } from "@/lib/retired-match";
 import { ShareButton } from "@/components/ShareButton";
+import { dayPath } from "@/lib/day-path";
+import { getHomeVenues } from "@/lib/venues";
 
 /**
  * Alle kampsidene forhåndsgenereres.
@@ -100,6 +102,7 @@ interface MatchDetail {
   away_score: number | null;
   home_ht_score: number | null;
   away_ht_score: number | null;
+  venue_id: string | null;
   venue_name: string | null;
   attendance: number | null;
   referee: string | null;
@@ -144,7 +147,7 @@ function loadMatch(id: string): MatchDetail | undefined {
               h.name AS home_name, a.name AS away_name, m.home_score, m.away_score,
               m.home_ht_score, m.away_ht_score, m.home_et_score, m.away_et_score,
               m.home_pens, m.away_pens,
-              m.venue_name, m.attendance, m.referee, m.note,
+              m.venue_id, m.venue_name, m.attendance, m.referee, m.note,
               m.events, m.lineups, m.stats, m.external_reports, m.providers, m.sources, m.conflicts, m.confidence
        FROM core_matches m
        JOIN core_clubs h ON h.id = m.home_club_id
@@ -189,23 +192,117 @@ interface Neighbour {
  *
  * Kampsiden var en blindvei: eneste vei videre var tilbakeknappen. Serien leses
  * som en rekkefølge, og det er den rekkefølgen som skal kunne følges.
+ *
+ * Er kampen den første eller siste i konkurransen den sesongen, er neste steg
+ * AaFKs kamp før eller etter, uansett konkurranse. Ellers sluttet veien på
+ * cupfinalen 2009 og på siste serierunde hvert år.
  */
 function loadNeighbours(match: MatchDetail): { previous?: Neighbour; next?: Neighbour } {
   const db = open();
   try {
-    const sql = (direction: "<" | ">") =>
+    const sameCompetition = (direction: "<" | ">") =>
       `SELECT id, match_date, opponent_name FROM core_matches
         WHERE season = ? AND competition_id = (SELECT competition_id FROM core_matches WHERE id = ?)
           AND match_date ${direction} ?
         ORDER BY match_date ${direction === "<" ? "DESC" : "ASC"} LIMIT 1`;
+    const anyMatch = (direction: "<" | ">") =>
+      `SELECT id, match_date, opponent_name FROM core_matches
+        WHERE match_date ${direction} ? AND id <> ?
+        ORDER BY match_date ${direction === "<" ? "DESC" : "ASC"}, id LIMIT 1`;
+    const find = (direction: "<" | ">") =>
+      one<Neighbour>(db, sameCompetition(direction), match.season, match.id, match.match_date) ??
+      one<Neighbour>(db, anyMatch(direction), match.match_date, match.id);
+    return { previous: find("<"), next: find(">") };
+  } finally {
+    db.close();
+  }
+}
+
+interface Meetings {
+  previous?: Neighbour;
+  next?: Neighbour;
+  total: number;
+}
+
+/**
+ * Møtet før og etter med samme motstander.
+ *
+ * Det er det folk slår opp etter en kamp mot Molde: hvordan gikk det sist?
+ * Motstandersiden har hele lista, men å finne nabokampen der krever at man vet
+ * hvor i lista man er.
+ */
+function loadMeetings(match: MatchDetail): Meetings {
+  const db = open();
+  try {
+    const sql = (direction: "<" | ">") =>
+      `SELECT id, match_date, opponent_name FROM core_matches
+        WHERE opponent_club_id = ? AND id <> ? AND match_date ${direction} ?
+          AND (${PLAYED_SQL} OR status = 'scheduled')
+        ORDER BY match_date ${direction === "<" ? "DESC" : "ASC"} LIMIT 1`;
+    const total = one<{ n: number }>(db, `SELECT count(*) AS n FROM core_matches WHERE opponent_club_id = ? AND ${PLAYED_SQL}`, match.opponent_club_id)?.n ?? 0;
     return {
-      previous: one<Neighbour>(db, sql("<"), match.season, match.id, match.match_date),
-      next: one<Neighbour>(db, sql(">"), match.season, match.id, match.match_date),
+      previous: one<Neighbour>(db, sql("<"), match.opponent_club_id, match.id, match.match_date),
+      next: one<Neighbour>(db, sql(">"), match.opponent_club_id, match.id, match.match_date),
+      total,
     };
   } finally {
     db.close();
   }
 }
+
+/**
+ * Hvor mange andre kamper som er spilt samme dag og måned i et annet år.
+ *
+ * Lenken til «På denne dagen» vises bare når det finnes noe der. Ellers viser
+ * den siden uka rundt datoen, og lenken ville lovet mer enn den holder.
+ */
+function loadSameDayCount(match: MatchDetail): number {
+  const db = open();
+  try {
+    return one<{ n: number }>(
+      db,
+      `SELECT count(*) AS n FROM core_matches
+        WHERE ${PLAYED_SQL} AND aafk_score IS NOT NULL
+          AND substr(match_date, 6, 5) = substr(?, 6, 5) AND substr(match_date, 1, 4) <> substr(?, 1, 4)`,
+      match.match_date, match.match_date,
+    )?.n ?? 0;
+  } finally {
+    db.close();
+  }
+}
+
+interface MatchCoach {
+  person_id: string;
+  name: string;
+  basis: "registered" | "adjacent" | "period";
+}
+
+/**
+ * AaFKs trener i kampen, slik trenersidene fordeler kampene.
+ *
+ * Bare der personen er kjent. Grunnlaget vises, fordi «etter perioden» er en
+ * slutning fra når treneren hadde jobben, ikke noe kampkilden sier.
+ */
+function loadCoach(matchId: string): MatchCoach | undefined {
+  const db = open();
+  try {
+    return one<MatchCoach>(
+      db,
+      `SELECT mc.person_id, p.name, mc.basis FROM core_match_coaches mc
+         JOIN core_people p ON p.id = mc.person_id
+        WHERE mc.match_id = ? AND mc.basis IN ('registered', 'adjacent', 'period')`,
+      matchId,
+    );
+  } finally {
+    db.close();
+  }
+}
+
+const COACH_BASIS: Record<MatchCoach["basis"], string | null> = {
+  registered: null,
+  adjacent: "samme trener kampen før og etter",
+  period: "etter trenerperioden",
+};
 
 function json<T>(value: string | null, fallback: T): T {
   if (!value) return fallback;
@@ -276,6 +373,10 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
     notFound();
   }
   const { previous, next } = loadNeighbours(match);
+  const meetings = loadMeetings(match);
+  const sameDay = loadSameDayCount(match);
+  const coach = loadCoach(match.id);
+  const homeVenue = match.venue_id && getHomeVenues().some((venue) => venue.id === match.venue_id) ? match.venue_id : null;
   const contributions = loadContributions(match.id, "match");
   // Observasjonene har pekt på kamper siden PR 142, men ingen side viste dem.
   // Publikumsrekorden fra 1962 lå i arkivet uten å stå på kampen den gjaldt.
@@ -465,11 +566,22 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
 
       {/* Bare når det finnes noe å vise. Eldre kamper har ofte ingen av de
           tre, og en tom liste tegnet likevel sin egen skillestrek. */}
-      {(match.venue_name || match.attendance !== null || match.referee) && (
+      {(match.venue_name || match.attendance !== null || match.referee || coach) && (
         <dl className="facts">
-          {match.venue_name && <><dt>Stadion</dt><dd>{match.venue_name}</dd></>}
+          {match.venue_name && (
+            <><dt>Stadion</dt><dd>{homeVenue ? <Link href={`/hjemmebaner#${homeVenue}`}>{match.venue_name}</Link> : match.venue_name}</dd></>
+          )}
           {match.attendance !== null && <><dt>Tilskuere</dt><dd className="num">{match.attendance.toLocaleString("nb-NO")}</dd></>}
           {match.referee && <><dt>Dommer</dt><dd>{match.referee}</dd></>}
+          {coach && (
+            <>
+              <dt>AaFK-trener</dt>
+              <dd>
+                <Link href={`/personer/${coach.person_id}`}>{coach.name}</Link>
+                {COACH_BASIS[coach.basis] ? <span className="small muted"> · {COACH_BASIS[coach.basis]}</span> : null}
+              </dd>
+            </>
+          )}
         </dl>
       )}
       {factsMissing.length > 0 && (
@@ -642,7 +754,40 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         <p className="small muted">{confidenceNote(match.confidence, played)}</p>
       </section>
 
-      <nav className="match-nav" aria-label="Andre kamper i samme konkurranse">
+      {(meetings.previous || meetings.next || sameDay > 0) && (
+        <section className="match-context" aria-label="Rundt kampen">
+          <dl className="facts">
+            {(meetings.previous || meetings.next) && (
+              <>
+                <dt>Mot {match.opponent_name}</dt>
+                <dd>
+                  {meetings.previous && (
+                    <Link href={`/kamp/${meetings.previous.id}`}>Forrige møte, {formatDateShort(meetings.previous.match_date)}</Link>
+                  )}
+                  {meetings.previous && meetings.next ? <span className="muted"> · </span> : null}
+                  {meetings.next && (
+                    <Link href={`/kamp/${meetings.next.id}`}>Neste møte, {formatDateShort(meetings.next.match_date)}</Link>
+                  )}
+                  <span className="muted"> · </span>
+                  <Link href={`/motstander/${match.opponent_club_id}`}>Alle {meetings.total} kamper</Link>
+                </dd>
+              </>
+            )}
+            {sameDay > 0 && (
+              <>
+                <dt>Samme dato</dt>
+                <dd>
+                  <Link href={dayPath(match.match_date.slice(5, 10))}>
+                    {sameDay === 1 ? "1 kamp" : `${sameDay} kamper`} på {formatDayMonth(match.match_date)} i andre år
+                  </Link>
+                </dd>
+              </>
+            )}
+          </dl>
+        </section>
+      )}
+
+      <nav className="match-nav" aria-label="Kampen før og etter">
         {previous
           ? <a href={`/kamp/${previous.id}`}>← {previous.opponent_name}<span className="small muted"> {formatDateShort(previous.match_date)}</span></a>
           : <span />}
