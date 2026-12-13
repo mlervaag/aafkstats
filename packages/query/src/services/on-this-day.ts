@@ -100,6 +100,12 @@ const STAGE_WORDS: Record<string, string> = {
   final: "Finale",
   semi_final: "Semifinale",
   quarter_final: "Kvartfinale",
+  // Kvalifiseringen føres på serien den gjelder plass i. Uten ordet sto
+  // Bryne–AaFK i desember 2025 som en vanlig eliteseriekamp.
+  qualifying: "Kvalifisering",
+  playoff: "Kvalifisering",
+  promotion_playoff: "Kvalifisering",
+  relegation_playoff: "Kvalifisering",
 };
 
 /** Hvor mye en kamp fortjener plass. Høyere er mer minneverdig. */
