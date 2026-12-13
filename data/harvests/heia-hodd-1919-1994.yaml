@@ -1,0 +1,66 @@
+version: 1
+id: heia-hodd-1919-1994
+title: "Heia Hødd 1919–1994: kamplista mot AaFK 1950–1994"
+profile: generic_publication
+mode: initial
+status: discovered
+scope:
+  years:
+    from: 1950
+    to: 1994
+  sourceIds:
+    - heia-hodd-1919-1994
+sourceInventory:
+  - sourceId: heia-hodd-1919-1994
+    title: "Heia Hødd : 1919–1994"
+    year: 1994
+    reviewStatus: unknown
+coverage:
+  mode: pages
+  expected: 0
+  reviewed: 0
+passes:
+  facsimile_review:
+    status: pending
+    findings: 0
+    note: Visuell gjennomgang av samtlige tilgjengelige sider mot faksimile/skann.
+  explicit_results:
+    status: pending
+    findings: 0
+    note: Vurdering og avstemming av kampresultater, motstandere, datoer og mål.
+  people_and_roles:
+    status: pending
+    findings: 0
+    note: Gjennomgang av spillere, trenere, tillitsvalgte, dommere og æresmedlemmer.
+  organization:
+    status: pending
+    findings: 0
+    note: Årsmøter, styresammensetning, utvalg og organisatoriske endringer.
+  retrospectives_and_claims:
+    status: pending
+    findings: 0
+    note: Historiske tilbakeblikk og memoarer (faktum-år skilles fra utgivelsesår).
+  observations:
+    status: pending
+    findings: 0
+    note: Milepæler, anlegg, baner, arrangementer og administrative vedtak.
+reviewMethod:
+  facsimile: required
+review:
+  file: docs/data/reviews/heia-hodd-1919-1994.md
+findings:
+  - id: 1954-06-30-aalesunds-fk-hodd
+    sources:
+      - { sourceId: heia-hodd-1919-1994, page: "0237" }
+    type: match_result
+    claim: { text: "Cupen 1954: Hødd–ÅFK borte 1–3 (O. Seljeseth). Dato, dommer og målrekke fra Sunnmørsposten 1.7.1954 s. 3." }
+    confidence: certain
+    disposition: canonical_created
+    status: normalized
+    targets:
+      - { entity: match, id: 1954-06-30-aalesunds-fk-hodd, path: data/seasons/1954/matches/1954-06-30-aalesunds-fk-hodd.yaml }
+unresolved: []
+createdAt: 2026-12-13
+notes:
+  - Initialisert for profil «Generisk historisk publikasjon» med 1 kilder i
+    scope.

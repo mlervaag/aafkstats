@@ -17,6 +17,7 @@ away:
   halfTimeScore: 0
 venueId: hoddvoll-stadion
 neutralVenue: false
+attendance: 1000
 referee: Erik Mørkeset
 events:
   - minute: 89
@@ -51,7 +52,13 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1989-06-08, side 21, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
-sources: []
+sources:
+  - sourceId: heia-hodd-1919-1994
+    page: "0244"
+    fields:
+      - home.score
+      - away.score
+      - attendance
 confidence: probable
 conflicts: []
 tags: []

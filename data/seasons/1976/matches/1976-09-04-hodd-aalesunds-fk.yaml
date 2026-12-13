@@ -54,7 +54,13 @@ providers:
       - attendance
       - referee
     note: Lest i faksimile av Sunnmørsposten 1976-09-06, side 7, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
-sources: []
+sources:
+  - sourceId: heia-hodd-1919-1994
+    page: "0241"
+    fields:
+      - home.score
+      - away.score
+    note: Boka oppgir 1200 tilskuere; arkivet har 1300.
 confidence: confirmed
 conflicts: []
 tags: []
