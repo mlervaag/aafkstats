@@ -1,0 +1,56 @@
+version: 1
+id: herd-1932-1982
+title: "Herd 50 år (1982): oppgjørene med ÅFK"
+profile: generic_publication
+mode: initial
+status: discovered
+scope:
+  years:
+    from: 1932
+    to: 1982
+  sourceIds:
+    - herd-1932-1982
+sourceInventory:
+  - sourceId: herd-1932-1982
+    title: "Sportsklubben Herd : 20. august 1932–1982"
+    year: 1982
+    reviewStatus: unknown
+coverage:
+  mode: pages
+  expected: 0
+  reviewed: 0
+passes:
+  facsimile_review:
+    status: pending
+    findings: 0
+    note: Visuell gjennomgang av samtlige tilgjengelige sider mot faksimile/skann.
+  explicit_results:
+    status: pending
+    findings: 0
+    note: Vurdering og avstemming av kampresultater, motstandere, datoer og mål.
+  people_and_roles:
+    status: pending
+    findings: 0
+    note: Gjennomgang av spillere, trenere, tillitsvalgte, dommere og æresmedlemmer.
+  organization:
+    status: pending
+    findings: 0
+    note: Årsmøter, styresammensetning, utvalg og organisatoriske endringer.
+  retrospectives_and_claims:
+    status: pending
+    findings: 0
+    note: Historiske tilbakeblikk og memoarer (faktum-år skilles fra utgivelsesår).
+  observations:
+    status: pending
+    findings: 0
+    note: Milepæler, anlegg, baner, arrangementer og administrative vedtak.
+reviewMethod:
+  facsimile: required
+review:
+  file: docs/data/reviews/herd-1932-1982.md
+findings: []
+unresolved: []
+createdAt: 2026-12-13
+notes:
+  - Initialisert for profil «Generisk historisk publikasjon» med 1 kilder i
+    scope.
