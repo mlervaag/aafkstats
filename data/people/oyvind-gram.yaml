@@ -11,6 +11,15 @@ transfers:
     date: "2008"
     sources: []
     providers:
+      - providerId: aafk-no
+        url: https://web.archive.org/web/20070808030537/http://www.aafk.no:80/default.asp?page=1133&item=30568,1&lang=1
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 08.08.2007. Bare fakta er hentet. Toårskontrakt signert i august 2007, gjeldende fra 1.1.2008. Han kom fra utlån i Lyn."
       - providerId: wikipedia
         url: https://en.wikipedia.org/wiki/Øyvind_Gram
         retrievedAt: 2026-12-13

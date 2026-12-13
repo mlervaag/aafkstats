@@ -69,6 +69,8 @@
 .matchTable tfoot td { border-bottom: 0; border-top: 1px solid var(--text); font-weight: 600; }
 .num { text-align: right !important; }
 .date { color: var(--muted); }
+.zero { color: var(--muted); }
+.matchTable thead a { color: inherit; }
 .where { color: var(--muted); font-size: 0.8rem; margin-left: 0.25rem; }
 .score { display: inline-flex; align-items: center; gap: 0.45rem; justify-content: flex-end; }
 

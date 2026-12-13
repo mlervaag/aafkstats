@@ -29,3 +29,22 @@ sources:
       - squadNumbers
   - {"sourceId": "footballsquads-aalesund-2005", "fields": ["squadNumbers"]}
   - {"sourceId": "footballsquads-aalesund-2008", "fields": ["squadNumbers"]}
+transfers:
+  - id: ut-hodd-2007
+    direction: out
+    kind: loan
+    club: "Hødd"
+    clubId: hodd
+    date: "2007"
+    sources: []
+    providers:
+      - providerId: aafk-no
+        url: https://web.archive.org/web/20070706013017/http://www.aafk.no:80/default.asp?page=1133&item=30028,1&lang=1
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 06.07.2007. Bare fakta er hentet."
+    note: "Leid ut ut sesongen 2007; meldingen ble lagt ut i begynnelsen av juli."

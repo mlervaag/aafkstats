@@ -16,3 +16,21 @@ squadNumbers:
 sources:
   - {"sourceId": "footballsquads-aalesund-2008", "fields": ["birthDate", "squadNumbers"]}
   - {"sourceId": "footballsquads-aalesund-2009", "fields": ["squadNumbers"]}
+transfers:
+  - id: inn-fc-utrecht-2008
+    direction: in
+    kind: transfer
+    club: "FC Utrecht"
+    date: "2008"
+    sources: []
+    providers:
+      - providerId: aafk-no
+        url: https://web.archive.org/web/20090211132736/http://aafk.no:80/?menu=617&id=40301
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 11.02.2009. Bare fakta er hentet."
+    note: "Kom høsten 2008 og spilte åtte kamper; fikk ny kontrakt ut 2009 i januar 2009."

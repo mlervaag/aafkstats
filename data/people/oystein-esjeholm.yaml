@@ -10,3 +10,40 @@ sources:
       - birthDate
       - position
     note: Spillerpresentasjonen 2002, lest i faksimile.
+transfers:
+  - id: ut-alta-2002
+    direction: out
+    kind: transfer
+    club: "Alta"
+    clubId: alta
+    date: "2002-11-12"
+    sources: []
+    providers:
+      - providerId: aafk-no
+        url: https://web.archive.org/web/20021223224731/http://www.aafk.no:80/innhold/nyheter.asp?page=1133&item=3847,1&lang=1
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 23.12.2002. Bare fakta er hentet."
+    note: "Vendte tilbake til Alta av familiære grunner etter en sesong med tre hjernerystelser."
+  - id: inn-alta-2002
+    direction: in
+    kind: transfer
+    club: "Alta"
+    clubId: alta
+    date: "2002"
+    sources: []
+    providers:
+      - providerId: aafk-no
+        url: https://web.archive.org/web/20041005031520/http://www.aafk.no/innhold/nyheter.asp?page=1133&item=1797,1&lang=1
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 05.10.2004. Bare fakta er hentet."
+    note: "Treårskontrakt. Meldingen er udatert, men står før mars 2002 i nyhetsarkivet, og han er med i stallen for 2002."

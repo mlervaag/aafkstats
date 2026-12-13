@@ -13,6 +13,15 @@ transfers:
     date: "2003"
     sources: []
     providers:
+      - providerId: aafk-no
+        url: https://web.archive.org/web/20030111080818/http://www.aafk.no:80/innhold/nyheter.asp?page=1133&item=3894,1&lang=1
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 11.01.2003. Bare fakta er hentet. Meldingen er datert 19.11.2002: treårskontrakt, fri fra Tromsø etter utlån til Alta."
       - providerId: wikipedia
         url: https://en.wikipedia.org/wiki/Rune_Berger
         retrievedAt: 2026-12-13
