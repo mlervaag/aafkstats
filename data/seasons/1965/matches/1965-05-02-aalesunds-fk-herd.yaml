@@ -65,6 +65,11 @@ providers:
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     fields: []
+  - sourceId: herd-1932-1982
+    page: "0046"
+    fields:
+      - home.score
+      - away.score
 confidence: confirmed
 conflicts:
   - field: date
