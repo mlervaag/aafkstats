@@ -42,3 +42,20 @@ transfers:
       - sourceId: rekdal-mitt-liv-som-i-2012
         page: "338"
     note: Sluppet etter 2008, 35 år gammel (Rekdal).
+  - id: inn-stromsgodset-2004
+    direction: in
+    kind: transfer
+    club: "Strømsgodset"
+    clubId: stromsgodset
+    date: "2004"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Lasse_Olsen
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.

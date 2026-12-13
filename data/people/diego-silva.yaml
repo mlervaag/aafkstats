@@ -4,6 +4,23 @@ birthDate: "1985-01-24"
 names:
   - Diego Pelicles da Silva
 wikidata: Q3707224
+transfers:
+  - id: inn-america-rn-2007
+    direction: in
+    kind: transfer
+    club: "América (RN)"
+    date: "2007"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Diego_Silva_(footballer,_born_1982)
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikidata
     url: https://www.wikidata.org/wiki/Q3707224

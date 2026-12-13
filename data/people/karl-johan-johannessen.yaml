@@ -28,6 +28,75 @@ roles:
       }
   ]
 coachSpells: [ { fromSeason: 1975, toSeason: 1975 } ]
+transfers:
+  - id: inn-herd-1971
+    direction: in
+    kind: transfer
+    club: "Herd"
+    clubId: herd
+    date: "1971"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Karl_Johan_Johannessen
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: ut-skarbovik-1972
+    direction: out
+    kind: transfer
+    club: "Skarbøvik"
+    clubId: skarbovik
+    date: "1972"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Karl_Johan_Johannessen
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: inn-skarbovik-1974
+    direction: in
+    kind: transfer
+    club: "Skarbøvik"
+    clubId: skarbovik
+    date: "1974"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Karl_Johan_Johannessen
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: ut-molde-1976
+    direction: out
+    kind: transfer
+    club: "Molde"
+    clubId: molde-fk
+    date: "1976"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Karl_Johan_Johannessen
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Karl_Johan_Johannessen

@@ -8,6 +8,41 @@ squadNumbers:
 names:
   - Benjamin Kiebebe
 wikidata: Q723385
+transfers:
+  - id: inn-tromso-2007
+    direction: in
+    kind: transfer
+    club: "Tromsø"
+    clubId: tromso
+    date: "2007"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Benjamin_Kibebe
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: ut-nordsjaelland-2008
+    direction: out
+    kind: transfer
+    club: "Nordsjælland"
+    clubId: nordsjaelland
+    date: "2008"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Benjamin_Kibebe
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikidata
     url: https://www.wikidata.org/wiki/Q723385

@@ -1,11 +1,20 @@
 id: john-arne-riise
 name: John Arne Riise
+birthDate: "1980-09-24"
+birthPlace: "Molde"
+wikidata: Q189827
 names: []
 nationality: Norge
 squadNumbers: []
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikidata
+    url: https://www.wikidata.org/wiki/Q189827
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: fotmob
     url: https://www.fotmob.com/players/24130/john-arne-riise
     retrievedAt: 2026-08-12
@@ -73,3 +82,19 @@ transfers:
         note: Velkommen hjem!
     note: "Kilden fotnoten peker på: Velkommen hjem! (Aalesunds FK, 2016-03-11)
       http://www.aafk.no/news/article/1m76u0cf2l8a41gpdk1gp3vipw/title/velkommen-hjem"
+  - id: ut-monaco-1998
+    direction: out
+    kind: transfer
+    club: "Monaco"
+    date: "1998"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/John_Arne_Riise
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.

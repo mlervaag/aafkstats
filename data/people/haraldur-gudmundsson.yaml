@@ -46,3 +46,19 @@ transfers:
       - sourceId: nff-adressebok-2005
         page: "92"
     note: Nevnt blant spillerne AaFK hadde hentet foran 2005.
+  - id: ut-apollon-limassol-2009
+    direction: out
+    kind: transfer
+    club: "Apollon Limassol"
+    date: "2009"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Haraldur_Freyr_Guðmundsson
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.

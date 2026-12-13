@@ -101,3 +101,19 @@ transfers:
         note: Riise forlater AaFK
     note: "Kilden fotnoten peker på: Riise forlater AaFK (Aalesunds FK, 2018-08-15)
       http://www.aafk.no/nyheter/riise-forlater-aafk"
+  - id: ut-standard-liege-2003
+    direction: out
+    kind: transfer
+    club: "Standard Liège"
+    date: "2003"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Bjørn_Helge_Riise
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
