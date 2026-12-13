@@ -1,0 +1,51 @@
+id: 1995-03-09-skarbovik-aalesunds-fk
+date: '1995-03-09'
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1995
+  stage: friendly
+home:
+  clubId: skarbovik
+  score: 2
+away:
+  clubId: aalesunds-fk
+  score: 2
+neutralVenue: false
+events:
+- type: goal
+  team: home
+  player: Yngve Steffensen
+- type: goal
+  team: away
+  player: Erling Ytterland
+- type: goal
+  team: away
+  player: Johnny Vattøy
+- type: penalty_goal
+  team: home
+  player: Frode Myklebust
+externalReports:
+- publisher: Sunnmørsposten
+  url: https://www.nb.no/items/484e3f553394b3af5d49c98668ebdc42?page=21
+  date: '1995-03-10'
+providers:
+- providerId: nasjonalbiblioteket
+  url: https://www.nb.no/items/484e3f553394b3af5d49c98668ebdc42?page=21
+  retrievedAt: '2026-12-13'
+  fields:
+  - date
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - events
+  - externalReports
+  note: Lest i faksimile av Sunnmørsposten 10.3.1995 s. 22 hos Nasjonalbiblioteket 13. desember 2026. Treningskamp på Skarbøviks grusbane torsdag 9. mars, spilt over tre omganger à 25 minutter. Yngve Steffensen headet inn 1–0, Erling Ytterland utlignet på volley før første pause, Johnny Vattøy gjorde 2–1 og Frode Myklebust utlignet på straffe. Minuttene står ikke. Ingen avistekst er lagret.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

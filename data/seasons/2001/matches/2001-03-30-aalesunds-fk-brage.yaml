@@ -1,0 +1,91 @@
+id: 2001-03-30-aalesunds-fk-brage
+date: '2001-03-30'
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 2001
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: brage
+  score: 1
+  halfTimeScore: 1
+neutralVenue: true
+referee: Knut Ole Myrberg
+events:
+- minute: 21
+  type: goal
+  team: away
+  player: Jimmy Rajala
+- minute: 58
+  type: goal
+  team: home
+  player: Erling Ytterland
+- minute: 70
+  type: goal
+  team: home
+  player: Erling Ytterland
+- minute: 77
+  type: substitution
+  team: home
+  player: Ole Johnny Ødegaard
+  playerOff: Nils Ottar Sandø
+- minute: 83
+  type: substitution
+  team: home
+  player: Tor Hogne Aarøy
+  playerOff: Erling Ytterland
+- minute: 87
+  type: substitution
+  team: home
+  player: Johnny Nerbø
+  playerOff: Johnny Vattøy
+lineups:
+  home:
+    starters:
+    - Frank Mathiesen
+    - Hermann Ekeberg
+    - Johnny Vattøy
+    - Amund Skiri
+    - Øyvind Gjerde
+    - Erling Ytterland
+    - Trond Fredriksen
+    - Paulo dos Santos
+    - Frode Fagermo
+    - Nils Ottar Sandø
+    - Hans Jørgen Andersen
+    subs:
+    - Ole Johnny Ødegaard
+    - Tor Hogne Aarøy
+    - Johnny Nerbø
+externalReports:
+- publisher: Sunnmørsposten
+  url: https://www.nb.no/items/331eaa0099d27e39a5b85802fbda98e9?page=33
+  date: '2001-03-31'
+providers:
+- providerId: nasjonalbiblioteket
+  url: https://www.nb.no/items/331eaa0099d27e39a5b85802fbda98e9?page=33
+  retrievedAt: '2026-12-13'
+  fields:
+  - date
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - home.halfTimeScore
+  - away.halfTimeScore
+  - referee
+  - events
+  - lineups.home
+  - externalReports
+  note: Lest i faksimile av Sunnmørsposten 31.3.2001 s. 34 hos Nasjonalbiblioteket 13. desember 2026. La Manga-turneringen, spilt på La Manga i Spania «i går», fredag 30. mars. Dommer Knut Ole Myrberg, Tjøme. Ingen avistekst er lagret.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -1,0 +1,78 @@
+id: 1999-02-14-aalesunds-fk-tornado-maloy
+date: '1999-02-14'
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1999
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 6
+  halfTimeScore: 3
+away:
+  clubId: tornado-maloy
+  score: 2
+  halfTimeScore: 1
+venueId: sunnmorshallen
+neutralVenue: false
+events:
+- minute: 6
+  type: goal
+  team: home
+  player: Erling Ytterland
+- minute: 31
+  type: goal
+  team: home
+  player: Arnt Vidar Fiskerstrand
+- minute: 38
+  type: goal
+  team: home
+  player: Christian Busæt
+- minute: 40
+  type: goal
+  team: away
+  player: Alf Henning Kongshaug
+- minute: 81
+  type: goal
+  team: home
+  player: Erling Ytterland
+- minute: 88
+  type: goal
+  team: home
+  player: Joachim Torp
+- minute: 89
+  type: goal
+  team: away
+  player: Kjetil Kongshaug
+- minute: 90
+  stoppage: 2
+  type: goal
+  team: home
+  player: Roy Magne Sunde
+externalReports:
+- publisher: Sunnmørsposten
+  url: https://www.nb.no/items/74e29f5985fbf7899ac739bd51613925?page=20
+  date: '1999-02-15'
+providers:
+- providerId: nasjonalbiblioteket
+  url: https://www.nb.no/items/74e29f5985fbf7899ac739bd51613925?page=20
+  retrievedAt: '2026-12-13'
+  fields:
+  - date
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - home.halfTimeScore
+  - away.halfTimeScore
+  - venueId
+  - events
+  - externalReports
+  note: Lest i faksimile av Sunnmørsposten 15.2.1999 s. 21 hos Nasjonalbiblioteket 13. desember 2026. Treningskamp i Sunnmørshallen søndag 14. februar. Ingen avistekst er lagret.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

@@ -1,0 +1,76 @@
+id: 1995-02-21-aalesunds-fk-spjelkavik
+date: '1995-02-21'
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1995
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 9
+  halfTimeScore: 4
+away:
+  clubId: spjelkavik
+  score: 3
+  halfTimeScore: 0
+neutralVenue: false
+events:
+- type: goal
+  team: home
+  player: Erling Ytterland
+- type: goal
+  team: home
+  player: Erling Ytterland
+- type: goal
+  team: home
+  player: Rune Sunde
+- type: goal
+  team: home
+  player: Rune Sunde
+- type: goal
+  team: home
+  player: Roy Magne Sunde
+- type: goal
+  team: home
+  player: Ola Engvik
+- type: goal
+  team: home
+  player: Arnt Vidar Fiskerstrand
+- type: goal
+  team: home
+  player: Pål Stadsnes
+- type: goal
+  team: home
+  player: Kristian Klausen
+- type: penalty_goal
+  team: away
+- type: goal
+  team: away
+- type: goal
+  team: away
+externalReports:
+- publisher: Sunnmørsposten
+  url: https://www.nb.no/items/b44b1e139a494353e935c260f46af357?page=20
+  date: '1995-02-22'
+providers:
+- providerId: nasjonalbiblioteket
+  url: https://www.nb.no/items/b44b1e139a494353e935c260f46af357?page=20
+  retrievedAt: '2026-12-13'
+  fields:
+  - date
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - home.halfTimeScore
+  - away.halfTimeScore
+  - events
+  - externalReports
+  note: 'Lest i faksimile av Sunnmørsposten 22.2.1995 s. 21 hos Nasjonalbiblioteket 13. desember 2026. Treningskamp på grusbanen på Nørve tirsdag 21. februar, 4–0 ved pause. AaFKs mål: Erling Ytterland 2, Rune Sunde 2, Roy Magne Sunde, Ola Engvik, Arnt Vidar Fiskerstrand, Pål Stadsnes og Kristian Klausen. Spjelkavik scoret tre, ett av dem på straffe; skytterne står ikke i avisen. Minuttene står ikke. Ingen avistekst er lagret.'
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []

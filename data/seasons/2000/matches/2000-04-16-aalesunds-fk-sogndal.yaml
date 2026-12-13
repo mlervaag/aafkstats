@@ -1,0 +1,69 @@
+id: 2000-04-16-aalesunds-fk-sogndal
+date: '2000-04-16'
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 2000
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: sogndal
+  score: 5
+  halfTimeScore: 3
+neutralVenue: true
+referee: Sindre Eikrem
+events:
+- minute: 4
+  type: goal
+  team: away
+  player: Julian Johnsson
+- minute: 7
+  type: goal
+  team: away
+  player: Kristian Ystaas
+- minute: 40
+  type: goal
+  team: away
+  player: Alexander Ødegaard
+- minute: 50
+  type: penalty_goal
+  team: away
+  player: Asle Hillestad
+- minute: 63
+  type: goal
+  team: home
+  player: Erling Ytterland
+- minute: 80
+  type: goal
+  team: away
+  player: Roar Fredriksen
+externalReports:
+- publisher: Sunnmørsposten
+  url: https://www.nb.no/items/bdae7fe8edd809e8b6999edb4a0b49ac?page=19
+  date: '2000-04-17'
+providers:
+- providerId: nasjonalbiblioteket
+  url: https://www.nb.no/items/bdae7fe8edd809e8b6999edb4a0b49ac?page=19
+  retrievedAt: '2026-12-13'
+  fields:
+  - date
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - home.halfTimeScore
+  - away.halfTimeScore
+  - referee
+  - events
+  - externalReports
+  note: Lest i faksimile av Sunnmørsposten 17.4.2000 s. 20 hos Nasjonalbiblioteket 13. desember 2026. Den siste treningskampen før seriestart, på Åheim stadion; referatet kaller den «gårsdagens kamp», altså søndag 16. april. Dommer Sindre Eikrem, Mauseidvåg og Solevåg. Ingen avistekst er lagret.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
