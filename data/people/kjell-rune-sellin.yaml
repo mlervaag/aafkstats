@@ -1,9 +1,12 @@
 id: kjell-rune-sellin
 name: Kjell Rune Sellin
+birthDate: "1989-06-01"
 names: []
 nationality: Norge
 position: angrep
-squadNumbers: []
+squadNumbers:
+  - {"season": 2011, "number": 19}
+  - {"season": 2012, "number": 19}
 coachSpells: []
 roles: []
 providers:
@@ -15,6 +18,8 @@ providers:
       - position
       - nationality
     note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll, ikke kopiert som biografi.
-sources: []
+sources:
+  - {"sourceId": "footballsquads-aalesund-2011", "fields": ["birthDate", "squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2012", "fields": ["squadNumbers"]}
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.

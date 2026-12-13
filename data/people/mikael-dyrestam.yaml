@@ -1,11 +1,19 @@
 id: mikael-dyrestam
 name: Mikael Dyrestam
+birthDate: "1991-12-10"
 names: []
 position: forsvar
-squadNumbers: []
+squadNumbers:
+  - {"season": 2014, "number": 6}
+  - {"season": 2015, "number": 6}
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Mikael_Dyrestam
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
   - providerId: fotmob
     url: https://www.fotmob.com/players/173030/mikael-dyrestam
     retrievedAt: 2026-08-12
@@ -13,7 +21,9 @@ providers:
       - name
       - position
     note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll, ikke kopiert som biografi.
-sources: []
+sources:
+  - {"sourceId": "footballsquads-aalesund-2014", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2015", "fields": ["squadNumbers"]}
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 transfers:

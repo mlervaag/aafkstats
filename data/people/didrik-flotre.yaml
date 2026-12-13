@@ -1,11 +1,16 @@
 id: didrik-flotre
 name: Didrik Fløtre
+birthDate: "1991-12-31"
 names:
   - Didrik K. Fløtre
 nationality: Norge
 position: angrep
 wikidata: Q3433067
-squadNumbers: []
+squadNumbers:
+  - {"season": 2009, "number": 30}
+  - {"season": 2010, "number": 20}
+  - {"season": 2011, "number": 20}
+  - {"season": 2012, "number": 20}
 coachSpells: []
 roles: []
 providers:
@@ -23,6 +28,10 @@ providers:
     fields:
       - wikidata
     note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
-sources: []
+sources:
+  - {"sourceId": "footballsquads-aalesund-2009", "fields": ["birthDate", "squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2010", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2011", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2012", "fields": ["squadNumbers"]}
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.

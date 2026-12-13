@@ -1,5 +1,6 @@
 id: marlon-mateus-da-silva
 name: Marlon Mateus da Silva
+birthDate: "1994-03-24"
 names:
   - Marlinho
 nationality: Brasil
@@ -10,6 +11,7 @@ squadNumbers:
     number: 15
   - season: 2017
     number: 15
+  - {"season": 2015, "number": 15}
 coachSpells: []
 providers:
   - providerId: wikipedia
@@ -97,3 +99,5 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Brasilianer til KIL (Kongsvinger IL Toppfotball, 2018-02-09)
       http://www.kil.no/nyheter/brasilianer-til-kil"
+sources:
+  - {"sourceId": "footballsquads-aalesund-2015", "fields": ["birthDate", "squadNumbers"]}

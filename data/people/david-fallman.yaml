@@ -1,5 +1,7 @@
 id: david-fallman
 name: David Fällman
+birthDate: "1990-02-04"
+birthPlace: "Stockholm, Sverige"
 names: []
 nationality: Sverige
 position: forsvar
@@ -12,6 +14,12 @@ squadNumbers:
     number: 5
 coachSpells: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/David_Fällman
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: wikipedia
     url: https://no.wikipedia.org/w/index.php?title=Aalesunds%20Fotballklubb&oldid=24140572
     retrievedAt: 2023-12-21

@@ -1,5 +1,6 @@
 id: diego-silva
 name: Diego Silva
+birthDate: "1985-01-24"
 names:
   - Diego Pelicles da Silva
 wikidata: Q3707224
@@ -14,3 +15,13 @@ note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnm
 reportedTotals:
   - { metric: appearances, value: 71, scope: eliteserien, from: 2003, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }] }
   - { metric: goals, value: 15, scope: eliteserien, from: 2003, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }] }
+squadNumbers:
+  - {"season": 2007, "number": 25}
+  - {"season": 2008, "number": 25}
+  - {"season": 2009, "number": 25}
+  - {"season": 2010, "number": 25}
+sources:
+  - {"sourceId": "footballsquads-aalesund-2007", "fields": ["birthDate", "squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2008", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2009", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2010", "fields": ["squadNumbers"]}

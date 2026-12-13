@@ -1,7 +1,15 @@
 id: johan-arneng
 name: Johan Arneng
+birthDate: "1979-06-14"
+birthPlace: "Uddevalla, Sverige"
 wikidata: Q1372938
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Johan_Arneng
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: wikidata
     url: https://www.wikidata.org/wiki/Q1372938
     retrievedAt: 2026-12-08
@@ -11,3 +19,11 @@ providers:
 note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 reportedTotals:
   - { metric: appearances, value: 75, scope: eliteserien, from: 2003, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }] }
+squadNumbers:
+  - {"season": 2008, "number": 10}
+  - {"season": 2009, "number": 10}
+  - {"season": 2010, "number": 10}
+sources:
+  - {"sourceId": "footballsquads-aalesund-2008", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2009", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2010", "fields": ["squadNumbers"]}

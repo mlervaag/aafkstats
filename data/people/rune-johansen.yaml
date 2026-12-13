@@ -1,5 +1,6 @@
 id: rune-johansen
 name: Rune Johansen
+birthDate: "1978-04-01"
 names:
   - Rune Berger
 wikidata: Q3942714
@@ -11,3 +12,9 @@ providers:
       - wikidata
     note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
 note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+squadNumbers:
+  - {"season": 2003, "number": 13}
+  - {"season": 2005, "number": 13}
+sources:
+  - {"sourceId": "footballsquads-aalesund-2003", "fields": ["birthDate", "squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2005", "fields": ["squadNumbers"]}

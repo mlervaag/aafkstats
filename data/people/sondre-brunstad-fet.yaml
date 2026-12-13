@@ -17,6 +17,8 @@ squadNumbers:
     number: 17
   - season: 2020
     number: 17
+  - {"season": 2014, "number": 40}
+  - {"season": 2015, "number": 40}
 coachSpells: []
 providers:
   - providerId: wikipedia
@@ -103,3 +105,6 @@ opponentSpells:
         fields:
           - opponentSpells
         note: Klubb og årstall fra karriereoversikten i artikkelen.
+sources:
+  - {"sourceId": "footballsquads-aalesund-2014", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2015", "fields": ["squadNumbers"]}
