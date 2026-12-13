@@ -64,3 +64,14 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Lansing klar for KBK (Kristiansund BK, 2024-01-12)
       https://www.kristiansundbk.no/nyheter/lansing-klar-for-kbk"
+opponentSpells:
+  - clubId: kristiansund
+    from: 2024
+    to: 2026
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Michael_Lansing&oldid=24798268
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

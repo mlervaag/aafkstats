@@ -125,3 +125,14 @@ transfers:
       han-opp_sto7980526/story.shtml"
 reportedTotals:
   - { metric: appearances, value: 121, scope: eliteserien, from: 2003, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }] }
+opponentSpells:
+  - clubId: sk-brann
+    from: 2017
+    to: 2018
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Peter_Orry_Larsen&oldid=21020060
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

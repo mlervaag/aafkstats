@@ -77,3 +77,14 @@ transfers:
         note: Trace Murray til Hødd
     note: "Kilden fotnoten peker på: Trace Murray til Hødd (Aalesunds FK, 2024-03-21)
       https://www.aafk.no/nyheter/trace-murray-til-hodd"
+opponentSpells:
+  - clubId: hodd
+    from: 2024
+    to: 2026
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Trace_Akino_Murray&oldid=24826160
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

@@ -16,6 +16,62 @@ away:
   clubId: hamarkameratene
   score: 2
   halfTimeScore: 1
+extraTime:
+  home: 0
+  away: 0
+penaltyShootout:
+  home: 6
+  away: 5
+  kicks:
+    - team: home
+      player: Håkon Butli Hammer
+      outcome: missed
+    - team: away
+      player: Luc Mares
+      outcome: scored
+    - team: home
+      player: Frederik Heiselberg
+      outcome: missed
+    - team: away
+      player: Pål Alexander Kirkevold
+      outcome: missed
+    - team: home
+      player: Henrik Melland
+      outcome: scored
+    - team: away
+      player: Julian Bakkeli Gonstad
+      outcome: scored
+    - team: home
+      player: Marius Andresen
+      outcome: scored
+    - team: away
+      player: Brynjar Ingi Bjarnason
+      outcome: missed
+    - team: home
+      player: Claudio Braga
+      outcome: scored
+    - team: away
+      player: Gard Simenstad
+      outcome: scored
+    - team: home
+      player: Kristoffer Nessø
+      outcome: scored
+    - team: away
+      player: Vidar Ari Jonsson
+      outcome: scored
+    - team: home
+      player: Kristian Hemmingsen Lonebu
+      outcome: scored
+    - team: away
+      player: Alwande Roaldsøy
+      outcome: scored
+    - team: home
+      player: David Snær Johannsson
+      outcome: scored
+    - team: away
+      player: Tore André Sørås
+      outcome: missed
+      note: Bommet avgjorde konkurransen.
 venueId: color-line-stadion
 neutralVenue: false
 attendance: 1923
@@ -192,6 +248,19 @@ providers:
     fields:
       - referee
     note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt.
+  - providerId: fotmob
+    url: https://www.fotmob.com/matches/aalesund-vs-hamarkameratene/2cjt0y#4787659
+    retrievedAt: 2026-12-13
+    fields:
+      - extraTime
+      - penaltyShootout
+    note: FotMob fører kampen som 2–2 etter ekstraomganger og 6–5 på straffer, med innbytter i 104. og 110. minutt. Arkivet manglet ekstraomgangene og straffesparkkonkurransen.
+  - providerId: fotmob
+    url: https://www.fotmob.com/matches/aalesund-vs-hamarkameratene/2cjt0y#4787659
+    retrievedAt: 2026-12-13
+    fields:
+      - penaltyShootout.kicks
+    note: Skytterne i rekkefølge fra FotMobs liste over straffesparkkonkurransen, lest i nettleser. Kilden skiller ikke mellom redning og bom, så spark uten mål er ført som missed.
 confidence: probable
 conflicts: []
 tags: []

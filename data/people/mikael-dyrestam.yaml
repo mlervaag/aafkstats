@@ -56,3 +56,14 @@ transfers:
     note: "Kilden fotnoten peker på: Sjekk listen: Alle disse eliteseriespillerne kan hentes gratis
       (Romsdals Budstikke, 2016-01-07)
       http://www.rbnett.no/100Sport/fotball/eliteserien/article667903.snd"
+opponentSpells:
+  - clubId: sarpsborg-08
+    from: 2020
+    to: 2021
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Mikael_Dyrestam&oldid=24805447
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

@@ -91,3 +91,24 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Barmen signerer for Åsane Fotball (Åsane, 2024-01-25)
       https://www.asanefotball.no/nyheter/barmen-signerer-for-asane-fotball"
+opponentSpells:
+  - clubId: sk-brann
+    from: 2011
+    to: 2021
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Kristoffer_Barmen&oldid=25057507
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: asane
+    from: 2023
+    to: 2026
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Kristoffer_Barmen&oldid=25057507
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

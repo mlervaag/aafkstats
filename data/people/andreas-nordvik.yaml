@@ -38,3 +38,34 @@ transfers:
         note: Lest fra «List of Norwegian football transfers winter 2013–14». Wikipedia er registeret, ikke
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Troppen er komplett http://www.sa.no/sport/article7264124.ece"
+opponentSpells:
+  - clubId: rosenborg-bk
+    from: 2006
+    to: 2010
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Andreas_Nordvik&oldid=25743622
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: valerenga
+    from: 2010
+    to: 2013
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Andreas_Nordvik&oldid=25743622
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: sarpsborg-08
+    from: 2014
+    to: 2016
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Andreas_Nordvik&oldid=25743622
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

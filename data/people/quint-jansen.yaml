@@ -67,3 +67,24 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Nederlandske Quint Jansen klar for SF
       https://www.sandefjordfotball.no/nyheter/nederlandske-quint-jansen-klar-for-sf"
+opponentSpells:
+  - clubId: mjondalen
+    from: 2017
+    to: 2020
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Quint_Jansen&oldid=24814765
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: sandefjord
+    from: 2022
+    to: 2022
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Quint_Jansen&oldid=24814765
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

@@ -56,3 +56,24 @@ transfers:
       http://www.nettavisen.no/sport/fotball/article3442320.ece"
 reportedTotals:
   - { metric: appearances, value: 84, scope: eliteserien, from: 2003, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }] }
+opponentSpells:
+  - clubId: stabaek
+    from: 2012
+    to: 2015
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Ville_Jalasto&oldid=24814027
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: kongsvinger
+    from: 2019
+    to: 2020
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Ville_Jalasto&oldid=24814027
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

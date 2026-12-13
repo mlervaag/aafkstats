@@ -15,3 +15,24 @@ note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnm
 reportedTotals:
   - { metric: goals, value: 42, scope: all_matches, from: 1965, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }] }
   - { metric: appearances, value: 41, scope: eliteserien, from: 2003, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }] }
+opponentSpells:
+  - clubId: clausenengen
+    from: 1998
+    to: 2000
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Eirik_Hoseth&oldid=25235481
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: hodd
+    from: 2006
+    to: 2008
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Eirik_Hoseth&oldid=25235481
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

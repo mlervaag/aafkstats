@@ -21,6 +21,45 @@ extraTime:
 penaltyShootout:
   home: 5
   away: 6
+  kicks:
+    - team: away
+      player: Trond Fredriksen
+      outcome: scored
+    - team: home
+      player: Roy Wassberg
+      outcome: scored
+    - team: away
+      player: Frode Fagermo
+      outcome: scored
+    - team: home
+      player: Petter Furuseth Olsen
+      outcome: scored
+    - team: away
+      player: Jonny Hansen
+      outcome: scored
+    - team: home
+      player: Martin Knudsen
+      outcome: scored
+    - team: away
+      player: Nils Ottar Sandø
+      outcome: scored
+    - team: home
+      player: Alonso Solis
+      outcome: scored
+    - team: away
+      player: Frank Mathiesen
+      outcome: scored
+      note: Keeperen tok selv et spark.
+    - team: home
+      player: Tommy Knarvik
+      outcome: scored
+    - team: away
+      player: Bjørn Erik Melland
+      outcome: scored
+    - team: home
+      player: Joachim Walltin
+      outcome: saved
+      note: Reddet av Frank Mathiesen.
 venueId: brann-stadion
 neutralVenue: false
 attendance: 2661
@@ -137,6 +176,12 @@ providers:
     fields:
       - events
     note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9e4c730e5fd1fcd98bb79f30fa6c3208?page=14
+    retrievedAt: 2026-12-13
+    fields:
+      - penaltyShootout.kicks
+    note: Skytterne i rekkefølge fra kampfakta i Bergens Tidende 9. august 2002, side 15, lest i faksimile. Bergens Tidende skriver «Frank Mathisen» og at Walltin «misset»; Sunnmørsposten samme dag, side 18, skriver at Mathiesen reddet Walltins straffe, at alle seks AaFK-skytterne scoret og at Melland sendte AaFK opp i 6–5.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "96"

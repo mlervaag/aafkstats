@@ -77,3 +77,24 @@ transfers:
         note: Henter Gregersen på lån fra Sarpsborg 08
     note: "Kilden fotnoten peker på: Henter Gregersen på lån fra Sarpsborg 08 (Aalesunds FK, 2025-04-27)
       https://www.aafk.no/nyheter/henter-gregersen-pa-lan-fra-sarpsborg-08"
+opponentSpells:
+  - clubId: start
+    from: 2022
+    to: 2024
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Jesper_Gregersen&oldid=25743433
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: bryne
+    from: 2025
+    to: 2025
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Jesper_Gregersen&oldid=25743433
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

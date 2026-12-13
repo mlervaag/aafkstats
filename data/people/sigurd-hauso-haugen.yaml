@@ -77,3 +77,24 @@ transfers:
         note: En avtale vi ikke kunne si nei til
     note: "Kilden fotnoten peker på: En avtale vi ikke kunne si nei til (Aalesunds FK, 2022-07-07)
       https://www.aafk.no/nyheter/en-avtale-vi-ikke-kunne-si-nei-til"
+opponentSpells:
+  - clubId: odds-ballklubb
+    from: 2016
+    to: 2018
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Sigurd_Haugen&oldid=25833249
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: sogndal
+    from: 2018
+    to: 2019
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Sigurd_Haugen&oldid=25833249
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

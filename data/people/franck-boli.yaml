@@ -74,3 +74,24 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Sjekk hvem som er tilbake! (Stabæk Fotball, 2016-12-08)
       http://www.stabak.no/news/article/pew7p6b2cb7611ezpnl7mkq0c/title/se-han-er-tilbake"
+opponentSpells:
+  - clubId: stabaek
+    from: 2012
+    to: 2015
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Franck_Boli&oldid=25294720
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
+  - clubId: stabaek
+    from: 2017
+    to: 2019
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Franck_Boli&oldid=25294720
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.

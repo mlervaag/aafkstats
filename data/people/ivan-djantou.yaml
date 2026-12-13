@@ -45,3 +45,14 @@ transfers:
         note: Ivan Djantou klar for AaFK!
     note: "Kilden fotnoten peker på: Ivan Djantou klar for AaFK! (Aalesunds FK, 2026-01-12)
       https://www.aafk.no/nyheter/ivan-djantou-klar-for-aafk"
+opponentSpells:
+  - clubId: odds-ballklubb
+    from: 2025
+    to: 2025
+    providers:
+      - providerId: wikipedia
+        url: https://no.wikipedia.org/w/index.php?title=Ivan_Djantou&oldid=25987658
+        retrievedAt: 2026-12-13
+        fields:
+          - opponentSpells
+        note: Klubb og årstall fra karriereoversikten i artikkelen.
