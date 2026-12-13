@@ -60,12 +60,12 @@ export default function HomeVenuesPage() {
     <article>
       <header className={`page-header ${styles.header}`}>
         <div>
-          <p className="eyebrow">Der klubben har spilt</p>
+          <p className="eyebrow">Klubben</p>
           <h1>Hjemmebaner</h1>
           <p className={styles.lead}>
             Banene klubben har spilt hjemmekampene sine på, med periodene de var hjemmebane,
-            hvilket dekke de hadde, og hva som har skjedd der. Alt er kildeført, og det
-            arkivet ikke har belegg for, står ikke her.
+            hvilket dekke de hadde, og hva som har skjedd der. Bare opplysninger med kilde
+            er tatt med.
           </p>
         </div>
         <div className={styles.coverage}>

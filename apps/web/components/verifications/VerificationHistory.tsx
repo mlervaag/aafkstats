@@ -45,7 +45,7 @@ export function VerificationHistory({ cases }: { cases: VerificationCaseView[] }
     <section className={styles.history} aria-labelledby="verification-history-title">
       <header className={styles.heading}>
         <div>
-          <p className="eyebrow">Fra funn til arkiv</p>
+          
           <h2 id="verification-history-title">Se hva andre har kontrollert</h2>
         </div>
         <p>

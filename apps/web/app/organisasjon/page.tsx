@@ -141,7 +141,7 @@ export default function OrganizationPage() {
     <article>
       <header className={`page-header ${styles.header}`}>
         <div>
-          <p className="eyebrow">Klubben utenfor banen</p>
+          <p className="eyebrow">Klubben</p>
           <h1>Organisasjon</h1>
           <p className={styles.lead}>
             Følg klubbens øverste ledere, se hvem som drev og utviklet klubben, eller gå til
@@ -173,7 +173,7 @@ export default function OrganizationPage() {
 
       <section className={styles.introGrid} id="ledere">
         <div>
-          <p className="eyebrow">Historisk ledelse</p>
+          
           <h2>Klubbens øverste ledere</h2>
           <p>Formenn og styreledere, år for år, fra jubileumsskrifter og klubbens egne historiske oversikter.</p>
         </div>
@@ -189,7 +189,7 @@ export default function OrganizationPage() {
 
       {board.length > 0 ? (
         <section className={styles.sportSection} id="styreverv">
-          <p className="eyebrow">Hovedstyret over tid</p>
+          
           <h2>Øvrige styreverv</h2>
           <p className={styles.sectionLead}>Nestformenn, styremedlemmer, sekretærer, kasserere og varamedlemmer som er navngitt i kildene.</p>
           <details className={styles.roleDisclosure}>
@@ -201,7 +201,7 @@ export default function OrganizationPage() {
 
       {snapshots.length > 0 ? (
         <section className={styles.sportSection} id="organisasjonsbilder">
-          <p className="eyebrow">Dokumenterte øyeblikk</p>
+          
           <h2>Organisasjonsbilder</h2>
           <p className={styles.sectionLead}>Disse kildene viser hvem som hadde en rolle på én bestemt dato. Datoen er ikke tolket som når arbeidsforholdet startet eller sluttet.</p>
           <SnapshotList snapshots={snapshots} sourceTitles={sourceTitles} />
@@ -210,13 +210,13 @@ export default function OrganizationPage() {
 
       <div className={styles.columns}>
         <section id="drift">
-          <p className="eyebrow">Klubben i arbeid</p>
+          
           <h2>Drift, anlegg og utvikling</h2>
           <p className={styles.sectionLead}>Administrasjon, økonomi, arrangement, arkivarbeid og tidsavgrensede prosjekter.</p>
           {administration.length > 0 ? <details className={styles.roleDisclosure}><summary>Vis {administration.length} kildeførte verv</summary><RoleList roles={administration} sourceTitles={sourceTitles} /></details> : <p className="muted">Ingen roller registrert ennå.</p>}
         </section>
         <section id="sportslig">
-          <p className="eyebrow">Laget rundt laget</p>
+          
           <h2>Trenere og sportslig apparat</h2>
           <p className={styles.sectionLead}>Trenere, oppmenn, sportslig ledelse, utviklingsroller og støtteapparat.</p>
           {sporting.length > 0 ? <details className={styles.roleDisclosure}><summary>Vis {sporting.length} kildeførte verv</summary><RoleList roles={sporting} sourceTitles={sourceTitles} /></details> : <p className="muted">Ingen roller registrert ennå.</p>}
@@ -233,7 +233,7 @@ export default function OrganizationPage() {
           </section>
         ) : <section />}
         <section id="heder">
-          <p className="eyebrow">Klubbens heder</p>
+          
           <h2>Heder og utmerkelser</h2>
           <p className={styles.sectionLead}>Æresmedlemskap, merker, statuetter og andre dokumenterte utmerkelser.</p>
           {honorary.length > 0 ? <details className={styles.roleDisclosure}><summary>Vis {honorary.length} utmerkelser</summary><RoleList roles={honorary} sourceTitles={sourceTitles} /></details> : <p className="muted">Ingen roller registrert ennå.</p>}
@@ -241,7 +241,7 @@ export default function OrganizationPage() {
       </div>
 
       <aside className={styles.pilotNote}>
-        <div><p className="eyebrow">Kildekritisk arkiv</p><h2>Fra dokument til struktur</h2></div>
+        <div><h2>Om kildene</h2></div>
         <p>
           Oversikten kombinerer jubileumsskrifter med AaFKs egne historiske sider.
           Roller og årstall lagres som fakta med kilde, mens den opprinnelige brødteksten

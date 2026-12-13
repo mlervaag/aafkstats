@@ -125,9 +125,8 @@ export function Carousel() {
       onBlur={handleBlur}
     >
       <header className="carousel-heading">
-        <p className="eyebrow">Fra arkivet</p>
         <h2 id="kraamyra-carousel-title">Kråmyra gjennom tidene</h2>
-        <p>Fra vinterbakke til fullsatte tribuner – seks glimt fra AaFKs gamle hjemmebane.</p>
+        <p>Seks bilder fra AaFKs gamle hjemmebane, fra før banen ble anlagt til 2003.</p>
       </header>
 
       <div

@@ -57,9 +57,9 @@ export function MissingOverviewContent() {
         <p className="eyebrow">Arkivets arbeidskø</p>
         <h1>Hva mangler i AaFK-arkivet?</h1>
         <p className="lede">
-          Arkivet vet allerede hvor kunnskapen er tynn. Her samles de tydeligste
-          hullene og uenighetene, slik at en kilde, et programblad eller et minne
-          kan finne veien til riktig sted.
+          Kjente hull og uenigheter i arkivet, sortert etter hva som mangler. Har du en
+          kilde, et programblad eller et minne som kan fylle et av dem, kan du melde det
+          fra saken det gjelder.
         </p>
       </header>
 

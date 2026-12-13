@@ -924,9 +924,9 @@ footer {
 
 main.wrap { padding-top: clamp(2.5rem, 6vw, 4.5rem); }
 
-/* Kicker over overskriften. En kort aksentstrek foran teksten i stedet for
-   sperrede oransje versaler: samme funksjon, men den skriker ikke, og oransje
-   blir liggende som en tråd gjennom siden framfor som et varselskilt. */
+/* Liten etikett over overskriften. Den brukes bare der den sier noe overskriften
+   ikke sier selv: hvilken del av arkivet siden hører til, et antall eller en dato.
+   Ingen pyntestrek foran: etiketten skal leses, ikke dekorere. */
 .eyebrow {
   display: flex;
   align-items: center;
@@ -938,19 +938,12 @@ main.wrap { padding-top: clamp(2.5rem, 6vw, 4.5rem); }
   letter-spacing: 0;
   text-transform: none;
 }
-.eyebrow::before {
-  content: "";
-  flex: none;
-  width: 1.5rem;
-  height: 1px;
-  background: var(--accent);
-}
 .lede {
   max-width: 44rem;
   margin: 0;
   color: var(--text);
   opacity: 0.85;
-  font-size: clamp(1.15rem, 2.2vw, 1.35rem);
+  font-size: clamp(1.05rem, 1.6vw, 1.2rem);
   line-height: 1.6;
 }
 .breadcrumb {
@@ -969,7 +962,7 @@ main.wrap { padding-top: clamp(2.5rem, 6vw, 4.5rem); }
 /* Ingressoverskriften er stor fordi den er sidens tittel, ikke fordi den skal
    fylle skjermen. Tallet i den er poenget — over ~3,5rem slutter den å lese som
    en setning og begynner å lese som et banner. */
-.hero h1 { max-width: 20ch; font-size: clamp(2.1rem, 4.6vw, 3.4rem); letter-spacing: -0.02em; }
+.hero h1 { max-width: 24ch; }
 .hero-stats {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -1018,7 +1011,6 @@ a.next-match:hover { border-color: var(--accent); background: var(--surface-2); 
 .ask h2 { font-size: clamp(1.4rem, 2.8vw, 1.9rem); }
 .ask > .muted { color: #bdcad4; }
 .ask .eyebrow { color: #c3d0da; }
-.ask .eyebrow::before { background: #ff8a45; }
 .ask .suggestion { color: #d8e0e6; border-color: #496177; }
 .ask .suggestion:hover { color: #fff; border-color: #ff8a45; }
 .ask .answer, .ask .live-results { color: var(--text); }
@@ -1078,7 +1070,7 @@ a.next-match:hover { border-color: var(--accent); background: var(--surface-2); 
 .scope-note .notice { margin-top: 1.5rem; }
 
 .page-intro { max-width: 52rem; margin-bottom: clamp(2rem, 5vw, 3.5rem); }
-.page-intro h1 { font-size: clamp(2rem, 4.2vw, 3.1rem); letter-spacing: -0.02em; }
+
 .page-intro.compact { margin-bottom: 2rem; }
 .page-intro.compact h1 { font-size: clamp(1.8rem, 3.4vw, 2.5rem); }
 .season-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }

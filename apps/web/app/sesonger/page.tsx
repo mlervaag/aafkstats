@@ -35,7 +35,6 @@ export default function SeasonsPage() {
         })}
       />
       <header className="page-intro">
-        <p className="eyebrow">Sesong for sesong</p>
         <h1>Sesonger</h1>
         <p className="lede">
           {register.years} år med kamper, fra {register.first} til {register.last}.

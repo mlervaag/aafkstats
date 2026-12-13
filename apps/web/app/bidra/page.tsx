@@ -26,7 +26,6 @@ export default function ContributePage() {
   return (
     <>
       <header className="page-intro">
-        <p className="eyebrow">Åpent arkiv</p>
         <h1>Hva vil du bidra med?</h1>
         <p className="lede">
           Du trenger ingen konto. Del et minne, rett en feil eller fyll et hull rett fra

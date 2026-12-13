@@ -473,7 +473,7 @@ export function VerificationExperience({ cases, startCaseId }: { cases: Verifica
     <div className={styles.experience}>
       <header className={styles.hero}>
         <div>
-          <p className="eyebrow">Hjelp arkivet — ett svar om gangen</p>
+          <p className="eyebrow">Kontroller en sak</p>
           <h1>Kan du kontrollere dette?</h1>
           <p>Undersøk én konkret kildeoppgave. Noen saker har JA/NEI, mens avisresearch ber deg velge riktig kamp, dato eller kildepåstand.</p>
         </div>
@@ -683,8 +683,7 @@ export function VerificationExperience({ cases, startCaseId }: { cases: Verifica
 
       <section className={styles.completeOverview} aria-labelledby="complete-overview-title">
         <div>
-          <p className="eyebrow">Arkivets komplette arbeidskø</p>
-          <h2 id="complete-overview-title">Dette er den enkle inngangen. Resten er fortsatt her.</h2>
+          <h2 id="complete-overview-title">Hele mangellista</h2>
         </div>
         <div>
           <p>

@@ -83,14 +83,14 @@ export default function Home() {
       <section className="hero">
         <div>
           <p className="eyebrow">Uoffisielt historisk arkiv</p>
-          <h1>{count(totals.matches)} kampoppføringer.<br />Ett sted å lete.</h1>
+          <h1>Aalesunds Fotballklubbs kamphistorie</h1>
           {/* «Serie og cup» sto her mens arkivet også hadde europacup og
               treningskamper. Setningen leses av hver besøkende og var det siste
               stedet dekningen fortsatt ble påstått for hånd. */}
           <p className="lede">
-            Søk etter kamper og personer, eller still et spørsmål med dine egne ord.
-            Arkivet dekker foreløpig {coveredCompetitions()} fra{" "}
-            {totals.first?.slice(0, 4) ?? "-"} til {totals.last?.slice(0, 4) ?? "-"}.
+            Kamper, sesonger, spillere og kilder fra {totals.first?.slice(0, 4) ?? "-"} til{" "}
+            {totals.last?.slice(0, 4) ?? "-"}. Arkivet dekker foreløpig {coveredCompetitions()}.
+            Søk etter kamper og personer, eller still et spørsmål med egne ord.
           </p>
         </div>
         {/* Tallene har vært fire stykker der det fjerde bare gjentok årstallet fra
@@ -104,7 +104,7 @@ export default function Home() {
             <div><dt>År</dt><dd>{totals.seasons}</dd></div>
             <div><dt>Motstandere</dt><dd>{totals.opponents}</dd></div>
           </dl>
-          {/* Overskriften teller alt som er registrert, dekningsnotisen lenger
+          {/* «Registrert» teller alt som er registrert, dekningsnotisen lenger
               nede teller bare det som er spilt. To tall om det samme uten noe
               som binder dem sammen leses som en feil. Her står forskjellen. */}
           {(totals.upcoming > 0 || totals.otherStatus > 0) && (
@@ -124,13 +124,12 @@ export default function Home() {
           <div className="section-heading">
             {/* Lista sorterer på kampdato, ikke på når raden kom inn i arkivet.
                 «Sist registrert» lovet det motsatte. */}
-            <div><p className="eyebrow">Siste resultater</p><h2>Siste kamper</h2></div>
+            <div><h2>Siste kamper</h2></div>
             <a href="/sesonger">Alle sesonger →</a>
           </div>
           <MatchList matches={recent} />
         </div>
         <aside className="explore-panel">
-          <p className="eyebrow">Utforsk</p>
           <h2>Gå rett i arkivet</h2>
           <a href="/sesonger"><strong>Sesonger</strong><span>Resultater og alle kamper, år for år</span></a>
           <a href="/motstandere"><strong>Motstandere</strong><span>Innbyrdes statistikk gjennom historien</span></a>
@@ -152,13 +151,11 @@ export default function Home() {
       <section className="public-access content-section" aria-labelledby="public-access-title">
         <div className="section-heading">
           <div>
-            <p className="eyebrow">Hele folkets arkiv</p>
-            <h2 id="public-access-title">Utforsk, spør og bidra</h2>
+            <h2 id="public-access-title">Bruk arkivet</h2>
           </div>
         </div>
         <p className="prose public-access-intro">
-          Finn historien på din måte, eller hjelp oss å gjøre den mer komplett. Alt er
-          gratis, og du trenger ingen konto.
+          Alt i arkivet er gratis å bruke og krever ingen konto.
         </p>
         <div className="public-access-grid">
           <a className="public-access-card" href="/sesonger">
@@ -189,8 +186,7 @@ export default function Home() {
           notisen lå som en boks inni en tekst som allerede sa det samme. */}
       <section className="scope-note">
         <div>
-          <p className="eyebrow">Arkivstatus</p>
-          <h2>God bredde, ulik detaljgrad</h2>
+          <h2>Hva arkivet dekker</h2>
         </div>
         <div className="prose">
           <p>

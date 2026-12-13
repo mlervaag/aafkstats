@@ -34,7 +34,7 @@ interface Check {
 const checks: Check[] = [
   {
     page: "index",
-    must: ["AaFK-arkivet", "Spør arkivet", "kamper", "Utforsk, spør og bidra", "gratis"],
+    must: ["AaFK-arkivet", "Spør arkivet", "kamper", "Bruk arkivet", "gratis"],
   },
   {
     page: "data",
@@ -65,7 +65,7 @@ const checks: Check[] = [
   },
   {
     page: "personer",
-    must: ["Menneskene i arkivet", "Søk etter navn, rolle eller nasjonalitet", "Hjemmebaner"],
+    must: ["Personer", "Søk etter navn, rolle eller nasjonalitet", "Hjemmebaner"],
   },
   {
     page: "personer/jan-jonsson",
@@ -93,7 +93,7 @@ const checks: Check[] = [
     // Sida finnes bare fordi banedataene lå ubrukt i arkivet: perioder,
     // dekkehistorikk, publikumsrekord og milepæler uten noe sted å stå.
     must: [
-      "Der klubben har spilt", "Kråmyra stadion", "Publikumsrekord", "Milepæler", "1977",
+      "Hjemmebaner", "Kråmyra stadion", "Publikumsrekord", "Milepæler", "1977",
       // Banen er stedet hendelsen skjedde, og skal vise de kildeførte funnene
       // om seg selv i stedet for å la dem stå bare på personen eller sesongen.
       "Historiske observasjoner", "Rekordoppmøte på Kråmyra mot Molde",
@@ -101,7 +101,7 @@ const checks: Check[] = [
   },
   {
     page: "organisasjon",
-    must: ["Klubben utenfor banen", "Klubbens øverste ledere", "Trenere og sportslig apparat", "Fra dokument til struktur"],
+    must: ["Organisasjon", "Klubbens øverste ledere", "Trenere og sportslig apparat", "Om kildene"],
   },
   {
     page: "mangler",
@@ -114,7 +114,7 @@ const checks: Check[] = [
   {
     page: "utviklere",
     must: [
-      "Bygg med AaFK-arkivet", "Gratis, uten konto eller API-nøkkel", "REST API", "OpenAPI",
+      "For utviklere", "Bruk og begrensninger", "REST API", "OpenAPI",
       "canonical_match", "source_claim", "https://aafkarkivet.no/mcp",
       "AI kan hjelpe med research, men er ikke en kilde", "pending_review",
     ],

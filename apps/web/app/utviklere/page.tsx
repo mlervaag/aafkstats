@@ -20,8 +20,7 @@ export default function DevelopersPage() {
   return (
     <>
       <header className="page-intro">
-        <p className="eyebrow">Åpne grensesnitt</p>
-        <h1>Bygg med AaFK-arkivet</h1>
+        <h1>For utviklere</h1>
         <p className="lede">
           Koble AaFK-arkivet til AI-verktøyet ditt med MCP. Bygger du et nettsted,
           skript eller en app, kan du bruke det åpne REST API-et. Begge leser de samme
@@ -30,9 +29,9 @@ export default function DevelopersPage() {
       </header>
 
       <section className="notice prose">
-        <h2>Gratis, uten konto eller API-nøkkel</h2>
+        <h2>Bruk og begrensninger</h2>
         <p>
-          Grensesnittene er en del av supporterarkivet og skal være enkle å ta i bruk.
+          Grensesnittene er gratis og krever verken konto eller API-nøkkel.
           Vis hensyn med automatiserte kall: arkivet drives uten en egen API-database
           eller betalt køtjeneste, og kan begrense trafikk som belaster fellesskapet.
         </p>
@@ -60,7 +59,7 @@ export default function DevelopersPage() {
       </section>
 
       <section className="scope-note" aria-labelledby="evidence-title">
-        <div><p className="eyebrow">Viktig skille</p><h2 id="evidence-title">Hva vet arkivet?</h2></div>
+        <div><h2 id="evidence-title">Hva vet arkivet?</h2></div>
         <div className="prose">
           <p><strong><code>canonical_match</code></strong> er en kamp arkivet har identifisert og lagt inn i den kanoniske kamphistorikken.</p>
           <p><strong><code>source_claim</code></strong> er et resultat en historisk kilde oppgir, men som ennå ikke er sikkert koblet til én bestemt kamp.</p>
