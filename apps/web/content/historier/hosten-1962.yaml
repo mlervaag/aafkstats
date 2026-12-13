@@ -1,0 +1,98 @@
+slug: hosten-1962
+title: Høsten 1962 og de to største publikumskampene på Aksla
+period: September–november 1962
+date: 1962-09-05
+lede: >
+  På ni uker høsten 1962 spilte AaFK to kamper på Aksla som fortsatt er de største hjemmekampene i arkivet før
+  Color Line Stadion: 11 000 mot Brann i cupen og 12 000 mot Gjøvik/Lyn om plass i Hovedserien. Begge endte
+  med tap.
+
+blocks:
+  - type: heading
+    text: Cupen
+
+  - type: text
+    text: >
+      Ifølge Tango var AaFK i fjerde runde av cupen for første gang på elleve år. Bortekampen mot Brann endte
+      [0–0 etter ekstraomganger](/kamp/1962-09-02-sk-brann-aalesunds-fk) foran nesten 9 000, mens nesten 1 200 hørte
+      Bjørge Lillelien referere kampen over telefon i Arbeiderforeningen. Omkampen på Aksla tre dager senere ble
+      sett av 11 000. [Arne Finsnes](/personer/arne-finsnes) scoret etter fem minutter, men Brann utlignet og
+      vant [2–1](/kamp/1962-09-05-aalesunds-fk-sk-brann) på et mål av Rolf Birger Pedersen i første ekstraomgang.
+    observations: [tango-1962-brann-og-gjovik-lyn]
+
+  - type: heading
+    text: Serien og landsdelsfinalen
+
+  - type: text
+    text: >
+      I serien gikk det bedre. AaFK vant [Landsdelsserien](/sesong/1962) med 16 seire, 3 uavgjort og 2 tap, og
+      51–16 i mål. Kjell Iversen, Steinar Nedregård og Asbjørn Rutgerson delte toppscorertittelen med 13 mål,
+      ifølge quizboka. I landsdelsfinalen mot Kvik ble det [0–0 på Lerkendal](/kamp/1962-10-06-kvik-aalesunds-fk)
+      og [2–0 på Aksla](/kamp/1962-10-14-aalesunds-fk-kvik) foran 3 200. Quizboka kaller seieren klubbens eneste
+      «cupfinaleseier».
+    observations: [quiz-1962-landsdelsserien-og-toppscorerne]
+
+  - type: heading
+    text: Kvalifiseringen
+
+  - type: matches
+    caption: Kampene høsten 1962 med mest på spill
+    attendance: true
+    matchIds:
+      - 1962-09-02-sk-brann-aalesunds-fk
+      - 1962-09-05-aalesunds-fk-sk-brann
+      - 1962-10-06-kvik-aalesunds-fk
+      - 1962-10-14-aalesunds-fk-kvik
+      - 1962-10-21-gjovik-lyn-aalesunds-fk
+      - 1962-11-04-aalesunds-fk-gjovik-lyn
+
+  - type: text
+    text: >
+      Kvalifiseringen til Hovedserien mot Gjøvik/Lyn begynte med [1–1 borte](/kamp/1962-10-21-gjovik-lyn-aalesunds-fk)
+      21. oktober, med mål av [Kjell Iversen](/personer/kjell-iversen). Returkampen på Aksla 4. november ble tapt
+      [1–2](/kamp/1962-11-04-aalesunds-fk-gjovik-lyn). Finsnes scoret igjen. Medlemsbladet kalte de 12 000
+      tilskuerne ny publikumsrekord for Nord-Vestlandet. Ifølge Tango anslo banemester
+      [Øivind Haagensen](/personer/oivind-haagensen) at det var minst 15 000–16 000. Den forrige rekorden på
+      Aksla var 7 700 mot Skeid i 1953.
+    observations: [tango-1962-brann-og-gjovik-lyn, 1962-publikumsrekord-12000-aksla, 1959-publikumsutvikling-aksla]
+
+  - type: text
+    text: >
+      Trener var [Reidar Steen Jensen](/personer/reidar-steen-jensen), og den yngste på laget var 17 år gamle
+      [Einar With](/personer/einar-with), som senere ble trener i klubben. Året etter, i den nye 2. divisjon i
+      [1963](/sesong/1963), endte AaFK på 7. plass av 8 og rykket ned.
+    observations: [tango-1962-brann-og-gjovik-lyn, quiz-1962-landsdelsserien-og-toppscorerne, medlemsblad-1978-trenerens-sesong]
+
+  - type: question
+    text: Var høsten 1962 nærmere toppfotballen enn klubben skulle komme på flere tiår?
+    body: >
+      Det var én kamp unna. Etter Norgesserien 1947–48 spilte AaFK ikke på øverste nivå igjen før i 2003. Om laget ville klart seg der, kan arkivet
+      ikke si. Det tallene viser, er at byen møtte opp: ingen hjemmekamp i arkivet hadde flere tilskuere før
+      Color Line Stadion åpnet i 2005.
+
+checks:
+  - { kind: match, claim: "0–0 etter ekstraomganger på Brann stadion", match: 1962-09-02-sk-brann-aalesunds-fk, score: "0-0" }
+  - { kind: match, claim: "Omkampen på Aksla ble sett av 11 000, Brann vant 2–1", match: 1962-09-05-aalesunds-fk-sk-brann, score: "1-2", attendance: 11000 }
+  - { kind: event, claim: "Arne Finsnes scoret etter fem minutter", match: 1962-09-05-aalesunds-fk-sk-brann, personId: arne-finsnes, minute: 5 }
+  - kind: matches
+    claim: "16 seire, 3 uavgjort og 2 tap, og 51–16 i mål"
+    record: "16-3-2"
+    goals: "51-16"
+    matchIds: [1961-07-30-clausenengen-aalesunds-fk, 1961-08-13-aalesunds-fk-hodd, 1961-08-20-aalesunds-fk-skarbovik, 1961-08-27-aalesunds-fk-langevag, 1961-09-03-molde-fk-aalesunds-fk, 1961-09-10-aalesunds-fk-braatt, 1961-09-24-kfk-aalesunds-fk, 1961-10-01-aalesunds-fk-skarbovik, 1962-05-06-hodd-aalesunds-fk, 1962-05-13-aalesunds-fk-clausenengen, 1962-05-20-langevag-aalesunds-fk, 1962-05-27-aalesunds-fk-molde-fk, 1962-05-31-braatt-aalesunds-fk, 1962-06-03-aalesunds-fk-kfk, 1962-06-17-skarbovik-aalesunds-fk, 1962-07-29-aalesunds-fk-hodd, 1962-08-05-clausenengen-aalesunds-fk, 1962-08-19-aalesunds-fk-langevag, 1962-09-09-molde-fk-aalesunds-fk, 1962-09-23-aalesunds-fk-braatt, 1962-09-30-kfk-aalesunds-fk]
+  - { kind: match, claim: "0–0 på Lerkendal", match: 1962-10-06-kvik-aalesunds-fk, score: "0-0" }
+  - { kind: match, claim: "2–0 på Aksla foran 3 200", match: 1962-10-14-aalesunds-fk-kvik, score: "2-0", attendance: 3200 }
+  - { kind: match, claim: "1–1 borte 21. oktober", match: 1962-10-21-gjovik-lyn-aalesunds-fk, score: "1-1" }
+  - { kind: event, claim: "med mål av Kjell Iversen", match: 1962-10-21-gjovik-lyn-aalesunds-fk, personId: kjell-iversen, minute: 20 }
+  - { kind: match, claim: "Returkampen ble tapt 1–2 foran 12 000", match: 1962-11-04-aalesunds-fk-gjovik-lyn, score: "1-2", attendance: 12000 }
+  - { kind: scorer, claim: "Finsnes scoret igjen", personId: arne-finsnes, matchIds: [1962-11-04-aalesunds-fk-gjovik-lyn], goals: 1 }
+  - { kind: homeAttendanceRank, claim: "12 000 er den største hjemmekampen i arkivet før Color Line Stadion", match: 1962-11-04-aalesunds-fk-gjovik-lyn, before: 2005, rank: 1 }
+  - { kind: homeAttendanceRank, claim: "11 000 mot Brann er den nest største", match: 1962-09-05-aalesunds-fk-sk-brann, before: 2005, rank: 2 }
+  - { kind: tierSeasons, claim: "Etter Norgesserien 1947–48 spilte AaFK ikke på øverste nivå igjen før i 2003", tier: 1, from: 1940, to: 2003, seasons: [1948, 2003] }
+  - { kind: standing, claim: "endte AaFK på 7. plass av 8 i 1963", season: 1963, club: aalesunds-fk, position: 7 }
+
+limits:
+  - >
+    Tilskuertallene fra 1962 er runde tall fra kildene til kampene. Banemesterens anslag på 15 000–16 000
+    står bare i Tango.
+  - >
+    Arkivet har ikke tilskuertallet fra bortekampen mot Brann. «Nesten 9 000» er fra Tango.

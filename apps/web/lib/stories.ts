@@ -113,6 +113,17 @@ const checkSchema = z.discriminatedUnion("kind", [
   z.object({
     kind: z.literal("seasonGoals"), claim: z.string(), personId: z.string(), season: z.number().int(), goals: z.number().int(),
   }).strict(),
+  /** Seriesesongene på et nivå i et tidsrom, som liste. */
+  z.object({
+    kind: z.literal("tierSeasons"), claim: z.string(), tier: z.number().int(), from: z.number().int(), to: z.number().int(),
+    seasons: z.array(z.number().int()),
+  }).strict(),
+  /** Kampens plass blant hjemmekampene med flest tilskuere før en sesong. */
+  z.object({
+    kind: z.literal("homeAttendanceRank"), claim: z.string(), match: z.string(), before: z.number().int(), rank: z.number().int(),
+    /** Første sesong som telles med; standard er hele arkivet. */
+    from: z.number().int().optional(),
+  }).strict(),
   /** Antall seriekamper i en sesong der alle spillerne i `personIds` scoret. */
   z.object({
     kind: z.literal("scoredTogether"), claim: z.string(), personIds: z.array(z.string()).min(2), season: z.number().int(), matches: z.number().int(),
@@ -411,6 +422,23 @@ export function runChecks(db: DatabaseSync, story: Story, playerTotals: PlayerTo
               AND e.event_type IN ('goal','penalty_goal')`,
         ).get(check.personId, check.season) as { n: number };
         if (row.n !== check.goals) fail(check, `${row.n} seriemål`);
+        break;
+      }
+      case "tierSeasons": {
+        const rows = db.prepare(
+          "SELECT season FROM seasons WHERE competition_type = 'league' AND competition_tier = ? AND season BETWEEN ? AND ? ORDER BY season",
+        ).all(check.tier, check.from, check.to) as { season: number }[];
+        const actual = rows.map((r) => r.season);
+        if (actual.join(",") !== check.seasons.join(",")) fail(check, `sesongene ${actual.join(", ") || "ingen"}`);
+        break;
+      }
+      case "homeAttendanceRank": {
+        const rows = db.prepare(
+          `SELECT match_id FROM matches WHERE is_home = 1 AND season >= ? AND season < ? AND attendance IS NOT NULL
+            ORDER BY attendance DESC LIMIT ?`,
+        ).all(check.from ?? 0, check.before, check.rank + 5) as { match_id: string }[];
+        const index = rows.findIndex((r) => r.match_id === check.match);
+        if (index + 1 !== check.rank) fail(check, index < 0 ? "at kampen ikke er blant de største" : `plass ${index + 1}`);
         break;
       }
       case "scoredTogether": {
