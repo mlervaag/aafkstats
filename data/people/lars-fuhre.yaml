@@ -1,12 +1,22 @@
 id: lars-fuhre
 name: Lars Fuhre
+birthDate: "1989-09-29"
 names: []
 nationality: Norge
 position: midtbane
-squadNumbers: []
+squadNumbers:
+  - {"season": 2010, "number": 25}
+  - {"season": 2011, "number": 25}
+  - {"season": 2012, "number": 25}
+  - {"season": 2013, "number": 25}
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Lars_Fuhre
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
   - providerId: fotmob
     url: https://www.fotmob.com/players/46027/lars-fuhre
     retrievedAt: 2026-08-12
@@ -15,7 +25,11 @@ providers:
       - position
       - nationality
     note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll, ikke kopiert som biografi.
-sources: []
+sources:
+  - {"sourceId": "footballsquads-aalesund-2010", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2011", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2012", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2013", "fields": ["squadNumbers"]}
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 transfers:

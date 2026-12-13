@@ -1,7 +1,11 @@
 id: sander-post
 name: Sander Post
+birthDate: "1984-09-10"
+birthPlace: "Viljandi, Estland"
 names: []
-squadNumbers: []
+squadNumbers:
+  - {"season": 2011, "number": 9}
+  - {"season": 2012, "number": 9}
 coachSpells: []
 roles: []
 transfers:
@@ -24,6 +28,14 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Sander Post lahkus Aalesundist (Soccernet.ee, 2013-02-01)
       http://www.soccernet.ee/sander-post-lahkus-aalesundist"
-providers: []
-sources: []
+providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Sander_Post
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
+sources:
+  - {"sourceId": "footballsquads-aalesund-2011", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2012", "fields": ["squadNumbers"]}
 conflicts: []

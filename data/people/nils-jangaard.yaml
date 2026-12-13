@@ -1,5 +1,6 @@
 id: nils-jangaard
 name: Nils Jangaard
+birthDate: "1896-03-21"
 roles:
   - id: banekomite-1914-1915
     category: project
@@ -263,7 +264,8 @@ sources:
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
   - sourceId: medlemsblad-for-aalesunds-fotb-1976-2c84
     page: "4"
-    fields: []
+    fields:
+      - birthDate
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
   - sourceId: tango-siden-1914-2013-806b
     page: "31"
@@ -279,6 +281,10 @@ sources:
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
   - sourceId: medlemsblad-for-aalesunds-fotb-1961-a9f8
     page: "11"
+  - sourceId: medlemsblad-for-aalesunds-fotb-1971-dc4a
+    page: "6"
+    fields:
+      - birthDate
 # Konflikten oppmann.1917 er fjernet, ikke løst: kilden oppga aldri Nils Jangaard
 # som oppmann. Koblingen kom fra en maskinell spalteforveksling i uttrekket av
 # 80-årsboka s. 7 (regel name_then_year leste formann-kolonnen som oppmann).

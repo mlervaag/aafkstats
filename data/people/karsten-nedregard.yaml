@@ -1,5 +1,6 @@
 id: karsten-nedregard
 name: Karsten Nedregård
+birthDate: "1919-01-12"
 roles:
   - id: gullmerkeinnehaver-1972
     category: honorary
@@ -43,7 +44,8 @@ sources:
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
   - sourceId: medlemsblad-for-aalesunds-fotb-1969-da4a
     page: "7"
-    fields: []
+    fields:
+      - birthDate
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
   - sourceId: medlemsblad-for-aalesunds-fotb-1972-9160
     page: "5"
@@ -142,3 +144,6 @@ matchEvents:
     event: 1
     name: "Nedregård"
     basis: "Eneste Nedregård i klubben 1951; kjent med fullt navn 1949, 1950, 1951, 1952 og 1953"
+reportedTotals:
+  - { metric: appearances, value: 314, scope: all_matches, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1972-9160, page: "5", fields: [reportedTotals] }], note: "Kamper på A-laget i alt over 19 sesonger, etter medlemsbladet da han fikk gullmerket i 1972. Bladet skrev 319 kamper i 1969 (nr. 1, s. 7)." }
+  - { metric: appearances, value: 319, scope: all_matches, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1969-da4a, page: "7", fields: [reportedTotals] }], note: "Kamper på førstelaget over 19 sesonger, etter medlemsbladet da han fylte 50 år. Bladet skrev 314 i 1972 (nr. 3, s. 5)." }

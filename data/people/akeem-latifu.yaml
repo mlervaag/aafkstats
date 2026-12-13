@@ -1,12 +1,23 @@
 id: akeem-latifu
 name: Akeem Latifu
+birthDate: "1989-11-16"
+birthPlace: "Kano, Nigeria"
 names: []
 nationality: Nigeria
 position: forsvar
-squadNumbers: []
+squadNumbers:
+  - {"season": 2013, "number": 2}
+  - {"season": 2014, "number": 2}
+  - {"season": 2015, "number": 2}
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Akeem_Latifu
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: fotmob
     url: https://www.fotmob.com/players/210291/akeem-latifu
     retrievedAt: 2026-08-12
@@ -15,7 +26,10 @@ providers:
       - position
       - nationality
     note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll, ikke kopiert som biografi.
-sources: []
+sources:
+  - {"sourceId": "footballsquads-aalesund-2013", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2014", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2015", "fields": ["squadNumbers"]}
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 transfers:

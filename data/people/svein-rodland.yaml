@@ -1,6 +1,29 @@
 id: svein-rodland
 name: Svein Rødland
-roles: []
+roles:
+  - id: spillemerke-solv-150-kamper
+    category: honorary
+    title: Spillemerket i sølv (150 A-kamper)
+    from: "1970"
+    to: null
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1973-3fac
+        page: "5"
+        fields:
+          - title
+          - from
+  - id: spillemerke-gull-200-kamper
+    category: honorary
+    title: Spillemerket i gull (200 A-kamper)
+    from: "1973"
+    to: null
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1973-3fac
+        page: "5"
+        fields:
+          - title
+          - from
+    note: "Den 200. kampen var mot Herd på Nørvebanen 24. mars 1973. Bladet kaller ham den 19. AaFK-spilleren med merket."
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1961-a9f8
     page: "79"

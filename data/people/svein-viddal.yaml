@@ -13,3 +13,16 @@ reportedTotals:
   - { metric: appearances, value: 287, scope: all_matches, to: 1979, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4, page: "3", fields: [reportedTotals] }], note: "Kamper på A-laget i alt ved utgangen av 1979, etter klubbens egen statistikk, som også teller private kamper og treningskamper." }
   - { metric: appearances, value: 26, scope: all_matches, from: 1970, to: 1970, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1970-bb31, page: "7", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (30 kamper i 1970, 15 av dem private, tippe- eller jubileumskamper)." }
   - { metric: goals, value: 1, scope: all_matches, from: 1970, to: 1970, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1970-bb31, page: "7", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (30 kamper i 1970, 15 av dem private, tippe- eller jubileumskamper)." }
+roles:
+  - id: spillemerke-gull-200-kamper
+    category: honorary
+    title: Spillemerket i gull (200 A-kamper)
+    from: "1976"
+    to: null
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1976-e3df
+        page: "3"
+        fields:
+          - title
+          - from
+    note: "Den 200. kampen var cupkampen mot Skarbøvik på SIF-stadion i juni 1976. Han var den 25. spilleren med merket."

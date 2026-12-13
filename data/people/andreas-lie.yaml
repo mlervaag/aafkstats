@@ -21,6 +21,11 @@ squadNumbers:
     number: 1
   - season: 2020
     number: 1
+  - {"season": 2005, "number": 12}
+  - {"season": 2008, "number": 12}
+  - {"season": 2009, "number": 12}
+  - {"season": 2014, "number": 1}
+  - {"season": 2015, "number": 1}
 coachSpells: []
 roles: []
 providers:
@@ -63,6 +68,11 @@ sources:
     page: "340"
     fields: []
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
+  - {"sourceId": "footballsquads-aalesund-2005", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2008", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2009", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2014", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2015", "fields": ["squadNumbers"]}
 transfers:
   - id: ut-retired-2022
     direction: out

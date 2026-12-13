@@ -1,5 +1,6 @@
 id: joakim-barstad
 name: Joakim Barstad
+birthDate: "1998-01-10"
 names: []
 nationality: Norge
 position: forsvar
@@ -8,6 +9,7 @@ squadNumbers:
     number: 37
   - season: 2017
     number: 37
+  - {"season": 2015, "number": 37}
 coachSpells: []
 roles: []
 providers:
@@ -25,6 +27,7 @@ sources:
     page: "349"
     fields: []
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
+  - {"sourceId": "footballsquads-aalesund-2015", "fields": ["birthDate", "squadNumbers"]}
 transfers:
   - id: ut-brattvag-2018
     direction: out

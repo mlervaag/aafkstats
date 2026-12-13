@@ -1,8 +1,10 @@
 id: magne-hoseth
 name: Magne Hoseth
+birthDate: "1980-10-13"
 names: []
 nationality: Norge
-squadNumbers: []
+squadNumbers:
+  - {"season": 2015, "number": 16}
 coachSpells: []
 roles: []
 providers:
@@ -13,7 +15,8 @@ providers:
       - name
       - nationality
     note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll, ikke kopiert som biografi.
-sources: []
+sources:
+  - {"sourceId": "footballsquads-aalesund-2015", "fields": ["birthDate", "squadNumbers"]}
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 transfers:

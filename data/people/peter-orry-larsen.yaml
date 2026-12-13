@@ -13,6 +13,14 @@ squadNumbers:
     number: 10
   - season: 2019
     number: 21
+  - {"season": 2008, "number": 19}
+  - {"season": 2009, "number": 19}
+  - {"season": 2010, "number": 19}
+  - {"season": 2011, "number": 10}
+  - {"season": 2012, "number": 10}
+  - {"season": 2013, "number": 10}
+  - {"season": 2014, "number": 10}
+  - {"season": 2015, "number": 10}
 coachSpells: []
 roles: []
 providers:
@@ -51,6 +59,14 @@ sources:
     page: "32"
     fields: []
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
+  - {"sourceId": "footballsquads-aalesund-2008", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2009", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2010", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2011", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2012", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2013", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2014", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2015", "fields": ["squadNumbers"]}
 transfers:
   - id: ut-released-2017
     direction: out
