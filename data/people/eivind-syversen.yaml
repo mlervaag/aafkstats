@@ -1,27 +1,116 @@
 id: eivind-syversen
 name: Eivind Syversen
 roles:
-  [
-    {"id": "gullmerke-2024", "category": "honorary", "title": "Gullmerkeinnehaver", "organizationId": "aafk", "from": "2024", "to": null, "sources": [{"sourceId": "aafk-arsmote-2024", "fields": ["title", "from"]}]},
-    {
-        id: trener-1993,
-        category: coach,
-        title: Trener,
-        from: "1993",
-        to: "1993",
-        sources:
-          [
-            {
-                sourceId: tango-siden-1914-2013-806b,
-                page: "351",
-                fields: [ title, from, to ],
-                note: Manuelt verifisert.
-              }
-          ]
-      }
-  ]
-coachSpells: [ { fromSeason: 1993, toSeason: 1993 } ]
+- id: trener-1993
+  category: coach
+  title: Trener
+  from: '1993'
+  to: '1993'
+  sources:
+  - sourceId: tango-siden-1914-2013-806b
+    page: '351'
+    fields:
+    - title
+    - from
+    - to
+    note: Manuelt verifisert.
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: '21'
+    fields:
+    - title
+    - from
+    note: Midlertidig trener i 1993.
+- id: hjelpetrener-1994-1996
+  category: coach
+  title: Hjelpetrener
+  body: A-laget
+  from: '1994'
+  to: '1996'
+  sources:
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: '24'
+    fields:
+    - title
+    - from
+    note: Assistent under Knut Torbjørn Eggen i 1994.
+  - sourceId: aalesunds-fk-quiz-2008-fd43
+    page: '24'
+    fields:
+    - title
+    - from
+    - to
+    note: Svaret på s. 26.
+- id: gullmerke-2024
+  category: honorary
+  title: Gullmerkeinnehaver
+  organizationId: aafk
+  from: '2024'
+  to: null
+  sources:
+  - sourceId: aafk-arsmote-2024
+    fields:
+    - title
+    - from
+coachSpells:
+- fromSeason: 1993
+  toSeason: 1993
 reportedTotals:
-  - { metric: appearances, value: 35, scope: all_matches, from: 1979, to: 1979, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4, page: "3", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (41 kamper i 1979, 17 av dem private eller treningskamper). Kilden skriver «Eivin Syversen»." }
-  - { metric: goals, value: 3, scope: all_matches, from: 1979, to: 1979, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4, page: "3", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (41 kamper i 1979, 17 av dem private eller treningskamper). Kilden skriver «Eivin Syversen»." }
-  - { metric: appearances, value: 66, scope: all_matches, to: 1979, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4, page: "3", fields: [reportedTotals] }], note: "Kamper på A-laget i alt ved utgangen av 1979, etter klubbens egen statistikk, som også teller private kamper og treningskamper. Kilden skriver «Eivin Syversen»." }
+- metric: appearances
+  value: 514
+  scope: all_matches
+  from: 1979
+  to: 1993
+  sources:
+  - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+    page: '11'
+    fields:
+    - reportedTotals
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: '101'
+    fields:
+    - reportedTotals
+    note: 'Klubbfakta: «Flest spilte kamper».'
+  - sourceId: aalesunds-fk-quiz-2008-fd43
+    page: '3'
+    fields:
+    - reportedTotals
+  - sourceId: tango-siden-1914-2013-806b
+    page: '199'
+    fields:
+    - reportedTotals
+    note: La opp våren 1993.
+- metric: appearances
+  value: 35
+  scope: all_matches
+  from: 1979
+  to: 1979
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
+    page: '3'
+    fields:
+    - reportedTotals
+  note: Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (41 kamper
+    i 1979, 17 av dem private eller treningskamper). Kilden skriver «Eivin Syversen».
+- metric: goals
+  value: 3
+  scope: all_matches
+  from: 1979
+  to: 1979
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
+    page: '3'
+    fields:
+    - reportedTotals
+  note: Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (41 kamper
+    i 1979, 17 av dem private eller treningskamper). Kilden skriver «Eivin Syversen».
+- metric: appearances
+  value: 66
+  scope: all_matches
+  to: 1979
+  sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
+    page: '3'
+    fields:
+    - reportedTotals
+  note: Kamper på A-laget i alt ved utgangen av 1979, etter klubbens egen statistikk, som også teller
+    private kamper og treningskamper. Kilden skriver «Eivin Syversen».

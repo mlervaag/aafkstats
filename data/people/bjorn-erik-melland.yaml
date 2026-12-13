@@ -1,90 +1,148 @@
 id: bjorn-erik-melland
 name: Bjørn Erik Melland
-birthDate: "1974-09-29"
+birthDate: '1974-09-29'
 squadNumbers:
-  - season: 2006
-    number: 16
-  - {"season": 2003, "number": 16}
-  - {"season": 2005, "number": 16}
+- season: 2006
+  number: 16
+- season: 2003
+  number: 16
+- season: 2005
+  number: 16
 names:
-  - Bjørn Erik Meland
-  - Bjørn E. Melland
+- Bjørn Erik Meland
+- Bjørn E. Melland
+position: forsvar
 roles:
-  - id: medisinsk-rolle-2007-2017
-    category: sporting_staff
-    title: Medisinsk rolle
-    organizationId: aafk
-    body: A-laget
-    from: "2007"
-    to: "2017"
-    sources: [{ sourceId: aafk-melland-medisinsk-koordinator, fields: [title, from, to], note: Retrospektiv kilde. }]
-  - id: sportslig-leder-2017-2024
-    category: sporting_staff
-    title: Sportslig leder / sportssjef
-    organizationId: aafk
-    from: "2017-03-06"
-    to: "2024-06-19"
-    sources:
-      - { sourceId: aafk-melland-sportslig-leder, fields: [title, from] }
-      - { sourceId: aafk-melland-medisinsk-koordinator, fields: [to] }
-    note: Stillingen var nyopprettet.
-  - id: medisinsk-koordinator-2024
-    category: sporting_staff
-    title: Medisinsk koordinator / medisinsk ansvarlig
-    organizationId: aafk
-    from: "2024-06-19"
-    to: null
-    sources:
-      - { sourceId: aafk-melland-medisinsk-koordinator, fields: [title, from] }
-      - { sourceId: aafk-ansatte-2026, fields: [title] }
-reportedTotals:
-  - { metric: appearances, value: 42, scope: eliteserien, from: 2003, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }] }
-sources:
-  - sourceId: nff-adressebok-2006
-    page: "128"
+- id: sportslig-leder-2017-2024
+  category: sporting_staff
+  title: Sportslig leder / sportssjef
+  organizationId: aafk
+  from: '2017-03-06'
+  to: '2024-06-19'
+  sources:
+  - sourceId: aafk-melland-sportslig-leder
     fields:
-      - birthDate
-      - squadNumbers
-  - {"sourceId": "footballsquads-aalesund-2003", "fields": ["squadNumbers"]}
-  - {"sourceId": "footballsquads-aalesund-2005", "fields": ["squadNumbers"]}
-transfers:
-  - id: inn-byasen-2001
-    direction: in
-    kind: transfer
-    club: "Byåsen"
-    clubId: byasen
-    date: "2001"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Bjørn_Erik_Melland
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
-  - id: ut-skarbovik-2007
-    direction: out
-    kind: transfer
-    club: "Skarbøvik"
-    clubId: skarbovik
-    date: "2007"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Bjørn_Erik_Melland
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+    - title
+    - from
+  - sourceId: aafk-melland-medisinsk-koordinator
+    fields:
+    - to
+  note: Stillingen var nyopprettet.
+- id: medisinsk-koordinator-2024
+  category: sporting_staff
+  title: Medisinsk koordinator / medisinsk ansvarlig
+  organizationId: aafk
+  from: '2024-06-19'
+  to: null
+  sources:
+  - sourceId: aafk-melland-medisinsk-koordinator
+    fields:
+    - title
+    - from
+  - sourceId: aafk-ansatte-2026
+    fields:
+    - title
+- id: medisinsk-rolle-2007-2017
+  category: sporting_staff
+  title: Medisinsk rolle
+  organizationId: aafk
+  body: A-laget
+  from: '2007'
+  to: '2017'
+  sources:
+  - sourceId: aafk-melland-medisinsk-koordinator
+    fields:
+    - title
+    - from
+    - to
+    note: Retrospektiv kilde.
+  - sourceId: aalesunds-fk-quiz-2008-fd43
+    page: '52'
+    fields:
+    - title
+    note: Fysioterapeut i 2008.
+reportedTotals:
+- metric: appearances
+  value: 42
+  scope: eliteserien
+  from: 2003
+  to: 2012
+  sources:
+  - sourceId: tango-siden-1914-2013-806b
+    page: '351'
+    fields:
+    - reportedTotals
+sources:
+- sourceId: nff-adressebok-2006
+  page: '128'
+  fields:
+  - birthDate
+  - squadNumbers
+- sourceId: footballsquads-aalesund-2003
+  fields:
+  - squadNumbers
+- sourceId: footballsquads-aalesund-2005
+  fields:
+  - squadNumbers
+- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+  page: '99'
+  fields:
+  - birthDate
+  - position
+  note: Spillerpresentasjonen 2002, lest i faksimile.
 providers:
+- providerId: wikipedia
+  url: https://en.wikipedia.org/wiki/Bjørn_Erik_Melland
+  retrievedAt: 2026-12-13
+  fields:
+  - birthDate
+transfers:
+- id: inn-byasen-2001
+  direction: in
+  kind: transfer
+  club: Byåsen
+  clubId: byasen
+  date: '2001'
+  sources: []
+  providers:
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Bjørn_Erik_Melland
     retrievedAt: 2026-12-13
     fields:
-      - birthDate
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: ut-skarbovik-2007
+  direction: out
+  kind: transfer
+  club: Skarbøvik
+  clubId: skarbovik
+  date: '2007'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Bjørn_Erik_Melland
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: ut-retired-2007
+  direction: out
+  kind: retired
+  club: null
+  date: '2007'
+  season: 2008
+  sources:
+  - sourceId: aalesunds-fk-quiz-2008-fd43
+    page: '52'
+    fields:
+    - kind
+    - date
+    note: Sluttet som spiller etter sesongen 2007.

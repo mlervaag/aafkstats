@@ -1,104 +1,151 @@
 id: morten-moldskred
 name: Morten Moldskred
-birthDate: "1980-06-13"
-birthPlace: "Ulsteinvik"
 wikidata: Q738073
-transfers:
-  - id: inn-moss-2003
-    direction: in
-    kind: transfer
-    club: "Moss"
-    clubId: moss
-    date: "2003"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Morten_Moldskred
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
-  - id: ut-haugesund-2006
-    direction: out
-    kind: transfer
-    club: "Haugesund"
-    clubId: fk-haugesund
-    date: "2006"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Morten_Moldskred
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
+- providerId: wikipedia
+  url: https://en.wikipedia.org/wiki/Morten_Moldskred
+  retrievedAt: 2026-12-13
+  fields:
+  - birthDate
+  - birthPlace
+- providerId: wikidata
+  url: https://www.wikidata.org/wiki/Q738073
+  retrievedAt: 2026-12-08
+  fields:
+  - wikidata
+  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot
+    årene i laguttakene, ikke kopiert hit.
+note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene
+  i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
+  ikke av denne personfila.
+reportedTotals:
+- metric: goals
+  value: 44
+  scope: all_matches
+  from: 1965
+  to: 2012
+  sources:
+  - sourceId: tango-siden-1914-2013-806b
+    page: '351'
+    fields:
+    - reportedTotals
+  note: Tango sier ikke hva lista teller. Klubbens egen statistikk i medlemsbladene 1967–1979 talte også
+    private kamper og treningskamper, så lista teller trolig dem også.
+- metric: appearances
+  value: 50
+  scope: eliteserien
+  from: 2003
+  to: 2012
+  sources:
+  - sourceId: tango-siden-1914-2013-806b
+    page: '351'
+    fields:
+    - reportedTotals
+transfers:
+- id: inn-moss-2003
+  direction: in
+  kind: transfer
+  club: Moss
+  clubId: moss
+  date: '2003'
+  sources: []
+  providers:
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Morten_Moldskred
     retrievedAt: 2026-12-13
     fields:
-      - birthDate
-      - birthPlace
-  - providerId: wikidata
-    url: https://www.wikidata.org/wiki/Q738073
-    retrievedAt: 2026-12-08
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: ut-haugesund-2006
+  direction: out
+  kind: transfer
+  club: Haugesund
+  clubId: fk-haugesund
+  date: '2006'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Morten_Moldskred
+    retrievedAt: 2026-12-13
     fields:
-      - wikidata
-    note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
-note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
-reportedTotals:
-  - { metric: goals, value: 44, scope: all_matches, from: 1965, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }], note: "Tango sier ikke hva lista teller. Klubbens egen statistikk i medlemsbladene 1967–1979 talte også private kamper og treningskamper, så lista teller trolig dem også." }
-  - { metric: appearances, value: 50, scope: eliteserien, from: 2003, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }] }
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: ut-fk-haugesund-2005
+  direction: out
+  kind: transfer
+  club: FK Haugesund
+  clubId: fk-haugesund
+  date: '2005'
+  season: 2006
+  sources:
+  - sourceId: aalesunds-fk-quiz-2008-fd43
+    page: '34'
+    fields:
+    - direction
+    - kind
+    - club
+    - date
+  note: Etter sesongen 2005, sammen med Paulo dos Santos.
 opponentSpells:
-  - clubId: hodd
-    from: 1999
-    to: 2001
-    providers:
-      - providerId: wikipedia
-        url: https://no.wikipedia.org/w/index.php?title=Morten_Moldskred&oldid=25978836
-        retrievedAt: 2026-12-13
-        fields:
-          - opponentSpells
-        note: Klubb og årstall fra karriereoversikten i artikkelen.
-  - clubId: tromso
-    from: 2006
-    to: 2010
-    providers:
-      - providerId: wikipedia
-        url: https://no.wikipedia.org/w/index.php?title=Morten_Moldskred&oldid=25978836
-        retrievedAt: 2026-12-13
-        fields:
-          - opponentSpells
-        note: Klubb og årstall fra karriereoversikten i artikkelen.
-  - clubId: tromso
-    from: 2013
-    to: 2015
-    providers:
-      - providerId: wikipedia
-        url: https://no.wikipedia.org/w/index.php?title=Morten_Moldskred&oldid=25978836
-        retrievedAt: 2026-12-13
-        fields:
-          - opponentSpells
-        note: Klubb og årstall fra karriereoversikten i artikkelen.
-  - clubId: rosenborg-bk
-    from: 2010
-    to: 2012
-    providers:
-      - providerId: wikipedia
-        url: https://no.wikipedia.org/w/index.php?title=Morten_Moldskred&oldid=25978836
-        retrievedAt: 2026-12-13
-        fields:
-          - opponentSpells
-        note: Klubb og årstall fra karriereoversikten i artikkelen.
+- clubId: hodd
+  from: 1999
+  to: 2001
+  providers:
+  - providerId: wikipedia
+    url: https://no.wikipedia.org/w/index.php?title=Morten_Moldskred&oldid=25978836
+    retrievedAt: 2026-12-13
+    fields:
+    - opponentSpells
+    note: Klubb og årstall fra karriereoversikten i artikkelen.
+- clubId: tromso
+  from: 2006
+  to: 2010
+  providers:
+  - providerId: wikipedia
+    url: https://no.wikipedia.org/w/index.php?title=Morten_Moldskred&oldid=25978836
+    retrievedAt: 2026-12-13
+    fields:
+    - opponentSpells
+    note: Klubb og årstall fra karriereoversikten i artikkelen.
+- clubId: tromso
+  from: 2013
+  to: 2015
+  providers:
+  - providerId: wikipedia
+    url: https://no.wikipedia.org/w/index.php?title=Morten_Moldskred&oldid=25978836
+    retrievedAt: 2026-12-13
+    fields:
+    - opponentSpells
+    note: Klubb og årstall fra karriereoversikten i artikkelen.
+- clubId: rosenborg-bk
+  from: 2010
+  to: 2012
+  providers:
+  - providerId: wikipedia
+    url: https://no.wikipedia.org/w/index.php?title=Morten_Moldskred&oldid=25978836
+    retrievedAt: 2026-12-13
+    fields:
+    - opponentSpells
+    note: Klubb og årstall fra karriereoversikten i artikkelen.
+birthDate: '1980-06-13'
+birthPlace: Ulsteinvik
 squadNumbers:
-  - {"season": 2003, "number": 11}
-  - {"season": 2005, "number": 11}
+- season: 2003
+  number: 11
+- season: 2005
+  number: 11
 sources:
-  - {"sourceId": "footballsquads-aalesund-2003", "fields": ["squadNumbers"]}
-  - {"sourceId": "footballsquads-aalesund-2005", "fields": ["squadNumbers"]}
+- sourceId: footballsquads-aalesund-2003
+  fields:
+  - squadNumbers
+- sourceId: footballsquads-aalesund-2005
+  fields:
+  - squadNumbers

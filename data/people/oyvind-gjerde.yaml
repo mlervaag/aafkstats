@@ -1,51 +1,67 @@
 id: oyvind-gjerde
 name: Øyvind Gjerde
-birthDate: "1977-03-18"
+birthDate: '1977-03-18'
+position: forsvar
 wikidata: Q691963
-transfers:
-  - id: inn-lillestrom-2001
-    direction: in
-    kind: transfer
-    club: "Lillestrøm"
-    clubId: lillestrom
-    date: "2001"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Øyvind_Gjerde
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
-  - id: ut-molde-2004
-    direction: out
-    kind: transfer
-    club: "Molde"
-    clubId: molde-fk
-    date: "2004"
-    sources: []
-    providers:
-      - providerId: wikipedia
-        url: https://en.wikipedia.org/wiki/Øyvind_Gjerde
-        retrievedAt: 2026-12-13
-        fields:
-          - direction
-          - club
-          - date
-          - kind
-    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
-  - providerId: wikidata
-    url: https://www.wikidata.org/wiki/Q691963
-    retrievedAt: 2026-12-08
-    fields:
-      - wikidata
-    note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
-note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
-squadNumbers:
-  - {"season": 2003, "number": 5}
+- providerId: wikidata
+  url: https://www.wikidata.org/wiki/Q691963
+  retrievedAt: 2026-12-08
+  fields:
+  - wikidata
+  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot
+    årene i laguttakene, ikke kopiert hit.
+note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene
+  i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
+  ikke av denne personfila.
 sources:
-  - {"sourceId": "footballsquads-aalesund-2003", "fields": ["birthDate", "squadNumbers"]}
+- sourceId: footballsquads-aalesund-2003
+  fields:
+  - birthDate
+  - squadNumbers
+- sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+  page: '98'
+  fields:
+  - birthDate
+  - position
+  note: Spillerpresentasjonen 2002, lest i faksimile.
+squadNumbers:
+- season: 2003
+  number: 5
+transfers:
+- id: inn-lillestrom-2001
+  direction: in
+  kind: transfer
+  club: Lillestrøm
+  clubId: lillestrom
+  date: '2001'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Øyvind_Gjerde
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.
+- id: ut-molde-2004
+  direction: out
+  kind: transfer
+  club: Molde
+  clubId: molde-fk
+  date: '2004'
+  sources: []
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Øyvind_Gjerde
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
+    dagen står ikke der.

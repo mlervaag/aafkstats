@@ -1,2 +1,18 @@
 id: bjarte-skuseth
 name: Bjarte Skuseth
+transfers:
+  - id: ut-molde-1995
+    direction: out
+    kind: transfer
+    club: Molde
+    clubId: molde-fk
+    date: "1995"
+    sources:
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "32"
+        fields:
+          - direction
+          - kind
+          - club
+          - date
+    note: Foran sesongen 1995.

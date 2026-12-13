@@ -17,3 +17,20 @@ sources:
     fields:
       - birthDate
       - squadNumbers
+transfers:
+  - id: ut-mjolner-2007
+    direction: out
+    kind: transfer
+    club: Mjølner
+    clubId: mjolner
+    date: "2007"
+    season: 2008
+    sources:
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "60"
+        fields:
+          - direction
+          - kind
+          - club
+          - date
+    note: Etter sesongen 2007.

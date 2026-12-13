@@ -1,13 +1,55 @@
 id: erling-ytterland
 name: Erling Ytterland
-birthDate: "1966-12-13"
-wikidata: Q17114108
-note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene
+  i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
+  ikke av denne personfila.
 reportedTotals:
-  - { metric: goals, value: 170, scope: all_matches, from: 1965, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }], note: "Tango sier ikke hva lista teller. Klubbens egen statistikk i medlemsbladene 1967–1979 talte også private kamper og treningskamper, så lista teller trolig dem også." }
-providers:
-  - providerId: wikidata
-    url: https://www.wikidata.org/wiki/Q17114108
-    retrievedAt: 2026-12-13
+- metric: goals
+  value: 170
+  scope: all_matches
+  from: 1965
+  to: 2012
+  sources:
+  - sourceId: tango-siden-1914-2013-806b
+    page: '351'
     fields:
-      - birthDate
+    - reportedTotals
+  note: Tango sier ikke hva lista teller. Klubbens egen statistikk i medlemsbladene 1967–1979 talte også
+    private kamper og treningskamper, så lista teller trolig dem også.
+- metric: goals
+  value: 214
+  scope: all_matches
+  from: 1987
+  to: 2001
+  sources:
+  - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+    page: '11'
+    fields:
+    - reportedTotals
+    note: Lest i faksimile.
+  note: Blåbær-boka oppgir 214 mål for 1987–2001, mens Tango (s. 351) oppgir 170 for 1965–2012. Begge
+    tallene står.
+transfers:
+- id: ut-hodd-2002
+  direction: out
+  kind: transfer
+  club: Hødd
+  clubId: hodd
+  date: '2002'
+  sources:
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: '48'
+    fields:
+    - direction
+    - kind
+    - club
+    - date
+  note: Ved nyttår 2001/02. Siste kamp for Hødd 27. oktober 2002 (s. 66).
+birthDate: '1966-12-13'
+wikidata: Q17114108
+providers:
+- providerId: wikidata
+  url: https://www.wikidata.org/wiki/Q17114108
+  retrievedAt: 2026-12-13
+  fields:
+  - birthDate

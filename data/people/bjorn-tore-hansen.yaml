@@ -1,2 +1,17 @@
 id: bjorn-tore-hansen
 name: Bjørn Tore Hansen
+transfers:
+  - id: inn-mjondalen-1997
+    direction: in
+    kind: transfer
+    club: Mjøndalen
+    clubId: mjondalen
+    date: "1997"
+    sources:
+      - sourceId: aalesunds-fk-quiz-2008-fd43
+        page: "18"
+        fields:
+          - direction
+          - kind
+          - club
+          - date

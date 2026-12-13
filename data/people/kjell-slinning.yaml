@@ -4,3 +4,16 @@ sources:
   - { sourceId: aftenposten-aafk-administrasjon-2009, fields: [] }
   - { sourceId: aafk-salgsprospekt-2014, fields: [] }
 note: Dokumentert som markedssjef i 2009, 2012, 2014 og 2017. Snapshotene brukes ikke som konstruert startdato; omtalt start rundt 2007 er inferert og ikke lagret som faktum.
+roles:
+  - id: markedsleder-2011
+    category: administration
+    title: Markedsleder
+    from: "2011"
+    to: "2011"
+    sources:
+      - sourceId: aalesund-fra-blabaer-til-beton-2013-91b5
+        page: "18"
+        fields:
+          - title
+          - from
+          - to

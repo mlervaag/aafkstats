@@ -2,4 +2,29 @@ id: ole-johnny-odegaard
 name: Ole Johnny Ødegaard
 names:
   - Ole Johny Ødegaard
+birthDate: "1979-05-01"
+position: forsvar
 note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+sources:
+  - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+    page: "99"
+    fields:
+      - birthDate
+      - position
+    note: Spillerpresentasjonen 2002, lest i faksimile.
+transfers:
+  - id: ut-lan-skarbovik-2002
+    direction: out
+    kind: loan
+    club: SIF
+    clubId: skarbovik
+    date: "2002"
+    sources:
+      - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
+        page: "99"
+        fields:
+          - direction
+          - kind
+          - club
+          - date
+    note: Boka skriver SIF, det vil si Skarbøvik IF.
