@@ -1,0 +1,61 @@
+id: 1975-07-19-traeff-aalesunds-fk
+date: 1975-07-19
+dateConfidence: exact
+status: played
+competition:
+  id: tippecupen
+  season: 1975
+  stage: regular_season
+home:
+  clubId: traeff
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 2
+venueId: molde-idrettspark
+neutralVenue: false
+referee: Olav Kvendseth
+events:
+  - minute: 18
+    type: own_goal
+    team: home
+  - type: goal
+    team: away
+    player: Geir Eidskrem
+  - minute: 82
+    type: goal
+    team: away
+    player: Bjørn Hatlø
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1975-07-21 s. 6
+    url: https://www.nb.no/items/03cce2c8521d11e4b7df2060239ba3a8?page=5
+    date: 1975-07-21
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/03cce2c8521d11e4b7df2060239ba3a8?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: "Lest i faksimile av Sunnmørsposten 1975-07-21, side 6 («... var nok i Molde»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir tippekampen på Molde stadion lørdag ettermiddag. Første mål kom etter 18 minutter da en Træff-forsvarer under press fra Bjarte Steinsbu sendte ballen i eget mål. Et kvarter før pause headet Geir Eidskrem inn Steinsbus innlegg, og åtte minutter før slutt scoret Bjørn Hatlø 3–0 fra rundt 25 meter etter at Steinar Nedregård fanget opp en crosspasning og la opp. Dommer Olav Kvendseth, IL Goma. Ingen avistekst er lagret utover ordene i anførselstegn."
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: "Tippekamp i sommeropphold, Træffs hjemmekamp spilt på Molde stadion. Eidskrems mål kom «et kvarter før pause», så minuttet er ikke ført. Medlemsbladet 1975 nr. 4 har Træff–AaFK 0–3 og Skarbøvik–AaFK 0–5 som årets tippekamper."

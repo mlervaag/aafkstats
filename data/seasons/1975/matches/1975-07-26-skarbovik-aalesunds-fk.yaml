@@ -1,0 +1,67 @@
+id: 1975-07-26-skarbovik-aalesunds-fk
+date: 1975-07-26
+dateConfidence: exact
+status: played
+competition:
+  id: tippecupen
+  season: 1975
+  stage: regular_season
+home:
+  clubId: skarbovik
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 2
+venueId: skarbovik-stadion
+neutralVenue: false
+referee: Tor Olsen
+events:
+  - type: goal
+    team: away
+    player: Bjarte Steinsbu
+  - minute: 44
+    type: goal
+    team: away
+    player: Geir Eidskrem
+  - type: goal
+    team: away
+    player: Bjarte Steinsbu
+  - type: penalty_goal
+    team: away
+    player: Bjørn Nilsen
+  - type: penalty_goal
+    team: away
+    player: Bjørn Nilsen
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1975-07-28 s. 6
+    url: https://www.nb.no/items/495775dc4e1b5e460d684e0dafcaa5b4?page=5
+    date: 1975-07-28
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/495775dc4e1b5e460d684e0dafcaa5b4?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: "Lest i faksimile av Sunnmørsposten 1975-07-28, side 6 («Trass i 5–0 til ÅFK over SIF ...»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir tippekampen på SIF stadion lørdag ettermiddag. Bjarte Steinsbu headet inn Helge Nøstdals innlegg midtveis i første omgang, og ett minutt før pause headet Geir Eidskrem inn 2–0 etter frispark. Etter pause rundet Steinsbu forsvaret og scoret fra spiss vinkel. Da det sto 3–0, fikk Skarbøvik straffe, men Bjørn Nilssen reddet Aasens skudd. Ti minutter etter 3–0 ble Steinsbu felt av Jan Aasen, og målvakt Bjørn Nilssen satte straffen inn. Et kvarter senere ble Steinar Nedregård stengt, og Nilssen scoret på straffe igjen. Dommer Tor Olsen, Volda, uten linjemenn. Gult kort til Bjarte Remvik. Ingen avistekst er lagret utover ordene i anførselstegn."
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: "Tippekamp i sommeropphold. Målvakt Bjørn Nilssen (Bjørn Nilsen) tok begge straffene; medlemsbladet gir ham 2 mål i 1975. Skarbøviks bom på straffe ved 3–0 er ikke ført fordi minuttet mangler. Bare Eidskrems mål har minutt («ett minutt før pause»)."

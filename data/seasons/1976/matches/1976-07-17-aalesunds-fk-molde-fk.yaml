@@ -1,0 +1,58 @@
+id: 1976-07-17-aalesunds-fk-molde-fk
+date: 1976-07-17
+dateConfidence: exact
+status: played
+competition:
+  id: tippecupen
+  season: 1976
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+away:
+  clubId: molde-fk
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+referee: Robert Iversen
+events:
+  - minute: 10
+    type: goal
+    team: home
+    player: Helge Nøstdal
+  - type: goal
+    team: away
+    player: Einar Sekkeseter
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1976-07-19 s. 7
+    url: https://www.nb.no/items/c014043a7963370fda3ee449c1f129b8?page=6
+    date: 1976-07-19
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c014043a7963370fda3ee449c1f129b8?page=6
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: "Lest i faksimile av Sunnmørsposten 1976-07-19, side 7 («1–1 og 5000 i ÅFK-kassa, men Nøstdal brakk leggen»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet gir tippekampen på Aksla stadion lørdag ettermiddag med 3–400 tilskuere. Etter 10 minutter scoret Helge Nøstdal forbi en utrusende Bjørn Nilssen i Molde-målet, og 1–0 var pauseresultatet. Rett etter kolliderte Nøstdal med Nilssen og ble båret av banen med leggbrudd. Midtbacken Einar Sekkeseter utliknet etter et hjørnespark i andre omgang. Dommer Robert Iversen, Rollon. Ingen avistekst er lagret utover ordene i anførselstegn."
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: "Tippekamp i sommeropphold og årets eneste tippekamp ifølge medlemsbladet 1976. Helge Nøstdal brakk leggen i kampen. Referatet sier 3–400 tilskuere, så tallet er ikke ført. Utlikningen kom «etter 25 min.» uten at det er klart om det telles fra pause, så minuttet er ikke ført."
