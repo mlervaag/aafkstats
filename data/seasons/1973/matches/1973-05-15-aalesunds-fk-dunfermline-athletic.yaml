@@ -1,0 +1,47 @@
+id: 1973-05-15-aalesunds-fk-dunfermline-athletic
+date: 1973-05-15
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1973
+  stage: friendly
+home:
+  clubId: aalesunds-fk
+  score: 0
+away:
+  clubId: dunfermline-athletic
+  score: 1
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 1400
+referee: Robert Iversen
+events:
+  - type: goal
+    team: away
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/10f74c2aab7948d23b3eb99b103ea105?page=5
+    date: 1973-05-16
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/10f74c2aab7948d23b3eb99b103ea105?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - events
+      - externalReports
+      - attendance
+      - referee
+    note: "Lest i faksimile av Sunnmørsposten 16.5.1973 s. 6 hos Nasjonalbiblioteket 13. desember 2026. AaFK, med gjestespillerne Hestad og Skuseth og ellers mye reserver, tapte 0–1 for Dunfermline på Aksla tirsdag 15. mai. Målet kom mot slutten; skytteren er ikke navngitt. 1400 betalende, dommer Robert Iversen. Ingen avistekst er lagret."
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
