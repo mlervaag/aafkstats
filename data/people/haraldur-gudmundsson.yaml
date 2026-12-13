@@ -6,6 +6,8 @@ squadNumbers:
     number: 3
   - season: 2007
     number: 3
+  - {"season": 2005, "number": 3}
+  - {"season": 2008, "number": 3}
 names:
   - Haraldur Freyr Guðmundsson
   - Haraldur Gudmundson
@@ -32,6 +34,8 @@ sources:
     fields:
       - birthDate
       - squadNumbers
+  - {"sourceId": "footballsquads-aalesund-2005", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2008", "fields": ["squadNumbers"]}
 transfers:
   - id: inn-keflavik-2005
     direction: in

@@ -1,12 +1,22 @@
 id: anders-lindegaard
 name: Anders Lindegaard
+birthDate: "1984-04-13"
+birthPlace: "Odense, Danmark"
 names: []
 position: keeper
 wikidata: Q245057
-squadNumbers: []
+squadNumbers:
+  - {"season": 2009, "number": 13}
+  - {"season": 2010, "number": 13}
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Anders_Lindegaard
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: fotmob
     url: https://www.fotmob.com/players/26818/anders-lindegaard
     retrievedAt: 2026-08-12
@@ -20,7 +30,9 @@ providers:
     fields:
       - wikidata
     note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
-sources: []
+sources:
+  - {"sourceId": "footballsquads-aalesund-2009", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2010", "fields": ["squadNumbers"]}
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 reportedTotals:

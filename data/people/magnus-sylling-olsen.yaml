@@ -1,12 +1,23 @@
 id: magnus-sylling-olsen
 name: Magnus Sylling Olsen
+birthDate: "1983-07-02"
+birthPlace: "Kongsberg"
 names: []
 nationality: Norge
 position: angrep
-squadNumbers: []
+squadNumbers:
+  - {"season": 2010, "number": 6}
+  - {"season": 2011, "number": 6}
+  - {"season": 2012, "number": 6}
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Magnus_Sylling_Olsen
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: fotmob
     url: https://www.fotmob.com/players/28811/magnus-sylling-olsen
     retrievedAt: 2026-08-12
@@ -15,7 +26,10 @@ providers:
       - position
       - nationality
     note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll, ikke kopiert som biografi.
-sources: []
+sources:
+  - {"sourceId": "footballsquads-aalesund-2010", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2011", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2012", "fields": ["squadNumbers"]}
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 transfers:

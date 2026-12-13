@@ -1,5 +1,7 @@
 id: adam-orn-arnarson
 name: Adam Örn Arnarson
+birthDate: "1995-08-27"
+birthPlace: "Island"
 names: []
 nationality: Island
 position: forsvar
@@ -11,6 +13,12 @@ squadNumbers:
     number: 22
 coachSpells: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Adam_Örn_Arnarson
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: wikipedia
     url: https://no.wikipedia.org/w/index.php?title=Aalesunds%20Fotballklubb&oldid=18102417
     retrievedAt: 2017-12-31

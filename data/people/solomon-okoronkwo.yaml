@@ -1,12 +1,21 @@
 id: solomon-okoronkwo
 name: Solomon Okoronkwo
+birthDate: "1987-03-02"
+birthPlace: "Enugu, Nigeria"
 names: []
 nationality: Nigeria
 position: angrep
-squadNumbers: []
+squadNumbers:
+  - {"season": 2011, "number": 30}
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Solomon_Okoronkwo
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: fotmob
     url: https://www.fotmob.com/players/27340/solomon-okoronkwo
     retrievedAt: 2026-08-12
@@ -15,6 +24,7 @@ providers:
       - position
       - nationality
     note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll, ikke kopiert som biografi.
-sources: []
+sources:
+  - {"sourceId": "footballsquads-aalesund-2011", "fields": ["squadNumbers"]}
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.

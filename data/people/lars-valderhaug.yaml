@@ -1,5 +1,6 @@
 id: lars-valderhaug
 name: Lars Valderhaug
+birthDate: "1997-02-05"
 names: []
 nationality: Norge
 position: forsvar
@@ -8,6 +9,7 @@ squadNumbers:
     number: 35
   - season: 2017
     number: 35
+  - {"season": 2015, "number": 35}
 coachSpells: []
 providers:
   - providerId: wikipedia
@@ -19,3 +21,5 @@ providers:
       - nationality
       - squadNumbers
     note: Fakta fra stallmalen. Artikkelteksten er CC BY-SA og er ikke gjengitt.
+sources:
+  - {"sourceId": "footballsquads-aalesund-2015", "fields": ["birthDate", "squadNumbers"]}

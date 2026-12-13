@@ -1,7 +1,15 @@
 id: christian-steen
 name: Christian Steen
+birthDate: "1977-07-02"
+birthPlace: "Trondheim"
 wikidata: Q3675709
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Christian_Steen_(footballer)
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: wikidata
     url: https://www.wikidata.org/wiki/Q3675709
     retrievedAt: 2026-12-08
@@ -9,3 +17,9 @@ providers:
       - wikidata
     note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
 note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+squadNumbers:
+  - {"season": 2003, "number": 20}
+  - {"season": 2005, "number": 20}
+sources:
+  - {"sourceId": "footballsquads-aalesund-2003", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2005", "fields": ["squadNumbers"]}

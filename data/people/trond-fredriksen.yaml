@@ -9,6 +9,11 @@ squadNumbers:
     number: 7
   - season: 2007
     number: 7
+  - {"season": 2003, "number": 7}
+  - {"season": 2005, "number": 7}
+  - {"season": 2008, "number": 7}
+  - {"season": 2009, "number": 7}
+  - {"season": 2010, "number": 7}
 coachSpells:
   - fromSeason: 2015
     toSeason: 2017
@@ -51,6 +56,11 @@ sources:
     page: "119"
     fields: []
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
+  - {"sourceId": "footballsquads-aalesund-2003", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2005", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2008", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2009", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2010", "fields": ["squadNumbers"]}
 reportedTotals:
   - { metric: goals, value: 51, scope: all_matches, from: 1965, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }], note: "Tango sier ikke hva lista teller. Klubbens egen statistikk i medlemsbladene 1967–1979 talte også private kamper og treningskamper, så lista teller trolig dem også." }
   - { metric: appearances, value: 124, scope: eliteserien, from: 2003, to: 2012, sources: [{ sourceId: tango-siden-1914-2013-806b, page: "351", fields: [reportedTotals] }] }

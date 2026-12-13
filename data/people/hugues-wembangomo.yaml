@@ -1,12 +1,23 @@
 id: hugues-wembangomo
 name: Hugues Wembangomo
+birthDate: "1992-05-10"
+birthPlace: "Kinshasa, Zaïre (nå DR Kongo)"
 names: []
 nationality: Norge
 position: forsvar
-squadNumbers: []
+squadNumbers:
+  - {"season": 2012, "number": 16}
+  - {"season": 2013, "number": 16}
+  - {"season": 2014, "number": 16}
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Hugues_Wembangomo
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: fotmob
     url: https://www.fotmob.com/players/168889/hugues-wembangomo
     retrievedAt: 2026-08-12
@@ -15,6 +26,9 @@ providers:
       - position
       - nationality
     note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll, ikke kopiert som biografi.
-sources: []
+sources:
+  - {"sourceId": "footballsquads-aalesund-2012", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2013", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2014", "fields": ["squadNumbers"]}
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.

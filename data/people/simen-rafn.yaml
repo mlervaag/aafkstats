@@ -1,5 +1,7 @@
 id: simen-rafn
 name: Simen Rafn
+birthDate: "1992-02-16"
+birthPlace: "Fredrikstad"
 names: []
 nationality: Norge
 position: forsvar
@@ -10,6 +12,12 @@ squadNumbers:
     number: 33
 coachSpells: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Simen_Rafn
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: wikipedia
     url: https://no.wikipedia.org/w/index.php?title=Aalesunds%20Fotballklubb&oldid=23205019
     retrievedAt: 2022-12-31

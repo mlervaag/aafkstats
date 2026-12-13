@@ -4,6 +4,7 @@ birthDate: "1979-06-22"
 squadNumbers:
   - season: 2007
     number: 22
+  - {"season": 2008, "number": 22}
 names:
   - Dennis Selimovic
   - Denise Selmovic
@@ -22,3 +23,4 @@ sources:
     fields:
       - squadNumbers
       - birthDate
+  - {"sourceId": "footballsquads-aalesund-2008", "fields": ["squadNumbers"]}

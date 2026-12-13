@@ -4,6 +4,8 @@ birthDate: "1984-06-07"
 squadNumbers:
   - season: 2006
     number: 14
+  - {"season": 2003, "number": 23}
+  - {"season": 2008, "number": 23}
 wikidata: Q7790053
 providers:
   - providerId: wikidata
@@ -19,3 +21,5 @@ sources:
     fields:
       - birthDate
       - squadNumbers
+  - {"sourceId": "footballsquads-aalesund-2003", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2008", "fields": ["squadNumbers"]}

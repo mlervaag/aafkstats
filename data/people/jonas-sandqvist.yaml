@@ -1,12 +1,21 @@
 id: jonas-sandqvist
 name: Jonas Sandqvist
+birthDate: "1981-05-06"
+birthPlace: "Eslöv, Sverige"
 names: []
 nationality: Sverige
 position: keeper
-squadNumbers: []
+squadNumbers:
+  - {"season": 2011, "number": 35}
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Jonas_Sandqvist
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: fotmob
     url: https://www.fotmob.com/players/31817/jonas-sandqvist
     retrievedAt: 2026-08-12
@@ -15,6 +24,7 @@ providers:
       - position
       - nationality
     note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll, ikke kopiert som biografi.
-sources: []
+sources:
+  - {"sourceId": "footballsquads-aalesund-2011", "fields": ["squadNumbers"]}
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.

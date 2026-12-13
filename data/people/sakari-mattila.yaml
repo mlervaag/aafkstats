@@ -1,12 +1,22 @@
 id: sakari-mattila
 name: Sakari Mattila
+birthDate: "1989-07-14"
+birthPlace: "Tampere, Finland"
 names: []
 nationality: Finland
 position: midtbane
-squadNumbers: []
+squadNumbers:
+  - {"season": 2014, "number": 7}
+  - {"season": 2015, "number": 7}
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Sakari_Mattila
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: fotmob
     url: https://www.fotmob.com/players/91695/sakari-mattila
     retrievedAt: 2026-08-12
@@ -15,7 +25,9 @@ providers:
       - position
       - nationality
     note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll, ikke kopiert som biografi.
-sources: []
+sources:
+  - {"sourceId": "footballsquads-aalesund-2014", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2015", "fields": ["squadNumbers"]}
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 transfers:
