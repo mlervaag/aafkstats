@@ -146,6 +146,7 @@ data/
 ├── observations/   <observasjon-id>.yaml    Kildeførte historiske fakta (kanoniske)
 │   └── rsssf/      <ekstern-id>.yaml        Hva kilden sa, før normalisering
 ├── harvests/       <batch-id>.yaml          Batchmanifest for en innhøstingsrunde
+├── source-pages/   <kilde-id>.yaml          Sideregister: hva som står hvor, og hva det er lest for
 ├── discovery/                               Kø, gjennomganger og lesinger for kildeløypene
 │   └── facsimile-readings/<avis>-<år>.yaml  Faktabokser lest for hånd i NBs faksimile
 ├── preservation-exceptions.yaml             Godkjente unntak fra additivitetsvernet
@@ -768,6 +769,41 @@ entydig treff på år, AaFK, motstander og resultat kan automatisk legge til en
 
 Rå ALTO og OCR-prosa er ikke del av modellen. Cachen ligger under
 `.cache/nb-extract/`, og er ignorert av Git.
+
+## Sideregister for publikasjoner
+
+`data/source-pages/<sourceId>.yaml` sier hva som står på hver side i en bok eller et
+blad, og hva sida er lest for. Faktakandidatene over sier hvilke navn og tall en maskin
+fant; sideregisteret sier hva sida *er*: en stall, en formannsliste, en årsberetning,
+en reklameside. Det er det som trengs for å si at en kilde er lest ut, og for at neste
+lesing kan begynne der forrige sluttet.
+
+```yaml
+sourceId: tango-siden-1914-2013-806b
+pages:
+  - page: "346"             # skann-nummer, som page ellers i arkivet
+    printedPage: "348"
+    kinds: [board_list, staff_list]
+    heading: Styre og stell
+    years: { from: 1914, to: 2013 }
+    summary: Styreledere 1914–2013 år for år, styret og administrasjonen 2013, trenere.
+    readings:
+      - purposes: [index]
+        method: machine_ocr   # eller visual
+        by: claude
+        date: 2026-12-13
+        outcome: needs_visual # indexed | extracted | nothing_new | needs_visual
+```
+
+- `summary` er en kort beskrivelse med egne ord, høyst 400 tegn. Avskrift og løpende tekst
+  lagres ikke, samme grense som for uttrekkslaget.
+- En lesing med `method: machine_ocr` har lest OCR-teksten. Den kan si hva sida handler om,
+  men tall og navn derfra skal kontrolleres i faksimile før de føres med `confidence: high`.
+- Registeret trenger ikke dekke alle sider. En side som mangler, er ikke kartlagt.
+- Valideringen krever at kilden finnes og at ingen side står to ganger.
+
+Viewet `source_pages` har én rad per side med alle lesingene, utfallet av den siste og om
+sida noen gang er lest i faksimile.
 
 ## Verifiseringssaker
 

@@ -1,0 +1,82 @@
+sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4
+pages:
+  - page: "1"
+    kinds: [chapter_text]
+    years: { from: 1980, to: 1980 }
+    summary: Fotballformannens leder om sesongen 1980, spillere som har gått og kommet, og arbeidet i de aldersbestemte klassene.
+    readings:
+      - { purposes: [index], method: machine_ocr, by: claude, date: 2026-12-13, outcome: needs_visual, note: OCR rundt 70 prosent; navn er delvis uleselige. }
+  - page: "2"
+    kinds: [chapter_text]
+    years: { from: 1980, to: 1980 }
+    summary: Om oppkjøringen til 1980-sesongen, treningsstart i januar, stallen og baneforholdene.
+    readings:
+      - { purposes: [index], method: machine_ocr, by: claude, date: 2026-12-13, outcome: needs_visual }
+  - page: "3"
+    kinds: [annual_report, statistics]
+    heading: Statistikk A-laget 1979
+    years: { from: 1979, to: 1979 }
+    summary: Årsberetningen for A-laget 1979 med sportsutvalg og trenere, treningskampene, seriekampene og statistikken for sesongen.
+    readings:
+      - purposes: [matches]
+        method: visual
+        by: tidligere innhøsting
+        date: 2026-08-23
+        outcome: extracted
+        note: Kampene 1979 ført, se docs/data/MEDLEMSBLAD_BLINDSONEN_1963_1980.md.
+      - purposes: [index, people, roles]
+        method: machine_ocr
+        by: claude
+        date: 2026-12-13
+        outcome: needs_visual
+        note: Sportsutvalget og keepertreneren er ikke ført.
+  - page: "4"
+    kinds: [youth, match_report]
+    summary: Sunnmørscupen for ungdomslag, med finaler på Kråmyra og sponsorer.
+    readings:
+      - { purposes: [index], method: machine_ocr, by: claude, date: 2026-12-13, outcome: nothing_new, note: Ungdomsfotball; utenfor A-lagsarkivet. }
+  - page: "5"
+    kinds: [advertisement, youth]
+    years: { from: 1980, to: 1980 }
+    summary: Annonsesalg og påmelding til Sunnmørscupen 1980, med komiteen.
+    readings:
+      - { purposes: [index], method: machine_ocr, by: claude, date: 2026-12-13, outcome: nothing_new }
+  - page: "6"
+    kinds: [advertisement]
+    summary: Tilbud om reklame på stadion ved hjemmekampene.
+    readings:
+      - { purposes: [index], method: machine_ocr, by: claude, date: 2026-12-13, outcome: nothing_new }
+  - page: "7"
+    kinds: [advertisement]
+    summary: Tilbud om draktreklame og plakater ved banen.
+    readings:
+      - { purposes: [index], method: machine_ocr, by: claude, date: 2026-12-13, outcome: nothing_new }
+  - page: "8"
+    kinds: [chapter_text]
+    heading: Glimt fra treningsleiren i England
+    summary: Reisebrev fra treningsleiren i England.
+    readings:
+      - { purposes: [index], method: machine_ocr, by: claude, date: 2026-12-13, outcome: needs_visual, note: OCR uleselig utover overskriften. }
+  - page: "9"
+    kinds: [annual_report, youth]
+    years: { from: 1979, to: 1979 }
+    summary: Årsrapport for gutteavdelingen 1979.
+    readings:
+      - { purposes: [index], method: machine_ocr, by: claude, date: 2026-12-13, outcome: nothing_new }
+  - page: "10"
+    kinds: [annual_report, youth]
+    years: { from: 1979, to: 1979 }
+    summary: Årsrapport for smågutt- og miniputtlagene 1979.
+    readings:
+      - { purposes: [index], method: machine_ocr, by: claude, date: 2026-12-13, outcome: nothing_new }
+  - page: "11"
+    kinds: [chapter_text]
+    summary: Om søknaden om forprosjekt for en kombinert idretts- og messehall på Aksla.
+    readings:
+      - { purposes: [index], method: machine_ocr, by: claude, date: 2026-12-13, outcome: needs_visual }
+  - page: "12"
+    kinds: [match_report, youth]
+    years: { from: 1979, to: 1979 }
+    summary: Referat fra Norway Cup 1979, der et ungdomslag fra AaFK ble nummer tre.
+    readings:
+      - { purposes: [index], method: machine_ocr, by: claude, date: 2026-12-13, outcome: nothing_new }

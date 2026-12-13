@@ -264,6 +264,30 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
          (source_id, id, page, column_no, season, names, person_ids, confidence)
        VALUES (?, ?, ?, ?, ?, ?, ?, ?)`,
     );
+    const insertSourcePage = db.prepare(
+      `INSERT INTO core_source_pages
+         (source_id, page, page_no, printed_page, kinds, heading, year_from, year_to, summary)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+    );
+    const insertSourcePageReading = db.prepare(
+      `INSERT INTO core_source_page_readings
+         (source_id, page, reading_no, purposes, method, read_by, read_at, outcome, note)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+    );
+    for (const map of archive.sourcePages) {
+      for (const page of map.pages) {
+        insertSourcePage.run(
+          map.sourceId, page.page, Number(page.page), page.printedPage ?? null, json(page.kinds),
+          page.heading ?? null, page.years?.from ?? null, page.years?.to ?? null, page.summary,
+        );
+        for (const [index, reading] of page.readings.entries()) {
+          insertSourcePageReading.run(
+            map.sourceId, page.page, index, json(reading.purposes), reading.method, reading.by,
+            reading.date, reading.outcome, reading.note ?? null,
+          );
+        }
+      }
+    }
     for (const extraction of archive.extractions) {
       insertExtraction.run(
         extraction.sourceId, extraction.providerId, extraction.adapter, extraction.retrievedAt,

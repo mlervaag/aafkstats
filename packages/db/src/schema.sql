@@ -1467,6 +1467,35 @@ CREATE TABLE core_fact_candidates (
 
 CREATE INDEX idx_fact_candidates_kind_confidence ON core_fact_candidates(kind, confidence);
 
+-- Sideregisteret: hva som står på hver side i en publikasjon, og hva sida er
+-- lest for. Bare egne korte beskrivelser, aldri avskrift av sida.
+CREATE TABLE core_source_pages (
+  source_id     TEXT NOT NULL REFERENCES core_sources(id) ON DELETE CASCADE,
+  page          TEXT NOT NULL,
+  page_no       INTEGER NOT NULL,
+  printed_page  TEXT,
+  kinds         TEXT NOT NULL DEFAULT '[]',
+  heading       TEXT,
+  year_from     INTEGER,
+  year_to       INTEGER,
+  summary       TEXT NOT NULL,
+  PRIMARY KEY (source_id, page)
+);
+
+CREATE TABLE core_source_page_readings (
+  source_id  TEXT NOT NULL,
+  page       TEXT NOT NULL,
+  reading_no INTEGER NOT NULL,
+  purposes   TEXT NOT NULL DEFAULT '[]',
+  method     TEXT NOT NULL CHECK (method IN ('machine_ocr','visual')),
+  read_by    TEXT NOT NULL,
+  read_at    TEXT NOT NULL,
+  outcome    TEXT NOT NULL CHECK (outcome IN ('indexed','extracted','nothing_new','needs_visual')),
+  note       TEXT,
+  PRIMARY KEY (source_id, page, reading_no),
+  FOREIGN KEY (source_id, page) REFERENCES core_source_pages(source_id, page) ON DELETE CASCADE
+);
+
 -- Andre gjennomgang av kandidatene. Disse radene er mer presise enn
 -- core_fact_candidates, men fortsatt maskinelt løste funn og ikke kanoniske
 -- personroller eller kampoppstillinger.
@@ -1577,6 +1606,24 @@ SELECT source_id, provider_id, adapter, retrieved_at, ocr_access,
        pages_expected, pages_processed, pages_failed, content_hash
 FROM core_publication_extractions
 ORDER BY source_id;
+
+-- Én rad per kartlagt side. Siste lesing og om sida noen gang er lest i faksimile
+-- står på raden, så en kildeside kan vise lest og ulest uten egen spørring.
+CREATE VIEW source_pages AS
+SELECT p.source_id, s.title AS source_title, p.page, p.printed_page, p.kinds, p.heading,
+       p.year_from, p.year_to, p.summary,
+       (SELECT json_group_array(json_object('purposes', json(r.purposes), 'method', r.method,
+               'by', r.read_by, 'date', r.read_at, 'outcome', r.outcome, 'note', r.note))
+          FROM (SELECT * FROM core_source_page_readings r0
+                 WHERE r0.source_id = p.source_id AND r0.page = p.page ORDER BY r0.reading_no) r) AS readings,
+       (SELECT r.outcome FROM core_source_page_readings r
+         WHERE r.source_id = p.source_id AND r.page = p.page ORDER BY r.reading_no DESC LIMIT 1) AS latest_outcome,
+       EXISTS (SELECT 1 FROM core_source_page_readings r
+         WHERE r.source_id = p.source_id AND r.page = p.page AND r.method = 'visual') AS read_visually,
+       '/kilder/' || p.source_id AS url
+FROM core_source_pages p
+JOIN core_sources s ON s.id = p.source_id
+ORDER BY p.source_id, p.page_no;
 
 CREATE VIEW source_results AS
 SELECT r.claim_id, r.source_id, s.title AS source_title, r.id, r.season, r.source_order, r.page,

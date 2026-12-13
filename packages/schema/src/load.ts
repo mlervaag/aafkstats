@@ -27,6 +27,8 @@ import { source as historicalSource } from "./source.js";
 import type { Source as HistoricalSource } from "./source.js";
 import { publicationExtraction } from "./extraction.js";
 import type { PublicationExtraction } from "./extraction.js";
+import { sourcePageMap } from "./source-pages.js";
+import type { SourcePageMap } from "./source-pages.js";
 import { flattenSourceResults, flattenWithdrawnSourceResults, sourceResultCollection } from "./source-result.js";
 import type { SourceResult, SourceResultCollection } from "./source-result.js";
 import { auditCommunityCases } from "./community-case-integrity.js";
@@ -93,6 +95,8 @@ export interface Archive {
   contributions: (Contribution & { file: string })[];
   sources: (HistoricalSource & { file: string })[];
   extractions: (PublicationExtraction & { file: string })[];
+  /** Sideregistre: hva som står på hver side i en publikasjon, og hva den er lest for. */
+  sourcePages: (SourcePageMap & { file: string })[];
   sourceResults: (SourceResultCollection & { file: string })[];
   harvests: (HarvestBatchManifest & { file: string })[];
   /** Konkrete JA/NEI-saker som er redaksjonelt klare for community-kontroll. */
@@ -438,6 +442,11 @@ async function readArchive(root: string): Promise<Archive> {
     extraction.file = relative(root, join(root, "extractions", `${extraction.sourceId}.yaml`)).replace(/\\/g, "/");
   }
 
+  const sourcePages = (await readAll("source-pages", sourcePageMap)) as (SourcePageMap & { file: string })[];
+  for (const map of sourcePages) {
+    map.file = relative(root, join(root, "source-pages", `${map.sourceId}.yaml`)).replace(/\\/g, "/");
+  }
+
   const sourceResults = (await readAll("source-results", sourceResultCollection)) as (SourceResultCollection & { file: string })[];
   for (const collection of sourceResults) {
     collection.file = relative(root, join(root, "source-results", `${collection.sourceId}.yaml`)).replace(/\\/g, "/");
@@ -482,7 +491,7 @@ async function readArchive(root: string): Promise<Archive> {
         : `discovery/community-candidate-queue.yaml#${entry.newspaper?.candidateId ?? entry.id}`,
   }));
 
-  return { clubs, venues, competitions, providers, seasons, matches, observations, historicalObservations, standings: tables, people, organizations, organizationSnapshots, contributions, sources, extractions, sourceResults, harvests, verificationCases, issues };
+  return { clubs, venues, competitions, providers, seasons, matches, observations, historicalObservations, standings: tables, people, organizations, organizationSnapshots, contributions, sources, extractions, sourcePages, sourceResults, harvests, verificationCases, issues };
 }
 
 /**
@@ -634,6 +643,19 @@ export function crossValidate(archive: Archive): LoadIssue[] {
       for (const matchId of candidate.matchIds) if (!matchIds.has(matchId)) {
         issues.push({ file: extraction.file, path: `candidates.${index}.matchIds`, message: `ukjent kamp «${matchId}»` });
       }
+    }
+  }
+
+  for (const map of archive.sourcePages) {
+    if (!sourceIds.has(map.sourceId)) {
+      issues.push({ file: map.file, path: "sourceId", message: `ukjent historisk kilde «${map.sourceId}»` });
+    }
+    const seenPages = new Set<string>();
+    for (const [index, page] of map.pages.entries()) {
+      if (seenPages.has(page.page)) {
+        issues.push({ file: map.file, path: `pages.${index}.page`, message: `side ${page.page} står to ganger` });
+      }
+      seenPages.add(page.page);
     }
   }
 

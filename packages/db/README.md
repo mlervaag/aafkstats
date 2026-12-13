@@ -24,7 +24,7 @@ kontrakten: `matches`, `match_events`, `match_conflicts`, `match_stats`, `venues
 `season_coverage`, `opponents`, `standings`, `standings_progression`, `squad`, `goalscorers`, `coach_spells`,
 `declared_coach_spells`, `match_coaches`, `transfers`, `people`, `person_roles`, `person_conflicts`, `organizations`,
 `organization_snapshots`, `providers`, `sources`, `historical_observations`,
-`verification_cases`, `contributions`, `publication_extractions`, `fact_candidates`,
+`verification_cases`, `contributions`, `publication_extractions`, `source_pages`, `fact_candidates`,
 `source_results`, `result_groups`, `resolved_roles`, `resolved_lineups` og FTS-tabellen `reports`.
 Spørrefunksjonen ser bare viewene.
 
