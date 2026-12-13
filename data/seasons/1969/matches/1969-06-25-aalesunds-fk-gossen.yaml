@@ -1,0 +1,68 @@
+id: 1969-06-25-aalesunds-fk-gossen
+date: 1969-06-25
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1969
+  stage: regular_season
+  round: 2
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: gossen
+  score: 2
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+referee: Robert Iversen
+events:
+  - minute: 15
+    type: goal
+    team: away
+    player: Hogne Ona
+  - minute: 62
+    type: goal
+    team: away
+    player: Kåde Nerbø
+  - minute: 86
+    type: goal
+    team: home
+    player: Tor Torgersen
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1969-06-26 s. 6
+    url: https://www.nb.no/items/23d69f5fa36606086b9df78a61fd29a2?page=5
+    date: 1969-06-26
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/23d69f5fa36606086b9df78a61fd29a2?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1969-06-26, side 6 («Flotte mål av Gossen» under «Cup-bomber av Gossen og Stryn senket både Ålesund og Herd»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Gossen vant 2. runde på Aksla stadion. Hogne Ona scoret etter omtrent et kvarter, Kåde Nerbø nikket inn 2–0 to minutter etter at det var spilt et kvarter av 2. omgang, og Torgersen reduserte da 4 minutter gjenstod. Dommer Robert Iversen, Rollon, og «2–300 tilskuere». Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1969-8d82
+    fields:
+      - home.score
+      - away.score
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: NM 2. runde. Medlemsbladet 1969 nr. 2 fører kampen som Gossen–AaFK 2–1, men Sunnmørsposten sier at den ble spilt på Aksla.

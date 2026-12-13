@@ -1,5 +1,6 @@
 import { PLAYED_SQL, all, open, type Db } from "@aafkstats/db";
 import { RECORD_COMPETITION_TYPES, playerUrls, sustainedFrom, type RecordMatch } from "./records.js";
+import { shootoutOf } from "./shootout.js";
 
 /**
  * «På denne dagen»: kamper, debuter og hattrick fra samme dato i tidligere år.
@@ -91,6 +92,8 @@ interface DayRow {
   competition_type: string;
   stage: string | null;
   url: string;
+  decided_on_penalties: number | null;
+  won_on_penalties: number | null;
 }
 
 const STAGE_WORDS: Record<string, string> = {
@@ -121,6 +124,7 @@ function toMatch(row: DayRow): DayMatch {
     opponentScore: row.opponent_score,
     competition: row.competition,
     url: row.url,
+    shootout: shootoutOf(row.decided_on_penalties, row.won_on_penalties),
     result: row.result,
     stage: row.competition_type === "european" && !row.stage?.endsWith("final")
       ? null
@@ -131,7 +135,7 @@ function toMatch(row: DayRow): DayMatch {
 
 const matchSql = (placeholders: string) =>
   `SELECT match_id, date, season, opponent, is_home, aafk_score, opponent_score, result,
-          competition, competition_type, stage, url
+          competition, competition_type, stage, url, decided_on_penalties, won_on_penalties
      FROM matches
     WHERE ${PLAYED_SQL} AND aafk_score IS NOT NULL AND substr(date, 6, 5) IN (${placeholders})`;
 
@@ -190,7 +194,7 @@ export function computeOnThisDay(db: Db, isoDate: string): OnThisDay | null {
        SELECT person_id, person_key,
               coalesce((SELECT p.name FROM people p WHERE p.id = counted.person_id), name) AS name, apps,
               match_id, date, season, opponent, is_home, aafk_score, opponent_score, result,
-              competition, competition_type, stage, url
+              competition, competition_type, stage, url, decided_on_penalties, won_on_penalties
          FROM counted
         WHERE n = 1 AND apps >= ? AND season > ? AND substr(date, 6, 5) IN (${placeholders}) AND date < ?
         ORDER BY apps DESC, date`,
@@ -209,7 +213,7 @@ export function computeOnThisDay(db: Db, isoDate: string): OnThisDay | null {
             coalesce((SELECT p.name FROM people p WHERE p.id = ep.person_id), min(ep.name)) AS name,
             count(*) AS goals,
             m.match_id, m.date, m.season, m.opponent, m.is_home, m.aafk_score, m.opponent_score, m.result,
-            m.competition, m.competition_type, m.stage, m.url
+            m.competition, m.competition_type, m.stage, m.url, m.decided_on_penalties, m.won_on_penalties
        FROM core_event_people ep
        JOIN match_events e ON e.match_id = ep.match_id AND e.event_index = ep.event_index
        JOIN matches m ON m.match_id = ep.match_id

@@ -17,7 +17,14 @@ away:
 venueId: aksla-stadion
 neutralVenue: false
 referee: Jan Leon Larsen
-events: []
+events:
+  - minute: 68
+    type: goal
+    team: away
+  - minute: 90
+    type: penalty_goal
+    team: home
+    player: Leif Bugge Aarøe
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/27900a530c582e3b4903219c6edb4e38?page=4
@@ -61,6 +68,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1967-10-09, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b677c525f42ee81540ab0a15b3571075?page=1
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: "Målene lest 13. des 2026: Falken 0–1 etter 23 minutter av andre omgang (skytter ikke nevnt). Straffe i sluttminuttet: Bugge Aarøes første skudd ble reddet og Bror Johansens nytt forsøk også, begge annullert fordi keeper gikk for tidlig. På tredje forsøk utliknet Bugge Aarøe to–tre minutter etter full tid (ført som minutt 90)."
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1967
     page: "5"

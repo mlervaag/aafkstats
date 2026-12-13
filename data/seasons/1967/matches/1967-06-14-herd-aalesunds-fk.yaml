@@ -1,0 +1,69 @@
+id: 1967-06-14-herd-aalesunds-fk
+date: 1967-06-14
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1967
+  stage: regular_season
+  round: 2
+home:
+  clubId: herd
+  score: 2
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 1
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 800
+events:
+  - minute: 4
+    type: own_goal
+    team: away
+    player: Istad
+  - minute: 62
+    type: goal
+    team: home
+    player: Kallen Johannessen
+  - minute: 78
+    type: goal
+    team: home
+    player: Larsen
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1967-06-15 s. 6
+    url: https://www.nb.no/items/25986c294aac8f471e6f1887b86ab4bb?page=5
+    date: 1967-06-15
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/25986c294aac8f471e6f1887b86ab4bb?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1967-06-15, side 6 («Herd–ÅFK 2–1»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Annonsen 14.6 s. 11 gir 2. runde Herd–ÅFK på Aksla «i kveld kl. 19.00». Referatet sier at Herd scoret alle tre målene, ca. 800 tilskuere. Venstreback Istad satte ballen i eget mål i det 4. minutt, Kallen utlignet 17 minutter etter pause, og y.v. «Laffen» Larsen avgjorde i det 33. minutt av 2. omgang. Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1967-e6ab
+    page: "3"
+    fields:
+      - home.score
+      - away.score
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: NM 2. runde. Herd var hjemmelag på Aksla. Medlemsbladet 1967 nr. 3 sier at ÅFK ledet på et selvmål til midt i 2. omgang.

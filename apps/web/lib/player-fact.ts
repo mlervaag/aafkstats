@@ -4,6 +4,7 @@ import { getDerivedPlayerById } from "@/lib/derived-players";
 import { formatDate } from "@/lib/date";
 import { getPersonById, getPersonSeasons } from "@/lib/people";
 import { LINEUP_COVERAGE, loadLineupCoverage } from "@/lib/og/player";
+import { shootoutWords } from "@/lib/score";
 import {
   HIGHLIGHT_IDS,
   highlights,
@@ -148,6 +149,10 @@ function resultWord(result: string | null): string {
 export function matchLine(match: PlayerMatch): string | null {
   const where = match.isHome ? "Hjemme" : "Borte";
   if (match.aafkScore === null || match.opponentScore === null) return where;
+  // En straffekamp står som uavgjort i tellingen, men «uavgjort» alene sier
+  // ikke at AaFK gikk videre.
+  const shootout = shootoutWords(match.shootout);
+  if (shootout) return `${where}, ${match.aafkScore}–${match.opponentScore}, ${shootout}`;
   return `${where}, ${match.aafkScore}–${match.opponentScore}${resultWord(match.result)}`;
 }
 

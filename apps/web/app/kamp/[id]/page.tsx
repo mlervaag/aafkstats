@@ -93,6 +93,18 @@ interface SourceDetailInfo {
   title: string;
 }
 
+/**
+ * Linja under resultatet i en straffekamp. Stillingen står fra
+ * hjemmelagets side som resultatet ellers, så hvem som vant må stå i ord: «4–3»
+ * sier ikke om AaFK gikk videre når AaFK er bortelag.
+ */
+function shootoutLine(match: Pick<MatchDetail, "is_home" | "home_pens" | "away_pens">): string {
+  if (match.home_pens === null || match.away_pens === null) return "Avgjort på straffespark";
+  const ours = match.is_home ? match.home_pens : match.away_pens;
+  const theirs = match.is_home ? match.away_pens : match.home_pens;
+  return `Avgjort på straffespark ${match.home_pens}–${match.away_pens}, AaFK ${ours > theirs ? "vant" : "tapte"}`;
+}
+
 interface MatchDetail {
   id: string;
   season: number;
@@ -608,7 +620,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         {(afterExtraTime || shootout) && (
           <p className="small muted">
             {shootout
-              ? `Avgjort på straffespark ${match.home_pens}–${match.away_pens}`
+              ? shootoutLine(match)
               : "Etter ekstraomganger"}
             {/* Bare når ekstraomgangene faktisk ga mål. Er extraTime 0-0, er
                 ordinærresultatet identisk med sluttresultatet i tallene våre — og

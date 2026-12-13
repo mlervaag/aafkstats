@@ -670,6 +670,12 @@ table,
 .result-S { background: var(--win); }
 .result-U { background: var(--draw); }
 .result-T { background: var(--loss); }
+/* Avgjort på straffer: bokstaven og fargen til den som gikk videre, men åpent
+   merke. Kampen står som uavgjort i tellingen, og det åpne merket gjør at
+   rekka med S-er ikke ser ut til å ha én seier for mye. */
+.result-pens { background: none; box-shadow: inset 0 0 0 2px currentColor; }
+.result-pens.result-S { color: var(--win); }
+.result-pens.result-T { color: var(--loss); }
 
 /* Brede tabeller scroller i sin egen container, aldri hele siden. */
 .table-scroll {

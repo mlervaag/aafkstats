@@ -72,7 +72,14 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1966-08-29, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
-sources: []
+sources:
+  - sourceId: herd-1932-1982
+    page: "0047"
+    fields:
+      - home.score
+      - away.score
+      - events
+    note: Boka har Espeseth med hat-trick, Iversen, Hestholm og «Odden» (Odd Arne Engvik), som arkivet.
 confidence: confirmed
 conflicts:
   - field: referee

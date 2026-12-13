@@ -1,5 +1,6 @@
 import type { Records, RecordMatch, Scope, Streak } from "@aafkstats/query";
 import { formatDate } from "@/lib/date";
+import { aafkScoreText } from "@/lib/score";
 
 /**
  * Rekordene som kan deles én og én.
@@ -41,7 +42,7 @@ export interface RecordFact {
 }
 
 const number = (n: number) => n.toLocaleString("nb-NO");
-const score = (m: RecordMatch) => `${m.aafkScore}–${m.opponentScore}`;
+const score = (m: RecordMatch) => aafkScoreText(m);
 const years = (from: number, to: number) => (from === to ? `${from}` : `${from}–${to}`);
 const venue = (m: RecordMatch) => (m.isHome ? "hjemme mot" : "borte mot");
 

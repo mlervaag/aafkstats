@@ -1,0 +1,73 @@
+id: 1972-05-31-aalesunds-fk-herd
+date: 1972-05-31
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1972
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: herd
+  score: 0
+  halfTimeScore: 0
+extraTime:
+  home: 1
+  away: 0
+venueId: aksla-stadion
+neutralVenue: false
+attendance: 400
+events:
+  - minute: 105
+    type: goal
+    team: home
+    player: Svein Rødland
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1972-05-31 s. 6
+    url: https://www.nb.no/items/c6737250322e6f809f18427b1c491dc5?page=5
+    date: 1972-05-31
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c6737250322e6f809f18427b1c491dc5?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1972-05-31, side 6 («ÅFK–Herd i cup-derby»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Forhåndsomtalen sier «I kveld møtes ÅFK og Herd» i 1. runde av cupen. Sunnmørsposten 1. juni 1972 finnes ikke hos Nasjonalbiblioteket. Ingen avistekst er lagret utover ordene i anførselstegn.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/44c8f4b81cb04fc893eafc5a66c352a6?page=5
+    retrievedAt: 2026-12-13
+    fields:
+      - home.score
+      - away.score
+      - extraTime
+      - events
+    note: Lest i faksimile av Sunnmørsposten 1972-06-22, side 6, i referatet fra 2. runde mot SIF. Det sier at ÅFK «i 1. runde mot Herd for tre uker siden» scoret kampens eneste mål i det 105. minutt, altså i siste minutt av 1. ekstraomgang. Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1972-10d9
+    page: "2"
+    fields:
+      - home.score
+      - away.score
+      - extraTime
+      - venueId
+      - events
+  - sourceId: medlemsblad-for-aalesunds-fotb-1972-49de
+    page: "5"
+    fields:
+      - attendance
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: NM 1. runde, avgjort etter ekstraomganger. Medlemsbladet 1972 nr. 2 s. 2 gir Svein Rødland som målscorer i slutten av første ekstraomgang, og nr. 3 s. 5 gir bare 400 tilskuere.

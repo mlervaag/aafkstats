@@ -1,0 +1,70 @@
+id: 1973-05-31-gossen-aalesunds-fk
+date: 1973-05-31
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1973
+  stage: regular_season
+  round: 1
+home:
+  clubId: gossen
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 2
+neutralVenue: false
+referee: Asbjørn Talsethagen
+events:
+  - minute: 30
+    type: goal
+    team: away
+    player: Bjørn Hatlø
+  - minute: 40
+    type: goal
+    team: away
+    player: Kjell Havnevik
+  - minute: 75
+    type: goal
+    team: away
+    player: Kjell Havnevik
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Sunnmørsposten 1973-06-01 s. 4
+    url: https://www.nb.no/items/c837155468e23bab51148e3b65753359?page=3
+    date: 1973-06-01
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c837155468e23bab51148e3b65753359?page=3
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1973-06-01, side 4 («To Havnevik-kanoner da ÅFK vant 3–0»), med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Oppsettet i avisa 24.5 s. 6 førte Gossen–ÅFK torsdag 31. mai, og referatet gjelder «3–0-seier borte over Gossen i går». Bjørn Hatlø satte inn returen etter Svein Løvolds heading etter en halvtime, Kjell Havnevik scoret 10 minutter seinere og igjen et kvarter før slutt. Dommer Asbjørn Talsethagen, Molde, og «3–400 tilskuere». Ingen avistekst er lagret utover ordene i anførselstegn.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1973-0d5e
+    page: "4"
+    fields:
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: NM 1. runde på Gossen-banen på Aukra. Medlemsbladet 1973 har samme resultat, pause og skyttere.
