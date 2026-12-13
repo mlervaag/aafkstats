@@ -1,7 +1,15 @@
 id: khari-stephenson
 name: Khari Stephenson
+birthDate: "1981-01-18"
+birthPlace: "Kingston, Jamaica"
 wikidata: Q2635467
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Khari_Stephenson
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: wikidata
     url: https://www.wikidata.org/wiki/Q2635467
     retrievedAt: 2026-12-08
@@ -9,3 +17,11 @@ providers:
       - wikidata
     note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot årene i laguttakene, ikke kopiert hit.
 note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+squadNumbers:
+  - {"season": 2008, "number": 20}
+  - {"season": 2009, "number": 18}
+  - {"season": 2010, "number": 18}
+sources:
+  - {"sourceId": "footballsquads-aalesund-2008", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2009", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2010", "fields": ["squadNumbers"]}

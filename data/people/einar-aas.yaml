@@ -1,5 +1,6 @@
 id: einar-aas
 name: Einar Aas
+birthDate: "1928-09-05"
 roles:
   - id: trener-1960
     category: coach
@@ -211,6 +212,7 @@ sources:
     page: "64"
   - sourceId: medlemsblad-for-aalesunds-fotb-1962-5664
     page: "55"
+  - { sourceId: aafk-einar-aas-gatt-bort, fields: [birthDate] }
 conflicts:
   - field: formann.1961
     values:

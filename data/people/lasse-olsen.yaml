@@ -6,6 +6,8 @@ squadNumbers:
     number: 17
   - season: 2007
     number: 17
+  - {"season": 2005, "number": 17}
+  - {"season": 2008, "number": 17}
 wikidata: Q3827383
 providers:
   - providerId: wikidata
@@ -28,6 +30,8 @@ sources:
     fields:
       - birthDate
       - squadNumbers
+  - {"sourceId": "footballsquads-aalesund-2005", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2008", "fields": ["squadNumbers"]}
 transfers:
   - id: ut-sluppet-2009
     direction: out

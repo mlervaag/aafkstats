@@ -1,5 +1,6 @@
 id: sebastian-andreassen
 name: Sebastian Andreassen
+birthDate: "1997-05-29"
 names: []
 nationality: Norge
 position: angrep
@@ -8,6 +9,7 @@ squadNumbers:
     number: 31
   - season: 2017
     number: 31
+  - {"season": 2015, "number": 31}
 coachSpells: []
 providers:
   - providerId: wikipedia
@@ -19,3 +21,5 @@ providers:
       - nationality
       - squadNumbers
     note: Fakta fra stallmalen. Artikkelteksten er CC BY-SA og er ikke gjengitt.
+sources:
+  - {"sourceId": "footballsquads-aalesund-2015", "fields": ["birthDate", "squadNumbers"]}

@@ -1,5 +1,6 @@
 id: eirik-hoseth
 name: Eirik Hoseth
+birthDate: "1977-05-26"
 names:
   - Eirik Hoset
   - Erik Hoseth
@@ -36,3 +37,9 @@ opponentSpells:
         fields:
           - opponentSpells
         note: Klubb og årstall fra karriereoversikten i artikkelen.
+squadNumbers:
+  - {"season": 2003, "number": 22}
+  - {"season": 2005, "number": 22}
+sources:
+  - {"sourceId": "footballsquads-aalesund-2003", "fields": ["birthDate", "squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2005", "fields": ["squadNumbers"]}

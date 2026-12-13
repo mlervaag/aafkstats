@@ -1,5 +1,7 @@
 id: tero-mantyla
 name: Tero Mäntylä
+birthDate: "1991-04-18"
+birthPlace: "Seinäjoki, Finland"
 names: []
 nationality: Finland
 position: forsvar
@@ -7,8 +9,15 @@ wikidata: Q2481156
 squadNumbers:
   - season: 2016
     number: 4
+  - {"season": 2015, "number": 4}
 coachSpells: []
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Tero_Mäntylä
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: wikipedia
     url: https://no.wikipedia.org/w/index.php?title=Aalesunds%20Fotballklubb&oldid=17007875
     retrievedAt: 2016-12-21
@@ -82,3 +91,5 @@ transfers:
       (Aalesunds FK)
       http://www.aafk.no/news/article/1q658o6epo6yi1qyemduyh46g2/title/fra-champions-league-til-aaf\
       k---finsk-spiller-klar"
+sources:
+  - {"sourceId": "footballsquads-aalesund-2015", "fields": ["squadNumbers"]}

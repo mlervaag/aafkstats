@@ -1,5 +1,6 @@
 id: sondre-sodergren
 name: Sondre Sødergren
+birthDate: "1997-06-30"
 names: []
 nationality: Norge
 position: keeper
@@ -8,6 +9,7 @@ squadNumbers:
     number: 32
   - season: 2017
     number: 32
+  - {"season": 2015, "number": 32}
 coachSpells: []
 providers:
   - providerId: wikipedia
@@ -19,3 +21,5 @@ providers:
       - nationality
       - squadNumbers
     note: Fakta fra stallmalen. Artikkelteksten er CC BY-SA og er ikke gjengitt.
+sources:
+  - {"sourceId": "footballsquads-aalesund-2015", "fields": ["birthDate", "squadNumbers"]}

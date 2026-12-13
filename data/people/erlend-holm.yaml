@@ -7,6 +7,9 @@ squadNumbers:
     number: 5
   - season: 2007
     number: 5
+  - {"season": 2003, "number": 21}
+  - {"season": 2005, "number": 5}
+  - {"season": 2008, "number": 5}
 wikidata: Q3731865
 providers:
   - providerId: wikipedia
@@ -34,6 +37,9 @@ sources:
     fields:
       - birthDate
       - squadNumbers
+  - {"sourceId": "footballsquads-aalesund-2003", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2005", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2008", "fields": ["squadNumbers"]}
 transfers:
   - id: ut-sluppet-2009
     direction: out

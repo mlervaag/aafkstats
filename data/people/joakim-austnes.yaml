@@ -7,6 +7,8 @@ squadNumbers:
     number: 10
   - season: 2007
     number: 10
+  - {"season": 2003, "number": 18}
+  - {"season": 2005, "number": 10}
 names:
   - Joachim Austnes
   - Joakim R. Austnes
@@ -37,3 +39,5 @@ sources:
     fields:
       - birthDate
       - squadNumbers
+  - {"sourceId": "footballsquads-aalesund-2003", "fields": ["squadNumbers"]}
+  - {"sourceId": "footballsquads-aalesund-2005", "fields": ["squadNumbers"]}
