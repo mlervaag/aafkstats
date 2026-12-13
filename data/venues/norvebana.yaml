@@ -29,14 +29,20 @@ homePeriods:
       - sourceId: aafk-historie-norvebana
         fields: [from, to]
 attendanceRecords:
-  - attendance: 6200
-    opponent: Fredig
+  - attendance: 6000
+    approximate: true
+    opponent: Freidig
+    year: 1946
     context: NM 3. runde
     sources:
+      - sourceId: tango-siden-1914-2013-806b
+        page: "345"
+        fields: [attendance, opponent, year, context]
       - sourceId: aafk-historie-hjemmebaner
-        fields: [attendance, opponent, context]
+        fields: [opponent, context]
+        note: Siden oppgir 6 200. Sunnmørsposten 26.8.1946 s. 2 («Ny publikums-rekord, 6000 på Nørve», «nærmere 6000») og Tango s. 347 har 6 000.
       - sourceId: aafk-historie-norvebana
-        fields: [attendance, opponent, context]
+        fields: [opponent, context]
 events:
   - id: apningskamp-1915
     date: 1915-05-23
