@@ -19,6 +19,23 @@ coachSpells:
     toSeason: 2017
 roles:
   - {"id": "assistenttrener-2015", "category": "coach", "title": "Assistenttrener", "organizationId": "aafk", "body": "A-laget", "from": "2015", "to": "2015-04-28", "sources": [{"sourceId": "wikipedia-trond-fredriksen", "fields": ["title", "from", "to"]}], "note": "Assistent for Harald Aabrekk fra før sesongen 2015, til han tok over som hovedtrener."}
+transfers:
+  - id: inn-spk-guard-2001
+    direction: in
+    kind: transfer
+    club: "SPK Guard"
+    date: "2001"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Trond_Fredriksen
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Trond_Fredriksen

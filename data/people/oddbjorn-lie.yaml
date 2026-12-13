@@ -133,3 +133,20 @@ transfers:
     note: "Kilden fotnoten peker på: Ferdig i AaFK etter sesongen - legger trolig opp
       https://www.aftenposten.no/sport/fotball/i/BlRzLv/ferdig-i-aafk-etter-sesongen-legger-trolig-\
       opp"
+  - id: ut-hodd-2006
+    direction: out
+    kind: transfer
+    club: "Hødd"
+    clubId: hodd
+    date: "2006"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Oddbjørn_Lie
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.

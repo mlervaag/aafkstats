@@ -2,6 +2,39 @@ id: bechara-oliveira
 name: Bechara Oliveira
 birthDate: "1976-02-25"
 wikidata: Q2761538
+transfers:
+  - id: inn-al-ahli-2005
+    direction: in
+    kind: transfer
+    club: "Al-Ahli"
+    date: "2005"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Bechara_(footballer)
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: ut-ob-2006
+    direction: out
+    kind: transfer
+    club: "OB"
+    date: "2006"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Bechara_(footballer)
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikidata
     url: https://www.wikidata.org/wiki/Q2761538

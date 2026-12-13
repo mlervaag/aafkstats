@@ -4,6 +4,24 @@ birthDate: "1973"
 names:
   - Frode Fagernes
 note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+transfers:
+  - id: inn-stalkameratene-2001
+    direction: in
+    kind: transfer
+    club: "Stålkameratene"
+    clubId: stalkameratene
+    date: "2001"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Frode_Fagermo
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Frode_Fagermo

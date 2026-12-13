@@ -4,6 +4,24 @@ names:
   - Abdoulaye Mbaye
   - Abdoulaie M'Baye
 wikidata: Q643365
+transfers:
+  - id: inn-valerenga-2005
+    direction: in
+    kind: transfer
+    club: "Vålerenga"
+    clubId: valerenga
+    date: "2005"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Abdoulaye_M'Baye_(footballer)
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikidata
     url: https://www.wikidata.org/wiki/Q643365

@@ -6,6 +6,41 @@ squadNumbers:
     number: 25
   - {"season": 2005, "number": 25}
 wikidata: Q3973475
+transfers:
+  - id: inn-fredrikstad-2005
+    direction: in
+    kind: transfer
+    club: "Fredrikstad"
+    clubId: fredrikstad
+    date: "2005"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Stian_Johnsen
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: ut-haugesund-2006
+    direction: out
+    kind: transfer
+    club: "Haugesund"
+    clubId: fk-haugesund
+    date: "2006"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Stian_Johnsen
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikidata
     url: https://www.wikidata.org/wiki/Q3973475

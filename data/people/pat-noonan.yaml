@@ -2,6 +2,39 @@ id: pat-noonan
 name: Pat Noonan
 birthDate: "1980-08-02"
 wikidata: Q2629192
+transfers:
+  - id: inn-new-england-revolution-2008
+    direction: in
+    kind: transfer
+    club: "New England Revolution"
+    date: "2008"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Pat_Noonan
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: ut-columbus-crew-2008
+    direction: out
+    kind: transfer
+    club: "Columbus Crew"
+    date: "2008"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Pat_Noonan
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikidata
     url: https://www.wikidata.org/wiki/Q2629192

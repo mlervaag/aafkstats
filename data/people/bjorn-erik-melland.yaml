@@ -47,6 +47,41 @@ sources:
       - squadNumbers
   - {"sourceId": "footballsquads-aalesund-2003", "fields": ["squadNumbers"]}
   - {"sourceId": "footballsquads-aalesund-2005", "fields": ["squadNumbers"]}
+transfers:
+  - id: inn-byasen-2001
+    direction: in
+    kind: transfer
+    club: "Byåsen"
+    clubId: byasen
+    date: "2001"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Bjørn_Erik_Melland
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: ut-skarbovik-2007
+    direction: out
+    kind: transfer
+    club: "Skarbøvik"
+    clubId: skarbovik
+    date: "2007"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Bjørn_Erik_Melland
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Bjørn_Erik_Melland

@@ -1,5 +1,8 @@
 id: olafur-gudmundsson
 name: Ólafur Guðmundsson
+birthDate: "2002-03-18"
+birthPlace: "Kópavogur, Island"
+wikidata: Q139551774
 names:
   - Ólafur Gudmundsson
 nationality: Island
@@ -11,6 +14,12 @@ squadNumbers:
     number: 3
 coachSpells: []
 providers:
+  - providerId: wikidata
+    url: https://www.wikidata.org/wiki/Q139551774
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: wikipedia
     url: https://no.wikipedia.org/w/index.php?title=Aalesunds%20Fotballklubb&oldid=25869346
     retrievedAt: 2026-07-22

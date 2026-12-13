@@ -1,2 +1,30 @@
 id: per-olav-saetre
 name: Per Olav Sætre
+birthDate: "1977-03-13"
+birthPlace: "Ålesund"
+wikidata: Q17111128
+transfers:
+  - id: inn-molde-1998
+    direction: in
+    kind: loan
+    club: "Molde"
+    clubId: molde-fk
+    date: "1998"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Per_Olav_Sætre
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+providers:
+  - providerId: wikidata
+    url: https://www.wikidata.org/wiki/Q17111128
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace

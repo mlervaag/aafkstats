@@ -1,5 +1,8 @@
 id: lasse-staw
 name: Lasse Staw
+birthDate: "1988"
+birthPlace: "Skiptvet"
+wikidata: Q1773025
 names: []
 nationality: Norge
 position: keeper
@@ -8,6 +11,12 @@ squadNumbers:
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikidata
+    url: https://www.wikidata.org/wiki/Q1773025
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: fotmob
     url: https://www.fotmob.com/players/27856/lasse-staw
     retrievedAt: 2026-08-12

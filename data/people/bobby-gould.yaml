@@ -1,5 +1,8 @@
 id: bobby-gould
 name: Bobby Gould
+birthDate: "1946-06-12"
+birthPlace: "Coventry, England"
+wikidata: Q779141
 roles:
   [
     {
@@ -20,3 +23,10 @@ roles:
       }
   ]
 coachSpells: [ { fromSeason: 1978, toSeason: 1978 } ]
+providers:
+  - providerId: wikidata
+    url: https://www.wikidata.org/wiki/Q779141
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace

@@ -1,5 +1,7 @@
 id: reidar-vagnes
 name: Reidar Vågnes
+birthDate: "1950-01-10"
+wikidata: Q3808878
 roles:
   - id: sportslig-leder-1999
     category: sporting_staff
@@ -91,3 +93,9 @@ reportedTotals:
   - { metric: appearances, value: 30, scope: all_matches, from: 1979, to: 1979, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4, page: "3", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (41 kamper i 1979, 17 av dem private eller treningskamper)." }
   - { metric: goals, value: 5, scope: all_matches, from: 1979, to: 1979, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4, page: "3", fields: [reportedTotals] }], note: "Klubbens egen statistikk for A-laget, som også teller private kamper og treningskamper (41 kamper i 1979, 17 av dem private eller treningskamper)." }
   - { metric: appearances, value: 60, scope: all_matches, to: 1979, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1980-bec4, page: "3", fields: [reportedTotals] }], note: "Kamper på A-laget i alt ved utgangen av 1979, etter klubbens egen statistikk, som også teller private kamper og treningskamper." }
+providers:
+  - providerId: wikidata
+    url: https://www.wikidata.org/wiki/Q3808878
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate

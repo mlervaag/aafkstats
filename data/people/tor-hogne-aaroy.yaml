@@ -20,6 +20,58 @@ squadNumbers:
 coachSpells: []
 roles:
   - {"id": "assistenttrener-2024", "category": "coach", "title": "Assistenttrener", "organizationId": "aafk", "body": "A-laget", "from": "2024-12-16", "to": null, "sources": [{"sourceId": "aafk-aaroy-a-lagsteamet", "fields": ["title", "from"]}, {"sourceId": "aafk-ansatte-2026", "fields": ["title"]}], "note": "Flyttet opp fra akademiet og AaFK 2."}
+transfers:
+  - id: inn-spjelkavik-1997
+    direction: in
+    kind: transfer
+    club: "Spjelkavik"
+    clubId: spjelkavik
+    date: "1997"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Tor_Hogne_Aarøy
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: ut-frigg-1998
+    direction: out
+    kind: transfer
+    club: "Frigg"
+    clubId: frigg
+    date: "1998"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Tor_Hogne_Aarøy
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: inn-rosenborg-2001
+    direction: in
+    kind: transfer
+    club: "Rosenborg"
+    clubId: rosenborg-bk
+    date: "2001"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Tor_Hogne_Aarøy
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Tor_Hogne_Aarøy

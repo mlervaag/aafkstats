@@ -4,6 +4,40 @@ birthDate: "1973-11-13"
 names:
   - Paolo dos Santos
 wikidata: Q7155204
+transfers:
+  - id: inn-boston-bulldogs-2002
+    direction: in
+    kind: transfer
+    club: "Boston Bulldogs"
+    date: "2002"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Paulo_Dos_Santos_(Cape_Verdean_footballer)
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: ut-haugesund-2006
+    direction: out
+    kind: transfer
+    club: "Haugesund"
+    clubId: fk-haugesund
+    date: "2006"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Paulo_Dos_Santos_(Cape_Verdean_footballer)
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: wikidata
     url: https://www.wikidata.org/wiki/Q7155204

@@ -1,2 +1,44 @@
 id: ola-svensson
 name: Ola Svensson
+birthDate: "1967-07-11"
+wikidata: Q65931021
+transfers:
+  - id: inn-moss-1998
+    direction: in
+    kind: transfer
+    club: "Moss"
+    clubId: moss
+    date: "1998"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Ola_Svensson_(footballer,_born_1967)
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: ut-degerfors-1998
+    direction: out
+    kind: transfer
+    club: "Degerfors"
+    date: "1998"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Ola_Svensson_(footballer,_born_1967)
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+providers:
+  - providerId: wikidata
+    url: https://www.wikidata.org/wiki/Q65931021
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate

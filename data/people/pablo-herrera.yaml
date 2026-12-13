@@ -11,6 +11,23 @@ squadNumbers:
   - {"season": 2011, "number": 11}
 coachSpells: []
 roles: []
+transfers:
+  - id: inn-alajuelense-2009
+    direction: in
+    kind: transfer
+    club: "Alajuelense"
+    date: "2009"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Pablo_Herrera_(footballer)
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
 providers:
   - providerId: fotmob
     url: https://www.fotmob.com/players/74953/pablo-herrera

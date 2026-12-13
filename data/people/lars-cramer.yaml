@@ -1,5 +1,8 @@
 id: lars-cramer
 name: Lars Cramer
+birthDate: "1991-05-25"
+birthPlace: "Drammen"
+wikidata: Q94518
 names: []
 nationality: Norge
 position: keeper
@@ -7,6 +10,12 @@ squadNumbers: []
 coachSpells: []
 roles: []
 providers:
+  - providerId: wikidata
+    url: https://www.wikidata.org/wiki/Q94518
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: fotmob
     url: https://www.fotmob.com/players/166706/lars-cramer
     retrievedAt: 2026-08-12

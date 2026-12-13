@@ -38,3 +38,19 @@ transfers:
       - sourceId: nff-adressebok-2006
         page: "128"
     note: Forsvarsspiller hentet fra Sverige foran 2006; spilte sist i GIF Sundsvall.
+  - id: ut-trelleborgs-ff-2008
+    direction: out
+    kind: transfer
+    club: "Trelleborgs FF"
+    date: "2008"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Mattias_Nylund
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.

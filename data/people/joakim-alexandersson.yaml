@@ -40,3 +40,36 @@ transfers:
       - sourceId: nff-adressebok-2006
         page: "128"
     note: Forsvarsspiller hentet fra Sverige foran 2006.
+  - id: ut-skeid-2007
+    direction: out
+    kind: loan
+    club: "Skeid"
+    clubId: skeid
+    date: "2007"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Joakim_Alexandersson
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  - id: ut-mjallby-aif-2008
+    direction: out
+    kind: transfer
+    club: "Mjällby AIF"
+    date: "2008"
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/wiki/Joakim_Alexandersson
+        retrievedAt: 2026-12-13
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+    note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
