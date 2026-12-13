@@ -1,10 +1,13 @@
 id: enar-jaager
 name: Enar Jääger
+birthDate: "1984-11-18"
 names: []
 nationality: Estland
 position: forsvar
 wikidata: Q558636
-squadNumbers: []
+squadNumbers:
+  - season: 2007
+    number: 16
 coachSpells: []
 roles: []
 providers:
@@ -17,7 +20,12 @@ providers:
       - nationality
       - wikidata
     note: Fakta fra spillerprofilens infoboks og sideegenskaper. Artikkelteksten er ikke gjengitt.
-sources: []
+sources:
+  - sourceId: nff-fotballboka-2007
+    page: "66"
+    fields:
+      - squadNumbers
+      - birthDate
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
 reportedTotals:

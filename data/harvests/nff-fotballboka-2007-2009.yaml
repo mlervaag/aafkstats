@@ -1,0 +1,66 @@
+version: 1
+id: nff-fotballboka-2007-2009
+title: "Fotballboka 2007–2009: klubbfakta og stall"
+profile: yearbook
+mode: initial
+status: discovered
+scope:
+  years:
+    from: 2007
+    to: 2009
+  sourceIds:
+    - nff-fotballboka-2007
+    - nff-fotballboka-2008
+    - nff-fotballboka-2009
+  parentSourceId: nff-fotballboka
+sourceInventory:
+  - sourceId: nff-fotballboka-2007
+    title: Fotballboka. 2007
+    year: 2007
+    reviewStatus: unknown
+  - sourceId: nff-fotballboka-2008
+    title: Fotballboka. 2008
+    year: 2008
+    reviewStatus: unknown
+  - sourceId: nff-fotballboka-2009
+    title: Fotballboka. 2009
+    year: 2009
+    reviewStatus: unknown
+coverage:
+  mode: pages
+  expected: 0
+  reviewed: 0
+passes:
+  facsimile_review:
+    status: pending
+    findings: 0
+    note: Visuell gjennomgang av samtlige tilgjengelige sider mot faksimile/skann.
+  explicit_results:
+    status: pending
+    findings: 0
+    note: Vurdering og avstemming av kampresultater, motstandere, datoer og mål.
+  people_and_roles:
+    status: pending
+    findings: 0
+    note: Gjennomgang av spillere, trenere, tillitsvalgte, dommere og æresmedlemmer.
+  organization:
+    status: pending
+    findings: 0
+    note: Årsmøter, styresammensetning, utvalg og organisatoriske endringer.
+  retrospectives_and_claims:
+    status: pending
+    findings: 0
+    note: Historiske tilbakeblikk og memoarer (faktum-år skilles fra utgivelsesår).
+  observations:
+    status: pending
+    findings: 0
+    note: Milepæler, anlegg, baner, arrangementer og administrative vedtak.
+reviewMethod:
+  facsimile: required
+review:
+  file: docs/data/reviews/nff-fotballboka-2007-2009.md
+findings: []
+unresolved: []
+createdAt: 2026-12-13
+notes:
+  - Initialisert for profil «NFF Årbok» med 3 kilder i scope.
