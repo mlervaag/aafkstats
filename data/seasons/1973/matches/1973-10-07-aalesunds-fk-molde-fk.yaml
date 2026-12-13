@@ -51,8 +51,7 @@ providers:
       - home.score
       - away.score
       - externalReports
-      - events
-    note: "Lest i faksimile av Sunnmørsposten 8.10.1973 s. 9 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Aalesund–Molde sier ikke dagen, så den er hentet fra en annen avis, se neste kilde. Ingen avistekst er lagret. Målene lest 13. des 2026: Rødland 1–0 fem minutter ut i andre omgang, Odd Berg utliknet rett etter avspark, Berg 1–2 da klokka viste 42 i andre omgang, og 2–2 like etter. Utlikningen er ført uten skytter: Steinar Nedregård og Bjørn Hatlø slo til samtidig, og Nedregård sa at de får dele målet. Romsdalsposten (NTB) mener Nedregård kanskje må få mest av æren."
+    note: Lest i faksimile av Sunnmørsposten 8.10.1973 s. 9 av en assistent 10. desember 2026, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet om Aalesund–Molde sier ikke dagen, så den er hentet fra en annen avis, se neste kilde. Ingen avistekst er lagret.
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/dca05bdf4c49d62a0c2225145b218e5e?page=6
     retrievedAt: 2026-12-10
@@ -82,6 +81,12 @@ providers:
     fields:
       - externalReports
     note: Lest i faksimile av Romsdalsposten 1973-10-08, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4297b40a6310e92c51b353fe5e0a8eac?page=8
+    retrievedAt: 2026-12-13
+    fields:
+      - events
+    note: "Målene lest 13. des 2026: Rødland 1–0 fem minutter ut i andre omgang, Odd Berg utliknet rett etter avspark, Berg 1–2 da klokka viste 42 i andre omgang, og 2–2 like etter. Utlikningen er ført uten skytter: Steinar Nedregård og Bjørn Hatlø slo til samtidig, og Nedregård sa at de får dele målet. Romsdalsposten (NTB) mener Nedregård kanskje må få mest av æren."
 sources: []
 confidence: confirmed
 conflicts: []
