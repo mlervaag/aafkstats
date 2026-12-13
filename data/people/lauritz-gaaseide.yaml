@@ -11,6 +11,19 @@ roles:
     sources:
       - sourceId: medlemsblad-for-aalesunds-fotb-1951-b0e6
         page: "25"
+  - id: spillemerke-gull-1954
+    category: honorary
+    title: Spillemerket i gull
+    from: "1954"
+    to: null
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1970-3e78
+        page: "6"
+        fields:
+          - title
+          - from
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1951-b0e6
     page: "25"
+reportedTotals:
+  - { metric: appearances, value: 213, scope: all_matches, from: 1937, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1970-3e78, page: "6", fields: [reportedTotals] }], note: "Kamper på A-laget i alt over 17 sesonger fra debuten mot Rosenborg i 1937, etter medlemsbladet da han fylte 50 år." }

@@ -1,5 +1,6 @@
 id: johan-keller
 name: Johan Keller
+birthDate: "1889-01-30"
 roles:
   - { id: spiller-1915, category: player, title: Spiller, body: A-laget, from: "1915", to: "1915", sources: [ { sourceId: aafk-historie-pa-egen-grunn, fields: [ title, from, to ] } ] }
 sources:
@@ -61,7 +62,8 @@ sources:
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
   - sourceId: medlemsblad-for-aalesunds-fotb-1969-da4a
     page: "4"
-    fields: []
+    fields:
+      - birthDate
     note: Navnet er gjenkjent maskinelt i publikasjonen og slått opp mot registeret.
   - sourceId: medlemsblad-for-aalesunds-fotb-1974-4178
     page: "6"

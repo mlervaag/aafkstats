@@ -190,6 +190,13 @@ pages:
     date: '2026-12-13'
     outcome: needs_visual
     note: Navnet i minneordet er uleselig i OCR.
+  - purposes:
+    - people
+    - roles
+    method: visual
+    by: claude
+    date: '2026-12-13'
+    outcome: extracted
 - page: '11'
   kinds:
   - annual_report
