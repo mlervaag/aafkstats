@@ -1,47 +1,6 @@
 id: jarle-kristoffersen
 name: Jarle Kristoffersen
 roles:
-  - id: sekretaer-1960
-    category: administration
-    title: Sekretær
-    body: Banekomiteen
-    from: "1960"
-    to: null
-    sources:
-      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
-        page: "60"
-        fields:
-          - title
-          - from
-        note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name)."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte siden.
-  - id: sekretaer-1961
-    category: administration
-    title: Sekretær
-    body: Festkomiteen
-    from: "1961"
-    to: null
-    sources:
-      - sourceId: medlemsblad-for-aalesunds-fotb-1961-a9f8
-        page: "36"
-        fields:
-          - title
-          - from
-        note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name)."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte siden.
-  - id: gullmerkeinnehaver-1967
-    category: honorary
-    title: Gullmerkeinnehaver
-    from: "1967"
-    to: null
-    sources:
-      - sourceId: medlemsblad-for-aalesunds-fotb-1974-ab1b
-        page: "3"
-        fields:
-          - title
-          - from
-        note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year)."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte siden.
   - id: oppmann-1967
     category: sporting_staff
     title: Oppmann
@@ -68,7 +27,7 @@ roles:
         note: "Lest maskinelt fra spalte 1 på siden (regel: name_then_year)."
       - sourceId: vi-er-75-ar-1989-aff6
         page: "8"
-        fields: &a1
+        fields: &id001
           - title
           - from
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
@@ -79,7 +38,13 @@ roles:
           - from
           - to
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte siden.
+      - sourceId: vi-er-80-ar-1914-1994-1994-5e91
+        page: "5"
+        fields:
+          - title
+          - from
+        note: Lista «Klubbens oppmenn», skann 5. Kontrollert mot faksimile 13.12.2026.
+    note: Kontrollert på nytt 13.12.2026 mot sida i kilden. Oppmann 1967–68 (medlemsbladet 1974 nr. 4 s. 3 og 80-årsboka).
   - id: nestformann-1971
     category: board
     title: Nestformann
@@ -98,7 +63,8 @@ roles:
           - title
           - from
         note: "Lest maskinelt fra spalte 1 på siden (regel: role_then_name)."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte siden.
+    note: Kontrollert på nytt 13.12.2026 mot sida i kilden. Hovedstyret 1971, medlemsbladet 1971 nr. 1 s. 10 og nr. 2 s. 5.
+    body: Hovedstyret
   - id: gullmerkeinnehaver-1982
     category: honorary
     title: Gullmerkeinnehaver
@@ -139,7 +105,7 @@ roles:
     sources:
       - sourceId: vi-er-75-ar-1989-aff6
         page: "8"
-        fields: *a1
+        fields: *id001
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
       - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
         page: "27"
@@ -156,7 +122,7 @@ roles:
     sources:
       - sourceId: vi-er-75-ar-1989-aff6
         page: "8"
-        fields: &a2
+        fields: &id002
           - title
           - from
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
@@ -175,7 +141,7 @@ roles:
     sources:
       - sourceId: vi-er-75-ar-1989-aff6
         page: "8"
-        fields: *a2
+        fields: *id002
         note: Lest maskinelt fra tabellen. Manuelt verifisert.
       - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
         page: "27"
@@ -193,6 +159,12 @@ roles:
     sources:
       - sourceId: medlemsblad-for-aalesunds-fotb-1961-a9f8
         page: "7"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1961-a9f8
+        page: "36"
+        fields:
+          - title
+          - from
+        note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name). Flyttet hit fra den dobbeltførte rollen sekretaer-1961 13.12.2026."
   - id: spillemerke-100-kamper
     category: honorary
     title: Diplom for 100 A-kamper
@@ -226,6 +198,19 @@ roles:
           - title
           - from
     note: Valgt på ordinært årsmøte i Klubbhuset på Kråmyra 21. november 1965; valget gjelder arbeidsåret 1966. Framhevet i komiteens årsberetning for 1965 som den av de aktive som la ned mest arbeid i komiteen (s. 46).
+  - id: sekretaer-hovedstyret-1960
+    category: board
+    title: Sekretær
+    body: Hovedstyret
+    from: "1960"
+    to: "1960"
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1960-146a
+        page: "60"
+        fields:
+          - title
+          - from
+        note: "Styrelista: sekretær Jarle Kristoffersen, kasserer Jan With. Lest fra OCR 13.12.2026."
 sources:
   - sourceId: aalesunds-fotballklubb-90-ar-1-2004-ad1d
     page: "2"
@@ -277,19 +262,11 @@ conflicts:
     chosen: Erling Bjørge
     chosenProviderId: aafk-no
     decision: independent_source
-    decidedAt: "2026-08-31"
-    reason: >-
-      Erling Bjørge er dokumentert som Formann 1967-68 i tre uavhengige, manuelt verifiserte
-      kilder (tango-siden-1914-2013-806b s. 348, vi-er-75-ar-1989-aff6 s. 8,
-      aalesunds-fotballklubb-90-ar-1-2004-ad1d s. 27), i tillegg til aafk-historie-ledere.
-      Det maskinelle uttrekket av medlemsblad-for-aalesunds-fotb-1974-ab1b s. 3 genererte en
-      Formann-kandidat for nesten hvert navn i æresmedlemstabellen på siden uavhengig av
-      hvilket verv navnet faktisk sto ved; den ble aldri tatt inn som en formannsrolle for
-      Jarle Kristoffersen i noen personfil, som i stedet korrekt førte ham som Oppmann.
-      Verifisert i aafkstats-inbox#13.
+    decidedAt: '2026-08-31'
+    reason: Erling Bjørge er dokumentert som Formann 1967-68 i tre uavhengige, manuelt verifiserte kilder (tango-siden-1914-2013-806b s. 348, vi-er-75-ar-1989-aff6 s. 8, aalesunds-fotballklubb-90-ar-1-2004-ad1d s. 27), i tillegg til aafk-historie-ledere. Det maskinelle uttrekket av medlemsblad-for-aalesunds-fotb-1974-ab1b s. 3 genererte en Formann-kandidat for nesten hvert navn i æresmedlemstabellen på siden uavhengig av hvilket verv navnet faktisk sto ved; den ble aldri tatt inn som en formannsrolle for Jarle Kristoffersen i noen personfil, som i stedet korrekt førte ham som Oppmann. Verifisert i aafkstats-inbox#13.
     locked: true
 matchEvents:
   - match: 1959-08-16-clausenengen-aalesunds-fk
     event: 1
-    name: "Kristoffersen"
-    basis: "Eneste Kristoffersen i klubben 1960; kjent med fullt navn 1957, 1958, 1959, 1960 og 1963"
+    name: Kristoffersen
+    basis: Eneste Kristoffersen i klubben 1960; kjent med fullt navn 1957, 1958, 1959, 1960 og 1963

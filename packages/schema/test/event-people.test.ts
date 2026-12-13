@@ -3,7 +3,7 @@ import { match } from "../src/match.js";
 import type { Match } from "../src/match.js";
 import { person } from "../src/person.js";
 import type { Person } from "../src/person.js";
-import { ourEventPeople, unlinkedScorers } from "../src/event-people.js";
+import { eventStaffRole, ourEventPeople, unlinkedScorers } from "../src/event-people.js";
 import type { Archive } from "../src/load.js";
 
 function makeMatch(overrides: Record<string, unknown> = {}): Match & { file: string } {
@@ -59,6 +59,46 @@ describe("ourEventPeople", () => {
       events: [{ type: "goal", team: "away", player: "Arne Finsnes", minute: 10 }],
     });
     expect(ourEventPeople(m).map((e) => e.name)).toEqual(["Arne Finsnes"]);
+  });
+});
+
+describe("kort til treneren", () => {
+  const eleven = ["A A", "B B", "C C", "D D", "E E", "F F", "G G", "H H", "I I", "J J", "K K"];
+  const withCoach = (events: unknown[], coach = "Kjetil Rekdal", subs: string[] = []) => makeMatch({
+    id: "2026-05-29-aalesunds-fk-hamarkameratene",
+    date: "2026-05-29",
+    competition: { id: "eliteserien", season: 2026 },
+    events,
+    lineups: { home: { starters: eleven, subs, coach }, away: { starters: [], subs: [] } },
+  });
+
+  it("gir ingen spilt kamp når kortet går til treneren", () => {
+    const m = withCoach([{ minute: 21, type: "yellow_card", team: "home", player: "Kjetil Rekdal" }]);
+    expect(eventStaffRole(m, m.events[0]!)).toBe("coach");
+    expect(ourEventPeople(m)).toEqual([]);
+  });
+
+  it("regner kortet som spillerens når en spillende trener står i troppen", () => {
+    const m = withCoach(
+      [{ minute: 21, type: "yellow_card", team: "home", player: "A A" }],
+      "A A",
+    );
+    expect(eventStaffRole(m, m.events[0]!)).toBeUndefined();
+    expect(ourEventPeople(m).map((e) => e.name)).toEqual(["A A"]);
+  });
+
+  it("gjetter ikke når troppen er ukjent", () => {
+    const m = makeMatch({
+      events: [{ minute: 21, type: "yellow_card", team: "home", player: "Kjetil Rekdal" }],
+      lineups: { home: { starters: [], subs: [], coach: "Kjetil Rekdal" } },
+    });
+    expect(eventStaffRole(m, m.events[0]!)).toBeUndefined();
+  });
+
+  it("følger det eksplisitte feltet for andre på benken", () => {
+    const m = withCoach([{ minute: 80, type: "red_card", team: "home", player: "Lars Leder", staff: "team_official" }]);
+    expect(eventStaffRole(m, m.events[0]!)).toBe("team_official");
+    expect(ourEventPeople(m)).toEqual([]);
   });
 });
 

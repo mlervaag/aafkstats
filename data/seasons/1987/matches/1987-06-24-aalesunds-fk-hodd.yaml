@@ -17,6 +17,7 @@ away:
   halfTimeScore: 0
 venueId: kramyra-stadion
 neutralVenue: false
+attendance: 1000
 referee: Einar Halle
 events:
   - minute: 17
@@ -67,7 +68,13 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1987-06-25, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
-sources: []
+sources:
+  - sourceId: heia-hodd-1919-1994
+    page: "0243"
+    fields:
+      - home.score
+      - away.score
+      - attendance
 confidence: probable
 conflicts: []
 tags: []

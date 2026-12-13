@@ -19,63 +19,25 @@ roles:
         fields:
           - title
           - to
-    note: Sekretær i Hovedstyret 1953 og 1954.
-  - id: sekretaer-1944
-    category: administration
-    title: Sekretær
-    from: "1944"
-    to: null
-    sources:
       - sourceId: medlemsblad-for-aalesunds-fotb-1953-3e9d
         page: "60"
         fields:
           - title
           - from
-        note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name)."
+        note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name). Flyttet hit fra den dobbeltførte rollen sekretaer-1944 13.12.2026."
       - sourceId: medlemsblad-for-aalesunds-fotb-1954-cd1c
         page: "56"
         fields:
           - title
           - from
-        note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name)."
+        note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name). Flyttet hit fra den dobbeltførte rollen sekretaer-1944 13.12.2026."
       - sourceId: medlemsblad-for-aalesunds-fotb-1954-cd1c
         page: "68"
         fields:
           - title
           - from
-        note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name)."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
-  - id: sekretaer-1951
-    category: administration
-    title: Sekretær
-    body: Old boys
-    from: "1951"
-    to: null
-    sources:
-      - sourceId: medlemsblad-for-aalesunds-fotb-1951-b0e6
-        page: "82"
-        fields:
-          - title
-          - from
-        note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name)."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
-  - id: sekretaer-1952
-    category: administration
-    title: Sekretær
-    body: Banekomiteen
-    from: "1952"
-    to: null
-    sources:
-      - sourceId: medlemsblad-for-aalesunds-fotb-1952-7c90
-        page: "60"
-        fields:
-          - title
-          - from
-        note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name)."
-    note: Lest maskinelt fra publikasjonen. Bør etterkontrolleres mot den oppgitte
-      siden.
+        note: "Lest maskinelt fra spalte 3 på siden (regel: role_then_name). Flyttet hit fra den dobbeltførte rollen sekretaer-1944 13.12.2026."
+    note: Sekretær i Hovedstyret 1953 og 1954.
   - id: redaksjonskomite-medlemsbladet-1950-1951
     category: administration
     title: Medlem av redaksjonskomiteen
@@ -122,23 +84,40 @@ roles:
           - from
           - to
     note: Valgt inn i arrangementskomiteen på årsmøtet 29. november 1950.
-  - {
-      id: gullmerkeinnehaver-2008,
-      category: honorary,
-      title: Gullmerkeinnehaver,
-      from: "2008",
-      to: null,
-      sources:
-        [
-          { sourceId: aafk-historie-utmerkelser, fields: [ title, from ] },
-          {
-              sourceId: tango-siden-1914-2013-806b,
-              page: "350",
-              fields: [ title, from ],
-              note: Manuelt verifisert.
-            }
-        ]
-    }
+  - id: gullmerkeinnehaver-2008
+    category: honorary
+    title: Gullmerkeinnehaver
+    from: "2008"
+    to: null
+    sources:
+      - sourceId: aafk-historie-utmerkelser
+        fields:
+          - title
+          - from
+      - sourceId: tango-siden-1914-2013-806b
+        page: "350"
+        fields:
+          - title
+          - from
+        note: Manuelt verifisert.
+  - id: sekretaer-hovedstyret-1952
+    category: board
+    title: Sekretær
+    body: Hovedstyret
+    from: "1952"
+    to: "1952"
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1952-7c90
+        page: "60"
+        fields:
+          - title
+          - from
+        note: "Styrelista: formann Per Anker Eriksen, nestformann Karsten Eriksen, sekretær Bernt Sulebust. Lest fra OCR 13.12.2026."
+      - sourceId: medlemsblad-for-aalesunds-fotb-1951-b0e6
+        page: "82"
+        fields:
+          - title
+        note: Samme styreliste i siste nummer av 1951. Lest fra OCR 13.12.2026.
 sources:
   - sourceId: tango-siden-1914-2013-806b
     page: "331"
@@ -147,9 +126,8 @@ sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1950-37d9
     page: "12"
     fields: []
-
 matchEvents:
   - match: 1954-05-23-aalesunds-fk-rollon
     event: 1
-    name: "Sulebust"
-    basis: "Eneste Sulebust i klubben 1954; kjent med fullt navn 1952, 1953, 1954 og 1955"
+    name: Sulebust
+    basis: Eneste Sulebust i klubben 1954; kjent med fullt navn 1952, 1953, 1954 og 1955

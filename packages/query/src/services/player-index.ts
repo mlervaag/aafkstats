@@ -69,7 +69,7 @@ const GOAL_TYPES = new Set(["goal", "penalty_goal"]);
 interface Appearance { match_id: string; season: number; person_id: string | null; person_key: string; role: "start" | "bench" }
 interface EventPerson { match_id: string; season: number; person_id: string | null; person_key: string; field: "player" | "assist" | "player_off"; event_type: string }
 
-type MatchState = {
+export type MatchState = {
   match_id: string;
   season: number;
   appearance: Appearance["role"] | null;
@@ -83,7 +83,26 @@ function who(row: { person_id: string | null; person_key: string }): string {
   return row.person_id ? `id:${row.person_id}` : `key:${row.person_key}`;
 }
 
-export function computePlayerIndex(db: Db): PlayerIndexEntry[] {
+export interface CollectedPlayer {
+  personId: string | null;
+  personKey: string;
+  matches: Map<string, MatchState>;
+}
+
+export interface CollectedPlayers {
+  players: Map<string, CollectedPlayer>;
+  matchInfo: Map<string, { match_id: string; season: number; competition_type: string | null }>;
+  names: Map<string, string>;
+  derivedNames: Map<string, string>;
+}
+
+/**
+ * Hver spillers kamper med rolle, mål og om spilleren var på banen.
+ *
+ * Grunnlaget for både indeksen og innsikten på kampsidene, så «100. kamp» på
+ * kampsiden og kamptallet på spillersiden telles etter nøyaktig samme regel.
+ */
+export function collectPlayers(db: Db): CollectedPlayers {
   const appearances = all<Appearance>(
     db,
     `SELECT a.match_id, a.season, a.person_id, a.person_key, a.role
@@ -117,7 +136,7 @@ export function computePlayerIndex(db: Db): PlayerIndexEntry[] {
     "SELECT person_key, min(name) AS name FROM squad WHERE person_id IS NULL GROUP BY person_key",
   ).map((row) => [row.person_key, row.name]));
 
-  const players = new Map<string, { personId: string | null; personKey: string; matches: Map<string, MatchState> }>();
+  const players = new Map<string, CollectedPlayer>();
   const state = (row: { match_id: string; season: number; person_id: string | null; person_key: string }): MatchState => {
     const key = who(row);
     let player = players.get(key);
@@ -152,13 +171,30 @@ export function computePlayerIndex(db: Db): PlayerIndexEntry[] {
     }
   }
 
+  return { players, matchInfo, names, derivedNames };
+}
+
+/** Spilt = startet, kom inn, står bare i en hendelse, eller var med i en hendelse fra benken. */
+export function wasOnPitch(match: MatchState): boolean {
+  return match.appearance === "start" || match.appearance === null || match.on || match.involved;
+}
+
+/** Adressen under /personer/, eller null når en utledet spiller ville tatt en personfils adresse. */
+export function playerPageId(player: Pick<CollectedPlayer, "personId" | "personKey">, taken: Set<string>): string | null {
+  const id = player.personId ?? slugify(player.personKey);
+  if (!player.personId && (id === "" || taken.has(id))) return null;
+  return id;
+}
+
+export function computePlayerIndex(db: Db): PlayerIndexEntry[] {
+  const { players, matchInfo, names, derivedNames } = collectPlayers(db);
   const taken = new Set(names.keys());
   const entries: PlayerIndexEntry[] = [];
   for (const player of players.values()) {
-    const id = player.personId ?? slugify(player.personKey);
     // Samme vern som getDerivedPlayers: en utledet spiller som ville tatt
     // adressen til en personfil, får ingen side og tas ikke med.
-    if (!player.personId && (id === "" || taken.has(id))) continue;
+    const id = playerPageId(player, taken);
+    if (id === null) continue;
     const entry: PlayerIndexEntry = {
       id,
       personId: player.personId,
@@ -176,10 +212,7 @@ export function computePlayerIndex(db: Db): PlayerIndexEntry[] {
       entry.goals += match.goals;
       entry.assists += match.assists;
       if (counting) entry.goalsCounting += match.goals;
-      const played = match.appearance === "start"
-        || match.appearance === null
-        || match.on
-        || match.involved;
+      const played = wasOnPitch(match);
       if (match.appearance === "start") entry.starts++;
       else if (match.appearance === "bench" && played) entry.subs++;
       if (!played) continue;

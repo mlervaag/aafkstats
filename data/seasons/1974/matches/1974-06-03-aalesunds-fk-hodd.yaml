@@ -18,6 +18,7 @@ away:
   halfTimeScore: 0
 venueId: aksla-stadion
 neutralVenue: false
+attendance: 2500
 referee: Asbjørn Talsethagen
 events:
   - minute: 70
@@ -86,6 +87,12 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - sourceId: heia-hodd-1919-1994
+    page: "0241"
+    fields:
+      - home.score
+      - away.score
+      - attendance
 confidence: confirmed
 conflicts: []
 tags: []

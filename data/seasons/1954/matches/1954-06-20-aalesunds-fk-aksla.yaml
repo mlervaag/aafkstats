@@ -1,0 +1,69 @@
+id: 1954-06-20-aalesunds-fk-aksla
+date: 1954-06-20
+dateConfidence: exact
+status: played
+competition:
+  id: nm
+  season: 1954
+  stage: regular_season
+  round: 1
+home:
+  clubId: aalesunds-fk
+  score: 5
+  halfTimeScore: 3
+away:
+  clubId: aksla
+  score: 1
+  halfTimeScore: 0
+venueId: aksla-stadion
+neutralVenue: false
+events:
+  - minute: 5
+    type: goal
+    team: home
+    player: Svein Grimstad
+  - minute: 25
+    type: goal
+    team: home
+    player: Per Mogstad
+  - type: goal
+    team: home
+    player: Jan Larsen
+  - minute: 48
+    type: goal
+    team: home
+    player: Thomassen
+  - type: goal
+    team: home
+    player: Jan Larsen
+  - type: own_goal
+    team: home
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/f7fd59bdb9baed76464f9a93f2b75a43?page=1
+    date: 1954-06-21
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f7fd59bdb9baed76464f9a93f2b75a43?page=1
+    retrievedAt: 2026-12-13
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten mandag 21.6.1954 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Referatet under tittelen «Aa.F.K. og Hødd klar for 2. runde» sier at AaFK slo Aksla 5–1 i 1. runde i cupen på Aksla stadion «i gå», søndag 20. juni, etter 3–0 ved pause. Grimstad scoret etter fem minutter, Per Mogstad etter 25, Jan Larsen like etter halvtimen, ytre høyre Thomassen i 3. minutt av 2. omgang (ført som 48.) og Jan Larsen til 5–0. Aksla fikk trøstemålet ved en AaFK-back (ført som selvmål uten navn). Ingen avistekst er lagret utover ordene i anførselstegn.
+sources: []
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: Kampen manglet i arkivet. «Heia Hødd 1919–1994» viser at AaFK og Hødd møttes i 2. runde samme år.

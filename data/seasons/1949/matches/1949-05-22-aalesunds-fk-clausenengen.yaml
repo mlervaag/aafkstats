@@ -64,7 +64,15 @@ sources:
       - away.score
     note: Oversikten over 1949 (s. 12) fører ÅFK–Clausenengen 3–1 under «1. divisjon».
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 5000
+        providerId: nasjonalbiblioteket
+        note: Tidens Krav 23.5.1949 s. 3.
+      - value: 4200
+        providerId: nasjonalbiblioteket
+        note: Jubileumsboka «Tango siden 1914» (2013), skann 239 (trykt s. 241), om «en landsdelsseriekamp mot Clausenengen i 1949». Hjemmekampen mot Clausenengen høsten 1949 hadde 1 200, så tallet må gjelde denne kampen. Kontrollert mot bildet 13. desember 2026.
 tags: []
 aliases: {}
 manual: []

@@ -1,6 +1,7 @@
 id: erlend-holm
 name: Erlend Holm
 birthDate: "1983-05-17"
+birthPlace: "Ålesund"
 squadNumbers:
   - season: 2006
     number: 5
@@ -8,6 +9,12 @@ squadNumbers:
     number: 5
 wikidata: Q3731865
 providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Erlend_Holm
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
+      - birthPlace
   - providerId: wikidata
     url: https://www.wikidata.org/wiki/Q3731865
     retrievedAt: 2026-12-08

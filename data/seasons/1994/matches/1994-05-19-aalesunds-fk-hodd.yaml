@@ -115,6 +115,13 @@ sources:
       - attendance
       - referee
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+  - sourceId: heia-hodd-1919-1994
+    page: "0245"
+    fields:
+      - home.score
+      - away.score
+      - attendance
+    note: Boka fører kampen som Hødds 2–1-seier, altså sluttresultatet etter ekstraomganger.
 confidence: probable
 conflicts:
   - field: away.score
