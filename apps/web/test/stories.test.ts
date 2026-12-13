@@ -88,6 +88,10 @@ describe("historiesidene er åpne", () => {
     }
   });
 
+  it("tar med historiefilene i funksjonsbunten, så delingsbildene finner dem i produksjon", () => {
+    expect(readFileSync(resolve(appDir, "../next.config.mjs"), "utf8")).toContain("content/historier/*.yaml");
+  });
+
   it("har et nøkkeltall på delingsbildet som står i ingressen eller et avsnitt", () => {
     for (const story of stories) {
       const texts = [story.lede, ...story.blocks.flatMap((block) => ("text" in block ? [block.text] : []))].map((t) => t.replace(/\s+/g, " "));
