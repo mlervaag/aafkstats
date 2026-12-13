@@ -18,7 +18,10 @@ export async function generateImageMetadata({ params }: { params: ParamsArg }) {
   const { slug } = await params;
   const story = getStory(slug);
   const alt = story ? `${story.title}. ${story.card.value} ${story.card.label}.` : "Historie i AaFK-arkivet";
-  return [{ id: "kort", alt, size, contentType }];
+  // Ny id gir ny adresse. Bildene sendes som uforanderlige i et år, og den første
+  // utgaven sa «Historien finnes ikke» fordi historiefilene manglet i bunten. Med
+  // samme adresse ville nettlesere og delingstjenester beholdt det bildet.
+  return [{ id: "delingskort", alt, size, contentType }];
 }
 
 /** Tallet krymper med lengden, så «12» og «12 000» begge får plass. */
