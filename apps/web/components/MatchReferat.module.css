@@ -1,6 +1,8 @@
 /* Avisteksten er innholdet, satt som et utklipp: avisas navn mellom linjer,
-   overskriften midtstilt slik avisene gjorde det, og teksten i én spalte med
-   innrykk i stedet for luft mellom avsnittene. Ingen ramme eller kort rundt.
+   overskriften midtstilt slik avisene gjorde det, og teksten med innrykk i
+   stedet for luft mellom avsnittene. Når det er plass, står teksten i to
+   spalter med en tynn strek mellom, i bolker så ingen spalte blir lang.
+   Teksten er venstrejustert: blokkjustering gir hull mellom ordene. Ingen ramme eller kort rundt.
    Avisas navn er tekst i arkivets egen skrift, ikke avisas logo. */
 .section {
   margin-block: 2.75rem;
@@ -13,7 +15,7 @@
 }
 
 .clipping {
-  max-width: 36rem;
+  container-type: inline-size;
   font-family: var(--font-display);
 }
 
@@ -53,7 +55,8 @@
 }
 
 .headlines {
-  margin: 1.4rem 0 1.2rem;
+  max-width: 38rem;
+  margin: 1.4rem auto 1.2rem;
   text-align: center;
 }
 
@@ -92,9 +95,31 @@
   hyphens: auto;
 }
 
-.text p + p,
-.rest p {
+.text .indented {
   text-indent: 1.4em;
+}
+
+.leg + .leg {
+  margin-top: 1em;
+}
+
+@container (min-width: 40rem) {
+  .leg {
+    column-count: 2;
+    column-gap: 2.5rem;
+    column-rule: 1px solid var(--border);
+  }
+
+  .leg + .leg {
+    /* Ny bolk: en tynn linje over, som når avisa brøt teksten. */
+    margin-top: 1.1em;
+    padding-top: 1.1em;
+    border-top: 1px solid var(--border);
+  }
+
+  .text .byline {
+    margin-top: 0.8em;
+  }
 }
 
 .masthead + .text {
@@ -129,7 +154,7 @@
 
 .conditions,
 .source {
-  max-width: 36rem;
+  max-width: 48rem;
   color: var(--muted);
   font-size: 0.84rem;
   line-height: 1.55;
@@ -154,12 +179,6 @@
   margin-top: 1.25rem;
   padding-top: 0.6rem;
   border-top: 1px solid var(--border);
-}
-
-@media (min-width: 721px) {
-  .text p {
-    text-align: justify;
-  }
 }
 
 @media (max-width: 720px) {

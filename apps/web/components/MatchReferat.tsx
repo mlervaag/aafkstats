@@ -5,6 +5,47 @@ import styles from "./MatchReferat.module.css";
 /** Så mange avsnitt vises før resten legges bak «Les resten». */
 const VISIBLE_PARAGRAPHS = 3;
 
+/** Omtrent så mange ord står i hver bolk med to spalter på brede skjermer. */
+const LEG_WORDS = 260;
+
+/**
+ * Deler avsnittene i bolker, slik avisene brøt lange tekster i flere
+ * spalteblokker. Hver bolk fordeles på to spalter, så leseren aldri må rulle
+ * langt opp igjen for å finne neste spalte. Avsnitt deles aldri.
+ */
+export function splitIntoLegs(paragraphs: string[], maxWords = LEG_WORDS): string[][] {
+  const legs: string[][] = [];
+  let current: string[] = [];
+  let words = 0;
+  for (const paragraph of paragraphs) {
+    const count = paragraph.split(/\s+/).filter(Boolean).length;
+    if (current.length > 0 && words + count > maxWords) {
+      legs.push(current);
+      current = [];
+      words = 0;
+    }
+    current.push(paragraph);
+    words += count;
+  }
+  if (current.length > 0) legs.push(current);
+  return legs;
+}
+
+/** Tekstbolker med avsnitt. Første avsnitt i teksten har ikke innrykk. */
+function Legs({ paragraphs, continues }: { paragraphs: string[]; continues: boolean }) {
+  return (
+    <>
+      {splitIntoLegs(paragraphs).map((leg, legIndex) => (
+        <div key={legIndex} className={styles.leg}>
+          {leg.map((paragraph, index) => (
+            <p key={index} className={continues || legIndex > 0 || index > 0 ? styles.indented : undefined}>{paragraph}</p>
+          ))}
+        </div>
+      ))}
+    </>
+  );
+}
+
 const KIND_LABEL: Record<Referat["kind"], string> = {
   referat: "Referatet",
   notis: "Notisen",
@@ -51,8 +92,9 @@ export function describeConditions(conditions: ReferatConditions | null): string
  * Avisteksten om kampen, slik den sto på trykk.
  *
  * Teksten er avisas og settes som et avisutklipp: avisas navn med dato og side
- * over en dobbel linje, avisas overskrift midtstilt med undertitlene under, én
- * spalte tekst og signaturen. Avisas navn er satt som tekst, ikke som logo.
+ * over en dobbel linje, avisas overskrift midtstilt med undertitlene under,
+ * teksten og signaturen. På brede skjermer går utklippet over hele bredden og
+ * teksten står i to spalter, i bolker av noen avsnitt; på mobil én spalte. Avisas navn er satt som tekst, ikke som logo.
  * Under kommer vær og bane slik referatet beskriver dem, og en kildelinje som
  * sier hvor teksten kommer fra og hvordan den er avskrevet. Lange referat viser de første avsnittene og legger resten bak en
  * lenke, så kampfaktaene under ikke forsvinner på mobil.
@@ -88,11 +130,11 @@ export function MatchReferat({ items }: { items: Referat[] }) {
               <div className={styles.text}>
                 {referat.display === "fulltekst" ? (
                   <>
-                    {visible.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+                    <Legs paragraphs={visible} continues={false} />
                     {rest.length > 0 && (
                       <details className={styles.rest}>
                         <summary>Les resten av teksten</summary>
-                        {rest.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+                        <Legs paragraphs={rest} continues />
                       </details>
                     )}
                   </>
