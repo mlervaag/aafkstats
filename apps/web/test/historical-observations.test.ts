@@ -53,6 +53,15 @@ describe("historiske observasjoner", () => {
     ]));
   });
 
+  it("viser årets egne observasjoner først på sesongsida", () => {
+    const observations = getSeasonObservations(2002);
+    const group = (date: string | null) => date === null ? 1 : date.startsWith("2002") ? 0 : 2;
+    const groups = observations.map((entry) => group(entry.date));
+    expect(groups).toEqual([...groups].sort((a, b) => a - b));
+    expect(groups[0]).toBe(0);
+    expect(groups).toContain(2);
+  });
+
   it("viser sesongkilden og kilde-backlinks", () => {
     expect(getSeasonSources(1920)).toEqual(expect.arrayContaining([expect.objectContaining({ sourceId: "nff-arbok-1920", page: "100" })]));
     expect(getSourceObservationUsages("nff-arbok-1919").map((entry) => entry.id)).toContain("nils-jangaard-kretsinndeling-1919");

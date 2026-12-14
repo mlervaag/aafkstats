@@ -190,7 +190,7 @@ export default async function SeasonPage({ params }: Props) {
         ))}
       </section>
 
-      <HistoricalObservations observations={observations} titles={sourceTitles} heading="Fra kildene" id="fra-kildene" />
+      <HistoricalObservations observations={observations} titles={sourceTitles} heading="Fra kildene" id="fra-kildene" shortened />
 
       {overview.matches.length > 0 ? (
         <section className="content-section" id="kamper">

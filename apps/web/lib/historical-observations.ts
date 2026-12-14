@@ -35,9 +35,24 @@ export function getPersonObservations(personId: string): HistoricalObservation[]
     WHERE p.person_id = ? ${ORDER}`, personId);
 }
 
+/**
+ * Sesongsida viser årets egne observasjoner først.
+ *
+ * Mange observasjoner gjelder flere sesonger. På 2002-sida sto Vågnes' overgang
+ * fra 1978 og stadionskissene fra 1997 øverst, foran opprykket, og når lista
+ * kortes ned er det de første som vises. Årets daterte kommer derfor først, så
+ * de udaterte, så de som er datert et annet år. Innenfor hver gruppe gjelder
+ * tidsrekkefølgen.
+ */
 export function getSeasonObservations(year: number): HistoricalObservation[] {
-  return read(`${COLUMNS} JOIN observation_seasons s ON s.observation_id = o.id
+  const rows = read(`${COLUMNS} JOIN observation_seasons s ON s.observation_id = o.id
     WHERE s.season = ? ${ORDER}`, year);
+  const group = (observation: HistoricalObservation) =>
+    observation.date === null ? 1 : observation.date.startsWith(String(year)) ? 0 : 2;
+  return rows
+    .map((observation, index) => ({ observation, index }))
+    .sort((a, b) => group(a.observation) - group(b.observation) || a.index - b.index)
+    .map(({ observation }) => observation);
 }
 
 export function getMatchObservations(matchId: string): HistoricalObservation[] {
