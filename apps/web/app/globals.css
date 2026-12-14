@@ -2335,3 +2335,21 @@ footer { margin-top: 0; padding: 0 0 3rem; color: var(--muted); background: none
 .clipping-nav { column-gap: 0.75rem; }
 .clipping-nav a { white-space: nowrap; }
 .record-mentions { margin: 0.6rem 0 0; }
+
+/* Resten av en lang observasjonsliste. Samme stiplede kuttlinje som der et
+   avisreferat er kortet ned, slik at bruddet leses likt overalt. */
+.historical-observation-more > summary {
+  margin-top: 1.25rem;
+  padding-top: 0.6em;
+  border-top: 1px dashed var(--muted);
+  color: var(--accent);
+  font-size: 0.92rem;
+  font-weight: 650;
+  cursor: pointer;
+  list-style: none;
+}
+.historical-observation-more > summary::-webkit-details-marker { display: none; }
+.historical-observation-more > summary:hover { text-decoration: underline; }
+/* Knappen har gjort jobben sin når lista er åpen. */
+.historical-observation-more[open] > summary { display: none; }
+.historical-observation-more > .historical-observation-list { margin-top: 1.25rem; }
