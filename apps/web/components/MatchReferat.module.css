@@ -1,8 +1,8 @@
 /* Avisteksten er innholdet, satt som et utklipp: avisas navn mellom linjer,
-   overskriften midtstilt slik avisene gjorde det, og teksten med innrykk i
-   stedet for luft mellom avsnittene. Når det er plass, står teksten i to
-   spalter med en tynn strek mellom, i bolker så ingen spalte blir lang.
-   Teksten er venstrejustert: blokkjustering gir hull mellom ordene. Ingen ramme eller kort rundt.
+   overskriften midtstilt slik avisene gjorde det, og teksten i én spalte med
+   innrykk i stedet for luft mellom avsnittene. Teksten er venstrejustert:
+   blokkjustering gir hull mellom ordene. På brede skjermer står vær, bane og
+   kilde i en smal kolonne ved siden av, så høyre halvdel ikke står tom. Ingen ramme eller kort rundt.
    Avisas navn er tekst i arkivets egen skrift, ikke avisas logo. */
 .section {
   margin-block: 2.75rem;
@@ -14,8 +14,13 @@
   margin-bottom: 1.25rem;
 }
 
+.layout {
+  display: grid;
+  gap: 1.25rem 3rem;
+}
+
 .clipping {
-  container-type: inline-size;
+  max-width: 36rem;
   font-family: var(--font-display);
 }
 
@@ -55,8 +60,7 @@
 }
 
 .headlines {
-  max-width: 38rem;
-  margin: 1.4rem auto 1.2rem;
+  margin: 1.4rem 0 1.2rem;
   text-align: center;
 }
 
@@ -99,29 +103,6 @@
   text-indent: 1.4em;
 }
 
-.leg + .leg {
-  margin-top: 1em;
-}
-
-@container (min-width: 40rem) {
-  .leg {
-    column-count: 2;
-    column-gap: 2.5rem;
-    column-rule: 1px solid var(--border);
-  }
-
-  .leg + .leg {
-    /* Ny bolk: en tynn linje over, som når avisa brøt teksten. */
-    margin-top: 1.1em;
-    padding-top: 1.1em;
-    border-top: 1px solid var(--border);
-  }
-
-  .text .byline {
-    margin-top: 0.8em;
-  }
-}
-
 .masthead + .text {
   margin-top: 1.2rem;
 }
@@ -139,7 +120,10 @@
 }
 
 .rest summary {
-  margin-block: 0.7em;
+  /* Stiplet kuttlinje der utdraget slutter, som kanten på et utklipp. */
+  margin-top: 0.9em;
+  padding-top: 0.6em;
+  border-top: 1px dashed var(--muted);
   color: var(--accent);
   font-family: var(--font-body);
   font-size: 0.92rem;
@@ -152,33 +136,48 @@
   display: none;
 }
 
+.notes {
+  max-width: 36rem;
+  padding-top: 0.6rem;
+  border-top: 1px solid var(--border);
+}
+
 .conditions,
 .source {
-  max-width: 48rem;
+  margin: 0;
   color: var(--muted);
   font-size: 0.84rem;
   line-height: 1.55;
 }
 
 .conditions {
-  margin: 1.25rem 0 0;
-  padding-top: 0.6rem;
-  border-top: 1px solid var(--border);
   color: var(--text);
+}
+
+.conditions + .source {
+  margin-top: 0.6rem;
 }
 
 .label {
   color: var(--muted);
 }
 
-.source {
-  margin: 0.35rem 0 0;
-}
+@media (min-width: 960px) {
+  /* Notene står ved siden av utklippet, på høyde med avishodet. */
+  .layout {
+    grid-template-columns: minmax(0, 36rem) minmax(13rem, 17rem);
+    align-items: start;
+  }
 
-.clipping + .source {
-  margin-top: 1.25rem;
-  padding-top: 0.6rem;
-  border-top: 1px solid var(--border);
+  .notes {
+    position: sticky;
+    top: 5.5rem;
+  }
+
+  .label {
+    display: block;
+    margin-bottom: 0.15rem;
+  }
 }
 
 @media (max-width: 720px) {

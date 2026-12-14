@@ -5,42 +5,12 @@ import styles from "./MatchReferat.module.css";
 /** Så mange avsnitt vises før resten legges bak «Les resten». */
 const VISIBLE_PARAGRAPHS = 3;
 
-/** Omtrent så mange ord står i hver bolk med to spalter på brede skjermer. */
-const LEG_WORDS = 260;
-
-/**
- * Deler avsnittene i bolker, slik avisene brøt lange tekster i flere
- * spalteblokker. Hver bolk fordeles på to spalter, så leseren aldri må rulle
- * langt opp igjen for å finne neste spalte. Avsnitt deles aldri.
- */
-export function splitIntoLegs(paragraphs: string[], maxWords = LEG_WORDS): string[][] {
-  const legs: string[][] = [];
-  let current: string[] = [];
-  let words = 0;
-  for (const paragraph of paragraphs) {
-    const count = paragraph.split(/\s+/).filter(Boolean).length;
-    if (current.length > 0 && words + count > maxWords) {
-      legs.push(current);
-      current = [];
-      words = 0;
-    }
-    current.push(paragraph);
-    words += count;
-  }
-  if (current.length > 0) legs.push(current);
-  return legs;
-}
-
-/** Tekstbolker med avsnitt. Første avsnitt i teksten har ikke innrykk. */
-function Legs({ paragraphs, continues }: { paragraphs: string[]; continues: boolean }) {
+/** Avsnitt; første avsnitt i teksten har ikke innrykk. */
+function Paragraphs({ paragraphs, continues }: { paragraphs: string[]; continues: boolean }) {
   return (
     <>
-      {splitIntoLegs(paragraphs).map((leg, legIndex) => (
-        <div key={legIndex} className={styles.leg}>
-          {leg.map((paragraph, index) => (
-            <p key={index} className={continues || legIndex > 0 || index > 0 ? styles.indented : undefined}>{paragraph}</p>
-          ))}
-        </div>
+      {paragraphs.map((paragraph, index) => (
+        <p key={index} className={continues || index > 0 ? styles.indented : undefined}>{paragraph}</p>
       ))}
     </>
   );
@@ -92,12 +62,13 @@ export function describeConditions(conditions: ReferatConditions | null): string
  * Avisteksten om kampen, slik den sto på trykk.
  *
  * Teksten er avisas og settes som et avisutklipp: avisas navn med dato og side
- * over en dobbel linje, avisas overskrift midtstilt med undertitlene under,
- * teksten og signaturen. På brede skjermer går utklippet over hele bredden og
- * teksten står i to spalter, i bolker av noen avsnitt; på mobil én spalte. Avisas navn er satt som tekst, ikke som logo.
- * Under kommer vær og bane slik referatet beskriver dem, og en kildelinje som
- * sier hvor teksten kommer fra og hvordan den er avskrevet. Lange referat viser de første avsnittene og legger resten bak en
- * lenke, så kampfaktaene under ikke forsvinner på mobil.
+ * over en dobbel linje, avisas overskrift midtstilt med undertitlene under, én
+ * spalte tekst og signaturen. Avisas navn er satt som tekst, ikke som logo.
+ * Vær og bane slik referatet beskriver dem, og en kildelinje som sier hvor
+ * teksten kommer fra og hvordan den er avskrevet, står i en smal kolonne ved
+ * siden av på brede skjermer og under teksten på mobil. Lange referat viser de
+ * første avsnittene og legger resten bak en lenke under en stiplet kuttlinje,
+ * så kampfaktaene under ikke forsvinner på mobil.
  */
 export function MatchReferat({ items }: { items: Referat[] }) {
   if (items.length === 0) return null;
@@ -114,54 +85,58 @@ export function MatchReferat({ items }: { items: Referat[] }) {
         return (
           <section key={referat.id} className={styles.section} id={items.length === 1 ? "referat" : titleId} aria-labelledby={`${titleId}-tittel`}>
             <h2 id={`${titleId}-tittel`} className={styles.heading}>{heading(referat)}</h2>
-            <article className={styles.clipping} lang="no">
-              <header className={styles.masthead}>
-                <p className={styles.paper}>{referat.publisher}</p>
-                <p className={styles.dateline}>
-                  <time dateTime={referat.date}>{dateline(referat.date)}</time> · Side {referat.page}
-                </p>
-              </header>
-              {referat.headline && (
-                <div className={styles.headlines}>
-                  <h3 className={styles.headline}>{referat.headline[0]}</h3>
-                  {referat.headline.slice(1).map((line, index) => <p key={index} className={styles.deck}>{line}</p>)}
-                </div>
-              )}
-              <div className={styles.text}>
-                {referat.display === "fulltekst" ? (
-                  <>
-                    <Legs paragraphs={visible} continues={false} />
-                    {rest.length > 0 && (
-                      <details className={styles.rest}>
-                        <summary>Les resten av teksten</summary>
-                        <Legs paragraphs={rest} continues />
-                      </details>
-                    )}
-                  </>
-                ) : (
-                  <p className={styles.summary}>{referat.summary}</p>
+            <div className={styles.layout}>
+              <article className={styles.clipping} lang="no">
+                <header className={styles.masthead}>
+                  <p className={styles.paper}>{referat.publisher}</p>
+                  <p className={styles.dateline}>
+                    <time dateTime={referat.date}>{dateline(referat.date)}</time> · Side {referat.page}
+                  </p>
+                </header>
+                {referat.headline && (
+                  <div className={styles.headlines}>
+                    <h3 className={styles.headline}>{referat.headline[0]}</h3>
+                    {referat.headline.slice(1).map((line, index) => <p key={index} className={styles.deck}>{line}</p>)}
+                  </div>
                 )}
-                {referat.byline && <p className={styles.byline}>{referat.byline}</p>}
+                <div className={styles.text}>
+                  {referat.display === "fulltekst" ? (
+                    <>
+                      <Paragraphs paragraphs={visible} continues={false} />
+                      {rest.length > 0 && (
+                        <details className={styles.rest}>
+                          <summary>Les resten av teksten</summary>
+                          <Paragraphs paragraphs={rest} continues />
+                        </details>
+                      )}
+                    </>
+                  ) : (
+                    <p className={styles.summary}>{referat.summary}</p>
+                  )}
+                  {referat.byline && <p className={styles.byline}>{referat.byline}</p>}
+                </div>
+              </article>
+              <div className={styles.notes}>
+                {conditions && (
+                  <p className={styles.conditions}>
+                    <span className={styles.label}>Vær og bane ifølge avisa:</span> {conditions}.
+                  </p>
+                )}
+                <p className={styles.source}>
+                  {referat.display === "fulltekst"
+                    ? <>Avskrevet fra faksimilen og kontrollert {formatDate(referat.checkedAt)}. Stavemåten er avisas.</>
+                    : <>Sammendraget er skrevet for arkivet.</>}
+                  {others && <> Teksten omtaler også andre kamper.</>}
+                  {" "}{referat.credit}.{" "}
+                  <a href={referat.nbUrl} target="_blank" rel="noreferrer">
+                    Se siden hos Nasjonalbiblioteket <span aria-hidden="true">↗</span>
+                  </a>
+                </p>
               </div>
-            </article>
-            {conditions && (
-              <p className={styles.conditions}>
-                <span className={styles.label}>Vær og bane ifølge avisa:</span> {conditions}.
-              </p>
-            )}
-            <p className={styles.source}>
-              {referat.display === "fulltekst"
-                ? <>Avskrevet fra faksimilen og kontrollert {formatDate(referat.checkedAt)}. Stavemåten er avisas.</>
-                : <>Sammendraget er skrevet for arkivet.</>}
-              {others && <> Teksten omtaler også andre kamper.</>}
-              {" "}{referat.credit}.{" "}
-              <a href={referat.nbUrl} target="_blank" rel="noreferrer">
-                Se siden hos Nasjonalbiblioteket <span aria-hidden="true">↗</span>
-              </a>
-            </p>
+            </div>
           </section>
-        );
-      })}
-    </>
-  );
-}
+          );
+        })}
+      </>
+    );
+  }
