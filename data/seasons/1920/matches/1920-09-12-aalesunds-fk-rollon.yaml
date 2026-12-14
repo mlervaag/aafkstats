@@ -10,7 +10,7 @@ home:
   score: 2
 away:
   clubId: rollon
-  score: 1
+  score: 0
 referee: Sigfred Vegsund
 events:
   - type: goal
@@ -68,7 +68,10 @@ conflicts:
       - value: 0
         providerId: nasjonalbiblioteket
         note: 'Søndmørsposten 13.9.1920 s. 4, lest i faksimile: 2–0 (0–0), mål av Ringdal og Johannesen.'
-    resolved: false
-    decision: unresolved
-    locked: false
-    note: Avisen fra dagen etter og de to senere oversiktene er uenige. Se verifiseringssaken aafk-rollon-resultat-1920-09-12.
+    resolved: true
+    chosen: 0
+    chosenProviderId: nasjonalbiblioteket
+    decision: source_priority
+    decidedAt: 2026-12-14
+    reason: Samtidig avisreferat går foran senere oversikter når de er uenige (Magnus, 14.12.2026). Søndmørsposten dagen etter har 2–0, mens NFF-årboka og medlemsbladet fra 1965 har 2–1.
+    locked: true
