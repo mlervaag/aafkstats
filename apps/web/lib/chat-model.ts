@@ -73,6 +73,17 @@ export const MAX_TOKENS = 6_000;
 export const MAX_ITERATIONS = 5;
 
 /**
+ * Lagt til etter verktøysvarene når rundene er brukt opp mens modellen fortsatt
+ * slår opp. Uten den ble svaret tomt: løkka stoppet etter femte oppslag, og
+ * brukeren satt igjen med spørringene og ingen tekst (logget 14.12.2026, 47 s,
+ * svarLengde 0). Den siste runden kjøres uten verktøy, så modellen må svare med
+ * det den har funnet.
+ */
+export const FINAL_ROUND_NOTE =
+  "Oppslagene er brukt opp. Svar nå på spørsmålet med det du har funnet over, uten flere verktøykall. " +
+  "Er noe usikkert eller ufullstendig, si det kort.";
+
+/**
  * Miljøet slik denne filen leser det.
  *
  * Egen type og ikke `NodeJS.ProcessEnv`: den krever `NODE_ENV`, og da måtte hver

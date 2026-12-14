@@ -21,7 +21,7 @@ miljøavhengige og behandles ikke som arkivfakta.
 **Skillet mellom rådata og publisert datasett ligger i navnet.** SQLite har ingen schemas, så
 tabellene heter `core_*` og er interne, mens viewene uten prefiks er den offentlige
 kontrakten: `matches`, `match_events`, `match_conflicts`, `match_stats`, `venues`, `seasons`,
-`season_coverage`, `opponents`, `standings`, `standings_progression`, `squad`, `goalscorers`, `shootout_kicks`, `coach_spells`,
+`season_coverage`, `opponents`, `standings`, `standings_progression`, `squad`, `player_matches`, `goalscorers`, `shootout_kicks`, `coach_spells`,
 `declared_coach_spells`, `match_coaches`, `transfers`, `person_reported_totals`, `declared_squads`, `people`, `person_roles`, `person_conflicts`, `organizations`,
 `organization_snapshots`, `providers`, `sources`, `historical_observations`,
 `verification_cases`, `contributions`, `publication_extractions`, `source_pages`, `fact_candidates`,

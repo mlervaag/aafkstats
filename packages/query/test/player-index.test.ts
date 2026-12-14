@@ -3,7 +3,7 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { loadValidateAndBuild } from "@aafkstats/db/build";
-import { open } from "@aafkstats/db";
+import { all, open } from "@aafkstats/db";
 import { computePlayerIndex, rankOf, type PlayerIndexEntry } from "../src/services/player-index.js";
 import { getPlayerMatches, playedInMatch } from "../src/services/player-matches.js";
 
@@ -30,6 +30,36 @@ afterAll(() => {
 const COUNTING = new Set(["league", "national_cup", "european", "playoff"]);
 
 describe("computePlayerIndex", () => {
+  // player_matches er tabellen spørrefunksjonen teller i. Den skal gi samme
+  // tall som spillersidene, ellers svarer chatten noe annet enn sida den lenker til.
+  it("teller likt med player_matches-tabellen", () => {
+    const db = open();
+    try {
+      const rows = all<{ who: string; matches: number; played: number; starts: number; subs: number; goals: number; assists: number; played_counting: number }>(
+        db,
+        `SELECT CASE WHEN person_id IS NOT NULL THEN 'id:' || person_id ELSE 'key:' || person_key END AS who,
+                count(*) AS matches, sum(played) AS played,
+                sum(role = 'start') AS starts, sum(role = 'sub') AS subs,
+                sum(goals) AS goals, sum(assists) AS assists,
+                sum(played AND competition_type IN ('league','national_cup','european','playoff')) AS played_counting
+           FROM player_matches GROUP BY who`,
+      );
+      const byWho = new Map(rows.map((row) => [row.who, row]));
+      for (const entry of index) {
+        const row = byWho.get(entry.personId ? `id:${entry.personId}` : `key:${entry.personKey}`);
+        expect({ id: entry.id, row: row && { ...row, who: undefined } }).toEqual({
+          id: entry.id,
+          row: {
+            who: undefined, matches: entry.matches, played: entry.played, starts: entry.starts, subs: entry.subs,
+            goals: entry.goals, assists: entry.assists, played_counting: entry.playedCounting,
+          },
+        });
+      }
+    } finally {
+      db.close();
+    }
+  });
+
   it("finner spillere i testarkivet", () => {
     expect(index.length).toBeGreaterThan(0);
     expect(index.some((entry) => entry.personId === null)).toBe(true);

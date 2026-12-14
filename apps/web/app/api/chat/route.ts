@@ -17,9 +17,11 @@ export const runtime = "nodejs";
 /**
  * Streaming med verktøybruk kan ta godt over standardgrensen på Vercel. Tallet må
  * ligge innenfor det planen tillater — Hobby har et lavere tak enn Pro. Kuttes svar
- * midt i, er det dette som skal opp (eller effort som skal ned).
+ * midt i, er det dette som skal opp (eller effort som skal ned). Hevet fra 60 til
+ * 120 i desember 2026: fem runder med oppslag tok 47 s, og når rundene er brukt
+ * opp, kommer en svarrunde i tillegg.
  */
-export const maxDuration = 60;
+export const maxDuration = 120;
 
 interface ChatRequest {
   question: string;
@@ -144,6 +146,15 @@ export async function POST(req: Request): Promise<Response> {
         cacheReadTokens = result.cacheReadTokens;
         cacheWriteTokens = result.cacheWriteTokens;
         failure = result.failure;
+
+        // Ingen tekst og ingen feil gir en tom boks i grensesnittet, som ser ut som
+        // et brudd. Si fra i stedet.
+        if (answerLength === 0 && failure === null) {
+          failure = "Tomt svar fra modellen.";
+          send("error", {
+            message: "Fant ikke noe svar denne gangen. Prøv å spørre mer avgrenset, for eksempel om én sesong eller én spiller.",
+          });
+        }
 
         // Spørringene sendes til slutt, så grensesnittet kan vise dem under svaret.
         send("queries", { queries: executedQueries });

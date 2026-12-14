@@ -374,7 +374,7 @@ export const views: ViewDoc[] = [
     name: "squad",
     summary:
       "Stallen per sesong: hvem som var med, hvor mange kamper og hvor mange mål. " +
-      "Bruk denne på spørsmål om spillere, ikke matches.",
+      "Teller tropper med benken og vet ikke hvilken konkurranse kampene var i. For kamper spilt, eller kamper i en bestemt divisjon eller konkurranse, bruk player_matches.",
     caveats: [
       "Utledet av lagoppstillingene, som arkivet har fra 2010. Sesonger før det har ingen rader her, og det er en manglende kilde og ikke en tom stall.",
       "appearances teller oppsatte tropper, ikke spilletid. Benken er med, fordi kilden ikke skiller mellom en som satt der og en som kom inn. Bruk starts når spørsmålet gjelder hvem som spilte.",
@@ -398,6 +398,34 @@ export const views: ViewDoc[] = [
       { name: "wikidata", type: "text", description: "Wikidata-ID, f.eks. Q1796755. Peker videre; dataene bak hentes ikke hit." },
       { name: "first_match", type: "text (YYYY-MM-DD)", description: "Første kamp i troppen den sesongen." },
       { name: "last_match", type: "text (YYYY-MM-DD)", description: "Siste kamp i troppen den sesongen." },
+    ],
+  },
+  {
+    name: "player_matches",
+    summary:
+      "Én rad per spiller per kamp, med rolle, nivå og konkurranse. Tell her på spørsmål om hvem som har spilt flest kamper, " +
+      "i en divisjon, en konkurranse eller en periode. Tallene er de samme som på spillersidene.",
+    caveats: [
+      "played = 1 betyr at spilleren var på banen: startet, kom inn, eller sto på benken og har mål, kort eller målgivende i kampen. Benk uten noe av dette er played = 0. Tell played = 1 når spørsmålet gjelder kamper spilt.",
+      "Oppstillingene er komplette for toppdivisjonen fra 2003 og for alle seriekamper fra 2010. Før det kommer radene mest fra målscorere i hendelsene (role 'unlisted'), så en karrieretelling før 2003 er et minimum.",
+      "competition_tier = 1 med competition_type = 'league' er toppdivisjonen (Eliteserien, tidligere Tippeligaen og 1. divisjon). Kvalifiseringskamper har competition_type 'playoff'.",
+      "Grupper på person_id når den er satt, ellers person_key. Samme navn i to epoker kan være to personer.",
+      "goals og assists er talt fra hendelsene i kampen. Kamper uten hendelser gir null.",
+    ],
+    columns: [
+      { name: "match_id", type: "text", description: "Kampen, samme ID som i matches." },
+      { name: "date", type: "text (YYYY-MM-DD)", description: "Kampdato." },
+      { name: "season", type: "integer", description: "Sesongår." },
+      { name: "competition", type: "text", description: "Konkurransen slik den vises." },
+      { name: "competition_type", type: "text", description: "'league', 'national_cup', 'european', 'playoff' eller 'friendly'." },
+      { name: "competition_tier", type: "integer", description: "Nivå i seriepyramiden, 1 er øverst. NULL for cup, europa og treningskamper." },
+      { name: "person_id", type: "text", description: "Personen i registeret. NULL for spillere uten personfil." },
+      { name: "person_key", type: "text", description: "Navnet, normalisert." },
+      { name: "name", type: "text", description: "Navnet slik arkivet viser det." },
+      { name: "role", type: "text", description: "'start', 'sub' (kom inn), 'bench' (på benken uten å spille) eller 'unlisted' (bare nevnt i en hendelse, oppstillingen mangler)." },
+      { name: "played", type: "integer (0/1)", description: "1 når spilleren var på banen." },
+      { name: "goals", type: "integer", description: "Mål i kampen." },
+      { name: "assists", type: "integer", description: "Målgivende pasninger i kampen." },
     ],
   },
   {
@@ -516,7 +544,8 @@ export const views: ViewDoc[] = [
     name: "person_reported_totals",
     summary:
       "Summer en publikasjon oppgir for en person, som «flest mål for AaFK 1965–2012» i jubileumsboka, med arkivets egen telling for samme periode ved siden av. " +
-      "Bruk denne når spørsmålet gjelder karrieretall før arkivet har alle kampene, eller hvor stort hullet er.",
+      "Bruk denne når spørsmålet gjelder karrieretall før arkivet har alle kampene, eller hvor stort hullet er. " +
+      "Er spørsmålet hvem som har flest kamper eller mål, tell i player_matches først: kildens tall gjelder bare perioden den dekker.",
     caveats: [
       "value er kildens tall og er ikke regnet ut. archive_value er arkivets telling for samme omfang og periode.",
       "Forskjellen er som regel hull i arkivet: treningskamper som mangler, eller bytter som ikke er ført før 2010. Det er sjelden en feil i kilden.",
