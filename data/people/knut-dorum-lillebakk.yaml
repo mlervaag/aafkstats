@@ -11,11 +11,11 @@ providers:
   retrievedAt: 2026-12-08
   fields:
   - wikidata
-  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot
-    årene i laguttakene, ikke kopiert hit.
-note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene
-  i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
-  ikke av denne personfila.
+  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten
+    mot årene i laguttakene, ikke kopiert hit.
+note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten.
+  Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er
+  utledet av lagoppstillingene, ikke av denne personfila.
 sources:
 - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
   page: '98'
@@ -24,24 +24,6 @@ sources:
   - position
   note: Spillerpresentasjonen 2002, lest i faksimile.
 transfers:
-- id: inn-molde-2002
-  direction: in
-  kind: loan
-  club: Molde
-  clubId: molde-fk
-  date: '2002'
-  sources: []
-  providers:
-  - providerId: wikipedia
-    url: https://en.wikipedia.org/wiki/Knut_Dørum_Lillebakk
-    retrievedAt: 2026-12-13
-    fields:
-    - direction
-    - club
-    - date
-    - kind
-  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
-    dagen står ikke der.
 - id: inn-lan-molde-2002
   direction: in
   kind: loan
@@ -61,3 +43,14 @@ transfers:
     fields:
     - kind
     - date
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Knut_Dørum_Lillebakk
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye
+    klubben; dagen står ikke der.

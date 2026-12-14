@@ -10,6 +10,7 @@ import { canonicalClubKey, personKey } from "./identity.js";
 import { observation, observationPath } from "./observation.js";
 import { coversSeason, disjointSeasons, person } from "./person.js";
 import { personIndex } from "./person-index.js";
+import { duplicateTransfers, suspectedDuplicatePeople } from "./person-duplicates.js";
 import { isOurEvent } from "./event-people.js";
 import { organization, organizationSnapshot, organizationSnapshotPath } from "./organization.js";
 import { standings, standingsPath } from "./standings.js";
@@ -995,6 +996,47 @@ export function crossValidate(archive: Archive): LoadIssue[] {
         }
       }
     }
+  }
+
+  // Navnekontrollen over ser bare samme skrivemåte. Dublettene arkivet faktisk
+  // fikk, hadde et ord til eller ordene i en annen rekkefølge, eller samme
+  // overgang ført to ganger av to innlesinger. Se person-duplicates.ts.
+  const peopleIds = new Set(archive.people.map((p) => p.id));
+  const formerOwners = new Map<string, string>();
+  for (const p of archive.people) {
+    const file = `people/${p.id}.yaml`;
+    for (const [left, right] of duplicateTransfers(p)) {
+      issues.push({
+        file,
+        path: `transfers.${right.id}`,
+        message: `samme overgang som «${left.id}» (${left.direction}, ${right.club ?? right.kind}, ${right.date}). `
+          + "Slå dem sammen til én, med kildene og leverandørene fra begge",
+      });
+    }
+    for (const other of p.distinctFrom ?? []) {
+      if (!peopleIds.has(other.id)) {
+        issues.push({ file, path: "distinctFrom", message: `ukjent person «${other.id}»` });
+      }
+    }
+    for (const former of p.formerIds ?? []) {
+      if (peopleIds.has(former)) {
+        issues.push({ file, path: "formerIds", message: `«${former}» er en tidligere ID, men personfila finnes fortsatt` });
+      }
+      const owner = formerOwners.get(former);
+      if (owner !== undefined) {
+        issues.push({ file, path: "formerIds", message: `«${former}» er også tidligere ID for «${owner}»` });
+      }
+      formerOwners.set(former, p.id);
+    }
+  }
+  for (const pair of suspectedDuplicatePeople(archive.people)) {
+    const detail = pair.why === "rekkefølge" ? "samme ord i en annen rekkefølge" : "det ene navnet er det andre pluss et ord";
+    issues.push({
+      file: `people/${pair.right.id}.yaml`,
+      path: "name",
+      message: `«${pair.rightName}» og «${pair.leftName}» på «${pair.left.id}» kan være samme person (${detail}). `
+        + "Slå filene sammen med formerIds, eller før den andre i distinctFrom med begrunnelsen",
+    });
   }
 
   // `matchEvents` på en personfil gjør krav på én hendelse i én kamp. Kravet

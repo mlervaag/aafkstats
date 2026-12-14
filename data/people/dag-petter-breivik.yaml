@@ -24,26 +24,8 @@ transfers:
     - club
     - date
     - kind
-  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
-    dagen står ikke der.
-- id: ut-stabaek-1995
-  direction: out
-  kind: transfer
-  club: Stabæk
-  clubId: stabaek
-  date: '1995'
-  sources: []
-  providers:
-  - providerId: wikipedia
-    url: https://en.wikipedia.org/wiki/Dag_Petter_Breivik
-    retrievedAt: 2026-12-13
-    fields:
-    - direction
-    - club
-    - date
-    - kind
-  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
-    dagen står ikke der.
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye
+    klubben; dagen står ikke der.
 - id: inn-stabaek-1996
   direction: in
   kind: loan
@@ -67,8 +49,8 @@ transfers:
     - club
     - date
     - kind
-  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
-    dagen står ikke der.
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye
+    klubben; dagen står ikke der.
 - id: inn-stabaek-1997
   direction: in
   kind: transfer
@@ -85,8 +67,8 @@ transfers:
     - club
     - date
     - kind
-  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
-    dagen står ikke der.
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye
+    klubben; dagen står ikke der.
 - id: ut-spjelkavik-1999
   direction: out
   kind: transfer
@@ -103,8 +85,8 @@ transfers:
     - club
     - date
     - kind
-  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
-    dagen står ikke der.
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye
+    klubben; dagen står ikke der.
 - id: ut-stabaek-1994
   direction: out
   kind: transfer
@@ -120,4 +102,13 @@ transfers:
     - kind
     - club
     - date
-  note: Etter sesongen 1994.
+  note: Etter sesongen 1994. Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen
+    han kom til den nye klubben; dagen står ikke der.
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Dag_Petter_Breivik
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - kind

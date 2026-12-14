@@ -1,3 +1,4 @@
+import { absorbingTransfer, missingFromPerson } from "../person-duplicates.js";
 import type { Person, PersonRole, DeclaredCoachSpell, SquadNumber } from "../person.js";
 import type { Conflict, ProviderRef, SourceRef } from "../primitives.js";
 import type { PreservationException } from "../preservation-exceptions.js";
@@ -455,6 +456,23 @@ export function comparePerson(
 
   for (const [transferId, baseTransfer] of baseTransfers) {
     if (headTransfers.has(transferId)) continue;
+    // Samme overgang ført to ganger, av to innlesinger, slås sammen til én. Det
+    // er trygt når den som står igjen, er samme flytting med samme avtaletype og
+    // har tatt med seg alle kildene, leverandørene og merknaden fra den andre.
+    const absorbing = absorbingTransfer([...headTransfers.values()], baseTransfer);
+    if (absorbing !== undefined) {
+      changes.push({
+        entity: "person",
+        id: personId,
+        path: `transfers/${transferId}`,
+        changeType: "enrich",
+        status: "SAFE_ENRICHMENT",
+        message: `Overgangen «${transferId}» er slått sammen med «${absorbing.id}» uten datatap`,
+        baseValue: baseTransfer,
+        headValue: absorbing,
+      });
+      continue;
+    }
     const ex = findMatchingException("person", personId, `transfers/${transferId}`, "remove", exceptions, usedExceptions);
     changes.push({
       entity: "person",
@@ -1164,6 +1182,20 @@ export function comparePerson(
           baseValue: baseVal,
           headValue: headVal,
         });
+      } else if (field === "note" && headVal.startsWith(`${baseVal} `)) {
+        // Merknaden står ordrett, med mer tekst etter. Det skjer når to
+        // personfiler slås sammen og merknaden fra den slettede fila føres videre
+        // her. Ingenting er omformulert, så ingenting er tapt.
+        changes.push({
+          entity: "person",
+          id: personId,
+          path: field,
+          changeType: "enrich",
+          status: "SAFE_ENRICHMENT",
+          message: `Merknaden er utvidet; den gamle teksten står ordrett først`,
+          baseValue: baseVal,
+          headValue: headVal,
+        });
       } else {
         const ex = findMatchingException("person", personId, field, "mutate", exceptions, usedExceptions);
         changes.push({
@@ -1204,6 +1236,32 @@ export function runPreservationAudit(
   for (const [id, basePerson] of basePeople) {
     const headPerson = headPeople.get(id);
     if (!headPerson) {
+      // En dublett som er slått sammen: personen som står igjen, fører den
+      // slettede ID-en i formerIds og har alt fra den slettede fila. Mangler
+      // noe, er sammenslåingen ikke ferdig, og endringen stoppes med en liste
+      // over hva som ville gått tapt.
+      const mergedInto = [...headPeople.values()].find((hp) => hp.formerIds?.includes(id));
+      if (mergedInto) {
+        const missing = missingFromPerson(mergedInto, basePerson);
+        const ex = missing.length > 0
+          ? findMatchingException("person", id, "file", "delete_file", exceptions, usedExceptions)
+          : undefined;
+        if (missing.length > 0 && !ex) peopleDeleted += 1;
+        changes.push({
+          entity: "person",
+          id,
+          path: "file",
+          changeType: missing.length === 0 ? "enrich" : "delete_file",
+          status: missing.length === 0 ? "SAFE_ENRICHMENT" : ex ? "APPROVED_EXCEPTION" : "DESTRUCTIVE_CHANGE",
+          message: missing.length === 0
+            ? `Personen «${id}» er slått sammen inn i «${mergedInto.id}» uten datatap`
+            : `Personen «${id}» er slått sammen inn i «${mergedInto.id}», men dette mangler der: ${missing.join(", ")}`,
+          baseValue: basePerson,
+          headValue: mergedInto,
+          exception: ex,
+        });
+        continue;
+      }
       // Sjekk om personen er konsolidert inn i en annen person i HEAD (uten tap av roller/kilder)
       const targetMergedPerson = [...headPeople.values()].find((hp) =>
         basePerson.roles.length > 0 && basePerson.roles.every((br) => hp.roles.some((hr) => hr.id === br.id))

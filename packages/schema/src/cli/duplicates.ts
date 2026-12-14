@@ -14,6 +14,7 @@
 import { canonicalClubKey, clubKey, isLongerNameForm, personKey } from "../identity.js";
 import { findPossibleCanonicalMatchLinks, findPossibleDuplicateSourceResults } from "../source-result.js";
 import { dataDir, loadArchive } from "../load.js";
+import { uncertainTransferPairs } from "../person-duplicates.js";
 import type { Club } from "../entities.js";
 
 const DIM = "[2m";
@@ -311,6 +312,33 @@ if (nearPeople.length > 0) {
   found += nearPeople.length;
   console.log(`${YELLOW}Nesten like personnavn${RESET} ${DIM}(kan være samme person — vurder manuelt)${RESET}`);
   for (const [a, b] of nearPeople) console.log(`  ${a}  vs  ${b}`);
+  console.log("");
+}
+
+// Samme flytting med ulik avtaletype: «lån» fra én kilde og «overgang» fra en
+// annen. Kan være én hendelse eller et lån som ble gjort permanent samme sesong.
+// Valideringen feiler bare når avtaletypen er lik; se person-duplicates.ts.
+const transferPairs = archive.people.flatMap((p) =>
+  uncertainTransferPairs(p).map(([a, b]) => ({ person: p.id, a, b })));
+if (transferPairs.length > 0) {
+  found += transferPairs.length;
+  console.log(
+    `${YELLOW}Samme flytting, ulik avtaletype${RESET} `
+      + `${DIM}(én overgang to ganger, eller lån og så kjøp? — slå sammen eller la stå)${RESET}`,
+  );
+  for (const { person, a, b } of transferPairs) {
+    console.log(`  ${person}: ${a.id} (${a.kind}, ${a.date})  vs  ${b.id} (${b.kind}, ${b.date})`);
+  }
+  console.log("");
+}
+
+// Par som holdes adskilt uten at noen kilde har avgjort det.
+const undecided = archive.people.flatMap((p) =>
+  (p.distinctFrom ?? []).filter((d) => d.uncertain).map((d) => ({ person: p.id, other: d.id, note: d.note })));
+if (undecided.length > 0) {
+  found += undecided.length;
+  console.log(`${YELLOW}Kan være samme person${RESET} ${DIM}(holdes adskilt til en kilde avgjør det)${RESET}`);
+  for (const { person, other, note } of undecided) console.log(`  ${person}  vs  ${other} ${DIM}— ${note}${RESET}`);
   console.log("");
 }
 

@@ -366,6 +366,46 @@ export const person = z
     /** Enkelthendelser der et ufullstendig navn er denne personen; se `matchEventLink`. */
     matchEvents: z.array(matchEventLink).optional(),
     /**
+     * ID-ene til personfiler som er slått sammen inn i denne, eller som
+     * personen het før ID-en ble rettet.
+     *
+     * ## Hvorfor feltet finnes
+     *
+     * En dublett oppstår når en kilde skriver navnet annerledes enn arkivet og
+     * innlesingen lager en ny fil i stedet for å finne den gamle: «Uba Charles
+     * Nwokoma» i overgangslista, «Uba Charles» i laguttakene. Sammenslåingen
+     * sletter den ene fila, og da må tre ting fortsatt holde: adressen
+     * /personer/<gammel-id> må føre fram (`retired-paths.json` i nettappen, som
+     * en test holder i takt med dette feltet), historikkvernet må kunne se at
+     * ingenting forsvant (se `preservation.ts`), og en senere innlesing må ikke
+     * lage den samme fila på nytt.
+     */
+    formerIds: z.array(slug).optional(),
+    /**
+     * Personer med et navn som ligner, og som en kilde eller et menneske har
+     * slått fast er en annen person.
+     *
+     * Valideringen feiler når to personfiler har navn der det ene er det andre
+     * pluss et ord («Ulrik Syversen» og «Ulrik Valderhaug Syversen»), eller de
+     * samme ordene i en annen rekkefølge («Ebiye Moses» og «Moses Ebiye»). Det
+     * er slik dublettene i arkivet har sett ut. Er paret to personer, står det
+     * her, med begrunnelsen, så neste som ser paret slipper å undersøke det på
+     * nytt.
+     *
+     * Er det ikke avgjort, står paret her med `uncertain: true`. Da holdes de
+     * fra hverandre til en kilde sier noe, og `pnpm data:duplicates` viser
+     * paret blant det som venter på et svar. Å slå sammen to personer på en
+     * gjetning er verre enn å la dem stå hver for seg: en feil sammenslåing gir
+     * én person en annens kamper og verv.
+     */
+    distinctFrom: z.array(z.object({
+      id: slug,
+      /** Hva som skiller dem: fødselsår, ulike perioder, eller kilden som sier det. */
+      note: z.string().min(1),
+      /** Ikke avgjort: holdes adskilt til en kilde avgjør det. */
+      uncertain: z.literal(true).optional(),
+    }).strict()).optional(),
+    /**
      * Fødselsdato, ÅÅÅÅ-MM-DD, eller bare ÅÅÅÅ når kilden bare oppgir året.
      * Må ha en kilde eller leverandør med `birthDate` i `fields`.
      */

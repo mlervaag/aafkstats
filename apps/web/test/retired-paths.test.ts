@@ -3,6 +3,7 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { loadValidateAndBuild } from "@aafkstats/db/build";
+import { loadArchive } from "@aafkstats/schema/load";
 import { loadMatchIndex, loadOpponents } from "../lib/archive.js";
 import { getDerivedPlayers } from "../lib/derived-players.js";
 import { getPersonIds } from "../lib/people.js";
@@ -165,6 +166,25 @@ describe("utgåtte adresser mot det ekte arkivet", () => {
         if (live[section].has(from)) problems.push(`/${section}/${from} er i bruk og kan ikke viderekobles`);
         if (!live[section].has(to)) problems.push(`/${section}/${from} peker på /${section}/${to}, som ikke finnes`);
         if (to in ids) problems.push(`/${section}/${from} peker på en adresse som selv er utgått`);
+      }
+    }
+    expect(problems).toEqual([]);
+  });
+
+  /**
+   * En personfil som er slått sammen inn i en annen, fører den gamle ID-en i
+   * `formerIds`. Adressen den hadde, kan stå i bokmerker, søkemotorer og lenker
+   * fra andre sider, og den skal føre til personen den ble slått sammen med.
+   */
+  it("viderekobler hver tidligere person-ID til personen den ble slått sammen med", async () => {
+    const archive = await loadArchive(resolve(import.meta.dirname, "../../../data"));
+    const ids: Record<string, string> = retiredPaths.personer;
+    const problems: string[] = [];
+    for (const person of archive.people) {
+      for (const former of person.formerIds ?? []) {
+        if (ids[former] !== person.id) {
+          problems.push(`/personer/${former} skal viderekobles til /personer/${person.id} i retired-paths.json`);
+        }
       }
     }
     expect(problems).toEqual([]);

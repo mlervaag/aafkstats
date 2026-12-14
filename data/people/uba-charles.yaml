@@ -1,6 +1,6 @@
 id: uba-charles
 name: Uba Charles
-names: []
+names: [ Uba Charles Nwokoma ]
 nationality: Nigeria
 position: midtbane
 squadNumbers: []
@@ -14,7 +14,8 @@ providers:
       - name
       - position
       - nationality
-    note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll, ikke kopiert som biografi.
+    note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til
+      identitetskontroll, ikke kopiert som biografi.
 sources: []
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
@@ -29,3 +30,26 @@ opponentSpells:
         fields:
           - opponentSpells
         note: Klubb og årstall fra karriereoversikten i artikkelen.
+transfers:
+  - id: inn-lillestrom-2026
+    direction: in
+    kind: transfer
+    club: Lillestrøm
+    clubId: lillestrom
+    date: 2026-03-19
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/w/index.php?oldid=1372362958
+        retrievedAt: 2026-09-02
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: Lest fra «List of Norwegian football transfers winter 2025–26». Wikipedia er registeret, ikke
+          kilden — meldingen står i notatet.
+    note: "Kilden fotnoten peker på: Kjetil Rekdal signerer Eliteserie-spiller (Sportsbibelen,
+      2026-03-19) https://sportsbibelen.no/rekdal-signerer-eliteserie-spiller/"
+formerIds:
+  - uba-charles-nwokoma

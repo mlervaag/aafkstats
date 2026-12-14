@@ -9,30 +9,12 @@ providers:
   retrievedAt: 2026-12-08
   fields:
   - wikidata
-  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot
-    årene i laguttakene, ikke kopiert hit.
-note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene
-  i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
-  ikke av denne personfila.
+  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten
+    mot årene i laguttakene, ikke kopiert hit.
+note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten.
+  Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er
+  utledet av lagoppstillingene, ikke av denne personfila.
 transfers:
-- id: inn-viking-2008
-  direction: in
-  kind: loan
-  club: Viking
-  clubId: viking
-  date: '2008'
-  sources: []
-  providers:
-  - providerId: wikipedia
-    url: https://en.wikipedia.org/wiki/Razak_Pimpong
-    retrievedAt: 2026-12-13
-    fields:
-    - direction
-    - club
-    - date
-    - kind
-  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
-    dagen står ikke der.
 - id: inn-lan-viking-2008
   direction: in
   kind: loan
@@ -52,6 +34,17 @@ transfers:
     fields:
     - kind
     - date
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Razak_Pimpong
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye
+    klubben; dagen står ikke der.
 - id: ut-viking-2008
   direction: out
   kind: loan_return
