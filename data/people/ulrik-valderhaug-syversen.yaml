@@ -1,6 +1,6 @@
 id: ulrik-valderhaug-syversen
 name: Ulrik Valderhaug Syversen
-names: []
+names: [ Ulrik Syversen ]
 nationality: Norge
 position: forsvar
 squadNumbers: []
@@ -14,7 +14,47 @@ providers:
       - name
       - position
       - nationality
-    note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll, ikke kopiert som biografi.
+    note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til
+      identitetskontroll, ikke kopiert som biografi.
+  - providerId: wikidata
+    url: https://www.wikidata.org/wiki/Q138754270
+    retrievedAt: 2026-12-13
+    fields:
+      - birthDate
 sources: []
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+birthDate: 2003-04-22
+wikidata: Q138754270
+transfers:
+  - id: inn-brattvag-2026
+    direction: in
+    kind: transfer
+    club: Brattvåg
+    clubId: brattvag
+    date: 2026-01-19
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/w/index.php?oldid=1372362958
+        retrievedAt: 2026-09-02
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: Lest fra «List of Norwegian football transfers winter 2025–26». Wikipedia er registeret, ikke
+          kilden — meldingen står i notatet.
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/ulrik-syversen-returnerer-til-aafk
+        retrievedAt: 2026-01-19
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: Ulrik Syversen returnerer til AaFK!
+    note: "Kilden fotnoten peker på: Ulrik Syversen returnerer til AaFK!
+      https://www.aafk.no/nyheter/ulrik-syversen-returnerer-til-aafk"
+formerIds:
+  - ulrik-syversen

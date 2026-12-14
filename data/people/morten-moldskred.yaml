@@ -13,11 +13,11 @@ providers:
   retrievedAt: 2026-12-08
   fields:
   - wikidata
-  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot
-    årene i laguttakene, ikke kopiert hit.
-note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene
-  i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
-  ikke av denne personfila.
+  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten
+    mot årene i laguttakene, ikke kopiert hit.
+note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten.
+  Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er
+  utledet av lagoppstillingene, ikke av denne personfila.
 reportedTotals:
 - metric: goals
   value: 44
@@ -29,8 +29,8 @@ reportedTotals:
     page: '351'
     fields:
     - reportedTotals
-  note: Tango sier ikke hva lista teller. Klubbens egen statistikk i medlemsbladene 1967–1979 talte også
-    private kamper og treningskamper, så lista teller trolig dem også.
+  note: Tango sier ikke hva lista teller. Klubbens egen statistikk i medlemsbladene 1967–1979 talte
+    også private kamper og treningskamper, så lista teller trolig dem også.
 - metric: appearances
   value: 50
   scope: eliteserien
@@ -54,11 +54,12 @@ transfers:
     url: https://web.archive.org/web/20021104230957/http://www.aafk.no:80/innhold/nyheter.asp?page=1133&item=3725,1&lang=1
     retrievedAt: 2026-12-13
     fields:
-      - direction
-      - club
-      - date
-      - kind
-    note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 04.11.2002. Bare fakta er hentet. Meldingen er datert 14.10.2002: treårskontrakt fra 2003."
+    - direction
+    - club
+    - date
+    - kind
+    note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 04.11.2002. Bare fakta er hentet.
+      Meldingen er datert 14.10.2002: treårskontrakt fra 2003."
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Morten_Moldskred
     retrievedAt: 2026-12-13
@@ -67,26 +68,8 @@ transfers:
     - club
     - date
     - kind
-  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
-    dagen står ikke der.
-- id: ut-haugesund-2006
-  direction: out
-  kind: transfer
-  club: Haugesund
-  clubId: fk-haugesund
-  date: '2006'
-  sources: []
-  providers:
-  - providerId: wikipedia
-    url: https://en.wikipedia.org/wiki/Morten_Moldskred
-    retrievedAt: 2026-12-13
-    fields:
-    - direction
-    - club
-    - date
-    - kind
-  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
-    dagen står ikke der.
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye
+    klubben; dagen står ikke der.
 - id: ut-fk-haugesund-2005
   direction: out
   kind: transfer
@@ -102,7 +85,16 @@ transfers:
     - kind
     - club
     - date
-  note: Etter sesongen 2005, sammen med Paulo dos Santos.
+  note: Etter sesongen 2005, sammen med Paulo dos Santos. Lest fra karrieretabellen i
+    Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben; dagen står ikke der.
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Morten_Moldskred
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - kind
 opponentSpells:
 - clubId: hodd
   from: 1999

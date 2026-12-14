@@ -1,6 +1,6 @@
 id: gudmund-taksdal-kongshavn
 name: Gudmund Taksdal Kongshavn
-names: []
+names: [ Gudmund Kongshavn ]
 nationality: Norge
 position: keeper
 squadNumbers: []
@@ -14,7 +14,8 @@ providers:
       - name
       - position
       - nationality
-    note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til identitetskontroll, ikke kopiert som biografi.
+    note: Navn, hovedposisjon og land fra spillerprofilen. Karriereperioden i Aalesund er brukt til
+      identitetskontroll, ikke kopiert som biografi.
 sources: []
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
@@ -48,6 +49,27 @@ transfers:
         note: Rutinert keeper har skrevet under for AaFK
     note: "Kilden fotnoten peker på: Rutinert keeper har skrevet under for AaFK (Aalesunds FK,
       2020-01-29) https://www.aafk.no/nyheter/rutinert-keeper-har-skrevet-under-for-aafk"
+  - id: ut-dinamo-bucuresti-2021
+    direction: out
+    kind: transfer
+    club: Dinamo București
+    date: 2021-02-08
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/w/index.php?oldid=1365491811
+        retrievedAt: 2026-09-02
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: Lest fra «List of Norwegian football transfers winter 2020–21». Wikipedia er registeret, ikke
+          kilden — meldingen står i notatet.
+    note: "Kilden fotnoten peker på: Kongshavn bekreftet klar for utenlandseventyr (Eurosport,
+      2021-02-08)
+      https://www.eurosport.no/fotball/kongshavn-bekreftet-klar-for-utenlandseventyr_sto8108696/sto\
+      ry.shtml"
 opponentSpells:
   - clubId: valerenga
     from: 2009
@@ -69,3 +91,5 @@ opponentSpells:
         fields:
           - opponentSpells
         note: Klubb og årstall fra karriereoversikten i artikkelen.
+formerIds:
+  - gudmund-kongshavn

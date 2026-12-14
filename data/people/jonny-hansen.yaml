@@ -11,11 +11,11 @@ providers:
   retrievedAt: 2026-12-08
   fields:
   - wikidata
-  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot
-    årene i laguttakene, ikke kopiert hit.
-note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene
-  i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
-  ikke av denne personfila.
+  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten
+    mot årene i laguttakene, ikke kopiert hit.
+note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten.
+  Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er
+  utledet av lagoppstillingene, ikke av denne personfila.
 sources:
 - sourceId: footballsquads-aalesund-2003
   fields:
@@ -47,26 +47,8 @@ transfers:
     - club
     - date
     - kind
-  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
-    dagen står ikke der.
-- id: ut-skeid-2005
-  direction: out
-  kind: transfer
-  club: Skeid
-  clubId: skeid
-  date: '2005'
-  sources: []
-  providers:
-  - providerId: wikipedia
-    url: https://en.wikipedia.org/wiki/Jonny_Hansen_(footballer)
-    retrievedAt: 2026-12-13
-    fields:
-    - direction
-    - club
-    - date
-    - kind
-  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
-    dagen står ikke der.
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye
+    klubben; dagen står ikke der.
 - id: inn-lan-molde-2002
   direction: in
   kind: loan
@@ -89,15 +71,16 @@ transfers:
     - date
   note: Opp fra myra kaller det lån; quizboka sier bare at han kom fra Molde i 2002.
   providers:
-    - providerId: aafk-no
-      url: https://web.archive.org/web/20041005032802/http://www.aafk.no/innhold/nyheter.asp?page=1133&item=1946,1&lang=1
-      retrievedAt: 2026-12-13
-      fields:
-        - direction
-        - club
-        - date
-        - kind
-      note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 05.10.2004. Bare fakta er hentet. Utlånsavtale med Molde."
+  - providerId: aafk-no
+    url: https://web.archive.org/web/20041005032802/http://www.aafk.no/innhold/nyheter.asp?page=1133&item=1946,1&lang=1
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+    note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 05.10.2004. Bare fakta er hentet.
+      Utlånsavtale med Molde."
 - id: ut-skeid-2004
   direction: out
   kind: transfer
@@ -113,7 +96,16 @@ transfers:
     - kind
     - club
     - date
-  note: Etter sesongen 2004.
+  note: Etter sesongen 2004. Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen
+    han kom til den nye klubben; dagen står ikke der.
+  providers:
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Jonny_Hansen_(footballer)
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - kind
 squadNumbers:
 - season: 2003
   number: 15

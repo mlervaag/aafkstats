@@ -17,11 +17,11 @@ providers:
   retrievedAt: 2026-12-08
   fields:
   - wikidata
-  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten mot
-    årene i laguttakene, ikke kopiert hit.
-note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten. Skrivemåtene
-  i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er utledet av lagoppstillingene,
-  ikke av denne personfila.
+  note: Bare ID-en. AaFK-perioden og fødselsåret på Wikidata er brukt til å kontrollere identiteten
+    mot årene i laguttakene, ikke kopiert hit.
+note: Opprettet fra AaFKs laguttak 2001–2009, som er lest i faksimile av Sunnmørsposten.
+  Skrivemåtene i names er avisas egne, og Wikidatas navn der det skiller seg. Kampaktiviteten er
+  utledet av lagoppstillingene, ikke av denne personfila.
 sources:
 - sourceId: nff-fotballboka-2007
   page: '66'
@@ -55,11 +55,12 @@ transfers:
     url: https://web.archive.org/web/20070808100436/http://www.aafk.no:80/default.asp?page=1133&item=30569,1&lang=1
     retrievedAt: 2026-12-13
     fields:
-      - direction
-      - club
-      - date
-      - kind
-    note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 08.08.2007. Bare fakta er hentet. Utlånt til Skeid ut sesongen 2007."
+    - direction
+    - club
+    - date
+    - kind
+    note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 08.08.2007. Bare fakta er hentet.
+      Utlånt til Skeid ut sesongen 2007."
   - providerId: wikipedia
     url: https://en.wikipedia.org/wiki/Joakim_Alexandersson
     retrievedAt: 2026-12-13
@@ -68,34 +69,8 @@ transfers:
     - club
     - date
     - kind
-  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
-    dagen står ikke der.
-- id: ut-mjallby-aif-2008
-  direction: out
-  kind: transfer
-  club: Mjällby AIF
-  date: '2008'
-  sources: []
-  providers:
-  - providerId: aafk-no
-    url: https://web.archive.org/web/20080328161736/http://www.aafk.no:80/default.asp?page=1133&item=34859,1&lang=1
-    retrievedAt: 2026-12-13
-    fields:
-      - direction
-      - club
-      - date
-      - kind
-    note: "Nyhetssak på aafk.no, lest i kopien Internet Archive tok 28.03.2008. Bare fakta er hentet. Kontrakten ble avsluttet etter avtale, mars 2008."
-  - providerId: wikipedia
-    url: https://en.wikipedia.org/wiki/Joakim_Alexandersson
-    retrievedAt: 2026-12-13
-    fields:
-    - direction
-    - club
-    - date
-    - kind
-  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye klubben;
-    dagen står ikke der.
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye
+    klubben; dagen står ikke der.
 - id: ut-mjallby-2008
   direction: out
   kind: transfer
@@ -110,3 +85,24 @@ transfers:
     - club
     - date
     note: Solgt.
+  providers:
+  - providerId: aafk-no
+    url: https://web.archive.org/web/20080328161736/http://www.aafk.no:80/default.asp?page=1133&item=34859,1&lang=1
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+    note: Nyhetssak på aafk.no, lest i kopien Internet Archive tok 28.03.2008. Bare fakta er hentet.
+      Kontrakten ble avsluttet etter avtale, mars 2008.
+  - providerId: wikipedia
+    url: https://en.wikipedia.org/wiki/Joakim_Alexandersson
+    retrievedAt: 2026-12-13
+    fields:
+    - direction
+    - club
+    - date
+    - kind
+  note: Lest fra karrieretabellen i Wikipedia-artikkelen. Årstallet er sesongen han kom til den nye
+    klubben; dagen står ikke der.

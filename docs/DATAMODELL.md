@@ -972,6 +972,49 @@ Kampene kobles til personer i byggesteget, per sesong, med `personIndex()` i
 spørreverktøyet leser resultatet fra `core_appearances.person_id`, slik at alle fire svarer
 likt.
 
+### Dubletter og sammenslåing
+
+To filer for samme person gir to sider, og kampene havner på den ene og overgangen på den
+andre. Det skjedde da overgangslistene på Wikipedia ble lest inn: listene skriver navnet
+slik meldingen gjorde («Uba Charles Nwokoma», «Benjamin Karamoko», «Thanasis Papazoglou»),
+og fant innlesingen ingen fil med akkurat den skrivemåten, lagde den en ny. Samme overgang
+kunne også bli ført to ganger, med hver sin ID, når karrieretabellene og klubbøkene ble
+lest inn hver for seg (Pimpongs lån fra Viking i 2008 sto to ganger under «Kom til»).
+
+`pnpm validate` feiler nå på begge deler:
+
+| Regel | Hva som feiler |
+|---|---|
+| Samme overgang to ganger | Samme retning, klubb, sesong og avtaletype, uten to eksakte datoer som skiller dem |
+| Lignende navn på to filer | Det ene navnet er det andre pluss et ord («Ulrik Syversen» og «Ulrik Valderhaug Syversen»), eller samme ord i annen rekkefølge («Ebiye Moses» og «Moses Ebiye») |
+
+Svaret er å slå sammen eller å skrive ned at de er to:
+
+```yaml
+# Personfila som står igjen
+names: [Uba Charles Nwokoma]      # skrivemåten fra den slettede fila
+formerIds: [uba-charles-nwokoma]  # ID-en til fila som er slettet
+
+# Eller, på en av to filer som er to personer
+distinctFrom:
+  - id: bjorn-helge-riise
+    note: Bjørn Riise hadde verv i klubben fra 1951. Bjørn Helge Riise er født i 1983.
+  - id: jan-petter-hagen
+    uncertain: true               # ikke avgjort; holdes adskilt til en kilde sier noe
+    note: …
+```
+
+Ved sammenslåing flyttes alt fra den slettede fila over: navn, roller, overganger, kilder,
+leverandører, draktnummer, og merknaden føyes til etter den som står. Historikkvernet
+godtar slettingen bare når ID-en står i `formerIds` og ingenting fra fila mangler; ellers
+lister det hva som ville gått tapt. To overganger blir én på samme måte: den som står igjen,
+må ha kildene, leverandørene og merknaden fra den andre. Den gamle adressen viderekobles i
+`apps/web/retired-paths.json`, og en test sjekker at hver `formerIds` har sin viderekobling.
+
+Samme flytting med ulik avtaletype («lån» og «overgang» fra Rosenborg i 2001) feiler ikke,
+for det kan være et lån som ble gjort permanent samme sesong. Slike par, og par med
+`uncertain: true`, står i `pnpm data:duplicates`.
+
 ### Etternavn kamp for kamp
 
 Eldre referater skriver ofte bare etternavnet: «Mål: Nedregård 2». Et etternavn kan ikke

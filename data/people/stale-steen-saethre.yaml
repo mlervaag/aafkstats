@@ -3,6 +3,7 @@ name: Ståle Steen Sæthre
 birthDate: "1993-04-02"
 names:
   - Steen Sæthre
+  - Ståle Sæthre
 nationality: Norge
 position: forsvar
 squadNumbers:
@@ -56,6 +57,26 @@ transfers:
         note: Skal spille med hjertet utenpå drakten
     note: "Kilden fotnoten peker på: Skal spille med hjertet utenpå drakten (Aalesunds FK, 2018-07-04)
       http://www.aafk.no/nyheter/skal-spille-med-hjertet-utenpa-drakten"
+  - id: ut-sandnes-ulf-2021
+    direction: out
+    kind: transfer
+    club: Sandnes Ulf
+    clubId: sandnes-ulf
+    date: 2021-01-15
+    sources: []
+    providers:
+      - providerId: wikipedia
+        url: https://en.wikipedia.org/w/index.php?oldid=1365491811
+        retrievedAt: 2026-09-02
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: Lest fra «List of Norwegian football transfers winter 2020–21». Wikipedia er registeret, ikke
+          kilden — meldingen står i notatet.
+    note: "Kilden fotnoten peker på: Stålinho i lyseblått (Sandnes Ulf, 2021-01-15)
+      https://www.sandnesulf.no/nyheter/stalinho-i-lyseblatt"
 opponentSpells:
   - clubId: stabaek
     from: 2012
@@ -77,3 +98,5 @@ opponentSpells:
         fields:
           - opponentSpells
         note: Klubb og årstall fra karriereoversikten i artikkelen.
+formerIds:
+  - stale-saethre
