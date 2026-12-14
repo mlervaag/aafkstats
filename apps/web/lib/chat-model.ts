@@ -151,6 +151,14 @@ export interface ChatRun {
 export interface ChatResult {
   inputTokens: number;
   outputTokens: number;
+  /**
+   * Anthropic teller hurtigbufrede tokens utenfor input_tokens. Uten disse to
+   * viser loggen bare den lille, ubufrede resten (et par hundre tokens), og
+   * det går ikke å se hva et spørsmål faktisk kostet eller om bufferen virker.
+   * OpenAI regner dem inn i input_tokens og fyller ikke ut feltene.
+   */
+  cacheReadTokens?: number;
+  cacheWriteTokens?: number;
   /** Satt når modellen avslo. Andre feil kastes og håndteres i ruta. */
   failure: string | null;
 }

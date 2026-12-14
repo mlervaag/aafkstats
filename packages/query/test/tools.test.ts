@@ -144,6 +144,16 @@ describe("verktøy mot ekte arkivfil", () => {
     expect((r.content as { error: { message: string } }).error.message).toMatch(/datasettdokumentasjonen/i);
   });
 
+  it("run_sql kutter store svar før de når modellen", async () => {
+    // Hver rad er 20 kB tekst. Uten taket ville 200 slike rader gått rett inn i
+    // modellens kontekst og blitt sendt på nytt i hver runde.
+    const r = await call("run_sql", { sql: "SELECT hex(randomblob(10000)) AS b FROM matches LIMIT 200" });
+    expect(r.isError).toBeFalsy();
+    const content = r.content as { rows: unknown[]; truncated: boolean };
+    expect(content.truncated).toBe(true);
+    expect(JSON.stringify(content.rows).length).toBeLessThanOrEqual(48 * 1024);
+  });
+
   it("run_sql returnerer spørringen slik den ble skrevet", async () => {
     // Grensesnittet viser denne under svaret. Med SQLite håndheves radtaket i
     // child-prosessen i stedet for ved å pakke spørringen inn i en ytre SELECT,

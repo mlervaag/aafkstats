@@ -121,7 +121,16 @@ export function forwardedClientHeaders(request?: Request): Headers {
 function createArchiveServer(context: McpRequestContext) {
   const server = new McpServer(
     { name: "aafkarkivet", version: API_VERSION },
-    { instructions: "AaFK-arkivet skiller canonical_match fra source_claim. De skal aldri summeres. Confidence, conflicts og missingFields skal bevares. En verification case er et spørsmål, ikke et faktum." },
+    {
+      instructions: "AaFK-arkivet skiller canonical_match fra source_claim. De skal aldri summeres. Confidence, conflicts og missingFields skal bevares. En verification case er et spørsmål, ikke et faktum.",
+      // Verktøyene og ressursene endres bare ved en ny utrulling, så serveren har
+      // aldri noen endringsvarsler å sende. SDK-en annonserer ellers listChanged,
+      // og da holder den hver subscriptions/listen-strøm åpen med keepalive til
+      // Vercel kutter den etter 300 sekunder (POST /mcp i feilloggen, hvert femte
+      // minutt så lenge en klient er koblet til). Med listChanged av svarer SDK-en
+      // med en tom bekreftelse og lukker strømmen med en gang.
+      capabilities: { tools: { listChanged: false }, resources: { listChanged: false } },
+    },
   );
 
   for (const tool of publicTools) {

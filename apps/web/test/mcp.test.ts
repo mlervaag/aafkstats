@@ -57,6 +57,43 @@ describe("offentlig stateless MCP", () => {
     expect(response.headers.get("allow")).toBe("POST, DELETE");
   });
 
+  it("lukker subscriptions/listen med en gang, så POST ikke henger til tidsavbrudd", async () => {
+    const meta = {
+      "io.modelcontextprotocol/protocolVersion": "2026-07-28",
+      "io.modelcontextprotocol/clientCapabilities": {},
+      "io.modelcontextprotocol/clientInfo": { name: "test", version: "1" },
+    };
+    const response = await POST(new Request("https://aafkarkivet.no/mcp", {
+      method: "POST",
+      headers: {
+        "content-type": "application/json",
+        accept: "application/json, text/event-stream",
+        "mcp-protocol-version": "2026-07-28",
+        "mcp-method": "subscriptions/listen",
+      },
+      body: JSON.stringify({
+        jsonrpc: "2.0",
+        id: 7,
+        method: "subscriptions/listen",
+        params: { notifications: { toolsListChanged: true, resourcesListChanged: true }, _meta: meta },
+      }),
+    }));
+    expect(response.status).toBe(200);
+    // text() løser seg bare når strømmen er lukket. Henger den, feiler testen på tidsgrensen.
+    const text = await response.text();
+    expect(text).toContain("notifications/subscriptions/acknowledged");
+    expect(text).toContain('"notifications":{}');
+    expect(text).toContain('"resultType":"complete"');
+  }, 5000);
+
+  it("annonserer ingen listeendringer, siden verktøyene bare endres ved utrulling", async () => {
+    const initialized = await rpc("initialize", { protocolVersion: "2025-06-18", capabilities: {}, clientInfo: { name: "test", version: "1" } });
+    const body = await rpcBody(initialized);
+    const capabilities = body.result.capabilities as { tools?: { listChanged?: boolean }; resources?: { listChanged?: boolean } };
+    expect(capabilities.tools?.listChanged).toBe(false);
+    expect(capabilities.resources?.listChanged).toBe(false);
+  });
+
   it("forhandler dagens 2026-07-28-revisjon med den offisielle klienten", async () => {
     const localFetch = async (input: string | URL | Request, init?: RequestInit) => {
       const request = input instanceof Request ? new Request(input, init) : new Request(input, init);

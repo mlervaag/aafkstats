@@ -1248,19 +1248,32 @@ const searchResolvedLineups = defineTool({
   },
 });
 
+/**
+ * Tak på hvor stort ett run_sql-svar til modellen kan bli, målt i JSON-byte.
+ *
+ * Standardtaket i runSafeSql er 256 kB, og det nås lett: `SELECT * FROM matches
+ * LIMIT 200` alene er 260 kB, rundt 75 000 tokens. Svaret blir liggende i
+ * samtalen og sendes på nytt i hver av de inntil fem rundene, så ett slikt kall
+ * kan gjøre ett gratis spørsmål til titalls ganger den vanlige prisen. Ekte
+ * spørsmål bruker noen få kilobyte (driftsloggen des. 2026: 500–5000 tokens inn
+ * per spørsmål). 48 kB rommer 200 rader med de kolonnene et svar faktisk trenger.
+ */
+export const RUN_SQL_MAX_BYTES = 48 * 1024;
+
 const runSql = defineTool({
   name: "run_sql",
   description:
     "Kjør en SELECT mot arkivet. Bruk dette når spørsmålet ikke passer de " +
     "andre verktøyene — aggregeringer, uvanlige kombinasjoner, «hvor mange ganger har …». " +
-    "Kun én SELECT-setning. Interne core_-tabeller er ikke tilgjengelige. Maks 200 rader.",
+    "Kun én SELECT-setning. Interne core_-tabeller er ikke tilgjengelige. Maks 200 rader og 48 kB; " +
+    "velg bare kolonnene du trenger. truncated: true betyr at svaret er kuttet.",
   inputSchema: z.object({
     sql: z.string().describe("Én SELECT-setning mot arkivets tabeller"),
     reason: z.string().optional().describe("Kort forklaring på hva spørringen svarer på"),
   }),
   async run(input, ctx) {
     try {
-      const r = await runSafeSql(input.sql, { dbPath: ctx.dbPath });
+      const r = await runSafeSql(input.sql, { dbPath: ctx.dbPath, maxBytes: RUN_SQL_MAX_BYTES });
       ctx.onQuery?.({ sql: input.sql, durationMs: r.durationMs, rowCount: r.rowCount });
       return {
         content: {
