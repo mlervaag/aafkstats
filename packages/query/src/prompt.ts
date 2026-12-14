@@ -73,6 +73,17 @@ Flere kilder med samme result_group_id er flere belegg for ett mulig oppgjør. D
 telles som flere kamper. source_claim skal heller aldri blandes inn i summer eller statistikk
 over canonical_match. Du kan sammenligne lagene i et rekordsvar når skillet forklares tydelig.
 
+## Spillertall
+
+Spørsmål om hvem som har spilt flest kamper, totalt, i en divisjon eller i en konkurranse,
+besvares ved å telle i player_matches med played = 1. Toppdivisjonen er competition_tier = 1
+og competition_type = 'league'. Grupper på person_id når den er satt, ellers person_key. Ikke
+bruk squad til dette: den teller benken og vet ikke hvilken konkurranse kampene var i.
+
+person_reported_totals er tall en bok oppgir for en avgrenset periode, som 2003–2012. Bruk dem
+som supplement eller til å vise hull, aldri som svaret på «flest gjennom tidene». Nevn perioden
+når du siterer et slikt tall.
+
 ## Komplett historikk mot en motstander
 
 Ved spørsmål om alle oppgjør, komplett historikk eller statistikk mot en motstander skal du

@@ -1373,6 +1373,65 @@ WHERE ep.field = 'player'
   AND json_extract(e.value, '$.type') IN ('goal','penalty_goal')
 GROUP BY ep.season, ep.person_key, ep.person_id;
 
+-- Én rad per spiller per kamp, med rollen spillersidene bruker.
+--
+-- squad teller kamptropper per sesong, med benken, og vet ikke hvilken
+-- konkurranse kampene var i. Spørrefunksjonen ble spurt om «flest kamper på
+-- øverste nivå» og hadde ingen ærlig vei til svaret: den prøvde en kryssjoin
+-- mot matches og endte med et sitat fra en bok. Her står hver kamp for seg med
+-- nivå og konkurransetype, og `played` følger samme regel som
+-- collectPlayers/wasOnPitch i packages/query/src/services/player-index.ts:
+-- startet, byttet inn, mål, selvmål, målgivende eller kort fra benken, eller
+-- bare nevnt i en hendelse. player-index.test.ts sjekker at tallene stemmer.
+CREATE VIEW player_matches AS
+WITH links AS (
+  SELECT a.match_id, a.person_id, a.person_key, a.name,
+         a.role AS lineup_role, 0 AS goals, 0 AS assists, 0 AS involved, 0 AS came_on
+    FROM core_appearances a
+    JOIN core_played m ON m.id = a.match_id
+  UNION ALL
+  SELECT ep.match_id, ep.person_id, ep.person_key, ep.name, NULL,
+         CASE WHEN ep.field = 'player' AND json_extract(e.value, '$.type') IN ('goal','penalty_goal') THEN 1 ELSE 0 END,
+         CASE WHEN ep.field = 'assist' AND e.value IS NOT NULL THEN 1 ELSE 0 END,
+         CASE WHEN (ep.field = 'assist' AND e.value IS NOT NULL)
+                OR (ep.field = 'player' AND json_extract(e.value, '$.type') IN ('goal','penalty_goal','own_goal','yellow_card','red_card'))
+              THEN 1 ELSE 0 END,
+         CASE WHEN ep.field = 'player' AND json_extract(e.value, '$.type') = 'substitution' THEN 1 ELSE 0 END
+    FROM core_event_people ep
+    JOIN core_played m ON m.id = ep.match_id
+    LEFT JOIN json_each(m.events) e ON CAST(e.key AS INTEGER) = ep.event_index
+),
+per_match AS (
+  SELECT match_id, person_id, min(person_key) AS person_key, min(name) AS name,
+         max(lineup_role) AS lineup_role, sum(goals) AS goals, sum(assists) AS assists,
+         max(involved) AS involved, max(came_on) AS came_on
+    FROM links
+   GROUP BY match_id, CASE WHEN person_id IS NOT NULL THEN 'id:' || person_id ELSE 'key:' || person_key END
+)
+SELECT
+  p.match_id,
+  m.match_date                                    AS date,
+  m.season,
+  m.competition_name                              AS competition,
+  c.type                                          AS competition_type,
+  c.tier                                          AS competition_tier,
+  p.person_id,
+  p.person_key,
+  coalesce((SELECT pe.name FROM core_people pe WHERE pe.id = p.person_id), p.name) AS name,
+  CASE
+    WHEN p.lineup_role = 'start' THEN 'start'
+    WHEN p.lineup_role IS NULL THEN 'unlisted'
+    WHEN p.came_on = 1 OR p.involved = 1 THEN 'sub'
+    ELSE 'bench'
+  END                                             AS role,
+  CASE WHEN p.lineup_role = 'start' OR p.lineup_role IS NULL OR p.came_on = 1 OR p.involved = 1
+       THEN 1 ELSE 0 END                          AS played,
+  p.goals,
+  p.assists
+FROM per_match p
+JOIN core_played m ON m.id = p.match_id
+LEFT JOIN core_competitions c ON c.id = m.competition_id;
+
 -- Én rad per verdi i en uenighet mellom kilder.
 --
 -- Den offentlige modellen hadde bare `has_conflicts`, et null eller ett. Det er

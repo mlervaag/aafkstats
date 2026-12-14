@@ -85,6 +85,7 @@ export const MATERIALIZED_VIEWS: Record<string, string[]> = {
   squad: ["person_id, season", "season", "person_key"],
   match_events: ["match_id, event_index", "person_id", "season"],
   goalscorers: ["person_id", "season"],
+  player_matches: ["person_id", "person_key", "match_id", "season"],
 };
 
 function materializeViews(db: ReturnType<typeof openForBuild>): void {
