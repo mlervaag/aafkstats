@@ -1,6 +1,7 @@
 id: 1920-05-16-aalesunds-fk-rollon
 date: 1920-05-16
 dateConfidence: exact
+kickoff: "16:15"
 status: played
 competition:
   id: treningskamp
@@ -53,6 +54,12 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Søndmørsposten 1920-05-18, side 4, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/69d9401268202de5865a6a3d722e7fad?page=3
+    retrievedAt: 2026-12-14
+    fields:
+      - kickoff
+    note: "Avskrevet fra faksimile av Søndmørsposten 1920-05-18, side 4, og kontrollert av en annen enn avskriveren. Avisa oppgir når kampen faktisk begynte, et kvarter etter fastsatt tid. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: nff-arbok-1920
     page: "99"

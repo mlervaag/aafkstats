@@ -33,6 +33,13 @@ describe("avisreferat fra det private repoet", () => {
     expect(checkReferat(fixture, new Set()).filter((error) => error.includes("finnes ikke i arkivet"))).toHaveLength(6);
   });
 
+  it("krever uttrekk av fakta før publisering, med faste ord for vær og bane", () => {
+    const meta = (extra: string) =>
+      `---\nid: x\npublisher: P\ndate: 1999-06-01\npage: "1"\nurn: URN:NBN:no-nb_digavis_x\nnbUrl: https://www.nb.no/items/x\nheadline: null\nbyline: null\nkind: referat\nmatches: [m]\npermission: p\ndisplay: fulltekst\nstatus: publisert\ntranscription: { by: a, date: 1999-06-01 }\ncheck: { by: b, date: 1999-06-02 }\n${extra}---\ntekst`;
+    expect(parseReferatFile(meta("extraction: { date: 1999-06-02, by: a, conditions: { wind: sterk, surface: grus } }\n")).meta.extraction?.fields).toEqual([]);
+    expect(() => parseReferatFile(meta("extraction: { date: 1999-06-02, by: a, conditions: { wind: orkan } }\n"))).toThrow();
+  });
+
   it("avviser en fil uten gyldig hode", () => {
     expect(() => parseReferatFile("Bare tekst")).toThrow();
     expect(() => parseReferatFile("---\nid: x\n---\ntekst")).toThrow();
@@ -75,5 +82,15 @@ describe("referatteksten holder seg på kampsiden", () => {
   it("ingen andre leser referat.json", () => {
     const readers = files.filter((file) => file.text.includes("referat.json")).map((file) => file.path);
     expect(readers.sort()).toEqual(allowedFileReaders.sort());
+  });
+});
+
+describe("vær og bane fra referatet", () => {
+  it("blir en kort setning med arkivets ord", async () => {
+    const { describeConditions } = await import("@/components/MatchReferat");
+    expect(describeConditions({ precipitation: "kraftig_regn", pitch: "oppbløtt" })).toBe("Kraftig regn, oppbløtt bane");
+    expect(describeConditions({ precipitation: "ingen", wind: "svak", note: "pøsregn til en time før kampen" })).toBe("Opphold, svak vind, pøsregn til en time før kampen");
+    expect(describeConditions({})).toBeNull();
+    expect(describeConditions(null)).toBeNull();
   });
 });

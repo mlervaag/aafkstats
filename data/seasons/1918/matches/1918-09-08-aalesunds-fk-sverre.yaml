@@ -10,12 +10,14 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 0
-  halfTimeScore: null
+  halfTimeScore: 0
 away:
   clubId: sverre
   score: 5
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
+attendance: 1000
+referee: Salberg
 events: []
 externalReports:
   - publisher: Søndmørsposten
@@ -39,6 +41,15 @@ providers:
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ecd7ceb2751ea8ef8da2e6713ac714d0?page=2
+    retrievedAt: 2026-12-14
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - referee
+    note: "Avskrevet fra faksimile av Søndmørsposten 1918-09-09, side 3, og kontrollert av en annen enn avskriveren. Tilskuertallet er avisas «ca. 1000». Dommeren er «hr Salberg fra Trhjem». Avisa har 5—1 til «Sverre», med AaFKs mål ved Flem 12 minutter ut i 2. omgang, som jubileumsskriftet fra 1939. Resultatkonflikten er ikke endret her. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: nff-arbok-1918
     page: 100–101

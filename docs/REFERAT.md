@@ -44,15 +44,24 @@ publiseres på det grunnlaget alene.
    `[usikkert: …]` der bildet ikke strekker til.
 3. **`status: lest_mot_faksimile`.** Avskriveren har lest teksten mot faksimilen.
    Uenighet med arkivets kampdata noteres i `notes`, ikke i teksten.
-4. **Kontroll.** En annen person leser avskriften mot faksimilen og setter
+4. **Uttrekk av fakta.** Opplysninger som kampdataene har felt for, føres inn i kampfila i
+   dette repoet med NB-siden som kilde (`providers`): pausestilling, målscorere og minutter,
+   lagoppstillinger, dommer, tilskuertall, avspark og statistikk. Fakta er ikke vernet slik
+   teksten er, så de hører hjemme i det åpne datasettet. Er avisa uenig med en annen kilde,
+   blir det en kildekonflikt. En konflikt som alt finnes, endres bare med et unntak i
+   historikkvernet. Avskriften får et `extraction`-felt med dato, hvilke kampfelt som er ført
+   inn (`fields`, tom når teksten ikke ga noe nytt), og vær og bane med faste ord
+   (`conditions`). Vær og bane blir stående i avskriften til arkivet har et eget værlag, og
+   vises på kampsiden under teksten. En avskrift kan ikke publiseres uten `extraction`.
+5. **Kontroll.** En annen person leser avskriften mot faksimilen og setter
    `status: publisert` og `check: { by, date }` i en pull request. Ingen kontrollerer sin egen
    avskrift.
-5. **Neste utrulling.** Teksten vises på kampsiden.
+6. **Neste utrulling.** Teksten vises på kampsiden.
 
 CI i det private repoet kjører samme regler som bygget med
 `REFERAT_DIR=… pnpm exec tsx scripts/referat.mts --check`. Kontrollen ser etter gyldig format,
 at filnavnet stemmer med id-en, at tillatelsen finnes, at hver kamp finnes i arkivet og at
-ingen har kontrollert sin egen avskrift.
+ingen har kontrollert sin egen avskrift. Den krever også `extraction` på publiserte avskrifter.
 
 ## Bygget
 
@@ -75,8 +84,11 @@ Skriptet skriver `apps/web/.data/referat.json`, som ikke er sjekket inn. Bare te
 at ingen annen kode importerer modulen eller leser fila. Teksten kommer dermed ikke i
 arkivfila, nedlastingene, REST-API-et, MCP, delingsbildene eller søket.
 
-`components/MatchReferat.tsx` viser hvert referat med overskrift, dato og side, teksten i
-avsnitt, signaturen, en linje om når teksten ble kontrollert, krediteringen og en lenke til
+`components/MatchReferat.tsx` setter hvert referat som et utklipp: avisas navn mellom doble
+linjer med ukedag, dato og side, avisas overskrift midtstilt med undertitlene under, teksten i
+én spalte og signaturen. Avisas navn er tekst i arkivets egen skrift. Arkivet bruker ikke
+avisenes logoer, fordi de er varemerker. Under teksten kommer vær og bane slik referatet
+beskriver dem, og så en linje om når teksten ble kontrollert, krediteringen og en lenke til
 siden hos NB. Lange tekster viser de tre første avsnittene og legger resten bak «Les resten av
 teksten». Avissiden som er skrevet av, forsvinner fra lista over avisomtaler, så den ikke står
 to ganger.
