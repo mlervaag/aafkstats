@@ -183,6 +183,8 @@ export function logQuestion(entry: {
   durationMs: number;
   inputTokens: number;
   outputTokens: number;
+  cacheReadTokens?: number;
+  cacheWriteTokens?: number;
   error?: string | null;
   /** Hvem som svarte. Tokentallene betyr ikke det samme hos de to, og prisen heller ikke. */
   provider?: string;
@@ -208,7 +210,13 @@ export function logQuestion(entry: {
       varighetMs: entry.durationMs,
       leverandør: entry.provider,
       modell: entry.model,
-      tokens: { inn: entry.inputTokens, ut: entry.outputTokens },
+      tokens: {
+        inn: entry.inputTokens,
+        ut: entry.outputTokens,
+        // Bare hos Anthropic, der bufrede tokens ikke er med i «inn».
+        cacheLest: entry.cacheReadTokens,
+        cacheSkrevet: entry.cacheWriteTokens,
+      },
       feil: entry.error ?? undefined,
     }),
   );

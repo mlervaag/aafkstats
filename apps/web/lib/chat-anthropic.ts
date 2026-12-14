@@ -65,6 +65,8 @@ export async function runAnthropic(setup: ChatSetup, run: ChatRun): Promise<Chat
 
   let inputTokens = 0;
   let outputTokens = 0;
+  let cacheReadTokens = 0;
+  let cacheWriteTokens = 0;
   let failure: string | null = null;
 
   const runner = client.beta.messages.toolRunner({
@@ -110,6 +112,8 @@ export async function runAnthropic(setup: ChatSetup, run: ChatRun): Promise<Chat
     const message = await messageStream.finalMessage();
     inputTokens += message.usage.input_tokens ?? 0;
     outputTokens += message.usage.output_tokens ?? 0;
+    cacheReadTokens += message.usage.cache_read_input_tokens ?? 0;
+    cacheWriteTokens += message.usage.cache_creation_input_tokens ?? 0;
 
     if (message.stop_reason === "refusal") {
       failure = "Modellen avslo å svare på dette spørsmålet.";
@@ -117,5 +121,5 @@ export async function runAnthropic(setup: ChatSetup, run: ChatRun): Promise<Chat
     }
   }
 
-  return { inputTokens, outputTokens, failure };
+  return { inputTokens, outputTokens, cacheReadTokens, cacheWriteTokens, failure };
 }
