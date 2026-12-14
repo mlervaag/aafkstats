@@ -20,6 +20,7 @@ import {
   parseFollowUp,
 } from "@/lib/chat-followup";
 import {
+  FINAL_ROUND_NOTE,
   MAX_ITERATIONS,
   MAX_TOKENS,
   wrapToolResult,
@@ -97,6 +98,8 @@ export async function runAnthropic(setup: ChatSetup, run: ChatRun): Promise<Chat
     stream: true,
   });
 
+  let lastStopReason: string | null = null;
+
   for await (const messageStream of runner) {
     for await (const event of messageStream) {
       if (event.type === "content_block_start" && event.content_block.type === "tool_use") {
@@ -114,10 +117,46 @@ export async function runAnthropic(setup: ChatSetup, run: ChatRun): Promise<Chat
     outputTokens += message.usage.output_tokens ?? 0;
     cacheReadTokens += message.usage.cache_read_input_tokens ?? 0;
     cacheWriteTokens += message.usage.cache_creation_input_tokens ?? 0;
+    lastStopReason = message.stop_reason;
 
     if (message.stop_reason === "refusal") {
       failure = "Modellen avslo å svare på dette spørsmålet.";
       run.send("error", { message: failure });
+    }
+  }
+
+  // Siste runde endte med verktøykall: rundene er brukt opp, og verktøysvarene
+  // ligger sist i samtalen uten at modellen har fått lese dem. Én runde til, der
+  // verktøyene fortsatt er definert (historikken har tool_use-blokker, og da
+  // krever API-et det), men ikke kan brukes.
+  if (lastStopReason === "tool_use" && failure === null) {
+    const messages = [...runner.params.messages];
+    const last = messages.at(-1);
+    if (last?.role === "user" && Array.isArray(last.content)) {
+      messages[messages.length - 1] = {
+        ...last,
+        content: [...last.content, { type: "text" as const, text: FINAL_ROUND_NOTE }],
+      };
+      const { max_iterations: _max, ...params } = runner.params;
+      const finalStream = client.beta.messages.stream({
+        ...params,
+        messages,
+        tool_choice: { type: "none" },
+      });
+      for await (const event of finalStream) {
+        if (event.type === "content_block_delta" && event.delta.type === "text_delta") {
+          run.send("text", { text: event.delta.text });
+        }
+      }
+      const message = await finalStream.finalMessage();
+      inputTokens += message.usage.input_tokens ?? 0;
+      outputTokens += message.usage.output_tokens ?? 0;
+      cacheReadTokens += message.usage.cache_read_input_tokens ?? 0;
+      cacheWriteTokens += message.usage.cache_creation_input_tokens ?? 0;
+      if (message.stop_reason === "refusal") {
+        failure = "Modellen avslo å svare på dette spørsmålet.";
+        run.send("error", { message: failure });
+      }
     }
   }
 
