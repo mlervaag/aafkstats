@@ -127,21 +127,43 @@ export function suspectedDuplicatePeople(people: Person[]): SuspectedDuplicate[]
       decided.add(`${other.id}|${p.id}`);
     }
   }
-  const found: SuspectedDuplicate[] = [];
-  people.forEach((left, i) => {
-    for (const right of people.slice(i + 1)) {
-      if (decided.has(`${left.id}|${right.id}`) || disjointSeasons(left, right)) continue;
-      let hit: SuspectedDuplicate | undefined;
-      for (const leftName of [left.name, ...left.names]) {
-        for (const rightName of [right.name, ...right.names]) {
-          const why = similarNameForms(leftName, rightName);
-          if (why !== null && hit === undefined) hit = { left, right, leftName, rightName, why };
-        }
-      }
-      if (hit) found.push(hit);
+  // Hver navneform får ordene sine én gang. Å sammenligne alle par direkte tok
+  // over fire sekunder med 870 personer, fordi `personKey` normaliserer Unicode
+  // for hvert kall. To former kan bare ligne hvis de deler minst to ord, så et
+  // oppslag fra ord til former gir kandidatene.
+  interface Form { person: Person; index: number; name: string; words: string[] }
+  const forms: Form[] = [];
+  people.forEach((person, index) => {
+    for (const name of [person.name, ...person.names]) {
+      const words = [...new Set(personKey(name).split(" ").filter(Boolean))];
+      if (words.length >= 2) forms.push({ person, index, name, words });
     }
   });
-  return found;
+  const byWord = new Map<string, Form[]>();
+  for (const form of forms) {
+    for (const word of form.words) byWord.set(word, [...(byWord.get(word) ?? []), form]);
+  }
+  const hits = new Map<string, SuspectedDuplicate>();
+  for (const form of forms) {
+    const shared = new Map<Form, number>();
+    for (const word of form.words) {
+      for (const other of byWord.get(word) ?? []) {
+        if (other.index > form.index) shared.set(other, (shared.get(other) ?? 0) + 1);
+      }
+    }
+    for (const [other, count] of shared) {
+      const pair = `${form.person.id}|${other.person.id}`;
+      if (hits.has(pair) || decided.has(pair) || disjointSeasons(form.person, other.person)) continue;
+      const [short, long] = form.words.length <= other.words.length ? [form, other] : [other, form];
+      // Alle ordene i den korte formen finnes i den lange: et ord til, eller
+      // samme ord i en annen rekkefølge.
+      if (count !== short.words.length) continue;
+      const why = short.words.length < long.words.length ? "mellomnavn" : "rekkefølge";
+      if (why === "rekkefølge" && form.words.join(" ") === other.words.join(" ")) continue;
+      hits.set(pair, { left: form.person, right: other.person, leftName: form.name, rightName: other.name, why });
+    }
+  }
+  return [...hits.values()];
 }
 
 const sourceKey = (ref: { sourceId: string; page?: string | number | null }) => `${ref.sourceId}:${ref.page ?? ""}`;
