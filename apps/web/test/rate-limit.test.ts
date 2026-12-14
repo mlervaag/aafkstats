@@ -1,5 +1,5 @@
-import { describe, expect, it } from "vitest";
-import { checkRateLimit, clientIp, redactSqlLiterals } from "../lib/rate-limit";
+import { describe, expect, it, vi } from "vitest";
+import { checkRateLimit, clientIp, logQuestion, redactSqlLiterals } from "../lib/rate-limit";
 
 const req = (headers: Record<string, string>) =>
   new Request("https://aafkstats.test/api/chat", { method: "POST", headers });
@@ -32,6 +32,26 @@ describe("loggredigering", () => {
     expect(
       redactSqlLiterals("SELECT * FROM matches WHERE opponent = 'O''Brien' AND season = 2024"),
     ).toBe("SELECT * FROM matches WHERE opponent = '?' AND season = 2024");
+  });
+
+  it("logger bufrede tokens, men aldri selve spørsmålet", () => {
+    const log = vi.spyOn(console, "log").mockImplementation(() => {});
+    logQuestion({
+      question: "Hvem scoret mot Molde?",
+      answerLength: 120,
+      queries: [],
+      durationMs: 4000,
+      inputTokens: 550,
+      outputTokens: 400,
+      cacheReadTokens: 9000,
+      cacheWriteTokens: 0,
+      provider: "anthropic",
+      model: "claude-sonnet-5",
+    });
+    const line = String(log.mock.calls[0]?.[0]);
+    log.mockRestore();
+    expect(JSON.parse(line).tokens).toEqual({ inn: 550, ut: 400, cacheLest: 9000, cacheSkrevet: 0 });
+    expect(line).not.toContain("Molde");
   });
 });
 

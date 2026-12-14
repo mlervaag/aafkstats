@@ -114,6 +114,8 @@ export async function POST(req: Request): Promise<Response> {
       let answerLength = 0;
       let inputTokens = 0;
       let outputTokens = 0;
+      let cacheReadTokens: number | undefined;
+      let cacheWriteTokens: number | undefined;
       let failure: string | null = null;
       const followUp = createFollowUpCollector();
 
@@ -139,6 +141,8 @@ export async function POST(req: Request): Promise<Response> {
 
         inputTokens = result.inputTokens;
         outputTokens = result.outputTokens;
+        cacheReadTokens = result.cacheReadTokens;
+        cacheWriteTokens = result.cacheWriteTokens;
         failure = result.failure;
 
         // Spørringene sendes til slutt, så grensesnittet kan vise dem under svaret.
@@ -163,6 +167,8 @@ export async function POST(req: Request): Promise<Response> {
             durationMs: Date.now() - started,
             inputTokens,
             outputTokens,
+            cacheReadTokens,
+            cacheWriteTokens,
             error: failure,
             provider: setup.provider,
             model: setup.model,
