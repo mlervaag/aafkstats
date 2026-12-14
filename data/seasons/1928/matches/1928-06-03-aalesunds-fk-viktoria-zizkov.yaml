@@ -36,12 +36,6 @@ externalReports:
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/ba628561afa1a02dbd5d81d965893061?page=2
-    retrievedAt: 2026-12-14
-    fields:
-      - referee
-    note: "Avskrevet fra faksimile av Sunnmørsposten 1928-06-04, side 3, og kontrollert av en annen enn avskriveren. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
-  - providerId: nasjonalbiblioteket
-    url: https://www.nb.no/items/ba628561afa1a02dbd5d81d965893061?page=2
     retrievedAt: 2026-12-13
     fields:
       - date
@@ -56,6 +50,12 @@ providers:
       - away.halfTimeScore
       - attendance
     note: "Lest i Sunnmørsposten 4.6.1928 s. 3 hos Nasjonalbiblioteket 13. desember 2026 (overskrift kontrollert i faksimile, referatet i NBs tekstlag). Viktoria Žižkov slo AaFK 2–1 søndag 3. juni i regn og nordavind foran henimot 2000. Alle målene kom i første omgang: tsjekkernes høyreving 0–1, Helset (arkivets Helseth) utlignet tre minutter senere, og gjestenes venstre indre gjorde 1–2 sekunder etter. Ringdal misset et straffespark et kvarter ut i andre omgang (minuttet er regnet ut). Ingen avistekst er lagret."
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ba628561afa1a02dbd5d81d965893061?page=2
+    retrievedAt: 2026-12-14
+    fields:
+      - referee
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1928-06-04, side 3, og kontrollert av en annen enn avskriveren. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 confidence: confirmed
 conflicts: []
 tags: []

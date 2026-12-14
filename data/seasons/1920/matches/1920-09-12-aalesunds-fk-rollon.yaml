@@ -49,16 +49,16 @@ externalReports:
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/603ada2555691303c68cf925c1b27d58?page=3
+    retrievedAt: 2026-08-23
+    fields:
+      - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/603ada2555691303c68cf925c1b27d58?page=3
     retrievedAt: 2026-12-14
     fields:
       - referee
       - events
     note: "Avskrevet fra faksimile av Søndmørsposten 1920-09-13, side 4, og kontrollert av en annen enn avskriveren. Ringdal scoret like etter pause, Johannesen senere i 2. omgang. Avisa har 2—0, se konflikten. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
-  - providerId: nasjonalbiblioteket
-    url: https://www.nb.no/items/603ada2555691303c68cf925c1b27d58?page=3
-    retrievedAt: 2026-08-23
-    fields:
-      - externalReports
 conflicts:
   - field: away.score
     values:

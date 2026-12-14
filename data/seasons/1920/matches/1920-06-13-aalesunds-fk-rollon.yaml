@@ -38,12 +38,6 @@ externalReports:
     date: 1920-06-14
 providers:
   - providerId: nasjonalbiblioteket
-    url: https://www.nb.no/items/acabfed254813974f95b5ff21ccda19b?page=1
-    retrievedAt: 2026-12-14
-    fields:
-      - kickoff
-    note: "Avskrevet fra faksimile av Søndmørsposten 1920-06-14, side 2, og kontrollert av en annen enn avskriveren. Avisa oppgir når kampen faktisk begynte, et kvarter etter fastsatt tid. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
-  - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/3c5a94ce042e6c4992219d21e59fece9?page=2
     retrievedAt: 2026-08-23
     fields: []
@@ -56,6 +50,12 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Søndmørsposten 1920-06-14, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/acabfed254813974f95b5ff21ccda19b?page=1
+    retrievedAt: 2026-12-14
+    fields:
+      - kickoff
+    note: "Avskrevet fra faksimile av Søndmørsposten 1920-06-14, side 2, og kontrollert av en annen enn avskriveren. Avisa oppgir når kampen faktisk begynte, et kvarter etter fastsatt tid. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: aafk-historie-norvebana
     fields:

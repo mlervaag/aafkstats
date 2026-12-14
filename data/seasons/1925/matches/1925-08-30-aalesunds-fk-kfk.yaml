@@ -84,13 +84,6 @@ externalReports:
     url: https://www.nb.no/items/c77cd411e538d7a17c49191a47140990?page=2
     date: 1925-08-31
 providers:
-  - providerId: nasjonalbiblioteket
-    url: https://www.nb.no/items/c77cd411e538d7a17c49191a47140990?page=2
-    retrievedAt: 2026-12-14
-    fields:
-      - attendance
-      - stats
-    note: "Avskrevet fra faksimile av Søndmørsposten 1925-08-31, side 3, og kontrollert av en annen enn avskriveren. Avisas «Litt statistikk» teller skudd direkte på mål og hjørnespark. Tilskuertallet er avisas «ca. 1000». Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
   - providerId: rsssf
     url: http://www.rsssf.no/1925/Cup.html
     retrievedAt: 2026-08-03
@@ -115,6 +108,13 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Søndmørsposten 1925-08-31, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c77cd411e538d7a17c49191a47140990?page=2
+    retrievedAt: 2026-12-14
+    fields:
+      - attendance
+      - stats
+    note: "Avskrevet fra faksimile av Søndmørsposten 1925-08-31, side 3, og kontrollert av en annen enn avskriveren. Avisas «Litt statistikk» teller skudd direkte på mål og hjørnespark. Tilskuertallet er avisas «ca. 1000». Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: nff-arbok-1925
     page: 68 (NB-visning; trykt 62)

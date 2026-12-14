@@ -36,12 +36,6 @@ externalReports:
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/d367b485c5f55e27f684a0243890cb41?page=1
-    retrievedAt: 2026-12-14
-    fields:
-      - events
-    note: "Avskrevet fra faksimile av Søndmørsposten 1920-05-31, side 2, og kontrollert av en annen enn avskriveren. Braatts mål kom ved venstre indre etter 3 minutter. Selvmålet var Braatts venstre back i 1. omgang, etter innlegg fra Flem. Straffesparket kom 8 minutter ut i 2. omgang. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
-  - providerId: nasjonalbiblioteket
-    url: https://www.nb.no/items/d367b485c5f55e27f684a0243890cb41?page=1
     retrievedAt: 2026-08-23
     fields:
       - externalReports
@@ -53,6 +47,12 @@ providers:
       - away.halfTimeScore
       - referee
     note: Lest i faksimile av Søndmørsposten 1920-05-31, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d367b485c5f55e27f684a0243890cb41?page=1
+    retrievedAt: 2026-12-14
+    fields:
+      - events
+    note: "Avskrevet fra faksimile av Søndmørsposten 1920-05-31, side 2, og kontrollert av en annen enn avskriveren. Braatts mål kom ved venstre indre etter 3 minutter. Selvmålet var Braatts venstre back i 1. omgang, etter innlegg fra Flem. Straffesparket kom 8 minutter ut i 2. omgang. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: nff-arbok-1920
     page: "99"
