@@ -368,6 +368,7 @@ kjenne til:
 | [**Datamodell**](docs/DATAMODELL.md) | Hvert felt i YAML-filene, med regler og eksempler |
 | [**REST API**](docs/API.md) | Endepunkter, filtre, svarformat og evidensnivå |
 | [**MCP**](docs/MCP.md) | Klientoppsett, verktøy, researchflyt og sikkerhetsgrenser |
+| [Avisreferat](docs/REFERAT.md) | Hvordan avskrevne referat hentes, kontrolleres og vises uten å havne i datasettet |
 | [**Bidra**](CONTRIBUTING.md) | Hvordan du retter en kamp eller sender kode |
 | [Merkevarepakke](docs/brand/README.md) | Logoer, appikoner, farger og bruk |
 | [Kildekart](docs/research/KILDEKART_OG_INNHENTINGSSTRATEGI.md) | Hvilke kilder som finnes, og hvilke som er røde |

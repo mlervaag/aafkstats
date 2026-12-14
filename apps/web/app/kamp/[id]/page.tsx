@@ -16,6 +16,8 @@ import type { MatchMetaInput } from "@/lib/metadata";
 import { hasBeenPlayed, statusNote } from "@/lib/status";
 import { HistoricalObservations } from "@/components/HistoricalObservations";
 import { MatchNewspaperArticles } from "@/components/MatchNewspaperArticles";
+import { MatchReferat } from "@/components/MatchReferat";
+import { getMatchReferat } from "@/lib/referat";
 import { NewspaperArticleBadge } from "@/components/NewspaperArticleBadge";
 import { getMatchObservations } from "@/lib/historical-observations";
 import type { NewspaperReport } from "@/lib/newspaper-articles";
@@ -501,9 +503,14 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
   // Avisfaksimilene skilles på lenken til Nasjonalbiblioteket, ikke på avisnavnet.
   // Sidene fra før 1927 står under det gamle navnet Søndmørsposten og forsvant da
   // filteret var avisnavnet; databaseoppslag som NIFS hører ikke hjemme her.
-  const newspaperArticles = json<NewspaperReport[]>(match.external_reports, [])
+  // Avisteksten fra det private referatrepoet, når den finnes og er publisert.
+  // Siden den står i sin helhet, trengs ikke lenken til samme side i lista under.
+  const referat = getMatchReferat(match.id);
+  const transcribedPages = new Set(referat.map((item) => item.nbUrl));
+  const allNewspaperArticles = json<NewspaperReport[]>(match.external_reports, [])
     .filter((report) => report.url?.startsWith("https://www.nb.no/"));
-  const newspaperPublishers = [...new Set(newspaperArticles.map((report) => report.publisher))];
+  const newspaperArticles = allNewspaperArticles.filter((report) => !transcribedPages.has(report.url!));
+  const newspaperPublishers = [...new Set(allNewspaperArticles.map((report) => report.publisher))];
   const sources = json<SourceRef[]>(match.sources, []);
   const conflicts = json<ConflictRow[]>(match.conflicts, []);
 
@@ -640,12 +647,12 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         {/* Forbehold som hører til kampen selv. Typisk fra eldre kilder som bare
             oppgir sluttresultatet. Lagres det uten å vises, er det like borte. */}
         {match.note && <p className="small muted match-note">{match.note}</p>}
-        {newspaperArticles.length > 0 ? (
+        {allNewspaperArticles.length > 0 ? (
           <div style={{ marginTop: "0.9rem" }}>
             <NewspaperArticleBadge
-              count={newspaperArticles.length}
+              count={allNewspaperArticles.length}
               publisher={newspaperPublishers.length === 1 ? newspaperPublishers[0] : null}
-              href="#avisartikler"
+              href={referat.length > 0 ? `#${referat.length === 1 ? "referat" : `referat-${referat[0]!.id}`}` : "#avisartikler"}
             />
           </div>
         ) : null}
@@ -730,6 +737,8 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
           ))}
         </SourceDisagreement>
       )}
+
+      <MatchReferat items={referat} />
 
       <MatchNewspaperArticles articles={newspaperArticles} />
 
