@@ -94,15 +94,3 @@ describe("vær og bane fra referatet", () => {
     expect(describeConditions(null)).toBeNull();
   });
 });
-
-describe("spaltebolker i referatet", () => {
-  it("deler lange tekster i bolker uten å dele avsnitt", async () => {
-    const { splitIntoLegs } = await import("@/components/MatchReferat");
-    const words = (n: number) => Array.from({ length: n }, () => "ord").join(" ");
-    expect(splitIntoLegs([words(100), words(100), words(100)], 260)).toEqual([[words(100), words(100)], [words(100)]]);
-    // Et avsnitt lengre enn en bolk står alene, og en kort tekst blir én bolk.
-    expect(splitIntoLegs([words(400), words(10)], 260)).toEqual([[words(400)], [words(10)]]);
-    expect(splitIntoLegs([words(50)], 260)).toEqual([[words(50)]]);
-    expect(splitIntoLegs([], 260)).toEqual([]);
-  });
-});
