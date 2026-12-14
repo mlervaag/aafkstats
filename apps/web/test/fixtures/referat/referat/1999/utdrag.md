@@ -14,6 +14,7 @@ display: utdrag
 status: publisert
 transcription: { by: claude, date: 1999-06-01, method: ocr }
 check: { by: Magnus, date: 1999-06-02 }
+extraction: { date: 1999-06-02, by: claude, fields: [attendance], conditions: { precipitation: regn, pitch: tung } }
 summary: Et sammendrag skrevet for arkivet.
 ---
 

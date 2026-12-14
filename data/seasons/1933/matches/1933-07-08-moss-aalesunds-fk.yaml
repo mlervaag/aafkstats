@@ -15,13 +15,33 @@ away:
   score: 3
   halfTimeScore: 1
 neutralVenue: false
-events: []
+events:
+  - minute: 20
+    type: goal
+    team: away
+    player: Skarbøvik
+  - type: goal
+    team: home
+  - minute: 48
+    type: goal
+    team: away
+    player: Klakken
+  - minute: 80
+    type: goal
+    team: away
+    player: Skarbøvik
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1933-07-11 s. 3
     url: https://www.nb.no/items/bb2b6b86523e44a6dafdd2f41b495408?page=2
     date: 1933-07-11
 providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bb2b6b86523e44a6dafdd2f41b495408?page=2
+    retrievedAt: 2026-12-14
+    fields:
+      - events
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1933-07-11, side 3, og kontrollert av en annen enn avskriveren. Moss utlignet før pause med et skudd fra 20 meter av centerhalfen. Avisa skriver at AaFK økte til 3—1 «etter 3- og 35 min.» av 2. omgang ved Klakken og Skarbøvik, i den rekkefølgen. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/bb2b6b86523e44a6dafdd2f41b495408?page=2
     retrievedAt: 2026-08-21

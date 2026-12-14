@@ -16,6 +16,7 @@ away:
   halfTimeScore: 2
 neutralVenue: false
 attendance: 2000
+referee: Røste
 events:
   - type: goal
     team: away
@@ -33,6 +34,12 @@ externalReports:
     url: https://www.nb.no/items/ba628561afa1a02dbd5d81d965893061?page=2
     date: 1928-06-04
 providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ba628561afa1a02dbd5d81d965893061?page=2
+    retrievedAt: 2026-12-14
+    fields:
+      - referee
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1928-06-04, side 3, og kontrollert av en annen enn avskriveren. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/ba628561afa1a02dbd5d81d965893061?page=2
     retrievedAt: 2026-12-13

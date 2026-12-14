@@ -93,6 +93,7 @@ export function checkReferat(root: string, matchIds: Set<string>): string[] {
     if (meta.display === "fulltekst" && meta.status !== "utkast" && body.length === 0) errors.push(`${name}: mangler tekst`);
     if (meta.display === "utdrag" && meta.status === "publisert" && !meta.summary) errors.push(`${name}: utdrag trenger summary`);
     if (meta.status === "publisert" && !meta.check) errors.push(`${name}: publisert uten kontroll`);
+    if (meta.status === "publisert" && !meta.extraction) errors.push(`${name}: publisert uten uttrekk av fakta (extraction)`);
     if (meta.check && meta.check.by === meta.transcription.by) errors.push(`${name}: kontrollen må gjøres av en annen enn den som skrev av`);
   }
   return errors;

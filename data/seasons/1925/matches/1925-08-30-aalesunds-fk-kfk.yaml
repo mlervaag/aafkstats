@@ -16,6 +16,7 @@ away:
   score: 0
   halfTimeScore: 0
 neutralVenue: false
+attendance: 1000
 referee: Haukebø
 events:
   - minute: 16
@@ -71,11 +72,25 @@ lineups:
       - H. Halln
       - J. Jacobsen
     subs: []
+stats:
+  home:
+    shotsOnTarget: 58
+    corners: 9
+  away:
+    shotsOnTarget: 11
+    corners: 1
 externalReports:
   - publisher: Søndmørsposten
     url: https://www.nb.no/items/c77cd411e538d7a17c49191a47140990?page=2
     date: 1925-08-31
 providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c77cd411e538d7a17c49191a47140990?page=2
+    retrievedAt: 2026-12-14
+    fields:
+      - attendance
+      - stats
+    note: "Avskrevet fra faksimile av Søndmørsposten 1925-08-31, side 3, og kontrollert av en annen enn avskriveren. Avisas «Litt statistikk» teller skudd direkte på mål og hjørnespark. Tilskuertallet er avisas «ca. 1000». Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
   - providerId: rsssf
     url: http://www.rsssf.no/1925/Cup.html
     retrievedAt: 2026-08-03

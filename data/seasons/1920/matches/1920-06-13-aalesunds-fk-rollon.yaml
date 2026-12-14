@@ -1,6 +1,7 @@
 id: 1920-06-13-aalesunds-fk-rollon
 date: 1920-06-13
 dateConfidence: exact
+kickoff: "13:15"
 status: played
 competition:
   id: sondmore-kreds-klasse-a
@@ -36,6 +37,12 @@ externalReports:
     url: https://www.nb.no/items/acabfed254813974f95b5ff21ccda19b?page=1
     date: 1920-06-14
 providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/acabfed254813974f95b5ff21ccda19b?page=1
+    retrievedAt: 2026-12-14
+    fields:
+      - kickoff
+    note: "Avskrevet fra faksimile av Søndmørsposten 1920-06-14, side 2, og kontrollert av en annen enn avskriveren. Avisa oppgir når kampen faktisk begynte, et kvarter etter fastsatt tid. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/3c5a94ce042e6c4992219d21e59fece9?page=2
     retrievedAt: 2026-08-23

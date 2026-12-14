@@ -25,6 +25,49 @@ export const REFERAT_KINDS = ["referat", "forhand", "intervju", "kommentar", "no
 const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 const person = z.object({ by: z.string().min(1), date: isoDate, method: z.string().optional() });
 
+/**
+ * Vær og bane slik referatet beskriver dem, med faste ord så de kan telles og
+ * sammenlignes. Ikke målinger: værlagene fra MET og ERA5 er egne kilder.
+ */
+export const REFERAT_CONDITIONS = {
+  overall: ["godt", "brukbart", "dårlig"],
+  sky: ["sol", "skyet"],
+  precipitation: ["ingen", "byger", "regn", "kraftig_regn", "sludd", "snø"],
+  wind: ["stille", "svak", "frisk", "sterk"],
+  pitch: ["tørr", "våt", "tung", "glatt", "oppbløtt", "frossen"],
+  surface: ["gress", "grus"],
+} as const;
+
+const conditions = z
+  .object({
+    overall: z.enum(REFERAT_CONDITIONS.overall).optional(),
+    sky: z.enum(REFERAT_CONDITIONS.sky).optional(),
+    precipitation: z.enum(REFERAT_CONDITIONS.precipitation).optional(),
+    wind: z.enum(REFERAT_CONDITIONS.wind).optional(),
+    pitch: z.enum(REFERAT_CONDITIONS.pitch).optional(),
+    surface: z.enum(REFERAT_CONDITIONS.surface).optional(),
+    /** Egne ord om det som ikke passer i ordlistene, for eksempel «regn til en time før kampen». */
+    note: z.string().optional(),
+  })
+  .strict();
+
+/**
+ * Hva som er hentet ut av teksten. Fakta som kampdataene har felt for
+ * (resultat, pause, mål, lag, dommer, tilskuere, avspark, statistikk), føres inn
+ * i kampfila i det åpne arkivet med NB-siden som kilde, og står i `fields`.
+ * Vær og bane står i `conditions` til arkivet har et eget værlag.
+ */
+const extraction = z
+  .object({
+    date: isoDate,
+    by: z.string().min(1),
+    /** Kampfeltene som er ført inn eller kontrollert mot teksten. Tom når teksten ikke ga noe nytt. */
+    fields: z.array(z.string().min(1)).default([]),
+    conditions: conditions.optional(),
+    note: z.string().optional(),
+  })
+  .strict();
+
 export const referatFrontmatter = z.object({
   id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
   publisher: z.string().min(1),
@@ -32,7 +75,8 @@ export const referatFrontmatter = z.object({
   page: z.string().min(1),
   urn: z.string().startsWith("URN:NBN:no-nb_digavis_"),
   nbUrl: z.string().url().startsWith("https://www.nb.no/items/"),
-  headline: z.string().nullable(),
+  /** Avisas overskrift. Flere linjer når avisa hadde undertitler, som «2nen pinsedag.» og «Aales. Fotballklub — Gjøa 4—0». */
+  headline: z.union([z.string().min(1), z.array(z.string().min(1)).min(1)]).nullable(),
   byline: z.string().nullable(),
   kind: z.enum(REFERAT_KINDS),
   matches: z.array(z.string().min(1)).min(1),
@@ -43,10 +87,13 @@ export const referatFrontmatter = z.object({
   check: person.nullable(),
   /** Egenskrevet sammendrag, brukt når `display` er `utdrag`. */
   summary: z.string().nullable().optional(),
+  /** Uttrekket av fakta. Påkrevd før en avskrift kan publiseres. */
+  extraction: extraction.optional(),
   notes: z.string().nullable().optional(),
 }).strict();
 
 export type ReferatFrontmatter = z.infer<typeof referatFrontmatter>;
+export type ReferatConditions = z.infer<typeof conditions>;
 
 /** Det kampsiden får: ett referat, ferdig delt i avsnitt. */
 export interface Referat {
@@ -55,7 +102,8 @@ export interface Referat {
   date: string;
   page: string;
   nbUrl: string;
-  headline: string | null;
+  /** Overskriften linje for linje: den første er tittelen, resten undertitler. */
+  headline: string[] | null;
   byline: string | null;
   kind: ReferatFrontmatter["kind"];
   matches: string[];
@@ -66,6 +114,8 @@ export interface Referat {
   checkedAt: string;
   /** Krediteringen fra tillatelsen, for eksempel lisensen. */
   credit: string;
+  /** Vær og bane slik referatet beskriver dem, fra uttrekket. */
+  conditions: ReferatConditions | null;
 }
 
 export interface ParsedReferatFile {
@@ -108,7 +158,7 @@ export function toPublishedReferat({ meta, body }: ParsedReferatFile, credit: st
     date: meta.date,
     page: meta.page,
     nbUrl: meta.nbUrl,
-    headline: meta.headline,
+    headline: meta.headline === null ? null : Array.isArray(meta.headline) ? meta.headline : [meta.headline],
     byline: meta.byline,
     kind: meta.kind,
     matches: meta.matches,
@@ -117,5 +167,6 @@ export function toPublishedReferat({ meta, body }: ParsedReferatFile, credit: st
     summary: meta.summary ?? null,
     checkedAt: meta.check.date,
     credit,
+    conditions: meta.extraction?.conditions ?? null,
   };
 }
