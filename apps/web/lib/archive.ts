@@ -1032,6 +1032,7 @@ export function loadStandings(competitionId: string, season: number): {
 
 export interface SquadPlayer {
   personKey: string;
+  personId: string | null;
   name: string;
   /** Fra personregisteret. Null når personen ikke har en fil der. */
   number: number | null;
@@ -1199,6 +1200,7 @@ export function loadSquad(season: number): SquadPlayer[] {
       const sum = (pick: (entry: typeof row) => number) => group.reduce((total, entry) => total + pick(entry), 0);
       return {
         personKey: row.person_key,
+        personId: row.person_id,
         name: row.name,
         appearances: sum((entry) => entry.appearances),
         starts: sum((entry) => entry.starts),

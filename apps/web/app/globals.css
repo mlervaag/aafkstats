@@ -2353,3 +2353,7 @@ footer { margin-top: 0; padding: 0 0 3rem; color: var(--muted); background: none
 /* Knappen har gjort jobben sin når lista er åpen. */
 .historical-observation-more[open] > summary { display: none; }
 .historical-observation-more > .historical-observation-list { margin-top: 1.25rem; }
+/* Merknad fra stallista, under navnet: «Forlot klubben i løpet av sesongen.» */
+.squad-note { display: block; color: var(--muted); font-size: 0.8rem; font-weight: 400; }
+.squad-declared { margin-top: 0.75rem; }
+.squad-declared p { margin: 0 0 0.4rem; }

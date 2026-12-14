@@ -1,6 +1,8 @@
 import Link from "next/link";
 import type { CoachSpell, SeasonTransfer, SquadPlayer } from "@/lib/archive";
 import { formatDayMonth } from "@/lib/date";
+import { withDeclared, type DeclaredSquad } from "@/lib/declared-squads";
+import { SourceChips, shortTitle } from "./SourceChips";
 
 /**
  * Trenerne som hadde laget i løpet av sesongen.
@@ -77,14 +79,18 @@ export function SeasonCoaches({
  * hentet — en som var skadet hele fjoråret ser like ny ut — og merkelappen sier
  * derfor det den vet, ikke det den kunne gjettet.
  */
-export function SquadList({ players, transfers, season, lineupMatches, playedMatches }: {
+export function SquadList({ players: fromLineups, transfers, season, lineupMatches, playedMatches, declared = [], titles }: {
   players: SquadPlayer[];
   transfers: SeasonTransfer[];
   season: number;
   /** Spilte kamper i sesongen med lagoppstilling, og alle spilte kamper. */
   lineupMatches?: number;
   playedMatches?: number;
+  /** Stallister fra samtidige kilder (aafk.no, Footballsquads, NFF). Flettes inn i tabellen. */
+  declared?: DeclaredSquad[];
+  titles?: Map<string, string>;
 }) {
+  const players = withDeclared(fromLineups, declared);
   // Mange sesonger mangler lagoppstillinger helt, men overgangene kan likevel være
   // kildeført: medlemsbladene dokumenterer overganger fra 1950. En sesong uten stall skal derfor fortsatt
   // vise bevegelsene, uten en tom tabell over dem.
@@ -108,6 +114,9 @@ export function SquadList({ players, transfers, season, lineupMatches, playedMat
   }
   const newcomers = players.filter((player) => player.isNew).length;
   const withRegister = players.filter((player) => player.number !== null || player.position !== null).length;
+  const listedOnly = players.filter((player) => player.listedOnly).length;
+  const declaredSources = declared.flatMap((squad) => squad.sources);
+  const declaredNotes = [...new Set(declared.flatMap((squad) => squad.note ? [squad.note] : []))];
 
   return (
     <section className="content-section">
@@ -146,6 +155,7 @@ export function SquadList({ players, transfers, season, lineupMatches, playedMat
                   {/* «Ny» sier bare at spilleren ikke var med i fjor. Finnes det
                       en kildeført overgang, vet arkivet mer enn det, og da skal
                       det stå. Uten overgang står merkelappen som før. */}
+                  {player.listedOnly && <span className="squad-new"> på stallista</span>}
                   {player.isNew && (
                     player.arrivedFrom
                       ? <span className="squad-new"> hentet fra {player.arrivedFrom}</span>
@@ -154,10 +164,14 @@ export function SquadList({ players, transfers, season, lineupMatches, playedMat
                   {/* På telefon er posisjonskolonnen skjult, og posisjonen står
                       her i stedet. Bare én av de to vises om gangen. */}
                   {player.position && <span className="squad-position-inline">{player.position}</span>}
+                  {player.note && <span className="squad-note">{player.note}</span>}
                 </th>
                 <td className="muted small col-position">{player.position ?? ""}</td>
-                <td className="num">{player.played}</td>
-                <td className="num">{player.starts}</td>
+                {/* Står spilleren bare på stallista, har oppstillingene ingenting
+                    å telle. Streken sier at tallet mangler, ikke at det er null:
+                    innbytterne fra 1999 til 2008 er for det meste ukjente. */}
+                <td className="num">{player.listedOnly ? "–" : player.played}</td>
+                <td className="num">{player.listedOnly ? "–" : player.starts}</td>
                 {/* Null mål er en opplysning for en spiss og ingen for en
                     keeper. Streken sier «ingen», tallet sier «så mange». */}
                 <td className="num">{player.goals > 0 ? player.goals : "–"}</td>
@@ -184,8 +198,33 @@ export function SquadList({ players, transfers, season, lineupMatches, playedMat
           <> Der en kilde dokumenterer overgangen, står klubben i stedet for «ny».</>
         )}
       </p>
+      {declared.length > 0 && (
+        <div className="squad-declared small muted prose">
+          <p>
+            Draktnummer og posisjon for {season} er hentet fra{" "}
+            {declared.length === 1 ? "stallista" : "stallistene"} til {joinTitles(declared, titles)}.
+            {listedOnly > 0 && (
+              <> {listedOnly === 1 ? "Spilleren" : `De ${listedOnly}`} merket «på stallista» står der, men ikke i noen lagoppstilling arkivet har for sesongen.</>
+            )}
+            {declaredNotes.length > 0 && <> {declaredNotes.join(" ")}</>}
+          </p>
+          <SourceChips refs={declaredSources} titles={titles ?? new Map()} />
+        </div>
+      )}
     </section>
   );
+}
+
+/** «Footballsquads» eller «aafk.no og Footballsquads»: kilden, ikke listas tittel. */
+function joinTitles(declared: DeclaredSquad[], titles: Map<string, string> | undefined): string {
+  const name = (squad: DeclaredSquad) => {
+    const fromTitle = squad.title?.match(/ifølge (.+)$/)?.[1];
+    if (fromTitle) return fromTitle;
+    const sourceId = squad.sources[0]?.sourceId;
+    return sourceId ? shortTitle(titles?.get(sourceId) ?? sourceId) : "kilden";
+  };
+  const names = [...new Set(declared.map(name))];
+  return names.length <= 1 ? names[0] ?? "kilden" : `${names.slice(0, -1).join(", ")} og ${names.at(-1)}`;
 }
 
 /** Merkelappene for overgangstypene. `transfer` er standard og trenger ingen. */

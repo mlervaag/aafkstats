@@ -243,13 +243,17 @@ export default async function SeasonPage({ params }: Props) {
             season={year}
             playedMatches={gaps.played}
             lineupMatches={gaps.played - (gaps.gaps.find((gap) => gap.field === "lineups")?.matches ?? 0)}
+            declared={getDeclaredSquads(year)}
+            titles={sourceTitles}
           />
         </div>
       ) : null}
 
       {(() => {
         const declared = getDeclaredSquads(year);
-        return declared.length > 0 ? <DeclaredSquads squads={declared} titles={sourceTitles} /> : null;
+        // Stallistene står i stallen over. Bare et år uten lagoppstillinger
+        // trenger dem som egen seksjon.
+        return declared.length > 0 && squad.length === 0 ? <DeclaredSquads squads={declared} titles={sourceTitles} /> : null;
       })()}
 
       <div id="kilder">
