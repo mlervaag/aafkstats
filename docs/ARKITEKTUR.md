@@ -127,6 +127,11 @@ og den eneste veien de kommer ut er de dokumenterte viewene.
    Enklere, og raskere.
 4. **`ANALYZE` og `VACUUM`.** Filen pakkes tett, og spørreplanleggeren får statistikk.
 
+Etter databasen henter `apps/web/scripts/referat.mts` avskrevne avisreferat fra det
+private repoet `aafkstats-referat` og skriver dem til `apps/web/.data/referat.json`. Den
+filen går aldri inn i databasen, og bare kampsiden leser den. Uten token blir lista tom, og
+bygget går som før. Se [REFERAT.md](REFERAT.md).
+
 Avledningen ligger i `packages/schema`, ikke i SQL, fordi den samme funksjonen brukes av
 testene og av visningslaget. Én implementasjon kan ikke bli uenig med seg selv.
 

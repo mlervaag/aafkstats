@@ -360,6 +360,10 @@ ikke omskrevet setning for setning. Originalen lenkes fra `externalReports`. `qu
 teknisk grense på 300 tegn, men grensen er ikke i seg selv en juridisk tillatelse — se
 [DATA_LICENSE.md](../DATA_LICENSE.md).
 
+Avskrevne avisreferat med dokumentert rett til visning er ikke en del av datamodellen. De
+ligger i det private repoet `aafkstats-referat`, peker til kamper med `matches`, og leses
+bare av kampsiden. Formatet er beskrevet i [REFERAT.md](REFERAT.md).
+
 ### Proveniens
 
 Dette er det som skiller arkivet fra en resultatliste: hver opplysning bærer sin egen kilde.

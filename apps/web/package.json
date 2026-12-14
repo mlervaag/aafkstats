@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev -p 3000",
-    "build": "pnpm --filter @aafkstats/db run build-archive && next build",
+    "build": "pnpm --filter @aafkstats/db run build-archive && tsx scripts/referat.mts && next build",
+    "referat": "tsx scripts/referat.mts",
     "start": "next start",
     "smoke": "tsx scripts/smoke.mts"
   },

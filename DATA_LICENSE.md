@@ -22,6 +22,14 @@ skal derfor ikke omtales som en rettighetsavklart, fritt viderelisensiert FotMob
 ## Opphavsrettsbeskyttet tekst
 
 Kampreferat fra Sunnmørsposten, aafk.no, NTB eller andre kopieres aldri inn i arkivet.
+Datasettet i `data/` og alt som bygges av det, som nedlastinger, REST-API, MCP og
+spørrefunksjonen, inneholder aldri kopiert referattekst.
+
+Det eneste unntaket er avskrifter av avisreferat som arkivet har dokumentert rett til å
+vise, for eksempel en tillatelse fra utgiveren eller en åpen lisens hos
+Nasjonalbiblioteket. Slike avskrifter ligger i et eget, privat repo og vises bare på
+kampsiden, med kreditering og lenke til faksimilen. De følger vilkårene i tillatelsen, ikke
+lisensen over, og de inngår ikke i datasettet. Se [docs/REFERAT.md](docs/REFERAT.md).
 
 - `report.body` og `report.summary` skal være skrevet for dette arkivet.
 - Originalen lenkes fra `externalReports`, med utgiver og dato.
