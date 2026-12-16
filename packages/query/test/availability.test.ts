@@ -4,7 +4,7 @@ import { join, resolve } from "node:path";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { loadValidateAndBuild } from "@aafkstats/db/build";
 import { open } from "@aafkstats/db";
-import { atClub, computeAvailability, coveredMatches, rotationOf, type SeasonAvailability } from "../src/services/availability.js";
+import { atClub, computeAvailability, coveredMatches, movesInSeason, rotationOf, type SeasonAvailability } from "../src/services/availability.js";
 import { computePlayerIndex } from "../src/services/player-index.js";
 
 const previousDbPath = process.env.AAFK_DB_PATH;
@@ -127,5 +127,25 @@ describe("rotationOf", () => {
     const matches = [{ competitionType: "league" }, { competitionType: "national_cup" }];
     const players = Array.from({ length: 11 }, () => ({ cells: ["start", "bench"] as ("start" | "bench")[] }));
     expect(rotationOf(players, matches)).toBe(0);
+  });
+});
+
+describe("movesInSeason", () => {
+  const dates = ["2026-03-15", "2026-04-01", "2026-08-01", "2026-08-09"];
+  const row = (direction: "in" | "out", date: string, kind = "transfer") => ({ person_id: "x", direction, date, kind, club: "Molde" });
+
+  it("plasserer en overgang inn foran kampen samme dag, og en ut foran kampen etter", () => {
+    expect(movesInSeason([row("in", "2026-08-01")], dates).map((move) => move.index)).toEqual([2]);
+    expect(movesInSeason([row("out", "2026-08-01")], dates).map((move) => move.index)).toEqual([3]);
+  });
+
+  it("lar overganger før første og etter siste kamp ligge, og dem uten full dato", () => {
+    expect(movesInSeason([row("in", "2026-01-10"), row("out", "2026-12-01"), row("in", "2026")], dates)).toEqual([]);
+  });
+
+  it("tar med lån og klubb", () => {
+    expect(movesInSeason([row("out", "2026-04-20", "loan")], dates)).toEqual([
+      { index: 2, direction: "out", kind: "loan", club: "Molde", date: "2026-04-20" },
+    ]);
   });
 });

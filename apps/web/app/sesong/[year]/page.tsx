@@ -90,6 +90,13 @@ export default async function SeasonPage({ params }: Props) {
   const observations = getSeasonObservations(year);
   const seasonSources = getSeasonSources(year);
   const sourceTitles = getSourceTitles();
+  // Kamp for kamp er den andre visningen av stallen, og vises bare når de fleste
+  // kampene har kjent oppstilling. Ellers ville hullene vært hull i kildene.
+  const allAvailability = getAvailability();
+  const availability = allAvailability.get(year);
+  const availabilityView = availability && availabilityKnown(availability)
+    ? <SquadAvailability data={availability} comparison={compareRotation(allAvailability, year)} />
+    : undefined;
   const competitionNames = loadCompetitionTitles();
   const standings = lead ? loadStandings(lead.competitionId, year) : { table: [], progression: [] };
 
@@ -246,18 +253,11 @@ export default async function SeasonPage({ params }: Props) {
             lineupMatches={gaps.played - (gaps.gaps.find((gap) => gap.field === "lineups")?.matches ?? 0)}
             declared={getDeclaredSquads(year)}
             titles={sourceTitles}
+            matches={availabilityView}
           />
         </div>
       ) : null}
 
-      {(() => {
-        // Troppen kamp for kamp vises bare når de fleste kampene har kjent
-        // oppstilling. Ellers ville hullene i stripa vært hull i kildene.
-        const all = getAvailability();
-        const availability = all.get(year);
-        if (!availability || !availabilityKnown(availability)) return null;
-        return <SquadAvailability data={availability} comparison={compareRotation(all, year)} />;
-      })()}
 
       {(() => {
         const declared = getDeclaredSquads(year);

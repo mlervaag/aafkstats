@@ -79,3 +79,20 @@
 .reason { background: color-mix(in srgb, var(--muted) 45%, var(--surface)); }
 /* Skadet i kampen: kampruta beholder fargen, med en dempet strek under. */
 .hurt { border-bottom: 2px solid var(--muted); }
+
+/* Overgang eller lån midt i sesongen: en loddrett strek i aksentfargen foran
+   den første kampen etter, så «ikke i klubben» leses som en overgang og ikke
+   som fravær. Lån er stiplet. */
+.grid td.move { position: relative; }
+.grid td.move::before {
+  content: "";
+  position: absolute;
+  left: -2px;
+  top: -3px;
+  bottom: -3px;
+  width: 2px;
+  background: var(--accent);
+}
+.grid td.loan::before { background: repeating-linear-gradient(to bottom, var(--accent) 0 3px, transparent 3px 5px); }
+.legend i.moveKey { width: 2px; height: 0.85rem; border-radius: 0; background: var(--accent); }
+.legend i.loanKey { background: repeating-linear-gradient(to bottom, var(--accent) 0 3px, transparent 3px 5px); }
