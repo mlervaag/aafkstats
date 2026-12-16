@@ -1,5 +1,5 @@
 import Link from "next/link";
-import type { AbsenceReason, AvailabilityState, RotationComparison, SeasonAvailability } from "@aafkstats/query";
+import type { AbsenceReason, AvailabilityMove, AvailabilityState, RotationComparison, SeasonAvailability } from "@aafkstats/query";
 import styles from "./SquadAvailability.module.css";
 
 const MONTHS_SHORT = ["jan.", "feb.", "mars", "april", "mai", "juni", "juli", "aug.", "sep.", "okt.", "nov.", "des."];
@@ -29,6 +29,18 @@ const REASON_LABEL: Record<AbsenceReason, string> = {
   international: "landslag",
   other: "borte av andre grunner",
 };
+
+const LOAN_KINDS = new Set(["loan", "loan_return"]);
+
+/** «Kom fra Molde 1. aug.» / «Lånt ut til Hødd 2. sep.» */
+function moveLabel(move: AvailabilityMove): string {
+  const club = move.club ? (move.direction === "in" ? ` fra ${move.club}` : ` til ${move.club}`) : "";
+  const when = ` ${dayMonth(move.date)}`;
+  if (move.kind === "loan") return move.direction === "in" ? `lånt inn${club}${when}` : `lånt ut${club}${when}`;
+  if (move.kind === "loan_return") return move.direction === "in" ? `tilbake fra lån${club}${when}` : `lånet over, tilbake${club}${when}`;
+  if (move.kind === "retired") return `la opp${when}`;
+  return move.direction === "in" ? `kom${club}${when}` : `gikk${club}${when}`;
+}
 
 const LEGEND: { state: AvailabilityState; text: string }[] = [
   { state: "start", text: "Startet" },
@@ -74,21 +86,20 @@ export function SquadAvailability({ data, comparison }: { data: SeasonAvailabili
   const used = new Set(players.flatMap((player) => player.cells));
   const anyReason = players.some((player) => player.reasons.some((reason) => reason !== null));
   const anyInjuredIn = players.some((player) => player.injuredIn.length > 0);
+  const allMoves = players.flatMap((player) => player.moves);
+  const anyTransfer = allMoves.some((move) => !LOAN_KINDS.has(move.kind));
+  const anyLoan = allMoves.some((move) => LOAN_KINDS.has(move.kind));
   const missing = data.countingMatches - matches.length;
   const compared = rotationSentence(comparison);
 
-  // Matrisen står åpen. Årsakene er derimot fotnote: oppstillingene sier hvem
+  // Vises som den andre visningen av stallen (SquadViews). Årsakene er fotnote: oppstillingene sier hvem
   // som spilte, ikke hvorfor andre manglet, og kildene er få og ujevne. De får
   // én dempet farge og forklares bare i hjelpeteksten.
   return (
-    <section className="content-section" id="troppen">
-      <h2 className="section-heading">
-        <span className="section-heading-title">Troppen kamp for kamp</span>
-        <span className="muted section-count">{matches.length} kamper · {players.length} spillere</span>
-      </h2>
+    <div id="troppen">
       <div>
         <p className="prose">
-          {data.distinctStarters} ulike spillere startet, og {data.playersUsed} var på banen.
+          {matches.length} kamper med kjent oppstilling. {data.distinctStarters} ulike spillere startet, og {data.playersUsed} var på banen.
           {data.rotation > 0 ? (
             <>
               {" "}I snitt sto {decimal(data.rotation)} av de elleve mest brukte utenfor startelleveren i seriekampene,
@@ -101,6 +112,8 @@ export function SquadAvailability({ data, comparison }: { data: SeasonAvailabili
           {LEGEND.filter((entry) => used.has(entry.state)).map((entry) => (
             <span key={entry.state}><i className={CLASS[entry.state]} />{entry.text}</span>
           ))}
+          {anyTransfer ? <span><i className={styles.moveKey} />Overgang</span> : null}
+          {anyLoan ? <span><i className={`${styles.moveKey} ${styles.loanKey}`} />Lån</span> : null}
           {anyReason ? <span><i className={styles.reason} />Borte, årsak oppgitt</span> : null}
           {anyInjuredIn ? <span><i className={`${styles.start} ${styles.hurt}`} />Skadet i kampen</span> : null}
         </div>
@@ -134,9 +147,16 @@ export function SquadAvailability({ data, comparison }: { data: SeasonAvailabili
                     const hurt = player.injuredIn.includes(index);
                     const label = reason ? REASON_LABEL[reason] : LABEL[cell];
                     const className = [styles.cell, reason ? styles.reason : CLASS[cell], hurt ? styles.hurt : ""].join(" ");
+                    const moved = player.moves.filter((move) => move.index === index);
+                    const moveClass = moved.length === 0 ? undefined
+                      : moved.every((move) => LOAN_KINDS.has(move.kind)) ? `${styles.move} ${styles.loan}` : styles.move;
+                    const before = moved.map((move) => moveLabel(move)).join(", ");
                     return (
-                      <td key={match.matchId} aria-hidden="true">
-                        <span className={className} title={`${dayMonth(match.date)} ${fixture}: ${label}${hurt ? ", skadet i kampen" : ""}`} />
+                      <td key={match.matchId} aria-hidden="true" className={moveClass}>
+                        <span
+                          className={className}
+                          title={`${before ? `${before[0]!.toUpperCase()}${before.slice(1)}. ` : ""}${dayMonth(match.date)} ${fixture}: ${label}${hurt ? ", skadet i kampen" : ""}`}
+                        />
                       </td>
                     );
                   })}
@@ -153,6 +173,6 @@ export function SquadAvailability({ data, comparison }: { data: SeasonAvailabili
           {missing > 0 ? ` ${missing} ${missing === 1 ? "kamp" : "kamper"} uten kjent oppstilling er utelatt.` : null}
         </p>
       </div>
-    </section>
+    </div>
   );
 }

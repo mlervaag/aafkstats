@@ -61,6 +61,8 @@ export interface AvailabilityPlayer {
   injuredIn: number[];
   /** Tellende kamper hvert kildeført fravær forklarer, etter fraværets ID. */
   missedByAbsence: Record<string, number>;
+  /** Overganger og lån midt i sesongen. */
+  moves: AvailabilityMove[];
   starts: number;
   played: number;
   inSquad: number;
@@ -116,7 +118,34 @@ interface MatchRow {
   opponent_score: number | null;
 }
 
-interface TransferRow { person_id: string; direction: "in" | "out"; date: string }
+interface TransferRow { person_id: string; direction: "in" | "out"; date: string; kind?: string; club?: string | null }
+
+/** En kildeført overgang eller et lån midt i sesongen, plassert i stripa. */
+export interface AvailabilityMove {
+  /** Kampen (indeks i `matches`) som er den første etter overgangen. */
+  index: number;
+  direction: "in" | "out";
+  kind: string;
+  club: string | null;
+  date: string;
+}
+
+/**
+ * Overganger med full dato som faller mellom sesongens første og siste kamp.
+ * En overgang inn gjelder fra kampen samme dag, en overgang ut fra kampen
+ * etter, samme regel som `atClub`. Overganger før første kamp eller etter
+ * siste står ikke: der er hele sesongen på samme side av dem.
+ */
+export function movesInSeason(transfers: TransferRow[], dates: string[]): AvailabilityMove[] {
+  const moves: AvailabilityMove[] = [];
+  for (const row of transfers) {
+    if (!/^\d{4}-\d{2}-\d{2}$/.test(row.date)) continue;
+    const index = dates.findIndex((date) => (row.direction === "in" ? date >= row.date : date > row.date));
+    if (index <= 0) continue;
+    moves.push({ index, direction: row.direction, kind: row.kind ?? "transfer", club: row.club ?? null, date: row.date });
+  }
+  return moves.sort((a, b) => a.index - b.index || a.date.localeCompare(b.date));
+}
 
 export interface AbsenceRow {
   person_id: string;
@@ -218,7 +247,7 @@ export function computeAvailability(db: Db): Map<number, SeasonAvailability> {
     "SELECT DISTINCT match_id FROM match_events WHERE team = 'aafk' AND event_type = 'substitution'",
   ).map((row) => row.match_id));
   const transfers = new Map<string, TransferRow[]>();
-  for (const row of all<TransferRow>(db, "SELECT person_id, direction, date FROM core_transfers")) {
+  for (const row of all<TransferRow>(db, "SELECT person_id, direction, date, kind, club FROM core_transfers")) {
     transfers.set(row.person_id, [...(transfers.get(row.person_id) ?? []), row]);
   }
 
@@ -273,6 +302,7 @@ export function computeAvailability(db: Db): Map<number, SeasonAvailability> {
         reasons,
         injuredIn,
         missedByAbsence,
+        moves: movesInSeason(moves, matches.map((row) => row.date)),
         starts: cells.filter((cell) => cell === "start").length,
         played: cells.filter((cell) => cell === "start" || cell === "sub").length,
         inSquad: cells.filter((cell) => cell !== "out" && cell !== "away").length,

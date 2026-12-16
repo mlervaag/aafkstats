@@ -2357,3 +2357,24 @@ footer { margin-top: 0; padding: 0 0 3rem; color: var(--muted); background: none
 .squad-note { display: block; color: var(--muted); font-size: 0.8rem; font-weight: 400; }
 .squad-declared { margin-top: 0.75rem; }
 .squad-declared p { margin: 0 0 0.4rem; }
+
+/* Stallen: tall eller kamp for kamp. To tekstvalg, det aktive understreket som
+   i toppmenyen, ikke knapper med ramme. */
+.squad-view-tabs { display: flex; gap: 1.25rem; margin: 0 0 0.75rem; }
+.squad-view-tab {
+  padding: 0.25rem 0;
+  border: 0;
+  background: none;
+  color: var(--muted);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.squad-view-tab:hover { color: var(--text); }
+.squad-view-tab[aria-selected="true"] {
+  color: var(--text);
+  text-decoration: underline;
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.4rem;
+}

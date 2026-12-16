@@ -1,8 +1,10 @@
 import Link from "next/link";
+import type { ReactNode } from "react";
 import type { CoachSpell, SeasonTransfer, SquadPlayer } from "@/lib/archive";
 import { formatDayMonth } from "@/lib/date";
 import { withDeclared, type DeclaredSquad } from "@/lib/declared-squads";
 import { SourceChips, shortTitle } from "./SourceChips";
+import { SquadViews } from "./SquadViews";
 
 /**
  * Trenerne som hadde laget i løpet av sesongen.
@@ -79,7 +81,7 @@ export function SeasonCoaches({
  * hentet — en som var skadet hele fjoråret ser like ny ut — og merkelappen sier
  * derfor det den vet, ikke det den kunne gjettet.
  */
-export function SquadList({ players: fromLineups, transfers, season, lineupMatches, playedMatches, declared = [], titles }: {
+export function SquadList({ players: fromLineups, transfers, season, lineupMatches, playedMatches, declared = [], titles, matches }: {
   players: SquadPlayer[];
   transfers: SeasonTransfer[];
   season: number;
@@ -89,6 +91,8 @@ export function SquadList({ players: fromLineups, transfers, season, lineupMatch
   /** Stallister fra samtidige kilder (aafk.no, Footballsquads, NFF). Flettes inn i tabellen. */
   declared?: DeclaredSquad[];
   titles?: Map<string, string>;
+  /** Kamp for kamp-matrisen, når sesongen har nok oppstillinger. Vises som en andre visning. */
+  matches?: ReactNode;
 }) {
   const players = withDeclared(fromLineups, declared);
   // Mange sesonger mangler lagoppstillinger helt, men overgangene kan likevel være
@@ -118,16 +122,8 @@ export function SquadList({ players: fromLineups, transfers, season, lineupMatch
   const declaredSources = declared.flatMap((squad) => squad.sources);
   const declaredNotes = [...new Set(declared.flatMap((squad) => squad.note ? [squad.note] : []))];
 
-  return (
-    <section className="content-section">
-      <h2 className="section-heading">
-        <span className="section-heading-title">Stallen</span>
-        <span className="muted section-count">
-          {players.length} spillere
-          {newcomers > 0 && `, ${newcomers} nye`}
-        </span>
-      </h2>
-
+  const numbers = (
+    <>
       <div className="table-scroll">
         <table className="squad-table">
           <thead>
@@ -181,8 +177,6 @@ export function SquadList({ players: fromLineups, transfers, season, lineupMatch
         </table>
       </div>
 
-      <SquadMovements transfers={transfers} season={season} />
-
       <p className="small muted prose">
         Tallene er talt opp fra lagoppstillingene arkivet har for {season}
         {lineupMatches !== undefined && playedMatches !== undefined && playedMatches > 0 && (
@@ -198,6 +192,23 @@ export function SquadList({ players: fromLineups, transfers, season, lineupMatch
           <> Der en kilde dokumenterer overgangen, står klubben i stedet for «ny».</>
         )}
       </p>
+    </>
+  );
+
+
+  return (
+    <section className="content-section">
+      <h2 className="section-heading">
+        <span className="section-heading-title">Stallen</span>
+        <span className="muted section-count">
+          {players.length} spillere
+          {newcomers > 0 && `, ${newcomers} nye`}
+        </span>
+      </h2>
+
+      {matches ? <SquadViews numbers={numbers} matches={matches} /> : numbers}
+
+      <SquadMovements transfers={transfers} season={season} />
       {declared.length > 0 && (
         <div className="squad-declared small muted prose">
           <p>
