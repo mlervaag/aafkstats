@@ -792,12 +792,15 @@ findings:
     type: person_role
     claim:
       text: "Reidar Skarbøvik: Overgang fra AaFK til Frigg høsten 1950"
-    disposition: role_created
+    disposition: already_documented
     targets:
       - entity: person
         id: reidar-skarbovik
-        path: roles/overgang-frigg-1950
+        path: transfers/ut-frigg-1950
     status: normalized
+    notes:
+      - Først ført som rollen «overgang-frigg-1950». Det er en overgang, ikke et verv, og
+        rollen er fjernet 16.12.2026; opplysningen står i overgangen «ut-frigg-1950».
   - id: role-053
     source:
       sourceId: medlemsblad-for-aalesunds-fotb-1950-083e
@@ -818,12 +821,15 @@ findings:
     type: person_role
     claim:
       text: "Knut Hjelle: Overgang fra AaFK til Volda høsten 1950"
-    disposition: role_created
+    disposition: already_documented
     targets:
       - entity: person
         id: knut-hjelle
-        path: roles/overgang-volda-1950
+        path: transfers/ut-volda-1950
     status: normalized
+    notes:
+      - Først ført som rollen «overgang-volda-1950». Det er en overgang, ikke et verv, og
+        rollen er fjernet 16.12.2026; opplysningen står i overgangen «ut-volda-1950».
   - id: role-055
     source:
       sourceId: medlemsblad-for-aalesunds-fotb-1950-37d9
@@ -831,12 +837,15 @@ findings:
     type: person_role
     claim:
       text: "Helge Ødegaard: Overgang fra AaFK til Wing høsten 1950"
-    disposition: role_created
+    disposition: already_documented
     targets:
       - entity: person
         id: helge-odegaard
-        path: roles/overgang-wing-1950
+        path: transfers/ut-wing-1950
     status: normalized
+    notes:
+      - Først ført som rollen «overgang-wing-1950». Det er en overgang, ikke et verv, og
+        rollen er fjernet 16.12.2026; opplysningen står i overgangen «ut-wing-1950».
   - id: role-056
     source:
       sourceId: medlemsblad-for-aalesunds-fotb-1950-37d9
@@ -844,12 +853,15 @@ findings:
     type: person_role
     claim:
       text: "Hans Henriksen: Overgang fra AaFK til Wing høsten 1950"
-    disposition: role_created
+    disposition: already_documented
     targets:
       - entity: person
         id: hans-j-henriksen
-        path: roles/overgang-wing-1950
+        path: transfers/ut-wing-1950
     status: normalized
+    notes:
+      - Først ført som rollen «overgang-wing-1950». Det er en overgang, ikke et verv, og
+        rollen er fjernet 16.12.2026; opplysningen står i overgangen «ut-wing-1950».
   - id: role-057
     source:
       sourceId: medlemsblad-for-aalesunds-fotb-1950-3b73
@@ -1294,7 +1306,7 @@ findings:
     status: normalized
     notes:
       - Samme opplysning ble opprinnelig ført som rollen «overgang-frigg-1950».
-        Rollen står inntil den kan fjernes gjennom et bevaringsunntak.
+        Rollen er fjernet gjennom et bevaringsunntak 16.12.2026.
   - id: transfer-002
     source:
       sourceId: medlemsblad-for-aalesunds-fotb-1950-3b73
@@ -1310,7 +1322,7 @@ findings:
     status: normalized
     notes:
       - Samme opplysning ble opprinnelig ført som rollen «overgang-volda-1950».
-        Rollen står inntil den kan fjernes gjennom et bevaringsunntak.
+        Rollen er fjernet gjennom et bevaringsunntak 16.12.2026.
   - id: transfer-003
     source:
       sourceId: medlemsblad-for-aalesunds-fotb-1950-37d9
@@ -1326,7 +1338,7 @@ findings:
     status: normalized
     notes:
       - Samme opplysning ble opprinnelig ført som rollen «overgang-wing-1950».
-        Rollen står inntil den kan fjernes gjennom et bevaringsunntak.
+        Rollen er fjernet gjennom et bevaringsunntak 16.12.2026.
   - id: transfer-004
     source:
       sourceId: medlemsblad-for-aalesunds-fotb-1950-37d9
@@ -1342,7 +1354,7 @@ findings:
     status: normalized
     notes:
       - Samme opplysning ble opprinnelig ført som rollen «overgang-wing-1950».
-        Rollen står inntil den kan fjernes gjennom et bevaringsunntak.
+        Rollen er fjernet gjennom et bevaringsunntak 16.12.2026.
   - id: transfer-005
     source:
       sourceId: medlemsblad-for-aalesunds-fotb-1950-37d9
