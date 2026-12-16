@@ -16,4 +16,64 @@
 # `pnpm data:historical-preservation -- --base origin/main --consume`.
 # Fila skal derfor være tom når ingen endring venter. Står et unntak her, er det
 # en dør som står åpen.
-exceptions: []
+exceptions:
+  - entity: person
+    id: hans-j-henriksen
+    path: roles/overgang-wing-1950
+    change: remove
+    reason: 'Rollen er en overgang, ikke et verv: «Spiller» 1950 med merknaden om overgang fra AaFK til Wing
+      høsten 1950. Samme overgang står allerede i transfers (ut-wing-1950) med samme kilde og side, og på personsida
+      sto den derfor to ganger, én gang som rolle under «Roller og verv» og én gang under «Overganger».
+      Merknaden på overgangen sa selv at rollen skulle fjernes gjennom bevaringsunntak.'
+  - entity: person
+    id: helge-odegaard
+    path: roles/overgang-wing-1950
+    change: remove
+    reason: 'Rollen er en overgang, ikke et verv: «Spiller» 1950 med merknaden om overgang fra AaFK til Wing
+      høsten 1950. Samme overgang står allerede i transfers (ut-wing-1950) med samme kilde og side, og på personsida
+      sto den derfor to ganger, én gang som rolle under «Roller og verv» og én gang under «Overganger».
+      Merknaden på overgangen sa selv at rollen skulle fjernes gjennom bevaringsunntak.'
+  - entity: person
+    id: knut-hjelle
+    path: roles/overgang-volda-1950
+    change: remove
+    reason: 'Rollen er en overgang, ikke et verv: «Spiller» 1950 med merknaden om overgang fra AaFK til Volda T. & I.L.
+      høsten 1950. Samme overgang står allerede i transfers (ut-volda-1950) med samme kilde og side, og på personsida
+      sto den derfor to ganger, én gang som rolle under «Roller og verv» og én gang under «Overganger».
+      Merknaden på overgangen sa selv at rollen skulle fjernes gjennom bevaringsunntak.'
+  - entity: person
+    id: reidar-skarbovik
+    path: roles/overgang-frigg-1950
+    change: remove
+    reason: 'Rollen er en overgang, ikke et verv: «Spiller» 1950 med merknaden om overgang fra AaFK til Frigg
+      høsten 1950. Samme overgang står allerede i transfers (ut-frigg-1950) med samme kilde og side, og på personsida
+      sto den derfor to ganger, én gang som rolle under «Roller og verv» og én gang under «Overganger».
+      Merknaden på overgangen sa selv at rollen skulle fjernes gjennom bevaringsunntak.'
+  - entity: person
+    id: hans-j-henriksen
+    path: transfers/ut-wing-1950/note
+    change: mutate
+    reason: 'Siste setning i merknaden sier at samme opplysning også står som rollen «overgang-wing-1950» til den kan
+      fjernes gjennom bevaringsunntak. Rollen fjernes i samme endring, og setningen tas ut. Resten av merknaden
+      står uendret.'
+  - entity: person
+    id: helge-odegaard
+    path: transfers/ut-wing-1950/note
+    change: mutate
+    reason: 'Siste setning i merknaden sier at samme opplysning også står som rollen «overgang-wing-1950» til den kan
+      fjernes gjennom bevaringsunntak. Rollen fjernes i samme endring, og setningen tas ut. Resten av merknaden
+      står uendret.'
+  - entity: person
+    id: knut-hjelle
+    path: transfers/ut-volda-1950/note
+    change: mutate
+    reason: 'Siste setning i merknaden sier at samme opplysning også står som rollen «overgang-volda-1950» til den kan
+      fjernes gjennom bevaringsunntak. Rollen fjernes i samme endring, og setningen tas ut. Resten av merknaden
+      står uendret.'
+  - entity: person
+    id: reidar-skarbovik
+    path: transfers/ut-frigg-1950/note
+    change: mutate
+    reason: 'Siste setning i merknaden sier at samme opplysning også står som rollen «overgang-frigg-1950» til den kan
+      fjernes gjennom bevaringsunntak. Rollen fjernes i samme endring, og setningen tas ut. Resten av merknaden
+      står uendret.'
