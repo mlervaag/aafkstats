@@ -1,0 +1,74 @@
+/*
+ * Troppen kamp for kamp. Samme farger som sesongstripa på spillersiden, så en
+ * leser som kjenner den ene, kan lese den andre: blått for spilt, grått for
+ * benken. Det tomme feltet er bare en hårstrek, fordi det er det oppstillingen
+ * har å si om det: ingenting.
+ */
+
+.legend { display: flex; flex-wrap: wrap; gap: 0.3rem 1rem; margin-top: 0.9rem; color: var(--muted); font-size: 0.78rem; }
+.legend span { display: inline-flex; align-items: center; gap: 0.35rem; }
+.legend i { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 2px; }
+
+.scroll {
+  margin-top: 0.6rem;
+  overflow-x: auto;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+}
+
+.grid { width: 100%; border-collapse: separate; border-spacing: 2px 3px; margin: 0.4rem 0.5rem 0.5rem 0; font-size: 0.82rem; }
+.grid td, .grid th { padding: 0; border: 0; }
+.grid td > .cell { margin: 0 auto; }
+
+.month {
+  padding: 0 0 0.25rem;
+  color: var(--muted);
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-align: left;
+  text-transform: uppercase;
+  white-space: nowrap;
+  border-left: 1px solid var(--border);
+  padding-left: 0.2rem;
+}
+
+/* Navnet står fast når stripa rulles sidelengs på mobil. */
+.name, .nameHead {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  padding: 0 0.6rem 0 0.75rem;
+  background: var(--surface);
+  font-weight: 400;
+  text-align: left;
+  white-space: nowrap;
+}
+.name, .nameHead { width: 1%; }
+.name { max-width: 12rem; overflow: hidden; text-overflow: ellipsis; }
+.name a { color: inherit; text-decoration: none; }
+.name a:hover { color: var(--accent-ink); text-decoration: underline; }
+
+.countHead { padding: 0 0.75rem 0.25rem 0.5rem; color: var(--muted); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+.count { padding: 0 0.75rem 0 0.5rem; font-variant-numeric: tabular-nums; text-align: right; }
+
+.cell { display: block; width: 0.8rem; height: 0.8rem; border-radius: 2px; }
+
+.start { background: var(--accent-2); }
+.sub { background: color-mix(in srgb, var(--accent-2) 55%, var(--surface)); }
+.bench { background: var(--border); }
+/* Benken når kilden ikke skiller brukt fra ubrukt: grå, men stripet. */
+.squad { background: repeating-linear-gradient(135deg, var(--border) 0 2px, transparent 2px 4px); outline: 1px solid var(--border); outline-offset: -1px; }
+.out { background: transparent; outline: 1px solid var(--border); outline-offset: -1px; }
+/* Ikke i klubben: en strek i stedet for en rute, så perioden leses som en
+   linje utenfor laget og ikke som kamper han manglet. */
+.legend i.away, .grid .away { height: 2px; background: var(--border); border-radius: 0; }
+.legend i.away { align-self: center; }
+.grid .away { margin: 0.3rem 0; }
+
+@media (max-width: 640px) {
+  .grid { font-size: 0.78rem; }
+  .name { max-width: 6.8rem; padding-left: 0.5rem; padding-right: 0.4rem; }
+  .cell { width: 0.75rem; height: 0.75rem; }
+}

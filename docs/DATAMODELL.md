@@ -1252,6 +1252,16 @@ ikke lenger en utledning, men noe en kilde faktisk oppgir. Og trenerperiodene st
 Oppstillingene finnes i praksis fra 1980, treneren bare fra 2010. Eldre sesonger har tom stall, og det er en manglende kilde
 og ikke et lag uten spillere.
 
+### Troppen kamp for kamp
+
+`getAvailability()` i `packages/query/src/services/availability.ts` gir hver spiller i en
+sesong én tilstand per tellende kamp med kjent oppstilling: startet, kom inn, benken (ubrukt),
+benken uten registrerte bytter, ikke i troppen, eller ikke i klubben. Rollene følger samme regel
+som spillerindeksen. «Ikke i klubben» bygger bare på overganger med full dato i personfilene;
+alt annet hull er «ikke i troppen», fordi oppstillingen ikke sier om spilleren var skadet,
+syk, suspendert eller vraket. Ingenting lagres: tilstandene regnes ut ved bygging av siden.
+Sesongsiden viser stripa når minst 8 kamper og 60 % av de tellende kampene har oppstilling.
+
 ### Treneren i hver kamp
 
 `match_coaches` har én rad per spilt kamp: hvem som var hovedtrener, og hvor arkivet vet det
