@@ -297,27 +297,30 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
             </section>
           ) : null}
 
-          {absences.length > 0 ? (
-            <section className={styles.section}>
-              <div className={styles.sectionHeading}>
-                <h2>Skader og fravær</h2>
-                <span>{absences.length}</span>
-              </div>
-              <ol className={styles.transferList}>
-                {absences.map((entry) => <Absence key={entry.absence_id} absence={entry} titles={sourceTitles} />)}
-              </ol>
-              <p className={`small muted ${styles.transferCaveat}`}>
-                Bare det klubben eller pressen har offentliggjort, så detaljert som kilden · lista er ikke fullstendig.
-                Kamper borte er tellende kamper utenfor troppen, regnet fra oppstillingene.
-              </p>
-            </section>
-          ) : null}
-
           {reportedTotals.length > 0 ? (
             <ReportedTotals totals={reportedTotals} titles={sourceTitles} />
           ) : null}
 
           <HistoricalObservations observations={observations} titles={sourceTitles} className={styles.section} />
+
+          {/* Fravær er fotnote: sammenfoldet nederst, i samme dempede uttrykk som
+              kildeuenighet. Kildene er få og kan ta feil. */}
+          {absences.length > 0 ? (
+            <details className="source-disagreement" id="fravaer">
+              <summary>Kjent fravær: {absences.length} {absences.length === 1 ? "oppføring" : "oppføringer"}</summary>
+              <div className="source-disagreement-body">
+                <ul className={styles.absenceList}>
+                  {absences.map((entry) => <Absence key={entry.absence_id} absence={entry} titles={sourceTitles} />)}
+                </ul>
+                <p className="small muted">
+                  Bare det klubben eller pressen har offentliggjort, ikke mer detaljert enn kilden. Lista er ikke
+                  fullstendig, og kildene kan ta feil. Kamper borte er tellende kamper utenfor troppen, regnet fra
+                  oppstillingene.
+                </p>
+              </div>
+            </details>
+          ) : null}
+
 
           {/* Med kamper står sesongene i kamplista over, med draktnummer. Tabellen
               trengs bare for spillere arkivet kjenner fra stallister alene. */}
@@ -430,45 +433,33 @@ function Absence({ absence, titles }: { absence: PersonAbsence; titles: Map<stri
     absence.surgery === 1 ? "operert" : null,
     absence.doubtful === 1 ? "usikker før kamp" : null,
   ].filter(Boolean).join(", ");
+  const sources = absence.providers.map((provider) => PROVIDER_LABELS[provider.providerId] ?? provider.providerId);
   return (
     <li>
-      <time>{when(absence.from_date, absence.until_date)}</time>
-      <div className={styles.transferBody}>
-        <div className={styles.transferRoute}>
-          <strong>{ABSENCE_REASON[absence.reason]}</strong>
-          {detail ? <span className={styles.transferKind}>{detail}</span> : null}
-        </div>
-        <p className={styles.absenceFacts}>
-          {absence.onset ? (
-            <>
-              I kampen <Link href={absence.onset.url}>{absence.onset.label}</Link>
-              {absence.onset_minute ? `, ${absence.onset_minute}. minutt` : ""}.{" "}
-            </>
-          ) : null}
-          {absence.missed > 0 ? `Borte i ${absence.missed} ${absence.missed === 1 ? "kamp" : "kamper"}. ` : null}
-          {absence.expected_return ? `Anslag da: ${absence.expected_return}.` : null}
-        </p>
-        <details className={styles.transferDetails}>
-          <summary>Kilde</summary>
-          <div>
-            {absence.note ? <p>{absence.note}</p> : null}
-            <SourceChips refs={absence.sources} titles={titles} />
-            {absence.providers.length > 0 ? (
-              <p>
-                {absence.providers.map((provider, index) => (
-                  <span key={`${provider.providerId}-${provider.url ?? index}`}>
-                    {index > 0 && " · "}
-                    {provider.url
-                      ? <a href={provider.url} rel="nofollow">{PROVIDER_LABELS[provider.providerId] ?? provider.providerId}</a>
-                      : (PROVIDER_LABELS[provider.providerId] ?? provider.providerId)}
-                    {provider.note ? <> · {provider.note}</> : null}
-                  </span>
-                ))}
-              </p>
-            ) : null}
-          </div>
-        </details>
-      </div>
+      <span className={styles.absenceWhen}>{when(absence.from_date, absence.until_date)}</span>{" "}
+      {ABSENCE_REASON[absence.reason]}
+      {detail ? ` (${detail})` : null}
+      {absence.onset ? (
+        <>
+          , i kampen <Link href={absence.onset.url}>{absence.onset.label}</Link>
+          {absence.onset_minute ? `, ${absence.onset_minute}. minutt` : ""}
+        </>
+      ) : null}
+      {absence.missed > 0 ? `. Borte i ${absence.missed} ${absence.missed === 1 ? "kamp" : "kamper"}` : null}
+      {absence.expected_return ? `. Anslag da: ${absence.expected_return}` : null}.
+      {absence.note ? ` ${absence.note}` : null}
+      {absence.sources.length > 0 || absence.providers.length > 0 ? (
+        <span className="muted">
+          {" "}Kilde:{" "}
+          {absence.providers.map((provider, index) => (
+            <span key={`${provider.providerId}-${provider.url ?? index}`}>
+              {index > 0 && ", "}
+              {provider.url ? <a href={provider.url} rel="nofollow">{sources[index]}</a> : sources[index]}
+            </span>
+          ))}
+          {absence.sources.length > 0 ? <SourceChips refs={absence.sources} titles={titles} /> : null}
+        </span>
+      ) : null}
     </li>
   );
 }

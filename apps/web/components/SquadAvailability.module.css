@@ -73,11 +73,9 @@
   .cell { width: 0.75rem; height: 0.75rem; }
 }
 
-/* Årsaker en kilde oppgir. Skade i resultatfargen for tap, karantene i
-   aksenten, sykdom og annet dempet. Fylt rute: spilleren var borte, og vi vet hvorfor. */
-.injury { background: var(--loss); }
-.illness { background: color-mix(in srgb, var(--draw) 70%, var(--surface)); }
-.suspension { background: var(--accent); }
-.otherReason { background: color-mix(in srgb, var(--draw) 40%, var(--surface)); }
-/* Skadet i kampen: kampruta beholder fargen, med en rød kant nederst. */
-.hurt { box-shadow: none; border-bottom: 3px solid var(--loss); }
+/* Årsaken en kilde oppgir: én dempet fylt rute, uansett årsak. Hvilken årsak
+   står i hjelpeteksten og på spillersiden. Skade får ikke egen signalfarge,
+   fordi kildene er for få og for ujevne til å bære den vekten. */
+.reason { background: color-mix(in srgb, var(--muted) 45%, var(--surface)); }
+/* Skadet i kampen: kampruta beholder fargen, med en dempet strek under. */
+.hurt { border-bottom: 2px solid var(--muted); }

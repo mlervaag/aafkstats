@@ -21,7 +21,8 @@ import { getMatchReferat } from "@/lib/referat";
 import { NewspaperArticleBadge } from "@/components/NewspaperArticleBadge";
 import { getMatchObservations } from "@/lib/historical-observations";
 import type { NewspaperReport } from "@/lib/newspaper-articles";
-import { getSourceTitles } from "@/lib/people";
+import { getMatchAbsences, getSourceTitles } from "@/lib/people";
+import type { MatchAbsentee, MatchInjured } from "@/lib/people";
 import { resolveRetiredMatchId } from "@/lib/retired-match";
 import { ShareButton } from "@/components/ShareButton";
 import { dayPath } from "@/lib/day-path";
@@ -496,6 +497,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
   // Bare AaFKs side lenkes; se loadMatchPlayerLinks.
   const aafkSide = match.is_home ? "home" : "away";
   const playerLinks = loadMatchPlayerLinks(match.id);
+  const absences = getMatchAbsences(match.id);
   const noLinks = new Map<string, string>();
   const lineups = json<{ home?: Lineup; away?: Lineup }>(match.lineups, {});
   const stats = json<{ home?: TeamStats; away?: TeamStats }>(match.stats, {});
@@ -835,6 +837,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
             <LineupBlock name={match.home_name} lineup={lineups.home} links={aafkSide === "home" ? playerLinks : noLinks} />
             <LineupBlock name={match.away_name} lineup={lineups.away} links={aafkSide === "away" ? playerLinks : noLinks} />
           </div>
+          <AbsenceNote out={absences.out} injured={absences.injured} />
         </section>
       )}
 
@@ -1113,6 +1116,49 @@ function PlayerNames({ names, links }: { names: string[]; links: Map<string, str
   return names.map((name, index) => (
     <span key={`${name}-${index}`}>{index > 0 ? ", " : ""}<PlayerName name={name} links={links} /></span>
   ));
+}
+
+const OUT_REASON: Record<MatchAbsentee["reason"], string> = {
+  injury: "skadet",
+  illness: "syk",
+  suspension: "karantene",
+  international: "landslag",
+  other: "andre grunner",
+};
+
+/**
+ * Én dempet linje under oppstillingene: AaFK-spillere en kilde sier var borte,
+ * og de som ble skadet i kampen. Fotnote, ikke en egen seksjon: kildene er få
+ * og kan ta feil, og den som ikke står her, kan også ha vært borte.
+ */
+function AbsenceNote({ out, injured }: { out: MatchAbsentee[]; injured: MatchInjured[] }) {
+  if (out.length === 0 && injured.length === 0) return null;
+  const person = (name: string, pageId: string | null) => (pageId ? <Link href={`/personer/${pageId}`}>{name}</Link> : name);
+  return (
+    <p className="small muted">
+      {out.length > 0 ? (
+        <>
+          AaFK uten:{" "}
+          {out.map((entry, index) => (
+            <span key={entry.name}>{index > 0 ? ", " : ""}{person(entry.name, entry.pageId)} ({OUT_REASON[entry.reason]})</span>
+          ))}
+          .{" "}
+        </>
+      ) : null}
+      {injured.length > 0 ? (
+        <>
+          Skadet i kampen:{" "}
+          {injured.map((entry, index) => (
+            <span key={entry.name}>
+              {index > 0 ? ", " : ""}{person(entry.name, entry.pageId)}{entry.minute ? ` (${entry.minute}. min.)` : ""}
+            </span>
+          ))}
+          .{" "}
+        </>
+      ) : null}
+      Etter klubbens og pressens opplysninger, ikke nødvendigvis fullstendig.
+    </p>
+  );
 }
 
 function LineupBlock({ name, lineup, links }: { name: string; lineup?: Lineup; links: Map<string, string> }) {

@@ -104,3 +104,20 @@ transfers:
         note: Fire spillere ferdig i Aafk
     note: "Kilden fotnoten peker på: Fire spillere ferdig i Aafk (Aalesunds FK, 2019-11-14)
       https://www.aafk.no/nyheter/fire-spillere-ferdige-i-aafk"
+absences:
+  - id: skade-kne-2019
+    reason: injury
+    from: '2019-09-12'
+    expectedReturn: ute resten av sesongen
+    injury:
+      bodyPart: knee
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/for-kampen-kongsvinger-aalesund
+        retrievedAt: '2026-12-16'
+        fields:
+          - reason
+          - expectedReturn
+          - injury
+        note: 'Klubben 12.9.2019, før Kongsvinger–AaFK: kneskade, ute resten av sesongen.'
+    note: Datoen er meldingen. Når skaden skjedde, står ikke der.
