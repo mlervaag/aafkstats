@@ -10,14 +10,29 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 2
-  halfTimeScore: null
+  halfTimeScore: 1
 away:
   clubId: rollon
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
-externalReports: []
+referee: Ottesen
+events:
+  - minute: 8
+    type: goal
+    team: home
+    player: Flem
+  - type: goal
+    team: away
+    player: Dalen
+  - minute: 85
+    type: goal
+    team: home
+    player: Langva
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/4b6e94a4f7626b65be906a2c7dec166f?page=2
+    date: 1927-09-05
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1927/Cup.html
@@ -31,6 +46,16 @@ providers:
       - home.score
       - away.score
       - competition.round
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4b6e94a4f7626b65be906a2c7dec166f?page=2
+    retrievedAt: 2026-12-16
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1927-09-05, side 3. Omgangene (1—0) (1—1). Flem 1—0 etter 8 min., Dalen utlignet i 2. omgang (avisa skriver «80 min.», som ikke går opp med neste mål), Langva 2—1 etter 40 min. av 2. omgang. Dommer Ottesen, Trondheim. «Over 3000 tilskuere», publikumsrekord. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 confidence: probable
 conflicts: []
 tags: []

@@ -16,6 +16,19 @@ away:
   score: 2
   halfTimeScore: 1
 attendance: 2000
+events:
+  - type: goal
+    team: away
+    player: Ingebrigtsen
+  - type: goal
+    team: home
+  - type: goal
+    team: home
+  - type: goal
+    team: away
+    player: Karlsen
+  - type: goal
+    team: home
 externalReports:
   - publisher: Sunnmørsposten
     date: 1931-08-17
@@ -25,6 +38,12 @@ providers:
     url: https://www.nb.no/items/a94cf130198cf38db6d9b9f740b789bc?page=1
     retrievedAt: 2026-12-09
     fields: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score, home.halfTimeScore, away.halfTimeScore, attendance]
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a94cf130198cf38db6d9b9f740b789bc?page=1
+    retrievedAt: 2026-12-16
+    fields:
+      - events
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1931-08-17, side 2. Klakken (Ingebrigtsen) scoret 1. omgangs eneste mål. Lyn scoret tre i 2. omgang; Karlsen utlignet til 2—2 før Lyns vinnermål helt i slutten etter et uheld i AaFK-forsvaret. Ingen minutter. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - { sourceId: sunnmorsposten-19310817-a94cf130198cf38db6d9b9f740b789bc, page: "2", fields: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score, home.halfTimeScore, away.halfTimeScore, attendance], note: Samtidig kampreferat kontrollert i faksimilen. }
   - { sourceId: sunnmorsposten-19310817-a94cf130198cf38db6d9b9f740b789bc, page: "3", fields: [home.score, away.score], note: Resultatoversikt for NM-runden. }

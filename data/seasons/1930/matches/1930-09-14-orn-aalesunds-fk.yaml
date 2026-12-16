@@ -16,7 +16,33 @@ away:
   score: 2
   halfTimeScore: 0
 neutralVenue: false
-events: []
+referee: Lagesen
+events:
+  - minute: 30
+    type: goal
+    team: home
+  - minute: 67
+    type: goal
+    team: away
+    player: Hollevik
+  - minute: 70
+    type: own_goal
+    team: home
+  - type: goal
+    team: home
+    player: Dahl
+  - minute: 73
+    type: goal
+    team: away
+    player: Ingebrigtsen
+  - minute: 74
+    type: goal
+    team: home
+    player: Dahl
+  - type: goal
+    team: home
+  - type: goal
+    team: home
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/849901f8d846d7aa2931f39f3a4b6bf9?page=0
@@ -42,6 +68,13 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1930-09-15, side 1, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/849901f8d846d7aa2931f39f3a4b6bf9?page=0
+    retrievedAt: 2026-12-16
+    fields:
+      - referee
+      - events
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1930-09-15, side 1. Dommer Lagesen, Drammen. Ørn 1—0 etter 30 min. Jørgen (Hollevik) på heading i 2. omgangs 22. minutt, selvmål 3 min. senere (Otterleis tilbakespill, Hansen siste på ballen), «like etter» Dahl, Klakken (Ingebrigtsen) i 28. minutt, Dahl ett minutt senere, så nr. 5 og 6 uten minutt. Regn, tung og oppbløtt gressbane, «henimot 3000 tilskuere». Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: nff-arbok-1930
     page: 85 (NB-visning)

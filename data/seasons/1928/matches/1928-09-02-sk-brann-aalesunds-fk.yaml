@@ -16,7 +16,21 @@ away:
   score: 0
   halfTimeScore: 0
 neutralVenue: false
-events: []
+referee: Ottesen
+events:
+  - minute: 10
+    type: goal
+    team: home
+    player: Berstad
+  - minute: 25
+    type: goal
+    team: home
+    player: Kongsvik
+  - type: goal
+    team: home
+  - type: goal
+    team: home
+    player: Finn Berstad
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/11b615eaa4739f5f0417ac5856de7ba4?page=2
@@ -42,6 +56,13 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1928-09-03, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/11b615eaa4739f5f0417ac5856de7ba4?page=2
+    retrievedAt: 2026-12-16
+    fields:
+      - referee
+      - events
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1928-09-03, side 3. Berstad etter 10 og «Kongvik» (senere «Kongsvik») etter 25 minutter, begge styrt av en AaFK-fot. I 2. omgang tidlig en markstryker fra indre venstre (ikke navngitt) og heading av Finn Berstad. 5–6 000 tilskuere. Dommer «Ottesen fra Trondhjem». Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: nff-arbok-1928
     page: 71 (NB-visning)

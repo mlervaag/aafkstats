@@ -9,18 +9,37 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 4
-  halfTimeScore: null
+  halfTimeScore: 4
 away:
   clubId: fremad
   score: 1
-  halfTimeScore: null
+  halfTimeScore: 0
 neutralVenue: false
-events: []
+referee: Borch-Walderhaug
+events:
+  - type: goal
+    team: home
+    player: Ingebrigtsen
+  - type: goal
+    team: home
+    player: Ingebrigtsen
+  - type: goal
+    team: home
+    player: Ingebrigtsen
+  - type: goal
+    team: home
+    player: Løvold
+  - minute: 85
+    type: goal
+    team: away
 externalReports:
   - publisher: Sunnmørsposten
     title: I en jevnspilt kamp vant igår Ålesund over Fremad med 4—1
     date: 1935-07-06
     url: https://www.nb.no/items/c9f16545422d626c6c5e21782839314f?page=5
+  - publisher: Sunnmørsposten
+    date: 1935-07-03
+    url: https://www.nb.no/items/c9f16545422d626c6c5e21782839314f?page=4
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/c9f16545422d626c6c5e21782839314f?page=5
@@ -34,6 +53,16 @@ providers:
       - home.score
       - away.score
       - venueId
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c9f16545422d626c6c5e21782839314f?page=4
+    retrievedAt: 2026-12-16
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+      - externalReports
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1935-07-03, side 5. Alle fire AaFK-mål i de første 25 minuttene: Ingebrigtsen 3, y.v. E. Løvold 1 (rekkefølge ikke oppgitt). Fremads center scoret i 2. omgangs 40. minutt. Dommer Borch-Walderhaug. Avisa (3.7.) sier kampen ble spilt «igår», dvs. 2. juli. Arkivets lenke ?page=5 er side 6; referatet står på side 5. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
     page: "115"

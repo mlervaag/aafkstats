@@ -16,7 +16,22 @@ away:
   score: 3
   halfTimeScore: null
 neutralVenue: false
-events: []
+attendance: 1000
+events:
+  - minute: 10
+    type: goal
+    team: away
+    player: Hollevik
+  - type: goal
+    team: home
+  - type: penalty_goal
+    team: home
+  - type: goal
+    team: away
+    player: Skarbøvik
+  - type: goal
+    team: away
+    player: Skarbøvik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/9f189431a9c2c39b1b431353dde089e0?page=4
@@ -40,6 +55,13 @@ providers:
     fields:
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1929-08-26, side 5, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9f189431a9c2c39b1b431353dde089e0?page=4
+    retrievedAt: 2026-12-16
+    fields:
+      - attendance
+      - events
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1929-08-26, side 5. Ca. 1000 tilskuere. Ytre venstre Hollevik scoret «etter ca. 10 minutter», Strømsgodsets senterforward utlignet innen et minutt, Strømsgodset tok ledelsen på straffe i 1. omgang, Skarbøvik utlignet og scoret seiersmålet. Minuttet er avisas omtrentlige tid. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: nff-arbok-1929
     page: 95 (NB-visning)

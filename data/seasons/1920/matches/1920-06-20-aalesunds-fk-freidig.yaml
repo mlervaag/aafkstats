@@ -11,3 +11,14 @@ sources:
     note: Resultatkolonnen «3–2 Freidigs favør» er normalisert til AaFK 2–3 Freidig.
 confidence: confirmed
 manual: [date, competition, home.clubId, away.clubId, home.score, away.score]
+externalReports:
+  - publisher: Søndmørsposten
+    url: https://www.nb.no/items/6ed2f236bb797497ed0b10740600eeb9?page=3
+    date: 1920-06-21
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6ed2f236bb797497ed0b10740600eeb9?page=3
+    retrievedAt: 2026-12-16
+    fields:
+      - externalReports
+    note: "Avskrevet fra faksimile av Søndmørsposten 1920-06-21, side 4. Notisen sier at AaFK «var igaar i Trondhjem» og tapte 2—3; hjemmebanen er ikke endret her. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
