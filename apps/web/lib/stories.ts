@@ -198,6 +198,15 @@ const checkSchema = z.discriminatedUnion("kind", [
     shotsFor: z.number().int().optional(), shotsAgainst: z.number().int().optional(), possession: z.number().int().optional(),
     xgAgainstRank: z.number().int().optional(), seasons: z.number().int().optional(),
   }).strict(),
+  /**
+   * Anslåtte spilleminutter i seriekampene en sesong (se `loadLeagueMinutes`), med minutter per mål
+   * avrundet til hele minutter, og eventuelt den siste seriekampen spilleren var med i.
+   */
+  z.object({
+    kind: z.literal("leagueMinutes"), claim: z.string(), personId: z.string(), season: z.number().int(), tier: z.number().int(),
+    minutes: z.number().int(), perGoal: z.number().int().optional(), perNonPenaltyGoal: z.number().int().optional(),
+    lastMatch: z.string().optional(),
+  }).strict(),
   z.object({
     kind: z.literal("noLossAfter"), claim: z.string(), season: z.number().int(), after: z.string().regex(/^\d{4}-\d{2}-\d{2}$/),
   }).strict(),
@@ -494,6 +503,43 @@ export function loadSeasonXg(db: DatabaseSync): SeasonXg[] {
   }));
 }
 
+/**
+ * Anslår spilleminuttene i seriekampene en sesong. Arkivet fører ikke minutter, så de regnes av
+ * startoppstillingen, bytter og røde kort, med 90 minutter per kamp og uten tilleggstid. En innbytter
+ * som kom inn i det 90. minutt, får ett minutt.
+ */
+export function loadLeagueMinutes(db: DatabaseSync, personId: string, season: number, tier: number) {
+  const apps = db.prepare(
+    `SELECT a.match_id, a.role FROM core_appearances a JOIN matches m USING (match_id)
+      WHERE a.person_id = ? AND a.season = ? AND m.competition_type = 'league' AND m.competition_tier = ? AND m.status = 'played'
+      ORDER BY m.date`,
+  ).all(personId, season, tier) as { match_id: string; role: string }[];
+  const events = db.prepare(
+    `SELECT minute, event_type, person_id, player_off_person_id FROM match_events
+      WHERE match_id = ? AND team = 'aafk' AND (person_id = ? OR player_off_person_id = ?)`,
+  );
+  let minutes = 0, played = 0, goals = 0, penalties = 0;
+  let lastMatch: string | null = null;
+  for (const a of apps) {
+    const ev = events.all(a.match_id, personId, personId) as { minute: number | null; event_type: string; person_id: string | null; player_off_person_id: string | null }[];
+    const on = ev.find((e) => e.event_type === "substitution" && e.person_id === personId);
+    const off = ev.find((e) => e.event_type === "substitution" && e.player_off_person_id === personId);
+    const red = ev.find((e) => (e.event_type === "red_card" || e.event_type === "second_yellow_card") && e.person_id === personId);
+    const start = a.role === "start" ? 0 : on?.minute ?? null;
+    if (start === null) continue;
+    const end = Math.min(off?.minute ?? 90, red?.minute ?? 90);
+    minutes += Math.max(end - start, 1);
+    played++;
+    lastMatch = a.match_id;
+    for (const e of ev) {
+      if (e.person_id !== personId) continue;
+      if (e.event_type === "goal") goals++;
+      if (e.event_type === "penalty_goal") { goals++; penalties++; }
+    }
+  }
+  return { played, minutes, goals, penalties, lastMatch };
+}
+
 // ---------------------------------------------------------------------------
 // Kontrollene
 
@@ -722,6 +768,15 @@ export function runChecks(db: DatabaseSync, story: Story, playerTotals: PlayerTo
           const rank = all.filter((r) => r.xgAgainst > row.xgAgainst).length + 1;
           if (rank !== check.xgAgainstRank) fail(check, `plass ${rank} på xG mot`);
         }
+        break;
+      }
+      case "leagueMinutes": {
+        const m = loadLeagueMinutes(db, check.personId, check.season, check.tier);
+        if (m.minutes !== check.minutes) fail(check, `${m.minutes} minutter`);
+        if (check.perGoal !== undefined && Math.round(m.minutes / m.goals) !== check.perGoal) fail(check, `${Math.round(m.minutes / m.goals)} minutter per mål`);
+        const npg = m.goals - m.penalties;
+        if (check.perNonPenaltyGoal !== undefined && Math.round(m.minutes / npg) !== check.perNonPenaltyGoal) fail(check, `${Math.round(m.minutes / npg)} minutter per mål uten straffer`);
+        if (check.lastMatch !== undefined && m.lastMatch !== check.lastMatch) fail(check, `siste seriekamp ${m.lastMatch}`);
         break;
       }
       case "noLossAfter": {

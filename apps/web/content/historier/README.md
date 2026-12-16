@@ -57,7 +57,10 @@ plassen blant alle sesongene), `tierSeasons` (hvilke sesonger laget spilte på e
 og `homeAttendanceRank` (plassen et tilskuertall har blant hjemmekampene med kjent tall i et
 tidsrom, med `from` og `before`). `seasonLeagueGoals` kan få `tier` for å rangere bare sesongene på
 ett nivå, og `leagueScoringRate` kontrollerer seriemål, seriekamper, straffemål og plassen på mål per
-kamp blant alle spillersesonger på et nivå med minst `minGoals` mål.
+kamp blant alle spillersesonger på et nivå med minst `minGoals` mål. `leagueMinutes` kontrollerer
+anslåtte seriminutter (startoppstilling, bytter og røde kort, 90 minutter per kamp, uten tilleggstid),
+minutter per mål med og uten straffer, og eventuelt siste seriekamp. Teksten skal si at minuttene er
+regnet ut, ikke ført.
 
 Kampforløpet: `seasonFlow` (kamper ledet uten å vinne, poeng tapt fra ledelse, baklengsmål og poeng
 tapt eller vunnet fra og med 80. minutt, med plass blant de komplette sesongene), `goalPeriod` (mål for
