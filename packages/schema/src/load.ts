@@ -988,6 +988,15 @@ export function crossValidate(archive: Archive): LoadIssue[] {
         at(`transfers.${t.id}.clubId`, `ukjent klubb «${t.clubId}» — la feltet stå tomt når klubben ikke finnes i data/clubs/`);
       }
     }
+    for (const a of p.absences ?? []) {
+      for (const s of a.sources) {
+        if (!sourceIds.has(s.sourceId)) at(`absences.${a.id}.sources`, `ukjent historisk kilde «${s.sourceId}» — mangler data/sources/${s.sourceId}.yaml`);
+      }
+      for (const pr of a.providers) {
+        if (!providerIds.has(pr.providerId)) at(`absences.${a.id}.providers`, `ukjent kilde «${pr.providerId}» — mangler data/providers/${pr.providerId}.yaml`);
+      }
+      if (a.onset && !matchIds.has(a.onset.matchId)) at(`absences.${a.id}.onset.matchId`, `ukjent kamp «${a.onset.matchId}»`);
+    }
     for (const [index, spell] of (p.opponentSpells ?? []).entries()) {
       if (!clubIds.has(spell.clubId)) at(`opponentSpells.${index}.clubId`, `ukjent klubb «${spell.clubId}»`);
       for (const pr of spell.providers) {

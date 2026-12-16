@@ -38,7 +38,7 @@ import { getDeclaredSquads, getReportedAverageAttendance } from "@/lib/declared-
 import type { DeclaredSquad } from "@/lib/declared-squads";
 import { SourceChips, shortTitle } from "@/components/SourceChips";
 import { MatchFlow } from "@/components/MatchFlow";
-import { availabilityKnown, compareStarters, getAvailability, getSeasonMatchFlow } from "@aafkstats/query";
+import { availabilityKnown, compareRotation, getAvailability, getSeasonMatchFlow } from "@aafkstats/query";
 import { SquadAvailability } from "@/components/SquadAvailability";
 import { ShareButton } from "@/components/ShareButton";
 import { loadSeasonOverview, type CompetitionGroup, type KeyFacts, type SeasonMatchRow, type SeasonOverview } from "@/lib/season-overview";
@@ -256,7 +256,7 @@ export default async function SeasonPage({ params }: Props) {
         const all = getAvailability();
         const availability = all.get(year);
         if (!availability || !availabilityKnown(availability)) return null;
-        return <SquadAvailability data={availability} comparison={compareStarters(all, year)} />;
+        return <SquadAvailability data={availability} comparison={compareRotation(all, year)} />;
       })()}
 
       {(() => {

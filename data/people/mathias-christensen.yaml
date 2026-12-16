@@ -55,3 +55,17 @@ transfers:
         note: Mathias Christensen er klar for AaFK!
     note: "Kilden fotnoten peker på: Mathias Christensen er klar for AaFK! (Aalesunds FK, 2025-07-03)
       https://www.aafk.no/nyheter/mathias-christensen-er-klar-for-aafk"
+absences:
+  - id: karantene-tromso-2026
+    reason: suspension
+    from: '2026-08-02'
+    until: '2026-08-02'
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/kampreferat-aafk-tromso-2-6
+        retrievedAt: '2026-12-16'
+        fields:
+          - reason
+          - from
+          - until
+        note: 'Klubben 2.8.2026: sonet karantene.'

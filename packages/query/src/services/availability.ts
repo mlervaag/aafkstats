@@ -41,6 +41,9 @@ export interface AvailabilityMatch {
   opponentScore: number | null;
 }
 
+/** Årsaken en kilde oppgir for et fravær. Samme liste som `absenceReason` i skjemaet. */
+export type AbsenceReason = "injury" | "illness" | "suspension" | "international" | "other";
+
 export interface AvailabilityPlayer {
   /** Adressen under /personer/, eller null når spilleren ikke har egen side. */
   pageId: string | null;
@@ -49,6 +52,15 @@ export interface AvailabilityPlayer {
   name: string;
   /** Én tilstand per kamp i `SeasonAvailability.matches`, i samme rekkefølge. */
   cells: AvailabilityState[];
+  /**
+   * Årsaken til at spilleren ikke var i troppen, der en kilde sier den. Én per
+   * kamp, som `cells`; null der kilden ikke sier noe eller spilleren var med.
+   */
+  reasons: (AbsenceReason | null)[];
+  /** Kampene (indekser i `matches`) der en kilde sier at spilleren ble skadet. */
+  injuredIn: number[];
+  /** Tellende kamper hvert kildeført fravær forklarer, etter fraværets ID. */
+  missedByAbsence: Record<string, number>;
   starts: number;
   played: number;
   inSquad: number;
@@ -65,6 +77,15 @@ export interface SeasonAvailability {
   playersUsed: number;
   /** Ulike spillere i startelleveren. */
   distinctStarters: number;
+  /**
+   * Hvor mange av sesongens elleve mest brukte spillere som i snitt sto utenfor
+   * startelleveren, regnet bare i kamper der de var i klubben. Se `rotationOf`.
+   */
+  rotation: number;
+  /** Kamper spillere var utenfor troppen, per årsak en kilde oppgir. */
+  missedBy: Record<AbsenceReason, number>;
+  /** Skader i kamp som en kilde knytter til en av kampene. */
+  injuriesInMatch: number;
 }
 
 /**
@@ -96,6 +117,63 @@ interface MatchRow {
 }
 
 interface TransferRow { person_id: string; direction: "in" | "out"; date: string }
+
+export interface AbsenceRow {
+  person_id: string;
+  absence_id: string;
+  reason: AbsenceReason;
+  from_date: string;
+  until_date: string | null;
+  onset_match_id: string | null;
+}
+
+/**
+ * Hvilke kamper et kildeført fravær forklarer.
+ *
+ * Kilden sier sjelden nøyaktig når et fravær begynte og sluttet. Klubben melder
+ * en operasjon uka etter, eller nevner i et kampreferat at spilleren «var ute
+ * med skade». Regelen knytter derfor perioden til hullet i troppen den faller i:
+ *
+ * - Med `until` forklarer perioden bare kampene fra og med `from` til og med
+ *   `until` der spilleren ikke var i troppen. Det er det en karantene ser ut som.
+ * - Uten `until` forklarer den hullet fra `from` og fram til spilleren er
+ *   tilbake i troppen.
+ *   Ikke inn i et nytt år: der må en ny kilde si at fraværet fortsatt gjelder.
+ * - Uten `onset` forklarer den også hullet bakover fra `from`, så langt det
+ *   henger sammen. «Operert forrige uke» forklarer kampene han alt hadde mistet.
+ *   Med `onset` vet vi når det begynte, og da går den ikke lenger tilbake.
+ *
+ * Kamper spilleren var i troppen, røres aldri: der går oppstillingen foran.
+ */
+export function coveredMatches(
+  absence: Pick<AbsenceRow, "from_date" | "until_date" | "onset_match_id">,
+  dates: string[],
+  cells: AvailabilityState[],
+): number[] {
+  const from = absence.from_date.length === 4 ? `${absence.from_date}-01-01` : absence.from_date;
+  const until = absence.until_date === null ? null : absence.until_date.length === 4 ? `${absence.until_date}-12-31` : absence.until_date;
+  const start = dates.findIndex((date) => date >= from);
+  if (start === -1) return [];
+  const covered: number[] = [];
+  if (until !== null) {
+    for (let index = start; index < dates.length && dates[index]! <= until; index++) {
+      if (cells[index] === "out") covered.push(index);
+    }
+    return covered;
+  }
+  // Et fravær uten slutt forklarer ikke en ny sesong: en skade i april 2025
+  // sier ingenting om hvorfor spilleren manglet i mars året etter. Gjelder det
+  // fortsatt, må en kilde fra den sesongen si det.
+  if (dates[start]!.slice(0, 4) !== from.slice(0, 4)) return [];
+  // Kampen skaden skjedde i, telles ikke som borte: der var han med.
+  let index = start;
+  if (absence.onset_match_id !== null && cells[index] !== "out") index++;
+  for (; index < dates.length && cells[index] === "out"; index++) covered.push(index);
+  if (absence.onset_match_id === null) {
+    for (let back = start - 1; back >= 0 && cells[back] === "out"; back--) covered.unshift(back);
+  }
+  return covered;
+}
 
 /**
  * Var spilleren i klubben på datoen, etter det overgangene sier?
@@ -144,6 +222,11 @@ export function computeAvailability(db: Db): Map<number, SeasonAvailability> {
     transfers.set(row.person_id, [...(transfers.get(row.person_id) ?? []), row]);
   }
 
+  const absences = new Map<string, AbsenceRow[]>();
+  for (const row of all<AbsenceRow>(db, "SELECT person_id, absence_id, reason, from_date, until_date, onset_match_id FROM core_absences")) {
+    absences.set(row.person_id, [...(absences.get(row.person_id) ?? []), row]);
+  }
+
   const seasons = new Map<number, { matches: MatchRow[]; counting: number }>();
   for (const row of matchRows) {
     const entry = seasons.get(row.season) ?? { matches: [], counting: 0 };
@@ -170,12 +253,26 @@ export function computeAvailability(db: Db): Map<number, SeasonAvailability> {
         if (match?.appearance === "bench") return withSubs.has(row.match_id) ? "bench" : "squad";
         return atClub(moves, row.date) ? "out" : "away";
       });
+      const reasons: (AbsenceReason | null)[] = cells.map(() => null);
+      const injuredIn: number[] = [];
+      const missedByAbsence: Record<string, number> = {};
+      const dates = matches.map((row) => row.date);
+      for (const absence of player.personId ? absences.get(player.personId) ?? [] : []) {
+        const covered = coveredMatches(absence, dates, cells);
+        for (const index of covered) reasons[index] ??= absence.reason;
+        if (covered.length > 0) missedByAbsence[absence.absence_id] = covered.length;
+        const onset = absence.onset_match_id === null ? -1 : matches.findIndex((row) => row.match_id === absence.onset_match_id);
+        if (onset !== -1 && absence.reason === "injury" && !injuredIn.includes(onset)) injuredIn.push(onset);
+      }
       roster.push({
         pageId: playerPageId(player, taken),
         personId: player.personId,
         personKey: player.personKey,
         name: player.personId ? names.get(player.personId) ?? player.personKey : derivedNames.get(player.personKey) ?? player.personKey,
         cells,
+        reasons,
+        injuredIn,
+        missedByAbsence,
         starts: cells.filter((cell) => cell === "start").length,
         played: cells.filter((cell) => cell === "start" || cell === "sub").length,
         inSquad: cells.filter((cell) => cell !== "out" && cell !== "away").length,
@@ -198,43 +295,78 @@ export function computeAvailability(db: Db): Map<number, SeasonAvailability> {
       players: roster,
       playersUsed: roster.filter((player) => player.played > 0).length,
       distinctStarters: roster.filter((player) => player.starts > 0).length,
+      rotation: rotationOf(roster, matches.map((row) => ({ competitionType: row.competition_type }))),
+      missedBy: countReasons(roster),
+      injuriesInMatch: roster.reduce((total, player) => total + player.injuredIn.length, 0),
     });
   }
   return result;
 }
 
-export interface StarterComparison {
-  /** Ulike startspillere denne sesongen. */
-  value: number;
-  /** Sesonger med kjent lag som brukte like mange eller flere, utenom denne. */
-  atLeast: number[];
-  /** Sesonger med kjent lag som sammenlignes, denne medregnet. */
-  of: number;
-  /** Første sesong med kjent lag. */
-  firstSeason: number;
-  /** Den siste sesongen før denne med like mange eller flere, eller null. */
-  since: number | null;
+/**
+ * Hvor mye startelleveren skiftet, målt på en måte som kan sammenlignes over tid.
+ *
+ * De elleve spillerne med flest seriestarter er sesongens «lag». For hver
+ * seriekamp telles hvor mange av dem som ikke startet, og snittet over
+ * sesongen er tallet. Kamper der spilleren ikke var i klubben ennå eller ikke
+ * lenger, telles ikke: et sommerkjøp manglet ikke i mars.
+ *
+ * Hvorfor ikke «ulike startspillere»: det tallet vokser med hver overgang, og
+ * sier mer om overgangsvinduet enn om hvem som var tilgjengelig. Og hvorfor
+ * ikke «utenfor troppen»: benkene har vokst fra to til ni plasser siden 1982,
+ * så den samme spilleren var oftere utenfor troppen før. Startelleveren har
+ * alltid vært elleve. Tallet måler likevel rotasjon, ikke bare fravær: en
+ * spiller som ble benket, teller like mye som en som var skadet.
+ */
+export function rotationOf(
+  players: Pick<AvailabilityPlayer, "cells">[],
+  matches: Pick<AvailabilityMatch, "competitionType">[],
+): number {
+  // Bare seriekamper: i cupen roterer de fleste lag med vilje, og antallet
+  // cupkamper varierer med hvor langt laget kom.
+  const league = matches.flatMap((match, index) => (match.competitionType === "league" ? [index] : []));
+  if (league.length === 0) return 0;
+  const starts = (player: Pick<AvailabilityPlayer, "cells">) => league.filter((index) => player.cells[index] === "start").length;
+  const core = [...players].sort((a, b) => starts(b) - starts(a)).slice(0, 11);
+  let missing = 0;
+  for (const index of league) {
+    for (const player of core) {
+      const cell = player.cells[index];
+      if (cell !== "start" && cell !== "away") missing++;
+    }
+  }
+  return missing / league.length;
 }
 
-/**
- * Hvordan sesongens tall på ulike startspillere står seg mot de andre.
- *
- * Tallet avhenger av hvor mange kamper som ble spilt, og serien har hatt 18 til
- * 34 kamper. Sammenligningen er likevel nyttig: det er dette leserne spør om
- * i et år der «alle var skadet», og antallet kamper står ved siden av.
- */
-export function compareStarters(all: Map<number, SeasonAvailability>, season: number): StarterComparison | null {
+function countReasons(players: AvailabilityPlayer[]): Record<AbsenceReason, number> {
+  const counts: Record<AbsenceReason, number> = { injury: 0, illness: 0, suspension: 0, international: 0, other: 0 };
+  for (const player of players) for (const reason of player.reasons) if (reason) counts[reason]++;
+  return counts;
+}
+
+export interface RotationComparison {
+  value: number;
+  /** Sesonger med kjent lag og høyere tall, høyest først. */
+  higher: { season: number; value: number }[];
+  of: number;
+  firstSeason: number;
+}
+
+/** Sesongens rotasjon mot de andre sesongene med kjent lag. Avrundet til én desimal før sammenligning. */
+export function compareRotation(all: Map<number, SeasonAvailability>, season: number): RotationComparison | null {
   const known = [...all.values()].filter(availabilityKnown).sort((a, b) => a.season - b.season);
   const current = known.find((entry) => entry.season === season);
   if (!current || known.length < 5) return null;
-  const others = known.filter((entry) => entry.season !== season && entry.distinctStarters >= current.distinctStarters);
-  const before = others.filter((entry) => entry.season < season);
+  const round = (value: number) => Math.round(value * 10) / 10;
+  const value = round(current.rotation);
   return {
-    value: current.distinctStarters,
-    atLeast: others.map((entry) => entry.season),
+    value,
+    higher: known
+      .filter((entry) => entry.season !== season && round(entry.rotation) > value)
+      .map((entry) => ({ season: entry.season, value: round(entry.rotation) }))
+      .sort((a, b) => b.value - a.value),
     of: known.length,
     firstSeason: known[0]!.season,
-    since: before.at(-1)?.season ?? null,
   };
 }
 

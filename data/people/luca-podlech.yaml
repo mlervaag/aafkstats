@@ -54,3 +54,34 @@ transfers:
         note: Henter Luca Podlech på lån fra Schalke 04
     note: "Kilden fotnoten peker på: Henter Luca Podlech på lån fra Schalke 04 (Aalesunds FK,
       2026-07-14) https://www.aafk.no/nyheter/henter-luca-podlech-pa-lan-fra-schalke-04"
+absences:
+  - id: skade-sandefjord-2026
+    reason: injury
+    from: '2026-10-31'
+    onset:
+      matchId: 2026-10-31-aalesunds-fk-sandefjord
+      minute: 56
+    injury:
+      bodyPart: neck
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/hentet-opp-0-2-for-pause-tapte-3-4-mot-sandefjord
+        retrievedAt: '2026-12-16'
+        fields:
+          - reason
+          - from
+          - onset
+        note: 'Klubben 31.10.2026: fikk en smell og måtte gå av.'
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/reed-scoret-to-lillestrom-avgjorde-like-for-slutt
+        retrievedAt: '2026-12-16'
+        fields:
+          - from
+        note: 'Klubben 8.11.2026: ikke klar etter smellen mot Sandefjord.'
+      - providerId: fotmob
+        url: https://www.fotmob.com/matches/aalesund-vs-rosenborg/2caf6d#5105055
+        retrievedAt: '2026-12-16'
+        fields:
+          - injury
+        note: Nakkeskade, oppført som usikker før kampen mot Rosenborg 22.11.
+    note: Minuttet er byttet der han gikk av.

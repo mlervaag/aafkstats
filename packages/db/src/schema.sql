@@ -274,6 +274,28 @@ CREATE TABLE core_transfers (
 
 CREATE INDEX idx_transfers_season ON core_transfers(season);
 
+-- Skader og annet fravær slik en kilde har offentliggjort dem. «Kamper borte»
+-- lagres ikke: det regnes fra oppstillingene, så tallet følger kamplista.
+CREATE TABLE core_absences (
+  person_id        TEXT NOT NULL REFERENCES core_people(id),
+  absence_id       TEXT NOT NULL,
+  reason           TEXT NOT NULL CHECK (reason IN ('injury','illness','suspension','international','other')),
+  from_date        TEXT NOT NULL,
+  until_date       TEXT,
+  expected_return  TEXT,
+  doubtful         INTEGER NOT NULL DEFAULT 0,
+  -- Ingen fremmednøkkel: personene bygges før kampene. Valideringen sjekker kampen.
+  onset_match_id   TEXT,
+  onset_minute     INTEGER,
+  body_part        TEXT,
+  injury_kind      TEXT,
+  surgery          INTEGER,
+  sources          TEXT NOT NULL,
+  providers        TEXT NOT NULL DEFAULT '[]',
+  note             TEXT,
+  PRIMARY KEY (person_id, absence_id)
+);
+
 -- Perioder en AaFK-spiller var i en annen klubb, bekreftet av en kilde. Navnet i
 -- den klubbens oppstilling mot AaFK i disse sesongene er da personen. Uten en
 -- slik periode kobles motstandernes navn aldri til personer.
@@ -1143,6 +1165,30 @@ ORDER BY m.match_date, m.id;
 -- Dekningen er ujevn: et år uten rader betyr at ingen kilde er ført inn ennå,
 -- ikke at ingen skiftet klubb. Og en overgang er ikke bevis for en kampsesong —
 -- en spiller kan være hentet og aldri ha spilt.
+-- Fravær med navnet på personen. Personlige grunner står som 'other' uten at
+-- viewet sier mer, og sykdom uten diagnose: det er hele poenget med feltene.
+CREATE VIEW absences AS
+SELECT
+  a.person_id,
+  p.name,
+  a.absence_id,
+  a.reason,
+  a.from_date,
+  a.until_date,
+  a.expected_return,
+  a.doubtful,
+  a.onset_match_id,
+  a.onset_minute,
+  a.body_part,
+  a.injury_kind,
+  a.surgery,
+  a.sources,
+  a.providers,
+  '/personer/' || p.id AS url
+FROM core_absences a
+JOIN core_people p ON p.id = a.person_id
+ORDER BY a.from_date, p.name;
+
 CREATE VIEW transfers AS
 SELECT
   t.person_id,

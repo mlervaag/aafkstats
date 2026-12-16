@@ -72,3 +72,12 @@
   .name { max-width: 6.8rem; padding-left: 0.5rem; padding-right: 0.4rem; }
   .cell { width: 0.75rem; height: 0.75rem; }
 }
+
+/* Årsaker en kilde oppgir. Skade i resultatfargen for tap, karantene i
+   aksenten, sykdom og annet dempet. Fylt rute: spilleren var borte, og vi vet hvorfor. */
+.injury { background: var(--loss); }
+.illness { background: color-mix(in srgb, var(--draw) 70%, var(--surface)); }
+.suspension { background: var(--accent); }
+.otherReason { background: color-mix(in srgb, var(--draw) 40%, var(--surface)); }
+/* Skadet i kampen: kampruta beholder fargen, med en rød kant nederst. */
+.hurt { box-shadow: none; border-bottom: 3px solid var(--loss); }

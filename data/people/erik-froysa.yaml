@@ -71,3 +71,26 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Erik Frøysa er tilbake! (Raufoss IL, 2026-03-31)
       https://www.raufossfotball.no/nyheter/erik-froysa-er-tilbake"
+absences:
+  - id: skade-start-2024
+    reason: injury
+    from: '2024-04-06'
+    expectedReturn: klar til 2025-sesongen
+    onset:
+      matchId: 2024-04-06-start-aalesunds-fk
+      minute: 13
+    injury:
+      bodyPart: knee
+      kind: ligament
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/froysa-ferdig-for-sesongen
+        retrievedAt: '2026-12-16'
+        fields:
+          - reason
+          - from
+          - onset
+          - injury
+          - expectedReturn
+        note: 'Klubben 9.4.2024: røket fremre korsbånd tidlig i kampen mot Start, ute resten av sesongen.'
+    note: Minuttet er byttet der han gikk av.

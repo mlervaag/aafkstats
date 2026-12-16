@@ -18,3 +18,15 @@ providers:
 sources: []
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
+absences:
+  - id: skade-oktober-2026
+    reason: injury
+    from: '2026-10-25'
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/kjempet-med-ti-mann-tapte-pa-overtid
+        retrievedAt: '2026-12-16'
+        fields:
+          - reason
+          - from
+        note: 'Klubben 25.10.2026: ute med skade mot Sarpsborg 08.'

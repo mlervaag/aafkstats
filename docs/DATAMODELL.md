@@ -1262,6 +1262,24 @@ alt annet hull er «ikke i troppen», fordi oppstillingen ikke sier om spilleren
 syk, suspendert eller vraket. Ingenting lagres: tilstandene regnes ut ved bygging av siden.
 Sesongsiden viser stripa når minst 8 kamper og 60 % av de tellende kampene har oppstilling.
 
+### Skader og annet fravær
+
+`absences` på personfila fører skader, sykdom, karantener, landslagsuttak og annet fravær
+slik klubben eller pressen har offentliggjort dem. Hver periode har `reason`, `from`, eventuelt
+`until`, kildens anslag (`expectedReturn`), kampen skaden skjedde i (`onset`) og en grov
+skadetype (`injury.bodyPart`, `injury.kind`, `injury.surgery`), alltid med minst én kilde.
+Feltene går aldri lenger enn kilden: ingen diagnose kilden ikke har gitt, og grunnen bak
+`other` vises ikke. Byggesteget legger periodene i `core_absences` og viewet `absences`.
+
+Antall kamper borte lagres ikke. `coveredMatches()` i `availability.ts` knytter perioden til
+hullet i troppen den faller i: med `until` bare kampene i perioden, uten `until` fram til
+spilleren er tilbake i troppen, og uten `onset` også bakover så langt hullet henger sammen.
+Et åpent fravær forklarer aldri et nytt år. Kamper spilleren var i troppen, røres ikke.
+
+`rotation` på sesongen er hvor mange av de elleve med flest seriestarter som i snitt sto
+utenfor startelleveren, regnet bare i kamper der de var i klubben. Det er målet sesongene
+sammenlignes på, fordi startelleveren alltid har vært elleve mens benkene har vokst.
+
 ### Treneren i hver kamp
 
 `match_coaches` har én rad per spilt kamp: hvem som var hovedtrener, og hvor arkivet vet det

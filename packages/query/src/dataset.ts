@@ -515,6 +515,37 @@ export const views: ViewDoc[] = [
     ],
   },
   {
+    name: "absences",
+    summary:
+      "Én rad per skade eller annet fravær som klubben eller pressen har offentliggjort, med kilde. " +
+      "Bruk denne på spørsmål om hvem som var skadet eller suspendert, og når.",
+    caveats: [
+      "Dekningen er ujevn og starter i praksis i 2025. Et år uten rader betyr at ingen kilde er ført inn ennå, ikke at ingen var skadet.",
+      "Antall kamper borte står ikke her. Det regnes fra oppstillingene i squad og matches: kampene fra from_date der spilleren ikke var i troppen.",
+      "until_date er NULL når kilden ikke sa når fraværet tok slutt.",
+      "Skadetype står bare så detaljert som kilden oppga den. Ikke gjett diagnose, og ikke ranger enkeltspillere etter skader.",
+      "reason 'other' dekker personlige grunner. Ikke spekuler i hva de var.",
+    ],
+    columns: [
+      { name: "person_id", type: "text", description: "Personens stabile ID." },
+      { name: "name", type: "text", description: "Navnet slik arkivet viser det." },
+      { name: "absence_id", type: "text", description: "Fraværets ID i personfila." },
+      { name: "reason", type: "text", description: "'injury', 'illness', 'suspension', 'international' eller 'other'." },
+      { name: "from_date", type: "text", description: "Første dag, ÅÅÅÅ-MM-DD eller ÅÅÅÅ." },
+      { name: "until_date", type: "text", description: "Siste dag kilden oppgir. NULL når kilden ikke sier det." },
+      { name: "expected_return", type: "text", description: "Kildens anslag med kildens ord, for eksempel «rundt fire uker». NULL ellers." },
+      { name: "doubtful", type: "integer", description: "1 når kilden kalte spilleren usikker før kamp, ikke ute." },
+      { name: "onset_match_id", type: "text", description: "Kampen skaden skjedde i, når kilden sier det. NULL ellers." },
+      { name: "onset_minute", type: "integer", description: "Minuttet, når kjent." },
+      { name: "body_part", type: "text", description: "'head', 'neck', 'shoulder', 'back', 'groin', 'hip', 'thigh', 'knee', 'calf', 'ankle', 'foot' eller 'other'. NULL når kilden ikke sier det." },
+      { name: "injury_kind", type: "text", description: "'muscle', 'ligament', 'fracture', 'concussion' eller 'other'. NULL når kilden ikke sier det." },
+      { name: "surgery", type: "integer", description: "1 operert, 0 ikke operert, NULL ukjent." },
+      { name: "sources", type: "JSON", description: "Historisk publikasjon, side og dokumenterte felt." },
+      { name: "providers", type: "JSON", description: "Nettmelding: leverandør, adresse og hentetid." },
+      { name: "url", type: "text", description: "Lenke til personsiden." },
+    ],
+  },
+  {
     name: "declared_squads",
     summary:
       "Stallister slik en samtidig publikasjon oppgir dem, f.eks. «AaFKs spillerstall pr. 1. april 2006» i NFFs adressebok. " +

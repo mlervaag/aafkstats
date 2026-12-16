@@ -181,6 +181,102 @@ export function transferSeason(entry: Pick<Transfer, "date" | "season">): number
 }
 
 /**
+ * Hvorfor spilleren var borte. En fast liste, fordi tallene bare betyr noe når
+ * hver periode har én årsak.
+ *
+ * - `injury`: skade, også en skade i kamp som ikke ga fravær etterpå.
+ * - `illness`: sykdom. Vises bare som «syk», aldri med diagnose.
+ * - `suspension`: karantene etter kort eller dom.
+ * - `international`: landslagsuttak mens laget spilte.
+ * - `other`: alt annet kilden oppgir, også personlige grunner. Grunnen vises
+ *   ikke på siden, selv når kilden sier den.
+ */
+export const absenceReason = z.enum(["injury", "illness", "suspension", "international", "other"]);
+
+export type AbsenceReason = z.infer<typeof absenceReason>;
+
+/** Kroppsdelen, så grovt kilden sier den. «Låret» er `thigh`, «muskelskade» alene ingen. */
+export const injuryBodyPart = z.enum(["head", "neck", "shoulder", "back", "groin", "hip", "thigh", "knee", "calf", "ankle", "foot", "other"]);
+
+/** Hva slags skade, så grovt kilden sier den. Ingen diagnose kilden ikke har gitt. */
+export const injuryKind = z.enum(["muscle", "ligament", "fracture", "concussion", "other"]);
+
+/**
+ * En periode spilleren var borte, eller en skade i kamp, slik en kilde har
+ * offentliggjort den.
+ *
+ * ## Hvorfor den står på personfila
+ *
+ * Av samme grunn som overgangene: et fravær uten en person er ingenting, og
+ * kampfilene skal ikke få nye felt etter at de er bevart (historikkvernet).
+ * Kampen perioden begynte i, står i `onset`.
+ *
+ * ## Hva den ikke inneholder
+ *
+ * «Kamper borte». Det regnes av arkivet fra oppstillingene: kampene mellom
+ * `from` og første kamp spilleren er tilbake i troppen. Et tall ført for hånd
+ * ville sluttet å stemme med kamplista den dagen en oppstilling ble rettet.
+ *
+ * ## Hva som er forsvarlig
+ *
+ * Skader er helseopplysninger. Bare det klubben eller pressen selv har
+ * offentliggjort føres, aldri mer detalj enn kilden har, og aldri rykter.
+ * Kravet om minst én kilde håndheves her.
+ */
+export const absence = z
+  .object({
+    /** Stabil innenfor personfila: `skade-molde-2026`. */
+    id: slug,
+    reason: absenceReason,
+    /** Første dag, slik kilden oppgir den. Bare året når kilden bare sier året. */
+    from: historicalDate,
+    /**
+     * Siste dag kilden oppgir. Null når kilden ikke sier når det tok slutt;
+     * da avslutter første kamp spilleren er tilbake i troppen perioden.
+     */
+    until: historicalDate.nullable().default(null),
+    /** Det kilden anslo, med kildens ord: «midten av desember», «rundt fire uker». */
+    expectedReturn: z.string().min(1).optional(),
+    /** Kilden kalte spilleren usikker før kampen, ikke ute. */
+    doubtful: z.literal(true).optional(),
+    /** Kampen skaden skjedde i, når kilden knytter den til en kamp. */
+    onset: z
+      .object({
+        matchId: slug,
+        /** Minuttet, fra kilden eller fra byttet der spilleren gikk av. */
+        minute: z.number().int().min(1).max(130).optional(),
+      })
+      .strict()
+      .optional(),
+    /** Bare for `injury`, og bare det kilden sier. */
+    injury: z
+      .object({
+        bodyPart: injuryBodyPart.optional(),
+        kind: injuryKind.optional(),
+        surgery: z.boolean().optional(),
+      })
+      .strict()
+      .optional(),
+    sources: z.array(sourceRef).default([]),
+    providers: z.array(providerRef).default([]),
+    note: z.string().optional(),
+  })
+  .strict()
+  .refine((value) => value.sources.length > 0 || value.providers.length > 0, {
+    message: "et fravær må ha minst én kilde — enten en publikasjon eller en leverandør",
+  })
+  .refine((value) => value.until === null || value.until.length < 10 || value.from.length < 10 || value.until >= value.from, {
+    message: "until kan ikke være før from",
+    path: ["until"],
+  })
+  .refine((value) => value.injury === undefined || value.reason === "injury", {
+    message: "injury brukes bare når reason er injury",
+    path: ["injury"],
+  });
+
+export type Absence = z.infer<typeof absence>;
+
+/**
  * En periode personen spilte for en annen klubb, slik at navnet i den klubbens
  * lagoppstillinger mot AaFK kan knyttes til personen.
  *
@@ -430,6 +526,11 @@ export const person = z
      * overgang er en sterkere grunn til en fil enn et draktnummer er.
      */
     transfers: z.array(transfer).default([]),
+    /**
+     * Skader og annet fravær som en kilde har offentliggjort; se `absence`.
+     * Et hull i troppen uten kilde føres ikke: det regnes ut av oppstillingene.
+     */
+    absences: z.array(absence).optional(),
     /** Perioder i andre klubber, for kampene personen spilte mot AaFK; se `opponentSpell`. */
     opponentSpells: z.array(opponentSpell).optional(),
     /** Kildens egne summer for personen; se `personReportedTotal`. */
@@ -529,6 +630,14 @@ export const person = z
           message: `${field} krever en kilde eller leverandør med feltet i fields`,
         });
       }
+    }
+
+    const absenceIds = new Set<string>();
+    for (const entry of value.absences ?? []) {
+      if (absenceIds.has(entry.id)) {
+        ctx.addIssue({ code: z.ZodIssueCode.custom, path: ["absences", entry.id], message: `to fravær har ID-en «${entry.id}»` });
+      }
+      absenceIds.add(entry.id);
     }
 
     const transferIds = new Set<string>();

@@ -22,7 +22,7 @@ miljøavhengige og behandles ikke som arkivfakta.
 tabellene heter `core_*` og er interne, mens viewene uten prefiks er den offentlige
 kontrakten: `matches`, `match_events`, `match_conflicts`, `match_stats`, `venues`, `seasons`,
 `season_coverage`, `opponents`, `standings`, `standings_progression`, `squad`, `player_matches`, `goalscorers`, `shootout_kicks`, `coach_spells`,
-`declared_coach_spells`, `match_coaches`, `transfers`, `person_reported_totals`, `declared_squads`, `people`, `person_roles`, `person_conflicts`, `organizations`,
+`declared_coach_spells`, `match_coaches`, `transfers`, `absences`, `person_reported_totals`, `declared_squads`, `people`, `person_roles`, `person_conflicts`, `organizations`,
 `organization_snapshots`, `providers`, `sources`, `historical_observations`,
 `verification_cases`, `contributions`, `publication_extractions`, `source_pages`, `fact_candidates`,
 `source_results`, `result_groups`, `resolved_roles`, `resolved_lineups` og FTS-tabellen `reports`.

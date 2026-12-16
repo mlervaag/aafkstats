@@ -28,3 +28,16 @@ transfers:
 providers: []
 sources: []
 conflicts: []
+absences:
+  - id: syk-2026
+    reason: illness
+    from: '2026-11-23'
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/sykdomsoppdatering-stefano-vecchia
+        retrievedAt: '2026-12-16'
+        fields:
+          - reason
+          - from
+        note: 'Klubben 23.11.2026: har ikke trent på to uker og mister resten av sesongen.'
+    note: Kilden daterer ikke starten nærmere. Diagnosen gjengis ikke.

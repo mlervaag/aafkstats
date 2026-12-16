@@ -48,3 +48,24 @@ transfers:
         note: Mathias Kristensen klar for AaFK!
     note: "Kilden fotnoten peker på: Mathias Kristensen klar for AaFK! (Aalesunds FK, 2025-01-03)
       https://www.aafk.no/nyheter/mathias-kristensen-er-klar-for-aafk"
+absences:
+  - id: skade-mjondalen-2025
+    reason: injury
+    from: '2025-04-21'
+    onset:
+      matchId: 2025-04-21-aalesunds-fk-mjondalen
+      minute: 82
+    injury:
+      bodyPart: knee
+      kind: other
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/oppdatering-pa-skaden-til-kristensen
+        retrievedAt: '2026-12-16'
+        fields:
+          - reason
+          - from
+          - onset
+          - injury
+        note: 'Klubben 23.4.2025: vridd kne mot Mjøndalen, meniskskade, skal opereres.'
+    note: Meniskskade. Minuttet er byttet der han gikk av.
