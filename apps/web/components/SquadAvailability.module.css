@@ -55,15 +55,25 @@
 
 .cell { display: block; width: 0.8rem; height: 0.8rem; border-radius: 2px; }
 
+/* Startet, kom inn og benken skal skilles på lyshet, ikke bare farge. I mørk
+   modus er aksenten lys og flaten mørk, så blandingene må snus for at «kom
+   inn» skal ligge midt mellom og benken lavest. */
+.legend, .grid { --sub-mix: 38%; --bench-mix: 30%; }
+@media (prefers-color-scheme: dark) {
+  .legend, .grid { --sub-mix: 62%; --bench-mix: 22%; }
+}
+:global(:root[data-theme="light"]) .legend, :global(:root[data-theme="light"]) .grid { --sub-mix: 38%; --bench-mix: 30%; }
+:global(:root[data-theme="dark"]) .legend, :global(:root[data-theme="dark"]) .grid { --sub-mix: 62%; --bench-mix: 22%; }
+
 .start { background: var(--accent-2); }
-.sub { background: color-mix(in srgb, var(--accent-2) 55%, var(--surface)); }
-.bench { background: var(--border); }
+.sub { background: color-mix(in srgb, var(--accent-2) var(--sub-mix), var(--surface)); }
+.bench { background: color-mix(in srgb, var(--muted) var(--bench-mix), var(--surface)); }
 /* Benken når kilden ikke skiller brukt fra ubrukt: grå, men stripet. */
-.squad { background: repeating-linear-gradient(135deg, var(--border) 0 2px, transparent 2px 4px); outline: 1px solid var(--border); outline-offset: -1px; }
-.out { background: transparent; outline: 1px solid var(--border); outline-offset: -1px; }
+.squad { background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--muted) 40%, var(--surface)) 0 2px, transparent 2px 4px); outline: 1px solid color-mix(in srgb, var(--muted) 40%, var(--surface)); outline-offset: -1px; }
+.out { background: transparent; outline: 1px solid color-mix(in srgb, var(--muted) 40%, var(--surface)); outline-offset: -1px; }
 /* Ikke i klubben: en strek i stedet for en rute, så perioden leses som en
    linje utenfor laget og ikke som kamper han manglet. */
-.legend i.away, .grid .away { height: 2px; background: var(--border); border-radius: 0; }
+.legend i.away, .grid .away { height: 2px; background: color-mix(in srgb, var(--muted) 35%, var(--surface)); border-radius: 0; }
 .legend i.away { align-self: center; }
 .grid .away { margin: 0.3rem 0; }
 
@@ -73,12 +83,16 @@
   .cell { width: 0.75rem; height: 0.75rem; }
 }
 
-/* Årsaken en kilde oppgir: én dempet fylt rute, uansett årsak. Hvilken årsak
-   står i hjelpeteksten og på spillersiden. Skade får ikke egen signalfarge,
-   fordi kildene er for få og for ujevne til å bære den vekten. */
-.reason { background: color-mix(in srgb, var(--muted) 45%, var(--surface)); }
-/* Skadet i kampen: kampruta beholder fargen, med en dempet strek under. */
-.hurt { border-bottom: 2px solid var(--muted); }
+/* Årsaken en kilde oppgir: tom rute (ikke i troppen) med en prikk i, uansett
+   årsak. Hvilken årsak står i hjelpeteksten og på spillersiden. Skade får
+   ikke egen signalfarge, fordi kildene er for få og ujevne til å bære den. */
+.reason {
+  background: radial-gradient(circle, var(--muted) 0 26%, transparent 30%);
+  outline: 1px solid color-mix(in srgb, var(--muted) 40%, var(--surface));
+  outline-offset: -1px;
+}
+/* Skadet i kampen: kampruta beholder fargen, med en tynn strek under. */
+.hurt { border-bottom: 2px solid var(--text); }
 
 /* Overgang eller lån midt i sesongen: en loddrett strek i aksentfargen foran
    den første kampen etter, så «ikke i klubben» leses som en overgang og ikke
