@@ -1,14 +1,14 @@
-id: 1920-06-20-aalesunds-fk-freidig
+id: 1920-06-20-freidig-aalesunds-fk
 date: 1920-06-20
 status: played
 competition: { id: treningskamp, season: 1920, stage: friendly }
-home: { clubId: aalesunds-fk, score: 2 }
-away: { clubId: freidig, score: 3 }
+home: { clubId: freidig, score: 3 }
+away: { clubId: aalesunds-fk, score: 2 }
 sources:
   - sourceId: nff-arbok-1920
     page: "99"
     fields: [date, competition, home.clubId, away.clubId, home.score, away.score]
-    note: Resultatkolonnen «3–2 Freidigs favør» er normalisert til AaFK 2–3 Freidig.
+    note: Resultatkolonnen «3–2 Freidigs favør». Årboka sier ikke hvor kampen ble spilt.
 confidence: confirmed
 manual: [date, competition, home.clubId, away.clubId, home.score, away.score]
 externalReports:
@@ -20,5 +20,7 @@ providers:
     url: https://www.nb.no/items/6ed2f236bb797497ed0b10740600eeb9?page=3
     retrievedAt: 2026-12-16
     fields:
+      - home.clubId
+      - away.clubId
       - externalReports
-    note: "Avskrevet fra faksimile av Søndmørsposten 1920-06-21, side 4. Notisen sier at AaFK «var igaar i Trondhjem» og tapte 2—3; hjemmebanen er ikke endret her. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
+    note: "Avskrevet fra faksimile av Søndmørsposten 1920-06-21, side 4. Notisen sier at AaFK «var igaar i Trondhjem» og tapte 2—3; derfor står Freidig som hjemmelag. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."

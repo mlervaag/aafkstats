@@ -1234,4 +1234,41 @@ describe("Cross-Layer Harvest Audit Engine", () => {
     ctx.headMatches.set("1923-06-21-aalesunds-fk-rollon", match("1923-06-21-aalesunds-fk-rollon", "1923-06-21"));
     expect(auditHarvestBatch(ctx).issues.some((i) => i.message.includes(message))).toBe(true);
   });
+
+  it("lar et kampfunn følge kampen når hjemmelaget rettes og lagene bytter side", () => {
+    const match = (id: string, home: string, away: string) =>
+      ({
+        id,
+        date: "1935-08-18",
+        status: "played",
+        competition: { id: "nm", season: 1935, stage: "regular_season" },
+        home: { clubId: home, score: 3 },
+        away: { clubId: away, score: 3 },
+        sources: [{ sourceId: "nff-arbok-1935", fields: ["home.score", "away.score"] }],
+        providers: [],
+        conflicts: [],
+      }) as unknown as Match;
+    const finding = (target: string): HarvestBatchManifest["findings"][number] =>
+      ({
+        id: "res-001",
+        source: { sourceId: "nff-arbok-1935", page: "111" },
+        type: "match_result",
+        claim: { text: "Resultatet." },
+        disposition: "canonical_enriched",
+        targets: [{ entity: "match", id: target }],
+        status: "normalized",
+      }) as HarvestBatchManifest["findings"][number];
+    const head = { ...completeManifestWithFindings([finding("1935-08-18-brage-aalesunds-fk")]), status: "normalized" } as HarvestBatchManifest;
+
+    const ctx = createMinimalContext(head);
+    ctx.baseMatches.set("1935-08-18-aalesunds-fk-brage", match("1935-08-18-aalesunds-fk-brage", "aalesunds-fk", "brage"));
+    ctx.headMatches.set("1935-08-18-brage-aalesunds-fk", match("1935-08-18-brage-aalesunds-fk", "brage", "aalesunds-fk"));
+    const message = "finnes ikke i BASE (bruk «canonical_created»)";
+
+    expect(auditHarvestBatch(ctx).issues.some((i) => i.message.includes(message))).toBe(false);
+
+    // Mot et annet lag er det ikke samme kamp.
+    ctx.baseMatches.set("1935-08-18-aalesunds-fk-brage", match("1935-08-18-aalesunds-fk-brage", "aalesunds-fk", "rollon"));
+    expect(auditHarvestBatch(ctx).issues.some((i) => i.message.includes(message))).toBe(true);
+  });
 });

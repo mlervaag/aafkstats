@@ -1,0 +1,117 @@
+id: 1920-08-04-rollon-aalesunds-fk
+date: 1920-08-04
+dateConfidence: exact
+status: played
+competition:
+  id: sondmore-kreds-klasse-a
+  season: 1920
+  stage: regular_season
+home:
+  clubId: rollon
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 1
+venueId: norvebana
+attendance: 300
+referee: Mr. Burges
+sources:
+  - sourceId: nff-arbok-1920
+    page: "100"
+    fields:
+      - date
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - referee
+  - sourceId: sunnmorsposten-19200803-85086d15d7792fbcb14a9ebca196a689
+    page: "4"
+    fields:
+      - externalReports
+    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
+confidence: confirmed
+conflicts:
+  - field: date
+    values:
+      - value: 1920-08-02
+        providerId: nasjonalbiblioteket
+        note: NFF-årboka 1920 s. 100.
+      - value: 1920-08-04
+        providerId: nasjonalbiblioteket
+        note: 'Søndmørsposten 5.8.1920 s. 2, lest i faksimile: «igaar kveld kl. 8», 3—0 til AaFK (1—0).'
+    resolved: true
+    chosen: 1920-08-04
+    chosenProviderId: nasjonalbiblioteket
+    decision: source_priority
+    decidedAt: 2026-12-16
+    reason: Samtidig avisreferat går foran senere oversikter når de er uenige (Magnus, 14.12.2026). Søndmørsposten dagen etter har onsdag 4. august og 3–0 til AaFK, mens NFF-årboka 1920 har 2. august og 4–1.
+    locked: true
+  - field: home.score
+    values:
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: NFF-årboka 1920 s. 100.
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: 'Søndmørsposten 5.8.1920 s. 2, lest i faksimile: «igaar kveld kl. 8», 3—0 til AaFK (1—0).'
+    resolved: true
+    chosen: 0
+    chosenProviderId: nasjonalbiblioteket
+    decision: source_priority
+    decidedAt: 2026-12-16
+    reason: Samtidig avisreferat går foran senere oversikter når de er uenige (Magnus, 14.12.2026). Søndmørsposten dagen etter har onsdag 4. august og 3–0 til AaFK, mens NFF-årboka 1920 har 2. august og 4–1.
+    locked: true
+  - field: away.score
+    values:
+      - value: 4
+        providerId: nasjonalbiblioteket
+        note: NFF-årboka 1920 s. 100.
+      - value: 3
+        providerId: nasjonalbiblioteket
+        note: 'Søndmørsposten 5.8.1920 s. 2, lest i faksimile: «igaar kveld kl. 8», 3—0 til AaFK (1—0).'
+    resolved: true
+    chosen: 3
+    chosenProviderId: nasjonalbiblioteket
+    decision: source_priority
+    decidedAt: 2026-12-16
+    reason: Samtidig avisreferat går foran senere oversikter når de er uenige (Magnus, 14.12.2026). Søndmørsposten dagen etter har onsdag 4. august og 3–0 til AaFK, mens NFF-årboka 1920 har 2. august og 4–1.
+    locked: true
+manual:
+  - date
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - venueId
+  - referee
+externalReports:
+  - publisher: Søndmørsposten
+    url: https://www.nb.no/items/85086d15d7792fbcb14a9ebca196a689?page=3
+    date: 1920-08-03
+  - publisher: Søndmørsposten
+    url: https://www.nb.no/items/0775f535f56effee7dbd311288e440cd?page=1
+    date: 1920-08-05
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/85086d15d7792fbcb14a9ebca196a689?page=3
+    retrievedAt: 2026-08-23
+    fields:
+      - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0775f535f56effee7dbd311288e440cd?page=1
+    retrievedAt: 2026-12-16
+    fields:
+      - date
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - attendance
+      - externalReports
+    note: "Avskrevet fra faksimile av Søndmørsposten 1920-08-05, side 2. Tilskuertallet er avisas «ca. 300». Avisa sier kampen ble spilt «igaar kveld kl. 8», onsdag 4. august, og at AaFK vant 3—0 (1—0 ved pause). NFF-årboka har 2. august og 4—1. Avisa 3. august har bare forhåndsomtalen. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
