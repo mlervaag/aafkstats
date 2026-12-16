@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useDeferredValue, useEffect, useId, useMemo, useState } from "react";
 import type { PlayerRow, TimelineSeason } from "@/lib/player-register";
 import styles from "./PlayerExplorer.module.css";
+import { trackFilterOnce, useEmptySearchTracking } from "@/lib/analytics";
 
 export type ExplorerSeason = TimelineSeason;
 
@@ -45,6 +46,7 @@ export function PlayerFinder({ rows }: { rows: PlayerRow[] }) {
       .filter((_, index) => words.every((word) => keys[index]!.split(/[\s-]+/).some((part) => part.startsWith(word))))
       .slice(0, 12);
   }, [deferred, keys, rows]);
+  useEmptySearchTracking("players", deferred, deferred.trim() !== "" && hits.length === 0);
 
   return (
     <div className={styles.finder}>
@@ -127,6 +129,7 @@ export function PlayerDecades({
   }, [seasons]);
 
   const choose = (value: number): void => {
+    if (value !== decade) trackFilterOnce("players", "decade");
     setDecade(value);
     setExpanded(false);
     const url = new URL(window.location.href);

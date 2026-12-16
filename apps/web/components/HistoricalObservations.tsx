@@ -1,5 +1,6 @@
 import { OpenTargetDetails } from "./OpenTargetDetails";
 import { SourceChips } from "./SourceChips";
+import { trackDetails } from "@/lib/analytics-attrs";
 import type { HistoricalObservation } from "@/lib/historical-observations";
 import { formatObservationDate } from "@/lib/date";
 
@@ -35,7 +36,7 @@ export function HistoricalObservations({ observations, titles, className = "cont
       {observations.slice(0, cut).map(item)}
     </ol>
     {rest.length > 0 ? <>
-      <details className="historical-observation-more">
+      <details className="historical-observation-more" {...trackDetails("observations")}>
         <summary>Les de {rest.length} andre</summary>
         <ol className="historical-observation-list" start={cut + 1}>
           {rest.map(item)}

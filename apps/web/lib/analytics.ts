@@ -20,7 +20,9 @@
  * lagrer ingen IP-adresse, så vi trenger ikke samtykkebanner for dem.
  */
 
+import { useEffect } from "react";
 import { track } from "@vercel/analytics";
+import type { DetailsBlock, OnwardBlock } from "./analytics-attrs";
 
 /**
  * Hendelsene vi teller, med de eneste egenskapene hver av dem kan ha.
@@ -113,6 +115,56 @@ interface EventProperties {
     has_source: boolean;
     has_prompt: boolean;
   };
+  /**
+   * «Del» ble brukt. `page` er sidetypen lenken peker på, utledet av stien, og
+   * `method` om telefonens delingsmeny ble åpnet eller lenken kopiert.
+   */
+  share: { page: PageType; method: "menu" | "copy" };
+  /** Noen byttet visning i en fanerad, f.eks. stallens «Kamp for kamp». */
+  "view-switched": { view: "squad-matches" | "squad-numbers" };
+  /** Noen åpnet en sammenfoldet blokk. Se `DetailsBlock` i `lib/analytics-attrs`. */
+  "details-opened": { block: DetailsBlock; page: PageType };
+  /** Noen fulgte en videre-lenke til en annen side. Se `OnwardBlock`. */
+  "onward-clicked": { block: OnwardBlock; page: PageType };
+  /** Et filter ble brukt. Sendes én gang per filter og sidevisning, ikke per klikk. */
+  "filter-used": { list: FilterList; filter: FilterKey };
+  /** Et søk ga null treff og ble stående. Søketeksten sendes aldri. */
+  "search-empty": { where: "site" | "sources" | "players" };
+}
+
+/**
+ * Sidetypen en sti hører til. Grovt nok til å vise hvor noe brukes, uten at
+ * hvilken kamp eller person det gjaldt følger med.
+ */
+export type PageType =
+  | "home" | "match" | "person" | "fact" | "season" | "opponent" | "source" | "story"
+  | "record" | "day" | "wanted" | "news" | "history" | "other";
+
+export type FilterList = "player-career" | "coach-log" | "players" | "sources";
+export type FilterKey =
+  | "season" | "competition" | "role" | "event" | "venue" | "opponent" | "basis" | "result"
+  | "decade" | "type";
+
+export function pageTypeOf(path: string): PageType {
+  const [first = "", second, third] = path.split(/[?#]/)[0].split("/").filter(Boolean);
+  if (first === "") return "home";
+  if (first === "personer" && second && third === "fakta") return "fact";
+  const types: Record<string, PageType> = {
+    kamp: "match",
+    personer: "person",
+    sesong: "season",
+    motstander: "opponent",
+    kilder: "source",
+    historier: "story",
+    rekorder: "record",
+    "pa-denne-dagen": "day",
+    etterlyst: "wanted",
+    nytt: "news",
+    historie: "history",
+  };
+  // Oversiktene (/personer, /kilder …) er ikke samme sidetype som en enkelt side.
+  if (!second && first !== "nytt" && first !== "historie") return "other";
+  return types[first] ?? "other";
 }
 
 /** Sant når nettleseren ikke har bedt om å slippe sporing. */
@@ -147,6 +199,43 @@ export function trackEvent<Name extends keyof EventProperties>(
 ): void {
   if (!trackingAllowed()) return;
   track(name, properties);
+}
+
+const filtersSeen = new Set<string>();
+
+/**
+ * Teller at et filter er tatt i bruk, men bare første gang per sidevisning.
+ * Det er bruken av filteret vi vil se, ikke hvor mange ganger noen klikker
+ * fram og tilbake i det.
+ */
+export function trackFilterOnce(list: FilterList, filter: FilterKey): void {
+  const key = `${window.location.pathname}|${list}|${filter}`;
+  if (filtersSeen.has(key)) return;
+  filtersSeen.add(key);
+  trackEvent("filter-used", { list, filter });
+}
+
+/**
+ * Hvor lenge et tomt søk må bli stående før det telles. Kortere, og hvert
+ * halvskrevne ord på vei mot et treff ville blitt talt som et bom.
+ */
+export const EMPTY_SEARCH_DELAY_MS = 1500;
+
+/**
+ * Teller et søk som står uten treff. `query` brukes bare til å starte telleren
+ * på nytt når teksten endres, og sendes aldri.
+ */
+export function useEmptySearchTracking(
+  where: EventProperties["search-empty"]["where"],
+  query: string,
+  empty: boolean,
+): void {
+  const text = query.trim();
+  useEffect(() => {
+    if (!empty || text.length < 2) return;
+    const timer = window.setTimeout(() => trackEvent("search-empty", { where }), EMPTY_SEARCH_DELAY_MS);
+    return () => window.clearTimeout(timer);
+  }, [where, text, empty]);
 }
 
 /**

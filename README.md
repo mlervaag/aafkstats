@@ -410,6 +410,16 @@ ingen IP-adresse, så det trengs ikke samtykkebanner — men de må skrus på i 
 | `verification-started` / `verification-source-opened` / `verification-skipped` | Hvor i den manuelle kontrollflyten kommer bidragsyterne? |
 | `verification-submitted` | Blir dokumenterte svar sendt, eller feiler innsendingen? |
 | `contribution-opened` / `contribution-submitted` | Blir skjemaet for minner og observasjoner brukt, og virker innsendingen? |
+| `share` | Blir «Del» brukt, på hvilke sidetyper, og via delingsmenyen eller kopiert lenke? |
+| `view-switched` | Bytter noen til «Kamp for kamp» i stallen? |
+| `details-opened` | Åpner noen de sammenfoldede blokkene (kildeuenighet, fravær, referat, observasjoner, overgangskilde)? |
+| `onward-clicked` | Hvilke videre-lenker mellom sidetypene blir fulgt (rekordomtale, historier, cupvei, møter, samme dato …)? |
+| `filter-used` | Hvilke filtre brukes i kamplistene, spillerregisteret og kildelista? Én gang per filter og sidevisning. |
+| `search-empty` | Hvor ofte står et søk uten treff (nettstedssøket, kildelista, spillersøket)? Teksten sendes aldri. |
+
+Blokker og lenker i serverkomponenter merkes med `trackDetails()` og `trackOnward()` fra
+`apps/web/lib/analytics-attrs.ts`, og én felles lytter i `Analytics.tsx` sender hendelsen.
+Et nytt merke må legges i lista der først, så navnene holder seg få og stabile.
 
 **Fritekst, URL-er og innholds-ID-er legges aldri i egendefinerte hendelser.** De er det mest
 personlige på nettstedet, og hendelsene bærer bare grovkornede egenskaper — skjema, forslag

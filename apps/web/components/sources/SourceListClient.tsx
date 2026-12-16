@@ -6,6 +6,7 @@ import { SourceCard } from "./SourceCard";
 import { SourceSeriesCard } from "./SourceSeriesCard";
 import { SOURCE_TYPES } from "./SourceTypeBadge";
 import styles from "./SourceListClient.module.css";
+import { trackFilterOnce, useEmptySearchTracking } from "@/lib/analytics";
 
 export interface HistoricalSourceData {
   id: string;
@@ -227,7 +228,10 @@ function SearchableSourceList({ sources }: SourceListClientProps) {
           <select
             id="source-type"
             value={filterType}
-            onChange={(e) => setFilterType(e.target.value)}
+            onChange={(e) => {
+              if (e.target.value !== "all") trackFilterOnce("sources", "type");
+              setFilterType(e.target.value);
+            }}
             className={styles.filter}
           >
             <option value="all">Alle kildetyper</option>
@@ -241,7 +245,10 @@ function SearchableSourceList({ sources }: SourceListClientProps) {
           <select
             id="source-decade"
             value={filterDecade}
-            onChange={(e) => setFilterDecade(e.target.value)}
+            onChange={(e) => {
+              if (e.target.value !== "all") trackFilterOnce("sources", "decade");
+              setFilterDecade(e.target.value);
+            }}
             className={styles.filter}
           >
             <option value="all">Alle tiår</option>
@@ -320,6 +327,8 @@ function SourceList({
   const singleGroups = useMemo(() => buildGroups(singles), [singles]);
 
   const resultCount = seriesEntries.length + singles.length;
+  // Bare når det er teksten som gir null treff. Et tiår uten aviser er ikke et bom i søket.
+  useEmptySearchTracking("sources", search, resultCount === 0 && filterType === "all" && filterDecade === "all");
 
   return (
     <>

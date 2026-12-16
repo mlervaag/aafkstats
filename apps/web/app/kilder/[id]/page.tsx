@@ -1,4 +1,5 @@
 import { notFound } from "next/navigation";
+import { trackOnward } from "@/lib/analytics-attrs";
 import { publicSourceNote } from "@/lib/source-note";
 import { SourceTypeBadge, SOURCE_TYPE_LABELS } from "@/components/sources/SourceTypeBadge";
 import { SourceCard } from "@/components/sources/SourceCard";
@@ -328,7 +329,7 @@ export default async function SourceDetailPage({ params }: { params: Promise<{ i
       )}
 
       {clipping && (clipping.previous || clipping.next || clippingSeason) && (
-        <nav className="match-nav clipping-nav" aria-label={`Andre utklipp fra ${source.publisher}`}>
+        <nav className="match-nav clipping-nav" aria-label={`Andre utklipp fra ${source.publisher}`} {...trackOnward("clipping-nav")}>
           {/* Avisnavnet står én gang her. Gjentatt i begge lenkene ble linja
               for lang til å stå på én linje på mobil. */}
           <p className="small muted clipping-nav-label">Utklipp fra {source.publisher} før og etter</p>

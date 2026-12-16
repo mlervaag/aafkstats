@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import { formatDateShort } from "@/lib/date";
+import { trackFilterOnce, type FilterKey } from "@/lib/analytics";
 import {
   BASIS_FILTERS,
   BASIS_LABELS,
@@ -20,6 +21,14 @@ import {
 import styles from "./CoachCareer.module.css";
 import { ResultBadge } from "@/components/ResultBadge";
 import { shootoutFrom } from "@/lib/score";
+
+const COACH_FILTER_KEYS: Record<keyof CoachFilters, FilterKey> = {
+  sesong: "season",
+  turnering: "competition",
+  grunnlag: "basis",
+  bane: "venue",
+  resultat: "result",
+};
 
 /**
  * Kampene til en trener: sesongstripe, filtre og kamplista.
@@ -43,7 +52,10 @@ export function CoachMatchLog({ matches, prefix = "" }: { matches: CoachMatch[];
   const toggle = <K extends keyof CoachFilters>(key: K, value: CoachFilters[K]) => {
     const next = { ...filters };
     if (next[key] === value || value === undefined) delete next[key];
-    else next[key] = value;
+    else {
+      next[key] = value;
+      trackFilterOnce("coach-log", COACH_FILTER_KEYS[key]);
+    }
     update(next);
   };
 

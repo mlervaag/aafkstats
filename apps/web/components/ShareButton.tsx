@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { pageTypeOf, trackEvent } from "@/lib/analytics";
 import styles from "./ShareButton.module.css";
 
 /**
@@ -36,9 +37,11 @@ export function ShareButton({
     try {
       if (typeof navigator.share === "function") {
         await navigator.share({ title, text, url });
+        trackEvent("share", { page: pageTypeOf(path), method: "menu" });
         return;
       }
       await navigator.clipboard.writeText(url);
+      trackEvent("share", { page: pageTypeOf(path), method: "copy" });
       setState("copied");
     } catch (error) {
       // Brukeren lukket delingsmenyen. Det er ikke en feil.

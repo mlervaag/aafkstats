@@ -30,6 +30,7 @@ import { getHomeVenues } from "@/lib/venues";
 import { ERAS, MILESTONES, cupEdition, eraOf } from "@/lib/club-history";
 import { getRecordMentions } from "@/lib/record-mentions";
 import { RecordMentionLinks } from "@/components/RecordMentions";
+import { trackOnward } from "@/lib/analytics-attrs";
 import { StoryMentionLinks } from "@/components/StoryMentions";
 import { getStoryMentions } from "@/lib/story-mentions";
 import { SourceDisagreement } from "@/components/SourceDisagreement";
@@ -907,7 +908,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
             {milestone && milestone.kind === "match" && milestoneEra && (
               <>
                 <dt>Klubbens historie</dt>
-                <dd><Link href={`/historie#${milestoneEra.id}`}>{milestone.title}</Link><span className="muted"> · {milestoneEra.title}</span></dd>
+                <dd {...trackOnward("history-chapter")}><Link href={`/historie#${milestoneEra.id}`}>{milestone.title}</Link><span className="muted"> · {milestoneEra.title}</span></dd>
               </>
             )}
             {storyMentions.length > 0 && (
@@ -919,7 +920,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
             {showCupRun && (
               <>
                 <dt>NM {cupEdition(match.season, match.match_date)}</dt>
-                <dd>
+                <dd {...trackOnward("cup-run")}>
                   {cupRun.map((step, index) => {
                     const label = cupStepLabel(step);
                     const text = <>{step.opponent_name}{label ? <span className="muted"> ({label.toLowerCase()})</span> : null}</>;
@@ -944,7 +945,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
             {(meetings.previous || meetings.next) && (
               <>
                 <dt>Mot {match.opponent_name}</dt>
-                <dd>
+                <dd {...trackOnward("meetings")}>
                   {meetings.previous && (
                     <Link href={`/kamp/${meetings.previous.id}`}>Forrige møte, {formatDateShort(meetings.previous.match_date)}</Link>
                   )}
@@ -960,7 +961,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
             {sameDay > 0 && (
               <>
                 <dt>Samme dato</dt>
-                <dd>
+                <dd {...trackOnward("same-date")}>
                   <Link href={dayPath(match.match_date.slice(5, 10))}>
                     {sameDay === 1 ? "1 kamp" : `${sameDay} kamper`} på {formatDayMonth(match.match_date)} i andre år
                   </Link>
@@ -971,7 +972,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         </section>
       )}
 
-      <nav className="match-nav" aria-label="Kampen før og etter">
+      <nav className="match-nav" aria-label="Kampen før og etter" {...trackOnward("match-nav")}>
         {previous
           ? <a href={`/kamp/${previous.id}`}>← {previous.opponent_name}<span className="small muted"> {formatDateShort(previous.match_date)}</span></a>
           : <span />}

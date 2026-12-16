@@ -1,13 +1,15 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { DirectResults, openFirstDirectResult, useDirectSearch } from "@/components/DirectSearch";
+import { DirectResults, directResultCount, openFirstDirectResult, useDirectSearch } from "@/components/DirectSearch";
+import { useEmptySearchTracking } from "@/lib/analytics";
 
 export function GlobalSearch() {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const [query, setQuery] = useState("");
   const { data, state, show, fresh } = useDirectSearch(query);
+  useEmptySearchTracking("site", query, fresh && state === "done" && directResultCount(data) === 0);
 
   function open() {
     if (dialogRef.current?.open) return;

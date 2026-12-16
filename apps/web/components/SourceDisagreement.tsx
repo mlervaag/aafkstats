@@ -1,4 +1,5 @@
 import type { ReactNode } from "react";
+import { trackDetails } from "@/lib/analytics-attrs";
 
 /**
  * Uenighet mellom kilder, sammenfoldet til én linje.
@@ -16,7 +17,7 @@ export function SourceDisagreement({ summary, id, children }: {
   children: ReactNode;
 }) {
   return (
-    <details className="source-disagreement" id={id}>
+    <details className="source-disagreement" id={id} {...trackDetails("source-disagreement")}>
       <summary>{summary}</summary>
       <div className="source-disagreement-body">{children}</div>
     </details>

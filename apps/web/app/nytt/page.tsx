@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { trackOnward } from "@/lib/analytics-attrs";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/metadata";
 import { formatDayMonth } from "@/lib/date";
@@ -45,7 +46,7 @@ export default function NewsPage() {
                 <p className={styles.text}>
                   {/* Hele linja er lenken: den sier allerede hva som er nytt, og en
                       egen «Se her»-lenke ville bare gjentatt den. */}
-                  {entry.link ? <Link className={styles.link} href={entry.link}>{entry.text}</Link> : entry.text}
+                  {entry.link ? <Link className={styles.link} href={entry.link} {...trackOnward("news")}>{entry.text}</Link> : entry.text}
                   {entry.thanks ? <> <span className={styles.thanks}>Takk til {entry.thanks}.</span></> : null}
                   {entry.pr ? (
                     <>
