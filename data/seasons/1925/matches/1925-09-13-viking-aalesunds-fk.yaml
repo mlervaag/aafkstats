@@ -20,6 +20,7 @@ extraTime:
   away: 0
 venueId: stavanger-stadion
 neutralVenue: false
+attendance: 4500
 referee: Arnold Larsen
 events:
   - type: goal
@@ -72,6 +73,12 @@ providers:
       - referee
       - events
     note: Lest i faksimile av Søndmørsposten 1925-09-16, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f1b68d1de44b904a1c0e7ed8d8010a4e?page=2
+    retrievedAt: 2026-12-16
+    fields:
+      - attendance
+    note: "Avskrevet fra faksimile av Søndmørsposten 1925-09-16, side 3. Avisa gjengir «Stavanger Aftenblad»: «omtrent 4500 tilskuere». 0—0 etter ordinær tid; Helset scoret i første ekstraomgang, Kvammen på straffe og Brodahl i andre. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     fields: []

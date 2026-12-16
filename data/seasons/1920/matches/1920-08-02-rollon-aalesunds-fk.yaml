@@ -12,6 +12,7 @@ away:
   clubId: aalesunds-fk
   score: 4
 venueId: norvebana
+attendance: 300
 referee: Mr. Burges
 sources:
   - sourceId: nff-arbok-1920
@@ -44,9 +45,19 @@ externalReports:
   - publisher: Søndmørsposten
     url: https://www.nb.no/items/85086d15d7792fbcb14a9ebca196a689?page=3
     date: 1920-08-03
+  - publisher: Søndmørsposten
+    url: https://www.nb.no/items/0775f535f56effee7dbd311288e440cd?page=1
+    date: 1920-08-05
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/85086d15d7792fbcb14a9ebca196a689?page=3
     retrievedAt: 2026-08-23
     fields:
       - externalReports
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0775f535f56effee7dbd311288e440cd?page=1
+    retrievedAt: 2026-12-16
+    fields:
+      - attendance
+      - externalReports
+    note: "Avskrevet fra faksimile av Søndmørsposten 1920-08-05, side 2. Tilskuertallet er avisas «ca. 300». Avisa har kampen onsdag 4. august kl. 8 om kvelden og 3—0 til AaFK (1—0 ved pause), ikke 2. august og 4—1 som NFF-årboka. Avisa 3. august har bare forhåndsomtalen. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."

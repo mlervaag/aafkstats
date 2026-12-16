@@ -16,7 +16,27 @@ away:
   score: 1
   halfTimeScore: 1
 neutralVenue: false
-events: []
+referee: Hestad
+events:
+  - minute: 2
+    type: goal
+    team: home
+  - type: goal
+    team: home
+  - type: goal
+    team: home
+  - type: goal
+    team: home
+  - type: penalty_goal
+    team: away
+  - type: goal
+    team: home
+  - type: goal
+    team: home
+  - type: goal
+    team: home
+  - type: goal
+    team: home
 externalReports:
   - publisher: Sunnmørsposten
     title: Aalesunds Fotballklub slog Hardy, Bergen 8-1
@@ -45,6 +65,13 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1927-08-22, side 5, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4f1b628c77e8cf9425eca19ebd8e9f41?page=4
+    retrievedAt: 2026-12-16
+    fields:
+      - referee
+      - events
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1927-08-22, side 5. AaFK scoret etter 2 minutter og ledet 4—1 til pause; omgangen «endte med 4—1 ... idet» Ringdal handset og Hardy scoret på straffe forbi Frøysa, lest som omgangens siste mål. 2. omgang 4—0. Målscorere ikke nevnt. Dommer «Hestad fra Molde». Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
     page: "110"

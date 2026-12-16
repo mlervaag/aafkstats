@@ -17,7 +17,13 @@ away:
   halfTimeScore: 1
 neutralVenue: false
 referee: Trygve Lund
-events: []
+events:
+  - type: goal
+    team: away
+    player: Erling Flem
+  - type: goal
+    team: away
+    player: Erling Flem
 externalReports:
   - publisher: Søndmørsposten
     url: https://www.nb.no/items/5622113990485753cf6afc0c5f12142b?page=0
@@ -44,6 +50,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Søndmørsposten 1921-09-12, side 1, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5622113990485753cf6afc0c5f12142b?page=0
+    retrievedAt: 2026-12-16
+    fields:
+      - events
+    note: "Avskrevet fra faksimile av Søndmørsposten 1921-09-12, side 1. «Begge Aalesunds maal blev gjort ved Erling Flem», ett i hver omgang. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
     page: "45"

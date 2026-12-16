@@ -18,7 +18,21 @@ extraTime:
   home: 0
   away: 0
 neutralVenue: false
-events: []
+attendance: 2500
+events:
+  - type: goal
+    team: home
+  - minute: 30
+    type: goal
+    team: away
+    player: Johannessen
+  - type: goal
+    team: away
+  - minute: 80
+    type: goal
+    team: home
+  - type: goal
+    team: home
 externalReports:
   - publisher: Søndmørsposten
     url: https://www.nb.no/items/aadd1c404577ec31667f494e1be92a43?page=3
@@ -45,6 +59,13 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Søndmørsposten 1924-09-09, side 4, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/aadd1c404577ec31667f494e1be92a43?page=3
+    retrievedAt: 2026-12-16
+    fields:
+      - attendance
+      - events
+    note: "Avskrevet fra faksimile av Søndmørsposten 1924-09-09, side 4. Avisa gjengir «Hamar Stiftstidende»: ca. 2 500 tilskuere på Hamar. Lyns indre venstre scoret først, Johannessen utlignet etter en halv time, AaFK tok ledelsen i 2. omgang etter innlegg fra høire half, Lyn utlignet etter 35 minutter av omgangen, og Lyn vant på et mål tidlig i andre ekstraomgang. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: nff-arbok-1924
     page: "75"

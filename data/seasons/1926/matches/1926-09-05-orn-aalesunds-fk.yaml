@@ -36,6 +36,9 @@ externalReports:
   - publisher: Søndmørsposten
     url: https://www.nb.no/items/88cb85c15a5067aee5fd3c089913cd98?page=0
     date: 1926-09-06
+  - publisher: Søndmørsposten
+    url: https://www.nb.no/items/88cb85c15a5067aee5fd3c089913cd98?page=3
+    date: 1926-09-06
 providers:
   - providerId: rsssf
     url: http://www.rsssf.no/1926/Cup.html
@@ -62,6 +65,12 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Søndmørsposten 1926-09-06, side 1, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/88cb85c15a5067aee5fd3c089913cd98?page=3
+    retrievedAt: 2026-12-16
+    fields:
+      - externalReports
+    note: "Avskrevet fra faksimile av Søndmørsposten 1926-09-06, side 4. Referat fra avisas egen medarbeider: «over to tusen tilskuere», Ørns første mål etter en halv time, 3—0 ved pause og 2—0 i 2. omgang, sleip gressbane etter regn om natten. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: sunnmorsposten-19260906-88cb85c15a5067aee5fd3c089913cd98
     page: "1"

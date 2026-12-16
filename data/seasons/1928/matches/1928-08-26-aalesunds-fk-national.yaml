@@ -16,6 +16,8 @@ away:
   score: 1
   halfTimeScore: 1
 neutralVenue: false
+attendance: 900
+referee: Larsen
 events:
   - type: penalty_goal
     team: home
@@ -56,6 +58,13 @@ providers:
       - away.halfTimeScore
       - events
     note: Lest i faksimile av Sunnmørsposten 1928-08-27, side 5, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f4997dd07e6d1b8196898be8b6c96fa1?page=4
+    retrievedAt: 2026-12-16
+    fields:
+      - attendance
+      - referee
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1928-08-27, side 5. Ca. 900 tilskuere. Hanne på straffe tidlig, Mortensen (v. i.) utlignet, AaFKs andre straffe «settes over og utenfor», Langva på retur like før pause. Dommer «hr. Larsen fra Minde». Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: sunnmorsposten-19280827-f4997dd07e6d1b8196898be8b6c96fa1
     page: "5"
