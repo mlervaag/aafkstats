@@ -129,7 +129,7 @@ describe("Avisartikler i webarkivet", () => {
   it("tar med faksimiler under avisas gamle navn, men ikke databaseoppslag", () => {
     const articles = getNewspaperArticles();
     const gamle = articles.filter((article) => article.publisher === "Søndmørsposten");
-    expect(gamle).toHaveLength(20);
+    expect(gamle).toHaveLength(22);
     expect(gamle.map((article) => article.matchId)).toContain("1915-06-06-aalesunds-fk-rollon");
     expect(articles.some((article) => article.publisher === "NIFS")).toBe(false);
   });
