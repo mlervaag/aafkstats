@@ -104,4 +104,5 @@
   .againstList > li { grid-template-columns: 6.9rem minmax(0, 1fr); gap: 0.6rem; }
   .againstList time { padding-top: 0.12rem; }
 }
-.absenceFacts { margin: 0.2rem 0 0; color: var(--text); font-size: 0.86rem; }
+.absenceList { margin: 0 0 0.5rem; padding: 0; list-style: none; display: grid; gap: 0.45rem; font-size: 0.875rem; }
+.absenceWhen { font-variant-numeric: tabular-nums; color: var(--muted); }

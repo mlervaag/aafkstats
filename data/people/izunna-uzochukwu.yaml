@@ -59,3 +59,20 @@ transfers:
     note: "Kilden fotnoten peker på: Midtbanespiller ferdig i Aalesund (Eurosport, 2021-01-04)
       https://www.eurosport.no/fotball/obos-ligaen/2020/midtbanespiller-ferdig-i-aalesund_sto805325\
       3/story.shtml"
+absences:
+  - id: skade-kne-2019
+    reason: injury
+    from: '2019-09-12'
+    expectedReturn: ute resten av sesongen
+    injury:
+      bodyPart: knee
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/for-kampen-kongsvinger-aalesund
+        retrievedAt: '2026-12-16'
+        fields:
+          - reason
+          - expectedReturn
+          - injury
+        note: 'Klubben 12.9.2019, før Kongsvinger–AaFK: kneskade, ute resten av sesongen.'
+    note: Datoen er meldingen. Når skaden skjedde, står ikke der.

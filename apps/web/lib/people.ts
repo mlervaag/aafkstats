@@ -1,7 +1,7 @@
 import { all, one, open } from "@aafkstats/db";
 import { computeReportedGap, type ReportedGap } from "@aafkstats/query/services/reported-gaps";
 import { cache } from "react";
-import { getAvailability } from "@aafkstats/query";
+import { getAvailability, type AbsenceReason } from "@aafkstats/query";
 
 export interface PersonSummary {
   id: string;
@@ -391,6 +391,52 @@ export function getPersonAbsences(personId: string): PersonAbsence[] {
   } finally {
     db.close();
   }
+}
+
+export interface MatchAbsentee {
+  name: string;
+  pageId: string | null;
+  reason: AbsenceReason;
+}
+
+export interface MatchInjured {
+  name: string;
+  pageId: string | null;
+  minute: number | null;
+}
+
+/**
+ * AaFK-spillere en kilde sier var borte fra kampen, og spillere som ble skadet
+ * i den. «Borte» følger samme regler som stripa på sesongsiden: spilleren sto
+ * utenfor troppen, og et kildeført fravær dekker kampen.
+ */
+export function getMatchAbsences(matchId: string): { out: MatchAbsentee[]; injured: MatchInjured[] } {
+  const out: MatchAbsentee[] = [];
+  const injured: MatchInjured[] = [];
+  for (const season of getAvailability().values()) {
+    const index = season.matches.findIndex((match) => match.matchId === matchId);
+    if (index < 0) continue;
+    for (const player of season.players) {
+      const reason = player.reasons[index];
+      if (reason) out.push({ name: player.name, pageId: player.pageId, reason });
+    }
+    break;
+  }
+  const db = open();
+  try {
+    const rows = all<{ name: string; person_id: string; onset_minute: number | null }>(
+      db,
+      `SELECT p.name, a.person_id, a.onset_minute
+         FROM core_absences a JOIN core_people p ON p.id = a.person_id
+        WHERE a.onset_match_id = ? AND a.reason = 'injury'
+        ORDER BY a.onset_minute, p.name`,
+      matchId,
+    );
+    for (const row of rows) injured.push({ name: row.name, pageId: row.person_id, minute: row.onset_minute });
+  } finally {
+    db.close();
+  }
+  return { out: out.sort((a, b) => a.name.localeCompare(b.name, "nb")), injured };
 }
 
 export function getOrganizationSnapshots(): OrganizationSnapshotPerson[] {
