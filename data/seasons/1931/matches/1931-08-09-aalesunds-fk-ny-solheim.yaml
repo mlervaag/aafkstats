@@ -10,10 +10,23 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 3
+  halfTimeScore: 1
 away:
   clubId: ny-solheim
   score: 0
+  halfTimeScore: 0
 attendance: 1050
+events:
+  - minute: 20
+    type: goal
+    team: home
+    player: Hollevik
+  - type: goal
+    team: home
+    player: Hollevik
+  - type: goal
+    team: home
+    player: Skarbøvik
 externalReports:
   - publisher: Sunnmørsposten
     date: 1931-08-10
@@ -23,6 +36,14 @@ providers:
     url: https://www.nb.no/items/0568e5cba9bac364abfb15c710a4bd99?page=1
     retrievedAt: 2026-12-09
     fields: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score]
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0568e5cba9bac364abfb15c710a4bd99?page=1
+    retrievedAt: 2026-12-16
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1931-08-10, side 2. Jørgen (Hollevik) 1—0 i 20. minutt, 2. omgang endte 2—0: Jørgen og Skarbøvik (heading etter fremlegg fra Korsnes), uten minutt. Sterk vind i 1. omgang. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - { sourceId: sunnmorsposten-19310810-0568e5cba9bac364abfb15c710a4bd99, page: "2", fields: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score], note: Samtidig kampreferat kontrollert i faksimilen. }
   - { sourceId: nff-arbok-1931, page: "69", fields: [competition.id, competition.round, home.score, away.score] }

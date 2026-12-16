@@ -10,11 +10,42 @@ competition:
 home:
   clubId: aalesunds-fk
   score: 7
+  halfTimeScore: 4
 away:
   clubId: skeid
   score: 0
+  halfTimeScore: 0
 venueId: norvebana
 attendance: 1718
+referee: Sogge
+events:
+  - minute: 9
+    type: goal
+    team: home
+    player: Skarbøvik
+  - minute: 30
+    type: goal
+    team: home
+    player: Langva
+  - minute: 35
+    type: goal
+    team: home
+    player: Løvold
+  - minute: 37
+    type: goal
+    team: home
+    player: Skarbøvik
+  - minute: 84
+    type: goal
+    team: home
+    player: Løvold
+  - minute: 87
+    type: goal
+    team: home
+  - minute: 88
+    type: goal
+    team: home
+    player: Ingebrigtsen
 externalReports:
   - publisher: Sunnmørsposten
     date: 1930-08-18
@@ -24,6 +55,15 @@ providers:
     url: https://www.nb.no/items/9f3ae0683908845fc9a98f8e82b146e7?page=4
     retrievedAt: 2026-12-09
     fields: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score, venueId]
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9f3ae0683908845fc9a98f8e82b146e7?page=4
+    retrievedAt: 2026-12-16
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+      - events
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1930-08-18, side 5. Skarbøvik 9, Langva 30, Løvold 35, Skarbøvik 37 (4—0 ved pause); i 2. omgang Løvold etter 39 min., 6—0 etter 42 min. uten navngitt scorer, og Klakken (Ingebrigtsen) vel ett minutt senere. Hanne brente straffe i 2. omgang. Dommer Sogge («Brått»). Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - { sourceId: sunnmorsposten-19300818-9f3ae0683908845fc9a98f8e82b146e7, page: "5", fields: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score, venueId], note: Samtidig kampreferat kontrollert i faksimilen. }
   - { sourceId: nff-arbok-1930, page: "85 (NB-visning)", fields: [competition.id, competition.round, home.score, away.score] }

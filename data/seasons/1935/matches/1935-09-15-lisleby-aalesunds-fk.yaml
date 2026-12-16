@@ -17,7 +17,42 @@ away:
   halfTimeScore: 4
 neutralVenue: false
 referee: Eyvind Johansen
-events: []
+events:
+  - minute: 9
+    type: goal
+    team: home
+  - minute: 17
+    type: goal
+    team: away
+    player: Ingebrigtsen
+  - minute: 27
+    type: goal
+    team: home
+    player: Syvertsen
+  - minute: 32
+    type: goal
+    team: away
+    player: Skarbøvik
+  - minute: 42
+    type: goal
+    team: away
+    player: Løvold
+  - minute: 43
+    type: goal
+    team: away
+    player: Ingebrigtsen
+  - minute: 55
+    type: goal
+    team: home
+    player: Syvertsen
+  - minute: 64
+    type: goal
+    team: home
+    player: Helgesen
+  - minute: 90
+    type: goal
+    team: home
+    player: Helgesen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/40efa9681a1cb3b2d3a7929b7028d882?page=0
@@ -44,6 +79,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1935-09-16, side 1, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/40efa9681a1cb3b2d3a7929b7028d882?page=0
+    retrievedAt: 2026-12-16
+    fields:
+      - events
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1935-09-16, side 1. Lisleby 9, Ingebrigtsen 17, Syvertsen 27, Skarbøvik 32 (på retur), Løvold 42, Klakken (Ingebrigtsen) 43; i 2. omgang Syvertsen etter 10 min., Helgesen 9 min. senere og vinnermålet 15 sekunder før slutt. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: nff-arbok-1935
     page: 111 (trykt; digital side 131)

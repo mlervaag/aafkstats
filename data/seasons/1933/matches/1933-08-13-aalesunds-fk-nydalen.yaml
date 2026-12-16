@@ -15,7 +15,28 @@ away:
   score: 2
   halfTimeScore: 1
 neutralVenue: false
-events: []
+referee: Moen
+events:
+  - minute: 14
+    type: goal
+    team: home
+    player: Skarbøvik
+  - minute: 27
+    type: goal
+    team: away
+  - minute: 50
+    type: goal
+    team: away
+  - minute: 60
+    type: goal
+    team: home
+    player: Skarbøvik
+  - type: goal
+    team: home
+    player: Ingebrigtsen
+  - type: goal
+    team: home
+    player: Skarbøvik
 externalReports:
   - publisher: Sunnmørsposten
     title: Sunnmørsposten 1933-08-14 s. 6
@@ -40,6 +61,13 @@ providers:
       - home.halfTimeScore
       - away.halfTimeScore
     note: Lest i faksimile av Sunnmørsposten 1933-08-14, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fb7e017f67ae6769862d37bc937c2183?page=5
+    retrievedAt: 2026-12-16
+    fields:
+      - referee
+      - events
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1933-08-14, side 6. Dommer Moen, Brått. Skarbøvik 14 min., Nydalens i.h. 27, Nydalens h.ving 5 min. ut i 2. omgang, Skarbøvik etter et kvarter, Ingebrigtsen «etter halvtimen», Skarbøvik nr. 4. «Over 2000 tilskuere». Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
     fields: []

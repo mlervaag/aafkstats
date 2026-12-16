@@ -16,7 +16,30 @@ away:
   score: 1
   halfTimeScore: 0
 neutralVenue: false
-events: []
+attendance: 3500
+referee: Moen
+events:
+  - minute: 15
+    type: goal
+    team: home
+    player: E. Løvold
+  - minute: 25
+    type: goal
+    team: home
+    player: Skarbøvik
+  - minute: 65
+    type: goal
+    team: home
+    player: Karl Løvold
+  - type: goal
+    team: home
+    player: Ingebrigtsen
+  - minute: 75
+    type: goal
+    team: away
+  - type: goal
+    team: home
+    player: Ingebrigtsen
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/fad17415341d1347ba2c22141c0bde5f?page=7
@@ -42,6 +65,14 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1935-09-02, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fad17415341d1347ba2c22141c0bde5f?page=7
+    retrievedAt: 2026-12-16
+    fields:
+      - attendance
+      - referee
+      - events
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1935-09-02, side 8. Ca. 3500 tilskuere. Dommer Moen, Kristiansund. Y.v. Løvold etter kvarteret, Skarbøvik 10 min. senere; i 2. omgang y.h. K. Løvold i 20. min., Klakken (Ingebrigtsen) et par min. senere, Lyns i.h. på heading etter en halv time, Ingebrigtsen nr. 5 på frispark. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: nff-arbok-1935
     page: 111 (trykt; digital side 131)

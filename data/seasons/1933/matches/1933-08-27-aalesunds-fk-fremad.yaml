@@ -18,7 +18,15 @@ away:
 neutralVenue: false
 attendance: 2400
 referee: Schielderop
-events: []
+events:
+  - minute: 45
+    stoppage: 1
+    type: goal
+    team: away
+    player: Gustafson
+  - minute: 57
+    type: goal
+    team: away
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/c33a056e51c4e4b03a14b1d4cd107036?page=7
@@ -50,6 +58,12 @@ providers:
       - attendance
       - referee
     note: Lest i faksimile av Sunnmørsposten 1933-08-28, side 8, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/c33a056e51c4e4b03a14b1d4cd107036?page=7
+    retrievedAt: 2026-12-16
+    fields:
+      - events
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1933-08-28, side 8. Fremads 1—0 ved høirevingen Gustafson kom nesten et minutt etter full tid i 1. omgang (dommeren la til 3/4 minutt), 2—0 etter 12 min. av 2. omgang. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: sunnmorsposten-19330828-c33a056e51c4e4b03a14b1d4cd107036
     page: "8"

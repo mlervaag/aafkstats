@@ -17,8 +17,41 @@ away:
   halfTimeScore: 0
 venueId: norvebana
 neutralVenue: false
+attendance: 2500
 referee: Sogge
-events: []
+events:
+  - minute: 7
+    type: goal
+    team: home
+  - minute: 20
+    type: goal
+    team: home
+    player: Langva
+  - minute: 46
+    type: goal
+    team: away
+  - minute: 47
+    type: goal
+    team: home
+    player: Skarbøvik
+  - minute: 50
+    type: goal
+    team: home
+    player: Hollevik
+  - minute: 58
+    type: goal
+    team: away
+    player: Halvorsen
+  - minute: 66
+    type: goal
+    team: away
+  - minute: 73
+    type: goal
+    team: home
+  - minute: 76
+    type: goal
+    team: home
+    player: Hollevik
 externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/d414002cccb9f5a807736ed6f6b2c115?page=6
@@ -50,6 +83,13 @@ providers:
       - venueId
       - referee
     note: Lest i faksimile av Sunnmørsposten 1930-09-01, side 7, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d414002cccb9f5a807736ed6f6b2c115?page=6
+    retrievedAt: 2026-12-16
+    fields:
+      - attendance
+      - events
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1930-09-01, side 7. Ca. 2500 tilskuere, «bra spillevær». 1—0 etter 7 min. (skytter ikke nevnt), Langva 2—0 etter 20. Selbak 2—1 etter noen sekunder av 2. omgang, Skarbøvik i omgangens 2. minutt, «Jørgen» (Hollevik) i 5., y.v. Halvorsen 13., i.v. 21., 5—3 etter 28 (Selbak protesterte), Jørgen 31. Selbak nedla protest på dommeren. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: sunnmorsposten-19300901-d414002cccb9f5a807736ed6f6b2c115
     page: "7"

@@ -1,6 +1,7 @@
 id: 1930-08-10-kfk-aalesunds-fk
 date: 1930-08-10
 dateConfidence: exact
+kickoff: "17:00"
 status: played
 competition:
   id: nm
@@ -16,6 +17,27 @@ away:
   score: 4
   halfTimeScore: 2
 attendance: 1522
+referee: Caspar Smith
+events:
+  - minute: 35
+    type: goal
+    team: away
+    player: Ingebrigtsen
+  - minute: 43
+    type: goal
+    team: away
+    player: Karlsen
+  - minute: 48
+    type: goal
+    team: away
+    player: Ingebrigtsen
+  - minute: 52
+    type: goal
+    team: away
+    player: Skarbøvik
+  - minute: 54
+    type: goal
+    team: home
 externalReports:
   - publisher: Sunnmørsposten
     date: 1930-08-11
@@ -25,6 +47,14 @@ providers:
     url: https://www.nb.no/items/9cc0c90a3d95221f22da63519be1b299?page=4
     retrievedAt: 2026-12-09
     fields: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score, home.halfTimeScore, away.halfTimeScore]
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9cc0c90a3d95221f22da63519be1b299?page=4
+    retrievedAt: 2026-12-16
+    fields:
+      - kickoff
+      - referee
+      - events
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1930-08-11, side 5. «Presis kl. 5 lyder fløiten». Dommer Caspar Smith, Molde. Klakken (Ingebrigtsen) etter 35 min., Karlsen etter 43, Klakken 3 min. ut i 2. omgang, Skarbøvik 4 min. senere, KFK etter 9 min. av omgangen. AaFK fikk et straffespark som Heggem reddet. Avisa har 1500—1600 tilskuere. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - { sourceId: sunnmorsposten-19300811-9cc0c90a3d95221f22da63519be1b299, page: "5", fields: [date, status, competition.id, home.clubId, away.clubId, home.score, away.score, home.halfTimeScore, away.halfTimeScore], note: Samtidig kampreferat kontrollert i faksimilen. }
   - { sourceId: nff-arbok-1930, page: "85 (NB-visning)", fields: [competition.id, competition.round, home.score, away.score] }
