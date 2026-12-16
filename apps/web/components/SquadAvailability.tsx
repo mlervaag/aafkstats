@@ -77,14 +77,17 @@ export function SquadAvailability({ data, comparison }: { data: SeasonAvailabili
   const missing = data.countingMatches - matches.length;
   const compared = rotationSentence(comparison);
 
-  // Bevisst dempet og sammenfoldet: oppstillingene sier hvem som spilte, ikke
-  // hvorfor andre manglet, og årsakene er få og ujevnt dekket. Én linje som kan
-  // åpnes, samme uttrykk som kildeuenighet.
+  // Matrisen står åpen. Årsakene er derimot fotnote: oppstillingene sier hvem
+  // som spilte, ikke hvorfor andre manglet, og kildene er få og ujevne. De får
+  // én dempet farge og forklares bare i hjelpeteksten.
   return (
-    <details className={`source-disagreement ${styles.wrap}`} id="troppen">
-      <summary>Troppen kamp for kamp: {matches.length} kamper, {players.length} spillere</summary>
-      <div className="source-disagreement-body">
-        <p>
+    <section className="content-section" id="troppen">
+      <h2 className="section-heading">
+        <span className="section-heading-title">Troppen kamp for kamp</span>
+        <span className="muted section-count">{matches.length} kamper · {players.length} spillere</span>
+      </h2>
+      <div>
+        <p className="prose">
           {data.distinctStarters} ulike spillere startet, og {data.playersUsed} var på banen.
           {data.rotation > 0 ? (
             <>
@@ -150,6 +153,6 @@ export function SquadAvailability({ data, comparison }: { data: SeasonAvailabili
           {missing > 0 ? ` ${missing} ${missing === 1 ? "kamp" : "kamper"} uten kjent oppstilling er utelatt.` : null}
         </p>
       </div>
-    </details>
+    </section>
   );
 }
