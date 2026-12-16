@@ -32,6 +32,11 @@ export interface PersonRole {
   title: string;
   organization_id: string | null;
   organization_name: string | null;
+  /**
+   * Alle organisasjonene vervet gjaldt, når samme jobb var ført i flere av dem.
+   * Settes bare av `mergeRoleSpells`; ellers er `organization_name` hele svaret.
+   */
+  organization_names?: string[];
   body: string | null;
   from_date: string;
   to_date: string | null;
@@ -445,7 +450,73 @@ export function mergeRoleSpells(roles: PersonRole[]): PersonRole[] {
     }
     merged.push(spell.length === 1 ? spell[0]! : combine(spell, reach));
   }
-  return merged.sort((a, b) => a.from_date.localeCompare(b.from_date) || a.name.localeCompare(b.name, "nb"));
+  return foldSharedOffices(merged).sort((a, b) => a.from_date.localeCompare(b.from_date) || a.name.localeCompare(b.name, "nb"));
+}
+
+/** Delene i en tittel som «Daglig leder / klubbdirektør», normalisert. */
+function offices(title: string): string[] {
+  return title.split("/").map((part) => office(part)).filter(Boolean);
+}
+
+/**
+ * Er de to radene samme jobb, ført én gang per organisasjon?
+ *
+ * Geir Steinar Vik ble i 2017 ansatt som leder for både klubben og Ålesund
+ * Fotball AS. Arkivet fører det som ett verv i hver organisasjon, og det er
+ * riktig, men personsida viser ikke organisasjonen, så han sto med «Daglig
+ * leder / klubbdirektør» og «Daglig leder» for de samme årene, med de samme
+ * kildene, som om han hadde hatt jobben to ganger.
+ *
+ * Kravet er strengt: ulik organisasjon, samme kategori og organ, nøyaktig samme
+ * periode i år, og en tittel som er den andre eller en del av den. Henrik Hoff
+ * var daglig leder i AS-et 1994–2017, men i klubben daglig leder bare til 2008
+ * og klubbdirektør etter det. De periodene er ulike, og de står hver for seg,
+ * med organisasjonen synlig.
+ */
+function sameJobElsewhere(a: PersonRole, b: PersonRole): boolean {
+  if (!a.organization_id || !b.organization_id || a.organization_id === b.organization_id) return false;
+  if (a.category !== b.category || organ(a.body) !== organ(b.body)) return false;
+  if (year(a.from_date) !== year(b.from_date) || endYear(a) !== endYear(b)) return false;
+  if ((a.to_date === null) !== (b.to_date === null)) return false;
+  const left = offices(a.title);
+  const right = offices(b.title);
+  return left.some((part) => right.includes(part));
+}
+
+/**
+ * Slår sammen samme jobb ført i flere organisasjoner til én rad som nevner dem
+ * alle. Tittelen er den fyldigste, og klubbens egen rad står først.
+ */
+function foldSharedOffices(roles: PersonRole[]): PersonRole[] {
+  const used = new Set<number>();
+  const result: PersonRole[] = [];
+  roles.forEach((role, index) => {
+    if (used.has(index)) return;
+    const group = [role];
+    roles.forEach((other, j) => {
+      if (j <= index || used.has(j) || other.person_id !== role.person_id) return;
+      if (group.every((member) => sameJobElsewhere(member, other))) {
+        group.push(other);
+        used.add(j);
+      }
+    });
+    if (group.length === 1) {
+      result.push(role);
+      return;
+    }
+    const ordered = [...group].sort((a, b) => Number(b.organization_id === "aafk") - Number(a.organization_id === "aafk"));
+    const fullest = ordered.reduce((a, b) => (offices(b.title).length > offices(a.title).length ? b : a));
+    const combined = combine(ordered, endYear(ordered[0]!));
+    const names = ordered.map((member) => member.organization_name ?? member.organization_id!);
+    result.push({
+      ...combined,
+      title: fullest.title,
+      role_id: ordered.map((member) => member.role_id).join("+"),
+      organization_name: names.join(" og "),
+      organization_names: names,
+    });
+  });
+  return result;
 }
 
 /** Én rad av flere perioder: ytterpunktene, alle kildene, alle merknadene. */

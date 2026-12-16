@@ -77,6 +77,40 @@ describe("person- og organisasjonsarkivet", () => {
     expect(getPersonRoles("einar-welle").some((role) => role.title === "Arenasjef")).toBe(false);
   });
 
+  it("viser Geir Steinar Viks felles lederjobb som én rad", () => {
+    const rows = mergeRoleSpells(getPersonRoles("geir-steinar-vik"));
+    expect(rows).toHaveLength(1);
+    expect(rows[0]!.organization_names).toEqual(["Aalesunds Fotballklubb", "Ålesund Fotball AS"]);
+  });
+
+  /**
+   * Vakt mot doble roller på personsidene. To rader for samme person med samme
+   * verv (eller et verv som er del av det andre, som «Daglig leder» i «Daglig
+   * leder / klubbdirektør») og overlappende år ser ut som én jobb vist to
+   * ganger. Henrik Hoff er det ene unntaket som er riktig: daglig leder i
+   * Ålesund Fotball AS 1994–2017, men i klubben bare til 2008. Der står
+   * organisasjonen på raden.
+   */
+  it("viser ingen person med samme verv to ganger for de samme årene", () => {
+    const allowed = new Set(["henrik-hoff|daglig leder"]);
+    const year = (value: string) => Number(value.slice(0, 4));
+    const parts = (title: string) => title.toLowerCase().split("/").map((part) => part.trim());
+    const byPerson = new Map<string, PersonRole[]>();
+    for (const role of getPersonRoles()) byPerson.set(role.person_id, [...(byPerson.get(role.person_id) ?? []), role]);
+    const doubles: string[] = [];
+    for (const [personId, roles] of byPerson) {
+      const rows = mergeRoleSpells(roles);
+      rows.forEach((a, i) => rows.slice(i + 1).forEach((b) => {
+        if ((a.body ?? "") !== (b.body ?? "") && a.organization_id === b.organization_id) return;
+        const shared = parts(a.title).find((part) => parts(b.title).includes(part));
+        if (!shared) return;
+        if (year(a.from_date) > year(b.to_date ?? b.from_date) || year(b.from_date) > year(a.to_date ?? a.from_date)) return;
+        if (!allowed.has(`${personId}|${shared}`)) doubles.push(`${personId}: ${a.title} ${a.from_date}–${a.to_date ?? ""} / ${b.title} ${b.from_date}–${b.to_date ?? ""}`);
+      }));
+    }
+    expect(doubles).toEqual([]);
+  });
+
   it("fører Geir Steinar Viks felles lederjobb på både AaFK og ÅFAS", () => {
     const roles = getPersonRoles("geir-steinar-vik");
     expect(roles).toEqual(expect.arrayContaining([
@@ -200,10 +234,36 @@ describe("mergeRoleSpells", () => {
     expect(merged).toHaveLength(2);
   });
 
-  it("holder samme tittel i ulike organisasjoner fra hverandre", () => {
+  it("viser samme jobb i to organisasjoner som én rad som nevner begge", () => {
+    const merged = mergeRoleSpells([
+      role({ role_id: "a", category: "administration", body: null, title: "Daglig leder / klubbdirektør", organization_id: "aafk", organization_name: "Aalesunds Fotballklubb", from_date: "2017", to_date: "2022", sources: [{ sourceId: "ansatt" }], note: "Ansatt 17. mars." }),
+      role({ role_id: "b", category: "administration", body: null, title: "Daglig leder", organization_id: "aafk-as", organization_name: "Ålesund Fotball AS", from_date: "2017", to_date: "2022", sources: [{ sourceId: "ansatt" }], note: "Gjaldt begge." }),
+    ]);
+    expect(merged).toHaveLength(1);
+    expect(merged[0]).toMatchObject({
+      title: "Daglig leder / klubbdirektør",
+      organization_name: "Aalesunds Fotballklubb og Ålesund Fotball AS",
+      organization_names: ["Aalesunds Fotballklubb", "Ålesund Fotball AS"],
+      from_date: "2017",
+      to_date: "2022",
+      note: "Ansatt 17. mars. Gjaldt begge.",
+    });
+    expect(merged[0]!.sources).toEqual([{ sourceId: "ansatt" }]);
+  });
+
+  it("holder samme tittel i ulike organisasjoner fra hverandre når periodene er ulike", () => {
+    // Henrik Hoff: daglig leder i AS-et 1994–2017, i klubben bare til 2008.
     const merged = mergeRoleSpells([
       role({ role_id: "a", organization_id: "aafk", from_date: "1994", to_date: "2008" }),
-      role({ role_id: "b", organization_id: "aafk-as", from_date: "1994", to_date: "2008" }),
+      role({ role_id: "b", organization_id: "aafk-as", from_date: "1994", to_date: "2017" }),
+    ]);
+    expect(merged).toHaveLength(2);
+  });
+
+  it("holder ulike verv i ulike organisasjoner fra hverandre", () => {
+    const merged = mergeRoleSpells([
+      role({ role_id: "a", title: "Nestleder", organization_id: "aafk", from_date: "2002", to_date: "2002" }),
+      role({ role_id: "b", title: "Styremedlem", organization_id: "aafk-as", from_date: "2002", to_date: "2002" }),
     ]);
     expect(merged).toHaveLength(2);
   });

@@ -444,13 +444,28 @@ function Transfer({ transfer, titles }: { transfer: PersonTransfer; titles: Map<
   );
 }
 
+/**
+ * Organisasjonen vervet hørte til, når det er noe annet enn klubben selv.
+ *
+ * De aller fleste verv er i Aalesunds Fotballklubb, og å skrive det på hver rad
+ * ville bare gjenta sidas emne. Men et styreverv i Ålesund Fotball AS eller en
+ * jobb i stadionselskapet er noe annet, og står ved siden av et klubbverv for
+ * de samme årene. Uten navnet ser to slike rader ut som samme verv to ganger.
+ */
+function roleOrganization(role: PersonRole): string | null {
+  if (role.organization_names && role.organization_names.length > 1) return role.organization_name;
+  if (!role.organization_id || role.organization_id === "aafk") return null;
+  return role.organization_name;
+}
+
 function Role({ role, titles }: { role: PersonRole; titles: Map<string, string> }) {
+  const where = [roleOrganization(role), role.body].filter(Boolean).join(" · ");
   return (
     <li>
       <time>{when(role.from_date, role.to_date)}</time>
       <div>
         <h3>{role.title}</h3>
-        {role.body ? <p className={styles.roleBody}>{role.body}</p> : null}
+        {where ? <p className={styles.roleBody}>{where}</p> : null}
         {role.note ? <p className="small muted">{role.note}</p> : null}
         <SourceChips refs={role.sources} titles={titles} />
       </div>
