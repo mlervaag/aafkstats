@@ -16,4 +16,49 @@
 # `pnpm data:historical-preservation -- --base origin/main --consume`.
 # Fila skal derfor være tom når ingen endring venter. Står et unntak her, er det
 # en dør som står åpen.
-exceptions: []
+exceptions:
+  - entity: match
+    id: 1920-06-20-aalesunds-fk-freidig
+    path: file
+    change: delete_file
+    reason: >
+      Hjemmelaget er feil. Søndmørsposten 21.6.1920 s. 4, avskrevet fra faksimile, sier at AaFK «var igaar i Trondhjem» og tapte 2—3 for Freidig. Lagene er kampens identitet, så kampen føres på nytt som 1920-06-20-freidig-aalesunds-fk med samme resultat.
+    sources:
+      - sourceId: sunnmorsposten-19200621-6ed2f236bb797497ed0b10740600eeb9
+        page: "4"
+  - entity: match
+    id: 1920-07-11-aalesunds-fk-braatt
+    path: file
+    change: delete_file
+    reason: >
+      Hjemmelaget er feil. Søndmørsposten 12.7.1920 s. 4, avskrevet fra faksimile, sier at kampen om Paivapokalen ble spilt i Kristiansund. Kampen føres på nytt som 1920-07-11-braatt-aalesunds-fk med samme resultat.
+    sources:
+      - sourceId: sunnmorsposten-19200712-8f96e1940d6ae860149f76d5b78813e3
+        page: "4"
+  - entity: match
+    id: 1920-08-02-rollon-aalesunds-fk
+    path: file
+    change: delete_file
+    reason: >
+      Dato og resultat er feil. Søndmørsposten 5.8.1920 s. 2, avskrevet fra faksimile, sier at kredskampen ble spilt «igaar kveld kl. 8» på Nørve, altså onsdag 4. august, og at AaFK vant 3—0 (1—0 ved pause); avisa 3. august varslet kampen til onsdag. Arkivet har 2. august og 1–4 etter NFF-årboka 1920 s. 100. Datoen er en del av kampens id, så kampen føres på nytt som 1920-08-04-rollon-aalesunds-fk med 0–3. Årbokas verdier står igjen som løste konflikter. Magnus avgjorde 14.12.2026 at et samtidig avisreferat går foran senere oversikter når de er uenige.
+    sources:
+      - sourceId: sunnmorsposten-19200805-0775f535f56effee7dbd311288e440cd
+        page: "2"
+  - entity: match
+    id: 1935-07-05-aalesunds-fk-fremad
+    path: file
+    change: delete_file
+    reason: >
+      Datoen er feil. Sunnmørsposten 3.7.1935 s. 5, avskrevet fra faksimile, sier at kampen ble spilt «igår», altså tirsdag 2. juli. Den eldre innhøstingen førte samme utgave som 6. juli og satte kampen til dagen før. Kampen føres på nytt som 1935-07-02-aalesunds-fk-fremad med samme resultat.
+    sources:
+      - sourceId: sunnmorsposten-19350703-c9f16545422d626c6c5e21782839314f
+        page: "5"
+  - entity: match
+    id: 1935-08-18-aalesunds-fk-brage
+    path: file
+    change: delete_file
+    reason: >
+      Hjemmelaget og banen er feil. Sunnmørsposten 19.8.1935 s. 5, avskrevet fra faksimile, sier at kampen ble spilt på Sorgenfri gressbane i Trondheim med avspark kl. 12.30, og NFF-årboka 1935 s. 111 merker Brage som hjemmelag. Kampen føres på nytt som 1935-08-18-brage-aalesunds-fk med samme resultat, og den uløste uenigheten om hjemmelaget avgjøres. Magnus avgjorde 14.12.2026 at et samtidig avisreferat går foran senere oversikter når de er uenige.
+    sources:
+      - sourceId: sunnmorsposten-19350819-1790becdcaafd9da217c760b94e947b3
+        page: "5"
