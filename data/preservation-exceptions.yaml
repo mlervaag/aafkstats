@@ -16,4 +16,103 @@
 # `pnpm data:historical-preservation -- --base origin/main --consume`.
 # Fila skal derfor være tom når ingen endring venter. Står et unntak her, er det
 # en dør som står åpen.
-exceptions: []
+exceptions:
+  - entity: match
+    id: 1921-08-28-aalesunds-fk-rapp
+    path: home/score
+    change: mutate
+    reason: >
+      Fordelingen mellom ordinær tid og ekstraomganger rettes (5 blir 2). Søndmørsposten 29.8.1921 s. 3, avskrevet fra faksimile, gir 2–2 etter ordinær tid (Gaaseide utlignet i 89. minutt) og 3–0 i ekstraomgangene. Sluttresultatet 5–2 er uendret. Magnus avgjorde 14.12.2026 at et samtidig avisreferat går foran senere oversikter når de er uenige, og DATAMODELL.md sier at fordelingen rettes med unntak når en kilde gir stillingen etter 90 minutter.
+    sources:
+      - sourceId: sunnmorsposten-19210829-fef7f94cbb1a30a57e78cabcd26d43fc
+        page: "3"
+  - entity: match
+    id: 1921-08-28-aalesunds-fk-rapp
+    path: extraTime/home
+    change: mutate
+    reason: >
+      Fordelingen mellom ordinær tid og ekstraomganger rettes (0 blir 3). Søndmørsposten 29.8.1921 s. 3, avskrevet fra faksimile, gir 2–2 etter ordinær tid (Gaaseide utlignet i 89. minutt) og 3–0 i ekstraomgangene. Sluttresultatet 5–2 er uendret. Magnus avgjorde 14.12.2026 at et samtidig avisreferat går foran senere oversikter når de er uenige, og DATAMODELL.md sier at fordelingen rettes med unntak når en kilde gir stillingen etter 90 minutter.
+    sources:
+      - sourceId: sunnmorsposten-19210829-fef7f94cbb1a30a57e78cabcd26d43fc
+        page: "3"
+  - entity: match
+    id: 1921-08-28-aalesunds-fk-rapp
+    path: note
+    change: mutate
+    reason: >
+      Merknaden sa at fordelingen mellom ordinær tid og ekstraomganger var ukjent. Den er nå kjent, og merknaden skrives om. Søndmørsposten 29.8.1921 s. 3, avskrevet fra faksimile, gir 2–2 etter ordinær tid (Gaaseide utlignet i 89. minutt) og 3–0 i ekstraomgangene. Sluttresultatet 5–2 er uendret. Magnus avgjorde 14.12.2026 at et samtidig avisreferat går foran senere oversikter når de er uenige, og DATAMODELL.md sier at fordelingen rettes med unntak når en kilde gir stillingen etter 90 minutter.
+    sources:
+      - sourceId: sunnmorsposten-19210829-fef7f94cbb1a30a57e78cabcd26d43fc
+        page: "3"
+  - entity: match
+    id: 1924-09-07-gjovik-lyn-aalesunds-fk
+    path: home/score
+    change: mutate
+    reason: >
+      Fordelingen mellom ordinær tid og ekstraomganger rettes (3 blir 2). Søndmørsposten 9.9.1924 s. 4, avskrevet fra faksimile (gjengir Hamar Stiftstidende), gir 2–2 etter ordinær tid (Lyns utligning i 80. minutt) og Lyns vinnermål i 2. ekstraomgang. Sluttresultatet 3–2 er uendret. Magnus avgjorde 14.12.2026 at et samtidig avisreferat går foran senere oversikter når de er uenige, og DATAMODELL.md sier at fordelingen rettes med unntak når en kilde gir stillingen etter 90 minutter.
+    sources:
+      - sourceId: sunnmorsposten-19240909-aadd1c404577ec31667f494e1be92a43
+        page: "4"
+  - entity: match
+    id: 1924-09-07-gjovik-lyn-aalesunds-fk
+    path: extraTime/home
+    change: mutate
+    reason: >
+      Fordelingen mellom ordinær tid og ekstraomganger rettes (0 blir 1). Søndmørsposten 9.9.1924 s. 4, avskrevet fra faksimile (gjengir Hamar Stiftstidende), gir 2–2 etter ordinær tid (Lyns utligning i 80. minutt) og Lyns vinnermål i 2. ekstraomgang. Sluttresultatet 3–2 er uendret. Magnus avgjorde 14.12.2026 at et samtidig avisreferat går foran senere oversikter når de er uenige, og DATAMODELL.md sier at fordelingen rettes med unntak når en kilde gir stillingen etter 90 minutter.
+    sources:
+      - sourceId: sunnmorsposten-19240909-aadd1c404577ec31667f494e1be92a43
+        page: "4"
+  - entity: match
+    id: 1924-09-07-gjovik-lyn-aalesunds-fk
+    path: note
+    change: mutate
+    reason: >
+      Merknaden sa at fordelingen mellom ordinær tid og ekstraomganger var ukjent. Den er nå kjent, og merknaden skrives om. Søndmørsposten 9.9.1924 s. 4, avskrevet fra faksimile (gjengir Hamar Stiftstidende), gir 2–2 etter ordinær tid (Lyns utligning i 80. minutt) og Lyns vinnermål i 2. ekstraomgang. Sluttresultatet 3–2 er uendret. Magnus avgjorde 14.12.2026 at et samtidig avisreferat går foran senere oversikter når de er uenige, og DATAMODELL.md sier at fordelingen rettes med unntak når en kilde gir stillingen etter 90 minutter.
+    sources:
+      - sourceId: sunnmorsposten-19240909-aadd1c404577ec31667f494e1be92a43
+        page: "4"
+  - entity: match
+    id: 1925-09-13-viking-aalesunds-fk
+    path: home/score
+    change: mutate
+    reason: >
+      Fordelingen mellom ordinær tid og ekstraomganger rettes (2 blir 0). Sunnmørsposten 16.9.1925 s. 3, avskrevet fra faksimile (gjengir Stavanger Aftenblad), gir 0–0 etter ordinær tid; Helseth scoret i 1. ekstraomgang, Kvammen på straffe og Brodahl i 115. minutt i 2. Sluttresultatet 2–1 er uendret. Magnus avgjorde 14.12.2026 at et samtidig avisreferat går foran senere oversikter når de er uenige, og DATAMODELL.md sier at fordelingen rettes med unntak når en kilde gir stillingen etter 90 minutter.
+    sources:
+      - sourceId: sunnmorsposten-19250916-f1b68d1de44b904a1c0e7ed8d8010a4e
+        page: "3"
+  - entity: match
+    id: 1925-09-13-viking-aalesunds-fk
+    path: away/score
+    change: mutate
+    reason: >
+      Fordelingen mellom ordinær tid og ekstraomganger rettes (1 blir 0). Sunnmørsposten 16.9.1925 s. 3, avskrevet fra faksimile (gjengir Stavanger Aftenblad), gir 0–0 etter ordinær tid; Helseth scoret i 1. ekstraomgang, Kvammen på straffe og Brodahl i 115. minutt i 2. Sluttresultatet 2–1 er uendret. Magnus avgjorde 14.12.2026 at et samtidig avisreferat går foran senere oversikter når de er uenige, og DATAMODELL.md sier at fordelingen rettes med unntak når en kilde gir stillingen etter 90 minutter.
+    sources:
+      - sourceId: sunnmorsposten-19250916-f1b68d1de44b904a1c0e7ed8d8010a4e
+        page: "3"
+  - entity: match
+    id: 1925-09-13-viking-aalesunds-fk
+    path: extraTime/home
+    change: mutate
+    reason: >
+      Fordelingen mellom ordinær tid og ekstraomganger rettes (0 blir 2). Sunnmørsposten 16.9.1925 s. 3, avskrevet fra faksimile (gjengir Stavanger Aftenblad), gir 0–0 etter ordinær tid; Helseth scoret i 1. ekstraomgang, Kvammen på straffe og Brodahl i 115. minutt i 2. Sluttresultatet 2–1 er uendret. Magnus avgjorde 14.12.2026 at et samtidig avisreferat går foran senere oversikter når de er uenige, og DATAMODELL.md sier at fordelingen rettes med unntak når en kilde gir stillingen etter 90 minutter.
+    sources:
+      - sourceId: sunnmorsposten-19250916-f1b68d1de44b904a1c0e7ed8d8010a4e
+        page: "3"
+  - entity: match
+    id: 1925-09-13-viking-aalesunds-fk
+    path: extraTime/away
+    change: mutate
+    reason: >
+      Fordelingen mellom ordinær tid og ekstraomganger rettes (0 blir 1). Sunnmørsposten 16.9.1925 s. 3, avskrevet fra faksimile (gjengir Stavanger Aftenblad), gir 0–0 etter ordinær tid; Helseth scoret i 1. ekstraomgang, Kvammen på straffe og Brodahl i 115. minutt i 2. Sluttresultatet 2–1 er uendret. Magnus avgjorde 14.12.2026 at et samtidig avisreferat går foran senere oversikter når de er uenige, og DATAMODELL.md sier at fordelingen rettes med unntak når en kilde gir stillingen etter 90 minutter.
+    sources:
+      - sourceId: sunnmorsposten-19250916-f1b68d1de44b904a1c0e7ed8d8010a4e
+        page: "3"
+  - entity: match
+    id: 1925-09-13-viking-aalesunds-fk
+    path: note
+    change: mutate
+    reason: >
+      Merknaden sa at fordelingen mellom ordinær tid og ekstraomganger var ukjent. Den er nå kjent, og merknaden skrives om. Sunnmørsposten 16.9.1925 s. 3, avskrevet fra faksimile (gjengir Stavanger Aftenblad), gir 0–0 etter ordinær tid; Helseth scoret i 1. ekstraomgang, Kvammen på straffe og Brodahl i 115. minutt i 2. Sluttresultatet 2–1 er uendret. Magnus avgjorde 14.12.2026 at et samtidig avisreferat går foran senere oversikter når de er uenige, og DATAMODELL.md sier at fordelingen rettes med unntak når en kilde gir stillingen etter 90 minutter.
+    sources:
+      - sourceId: sunnmorsposten-19250916-f1b68d1de44b904a1c0e7ed8d8010a4e
+        page: "3"
