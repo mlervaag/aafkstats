@@ -62,3 +62,99 @@ exceptions:
     sources:
       - sourceId: sunnmorsposten-19350819-1790becdcaafd9da217c760b94e947b3
         page: "5"
+  - entity: source_result
+    id: aalesunds-fotballklub-gjennem-1939-ec28
+    path: seasons/year=1920/results/claimId=srcclaim-1bda34e0cb958e70db5e5fad8e6535fd/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på kampen 1920-06-20-aalesunds-fk-freidig, som får ny ID 1920-06-20-freidig-aalesunds-fk når dato eller hjemmelag rettes etter samtidig avisreferat (unntakene i PR #678).
+    sources:
+      - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
+  - entity: source_result
+    id: aalesunds-fotballklub-gjennem-1939-ec28
+    path: seasons/year=1920/results/claimId=srcclaim-329e5f7bcfce2de3bd6ee4e5aee32b01/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på kampen 1920-07-11-aalesunds-fk-braatt, som får ny ID 1920-07-11-braatt-aalesunds-fk når dato eller hjemmelag rettes etter samtidig avisreferat (unntakene i PR #678).
+    sources:
+      - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
+  - entity: source_result
+    id: aalesunds-fotballklub-gjennem-1939-ec28
+    path: seasons/year=1935/results/claimId=srcclaim-fd81543dcfab1c12e20ef90aea6fcaa3/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på kampen 1935-07-05-aalesunds-fk-fremad, som får ny ID 1935-07-02-aalesunds-fk-fremad når dato eller hjemmelag rettes etter samtidig avisreferat (unntakene i PR #678).
+    sources:
+      - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
+  - entity: source_result
+    id: aalesunds-fotballklub-gjennem-1939-ec28
+    path: seasons/year=1935/results/claimId=srcclaim-c57ad146193067b3f332d661042dab92/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på kampen 1935-08-18-aalesunds-fk-brage, som får ny ID 1935-08-18-brage-aalesunds-fk når dato eller hjemmelag rettes etter samtidig avisreferat (unntakene i PR #678).
+    sources:
+      - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1920/results/claimId=srcclaim-43217718c20b594cdf92c6fb054f1abb/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på kampen 1920-06-20-aalesunds-fk-freidig, som får ny ID 1920-06-20-freidig-aalesunds-fk når dato eller hjemmelag rettes etter samtidig avisreferat (unntakene i PR #678).
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1920/results/claimId=srcclaim-b2bf5b10358852ca002461b06368c4dc/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på kampen 1920-07-11-aalesunds-fk-braatt, som får ny ID 1920-07-11-braatt-aalesunds-fk når dato eller hjemmelag rettes etter samtidig avisreferat (unntakene i PR #678).
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1935/results/claimId=srcclaim-35e0463e6e2f9d3519b059e6f5ba1445/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på kampen 1935-07-05-aalesunds-fk-fremad, som får ny ID 1935-07-02-aalesunds-fk-fremad når dato eller hjemmelag rettes etter samtidig avisreferat (unntakene i PR #678).
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1935/results/claimId=srcclaim-48dd39cc043374ca4a67a874d41b5358/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på kampen 1935-08-18-aalesunds-fk-brage, som får ny ID 1935-08-18-brage-aalesunds-fk når dato eller hjemmelag rettes etter samtidig avisreferat (unntakene i PR #678).
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+  - entity: source_result
+    id: nff-arbok-1920
+    path: seasons/year=1920/results/claimId=srcclaim-79b1eaa22bbdb5b0e67d6f08e8068b68/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på kampen 1920-06-20-aalesunds-fk-freidig, som får ny ID 1920-06-20-freidig-aalesunds-fk når dato eller hjemmelag rettes etter samtidig avisreferat (unntakene i PR #678).
+    sources:
+      - sourceId: nff-arbok-1920
+  - entity: source_result
+    id: nff-arbok-1920
+    path: seasons/year=1920/results/claimId=srcclaim-faf734dfcab0c8e6b4afbd34cd4d2fbd/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på kampen 1920-07-11-aalesunds-fk-braatt, som får ny ID 1920-07-11-braatt-aalesunds-fk når dato eller hjemmelag rettes etter samtidig avisreferat (unntakene i PR #678).
+    sources:
+      - sourceId: nff-arbok-1920
+  - entity: source_result
+    id: nff-arbok-1920
+    path: seasons/year=1920/results/claimId=srcclaim-5c410f0425284d713c958028dd92496d/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på kampen 1920-08-02-rollon-aalesunds-fk, som får ny ID 1920-08-04-rollon-aalesunds-fk når dato eller hjemmelag rettes etter samtidig avisreferat (unntakene i PR #678).
+    sources:
+      - sourceId: nff-arbok-1920
+  - entity: source_result
+    id: nff-arbok-1935
+    path: seasons/year=1935/results/claimId=srcclaim-19350000000000000000000000000006/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på kampen 1935-08-18-aalesunds-fk-brage, som får ny ID 1935-08-18-brage-aalesunds-fk når dato eller hjemmelag rettes etter samtidig avisreferat (unntakene i PR #678).
+    sources:
+      - sourceId: nff-arbok-1935
