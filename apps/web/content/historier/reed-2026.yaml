@@ -70,6 +70,21 @@ blocks:
 
   - type: text
     text: >
+      Målt per spilt minutt er avstanden mellom de to mindre. Arkivet fører ikke spilleminutter, men de kan
+      regnes ut av startoppstillinger og bytter. Med 90 minutter per kamp og uten tilleggstid spilte Reed
+      rundt 1 230 seriminutter, 112 minutter per mål. Det er samme tall som Opta Analyst oppgir for ham.
+      Fridjonsson spilte rundt 1 120 minutter i 2020, 102 minutter per mål. Holdes straffemålet hans
+      utenfor, har begge 112 minutter per mål.
+
+  - type: text
+    text: >
+      Fridjonsson scoret 11 av AaFKs 21 seriemål i de 17 første kampene i 2020. Den siste seriekampen hans
+      var [mot Sarpsborg 08](/kamp/2020-09-13-aalesunds-fk-sarpsborg-08) 13. september, der han ble byttet ut
+      etter 28 minutter. Han ble solgt til Brescia samme år. I de 13 seriekampene som gjensto, scoret AaFK
+      9 mål.
+
+  - type: text
+    text: >
       AaFK scoret 53 seriemål i 2026, nest flest i en sesong på øverste nivå etter 55 i 2013. Laget slapp
       likevel inn 70 og endte på 15. plass med 28 poeng. Reed og
       [Mathias Christensen](/personer/mathias-christensen), som scoret 12, sto for 23 av de 53 målene. I 2020
@@ -109,6 +124,22 @@ checks:
     personId: marcus-haagensen-reed
     goals: 7
     matchIds: [2026-10-17-kristiansund-aalesunds-fk, 2026-11-08-lillestrom-aalesunds-fk, 2026-11-22-aalesunds-fk-rosenborg-bk, 2026-11-29-fredrikstad-aalesunds-fk, 2026-12-05-aalesunds-fk-bodo-glimt]
+  - { kind: leagueMinutes, claim: "Reed rundt 1 230 seriminutter, 112 minutter per mål", personId: marcus-haagensen-reed, season: 2026, tier: 1, minutes: 1227, perGoal: 112, perNonPenaltyGoal: 112 }
+  - { kind: leagueMinutes, claim: "Fridjonsson rundt 1 120 minutter, 102 per mål, 112 uten straffe, siste seriekamp mot Sarpsborg 08", personId: holmbert-aron-fridjonsson, season: 2020, tier: 1, minutes: 1123, perGoal: 102, perNonPenaltyGoal: 112, lastMatch: 2020-09-13-aalesunds-fk-sarpsborg-08 }
+  - { kind: event, claim: "byttet ut etter 28 minutter mot Sarpsborg 08", match: 2020-09-13-aalesunds-fk-sarpsborg-08, personId: markus-seehusen-karlsbakk, minute: 28, event: substitution }
+  - kind: scorer
+    claim: "Fridjonsson 11 av AaFKs 21 seriemål i de 17 første kampene i 2020"
+    personId: holmbert-aron-fridjonsson
+    goals: 11
+    matchIds: [2020-06-16-aalesunds-fk-molde-fk, 2020-06-21-kristiansund-aalesunds-fk, 2020-06-24-aalesunds-fk-sk-brann, 2020-06-28-stromsgodset-aalesunds-fk, 2020-07-01-aalesunds-fk-mjondalen, 2020-07-04-valerenga-aalesunds-fk, 2020-07-12-aalesunds-fk-bodo-glimt, 2020-07-15-sandefjord-aalesunds-fk, 2020-07-19-aalesunds-fk-stabaek, 2020-07-25-odds-ballklubb-aalesunds-fk, 2020-07-29-aalesunds-fk-start, 2020-08-02-sarpsborg-08-aalesunds-fk, 2020-08-09-aalesunds-fk-viking, 2020-08-16-rosenborg-bk-aalesunds-fk, 2020-08-22-aalesunds-fk-fk-haugesund, 2020-08-30-start-aalesunds-fk, 2020-09-13-aalesunds-fk-sarpsborg-08]
+  - kind: matches
+    claim: "21 seriemål i de 17 første kampene i 2020"
+    goals: "21-48"
+    matchIds: [2020-06-16-aalesunds-fk-molde-fk, 2020-06-21-kristiansund-aalesunds-fk, 2020-06-24-aalesunds-fk-sk-brann, 2020-06-28-stromsgodset-aalesunds-fk, 2020-07-01-aalesunds-fk-mjondalen, 2020-07-04-valerenga-aalesunds-fk, 2020-07-12-aalesunds-fk-bodo-glimt, 2020-07-15-sandefjord-aalesunds-fk, 2020-07-19-aalesunds-fk-stabaek, 2020-07-25-odds-ballklubb-aalesunds-fk, 2020-07-29-aalesunds-fk-start, 2020-08-02-sarpsborg-08-aalesunds-fk, 2020-08-09-aalesunds-fk-viking, 2020-08-16-rosenborg-bk-aalesunds-fk, 2020-08-22-aalesunds-fk-fk-haugesund, 2020-08-30-start-aalesunds-fk, 2020-09-13-aalesunds-fk-sarpsborg-08]
+  - kind: matches
+    claim: "I de 13 seriekampene som gjensto, scoret AaFK 9 mål"
+    goals: "9-37"
+    matchIds: [2020-09-20-viking-aalesunds-fk, 2020-09-27-aalesunds-fk-rosenborg-bk, 2020-10-04-aalesunds-fk-kristiansund, 2020-10-18-stabaek-aalesunds-fk, 2020-10-25-aalesunds-fk-odds-ballklubb, 2020-10-31-fk-haugesund-aalesunds-fk, 2020-11-08-bodo-glimt-aalesunds-fk, 2020-11-21-aalesunds-fk-valerenga, 2020-11-28-sk-brann-aalesunds-fk, 2020-12-02-aalesunds-fk-sandefjord, 2020-12-06-molde-fk-aalesunds-fk, 2020-12-09-aalesunds-fk-stromsgodset, 2020-12-22-mjondalen-aalesunds-fk]
   - { kind: match, claim: "2–0 borte mot Brann", match: 2026-12-13-sk-brann-aalesunds-fk, score: "2-0" }
   - { kind: appearance, claim: "satt på benken mot Brann", match: 2026-12-13-sk-brann-aalesunds-fk, personId: marcus-haagensen-reed, role: bench }
   - { kind: seasonLeagueGoals, claim: "53 seriemål, nest flest på øverste nivå, slapp inn 70", season: 2026, goalsFor: 53, goalsAgainst: 70, rank: 2, tier: 1 }
@@ -120,8 +151,8 @@ checks:
 
 limits:
   - >
-    Arkivet fører ikke spilleminutter, så sammenligningen bruker mål per seriekamp. Tall for mål per 90
-    minutter som står andre steder, er ikke kontrollert her.
+    Arkivet fører ikke spilleminutter. Minuttene er regnet ut av startoppstillinger, bytter og røde kort,
+    med 90 minutter per kamp og uten tilleggstid, så de er omtrentlige. Rangeringen bruker mål per seriekamp.
   - >
     Arkivet har ikke fødselsdato for Reed, så alderen hans står ikke på siden.
   - >
