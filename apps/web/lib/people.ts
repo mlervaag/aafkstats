@@ -1,6 +1,7 @@
 import { all, one, open } from "@aafkstats/db";
 import { computeReportedGap, type ReportedGap } from "@aafkstats/query/services/reported-gaps";
 import { cache } from "react";
+import { getAvailability } from "@aafkstats/query";
 
 export interface PersonSummary {
   id: string;
@@ -332,6 +333,61 @@ export function getPersonTransfers(personId: string): PersonTransfer[] {
       sources: parseRoleSources(row.sources),
       providers: parseProviders(row.providers),
     }));
+  } finally {
+    db.close();
+  }
+}
+
+export interface PersonAbsence {
+  absence_id: string;
+  reason: "injury" | "illness" | "suspension" | "international" | "other";
+  from_date: string;
+  until_date: string | null;
+  expected_return: string | null;
+  doubtful: number;
+  onset_match_id: string | null;
+  onset_minute: number | null;
+  body_part: string | null;
+  injury_kind: string | null;
+  surgery: number | null;
+  providers: PersonTransferProvider[];
+  sources: ReturnType<typeof parseRoleSources>;
+  note: string | null;
+  /** Tellende kamper utenfor troppen som fraværet forklarer, regnet fra oppstillingene. */
+  missed: number;
+  /** Kampen skaden skjedde i, med adresse og motstander, når kilden sier det. */
+  onset: { url: string; label: string } | null;
+}
+
+/** Kildeførte skader og annet fravær for personen, eldste først. */
+export function getPersonAbsences(personId: string): PersonAbsence[] {
+  const db = open();
+  try {
+    const rows = all<Omit<PersonAbsence, "sources" | "providers" | "missed" | "onset"> & { sources: string; providers: string }>(
+      db,
+      `SELECT absence_id, reason, from_date, until_date, expected_return, doubtful, onset_match_id, onset_minute,
+              body_part, injury_kind, surgery, sources, providers, note
+         FROM core_absences WHERE person_id = ? ORDER BY from_date, absence_id`,
+      personId,
+    );
+    if (rows.length === 0) return [];
+    const missed = new Map<string, number>();
+    for (const season of getAvailability().values()) {
+      const player = season.players.find((entry) => entry.personId === personId);
+      for (const [id, count] of Object.entries(player?.missedByAbsence ?? {})) missed.set(id, (missed.get(id) ?? 0) + count);
+    }
+    return rows.map((row) => {
+      const match = row.onset_match_id === null ? undefined : one<{ url: string; opponent: string; is_home: number }>(
+        db, "SELECT url, opponent, is_home FROM matches WHERE match_id = ?", row.onset_match_id,
+      );
+      return {
+        ...row,
+        sources: parseRoleSources(row.sources),
+        providers: parseProviders(row.providers),
+        missed: missed.get(row.absence_id) ?? 0,
+        onset: match ? { url: match.url, label: match.is_home ? `AaFK–${match.opponent}` : `${match.opponent}–AaFK` } : null,
+      };
+    });
   } finally {
     db.close();
   }

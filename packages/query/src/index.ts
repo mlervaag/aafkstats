@@ -15,3 +15,4 @@ export * from "./services/season-journey.js";
 export * from "./services/coach-matches.js";
 export * from "./services/partners.js";
 export * from "./services/shootout.js";
+export * from "./services/availability.js";

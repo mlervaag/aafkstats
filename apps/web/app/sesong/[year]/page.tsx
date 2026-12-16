@@ -38,7 +38,8 @@ import { getDeclaredSquads, getReportedAverageAttendance } from "@/lib/declared-
 import type { DeclaredSquad } from "@/lib/declared-squads";
 import { SourceChips, shortTitle } from "@/components/SourceChips";
 import { MatchFlow } from "@/components/MatchFlow";
-import { getSeasonMatchFlow } from "@aafkstats/query";
+import { availabilityKnown, compareRotation, getAvailability, getSeasonMatchFlow } from "@aafkstats/query";
+import { SquadAvailability } from "@/components/SquadAvailability";
 import { ShareButton } from "@/components/ShareButton";
 import { loadSeasonOverview, type CompetitionGroup, type KeyFacts, type SeasonMatchRow, type SeasonOverview } from "@/lib/season-overview";
 import { PositionChart } from "./PositionChart";
@@ -248,6 +249,15 @@ export default async function SeasonPage({ params }: Props) {
           />
         </div>
       ) : null}
+
+      {(() => {
+        // Troppen kamp for kamp vises bare når de fleste kampene har kjent
+        // oppstilling. Ellers ville hullene i stripa vært hull i kildene.
+        const all = getAvailability();
+        const availability = all.get(year);
+        if (!availability || !availabilityKnown(availability)) return null;
+        return <SquadAvailability data={availability} comparison={compareRotation(all, year)} />;
+      })()}
 
       {(() => {
         const declared = getDeclaredSquads(year);

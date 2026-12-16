@@ -60,3 +60,38 @@ opponentSpells:
         fields:
           - opponentSpells
         note: Klubb og årstall fra karriereoversikten i artikkelen.
+absences:
+  - id: skade-molde-2026
+    reason: injury
+    from: '2026-09-19'
+    expectedReturn: rundt fire uker
+    onset:
+      matchId: 2026-09-19-molde-fk-aalesunds-fk
+      minute: 79
+    injury:
+      kind: muscle
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/oppdatering-pa-skadesituasjonen-i-aafk
+        retrievedAt: '2026-12-16'
+        fields:
+          - reason
+          - from
+          - onset
+          - injury
+          - expectedReturn
+        note: 'Klubben 1.10.2026: liten muskelskade i kampen mot Molde.'
+    note: Minuttet er byttet der han gikk av.
+  - id: karantene-brann-2026
+    reason: suspension
+    from: '2026-12-13'
+    until: '2026-12-13'
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/to-debutanter-og-tre-poeng-i-bergen
+        retrievedAt: '2026-12-16'
+        fields:
+          - reason
+          - from
+          - until
+        note: 'Klubben 13.12.2026: sonet karantene.'

@@ -349,6 +349,12 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
          (person_id, transfer_id, direction, kind, club, club_id, date, season, sources, providers, note)
        VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
     );
+    const insertAbsence = db.prepare(
+      `INSERT INTO core_absences
+         (person_id, absence_id, reason, from_date, until_date, expected_return, doubtful,
+          onset_match_id, onset_minute, body_part, injury_kind, surgery, sources, providers, note)
+       VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)`,
+    );
     const insertOpponentSpell = db.prepare(
       `INSERT INTO core_opponent_spells (person_id, club_id, from_season, to_season, providers, note)
        VALUES (?, ?, ?, ?, ?, ?)`,
@@ -384,6 +390,15 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
         insertTransfer.run(
           p.id, entry.id, entry.direction, entry.kind, entry.club, entry.clubId ?? null,
           entry.date, transferSeason(entry), json(entry.sources), json(entry.providers), entry.note ?? null,
+        );
+      }
+      for (const entry of p.absences ?? []) {
+        const surgery = entry.injury?.surgery;
+        insertAbsence.run(
+          p.id, entry.id, entry.reason, entry.from, entry.until, entry.expectedReturn ?? null, entry.doubtful ? 1 : 0,
+          entry.onset?.matchId ?? null, entry.onset?.minute ?? null, entry.injury?.bodyPart ?? null,
+          entry.injury?.kind ?? null, surgery === undefined ? null : surgery ? 1 : 0,
+          json(entry.sources), json(entry.providers), entry.note ?? null,
         );
       }
       (p.reportedTotals ?? []).forEach((total, index) => {

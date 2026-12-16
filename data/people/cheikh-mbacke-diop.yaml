@@ -28,3 +28,40 @@ transfers:
 providers: []
 sources: []
 conflicts: []
+absences:
+  - id: karantene-lillestrom-2026
+    reason: suspension
+    from: '2026-11-08'
+    until: '2026-11-08'
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/reed-scoret-to-lillestrom-avgjorde-like-for-slutt
+        retrievedAt: '2026-12-16'
+        fields:
+          - reason
+          - from
+          - until
+        note: 'Klubben 8.11.2026: sonet karantene.'
+  - id: skade-rosenborg-2026
+    reason: injury
+    from: '2026-11-22'
+    expectedReturn: midten av desember
+    onset:
+      matchId: 2026-11-22-aalesunds-fk-rosenborg-bk
+      minute: 3
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/andresen-reddet-livsviktig-poeng-pa-overtid
+        retrievedAt: '2026-12-16'
+        fields:
+          - reason
+          - from
+          - onset
+        note: 'Klubben 22.11.2026: gikk i bakken uten kontakt før ett minutt var spilt.'
+      - providerId: fotmob
+        url: https://www.fotmob.com/matches/bodoglimt-vs-aalesund/2c37nd#5105066
+        retrievedAt: '2026-12-16'
+        fields:
+          - expectedReturn
+        note: Skadet før kampen mot Bodø/Glimt 5.12.
+    note: Minuttet er byttet der han gikk av.

@@ -61,3 +61,20 @@ opponentSpells:
         fields:
           - opponentSpells
         note: Klubb og årstall fra karriereoversikten i artikkelen.
+absences:
+  - id: skade-hamkam-2026
+    reason: injury
+    from: '2026-08-09'
+    onset:
+      matchId: 2026-08-09-hamarkameratene-aalesunds-fk
+      minute: 24
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/ett-poeng-etter-praktmal-pa-briskeby
+        retrievedAt: '2026-12-16'
+        fields:
+          - reason
+          - from
+          - onset
+        note: 'Klubben 9.8.2026: ny skade midt i første omgang, måtte gå av.'
+    note: Minuttet er byttet der han gikk av.

@@ -52,3 +52,22 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Raufoss selger midtbaneankeret til Aalesund
       https://www.oa.no/raufoss-selger-midtbaneankeret-til-aalesund/s/5-35-1793794"
+absences:
+  - id: skade-lyske-2026
+    reason: injury
+    from: '2026-10-01'
+    expectedReturn: klar til ny sesong i januar
+    injury:
+      bodyPart: groin
+      surgery: true
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/oppdatering-pa-skadesituasjonen-i-aafk
+        retrievedAt: '2026-12-16'
+        fields:
+          - reason
+          - from
+          - injury
+          - expectedReturn
+        note: 'Klubben 1.10.2026: operert i mage-/lyskeregionen uka før, ute resten av sesongen.'
+    note: Kilden daterer ikke skaden. from er datoen klubben meldte den.

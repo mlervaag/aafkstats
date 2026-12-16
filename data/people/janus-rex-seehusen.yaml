@@ -59,3 +59,16 @@ transfers:
         note: Janus Rex Seehusen har signert!
     note: "Kilden fotnoten peker på: Janus Rex Seehusen har signert! (Aalesunds FK, 2024-07-31)
       https://www.aafk.no/nyheter/janus-rex-seehusen-har-signert"
+absences:
+  - id: skade-2026
+    reason: injury
+    from: '2026-10-01'
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/oppdatering-pa-skadesituasjonen-i-aafk
+        retrievedAt: '2026-12-16'
+        fields:
+          - reason
+          - from
+        note: 'Klubben 1.10.2026: trener fullt igjen etter skade, trenger noen treningsuker før kamp.'
+    note: Kilden daterer ikke skaden. from er datoen klubben meldte status.

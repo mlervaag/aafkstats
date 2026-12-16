@@ -72,3 +72,20 @@ opponentSpells:
         fields:
           - opponentSpells
         note: Klubb og årstall fra karriereoversikten i artikkelen.
+absences:
+  - id: skade-finger-2026
+    reason: injury
+    from: '2026-12-13'
+    injury:
+      bodyPart: other
+      surgery: true
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/to-debutanter-og-tre-poeng-i-bergen
+        retrievedAt: '2026-12-16'
+        fields:
+          - reason
+          - from
+          - injury
+        note: 'Klubben 13.12.2026: operert i en finger.'
+    note: Finger.

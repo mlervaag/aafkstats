@@ -51,3 +51,43 @@ transfers:
         note: Paul Ngongo er klar for AaFK!
     note: "Kilden fotnoten peker på: Paul Ngongo er klar for AaFK! (Aalesunds FK, 2024-09-02)
       https://www.aafk.no/nyheter/paul-ngongo-er-klar-for-aafk"
+absences:
+  - id: skade-bryne-2025
+    reason: injury
+    from: '2025-12-11'
+    onset:
+      matchId: 2025-12-11-aalesunds-fk-bryne
+      minute: 36
+    injury:
+      bodyPart: thigh
+      surgery: true
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/velykket-operasjon-for-paul-ngongo
+        retrievedAt: '2026-12-16'
+        fields:
+          - reason
+          - from
+          - onset
+          - injury
+        note: 'Klubben 12.1.2026: skadet i låret i siste kamp mot Bryne, operert, mister oppkjøringen.'
+    note: Minuttet er byttet der han gikk av.
+  - id: skade-juli-2026
+    reason: injury
+    from: '2026-07-08'
+    expectedReturn: etter septemberpausen
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/status-for-paul-ngongo
+        retrievedAt: '2026-12-16'
+        fields:
+          - reason
+          - from
+          - expectedReturn
+        note: 'Klubben 8.7.2026: en liten skade etter en periode med god trening.'
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/hagens-dobbel-var-ikke-nok-mot-sarpsborg-08
+        retrievedAt: '2026-12-16'
+        fields:
+          - until
+        note: 'Klubben 11.10.2026: tilbake etter skade, ute siden desember året før.'

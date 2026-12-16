@@ -61,3 +61,25 @@ opponentSpells:
         fields:
           - opponentSpells
         note: Klubb og årstall fra karriereoversikten i artikkelen.
+absences:
+  - id: skade-bodo-2026
+    reason: injury
+    from: '2026-12-05'
+    onset:
+      matchId: 2026-12-05-aalesunds-fk-bodo-glimt
+      minute: 17
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/tap-mot-bodo-glimt
+        retrievedAt: '2026-12-16'
+        fields:
+          - reason
+          - from
+          - onset
+        note: 'Klubben 5.12.2026: friskmeldt etter en smell, men måtte gå av etter 17 minutter.'
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/to-debutanter-og-tre-poeng-i-bergen
+        retrievedAt: '2026-12-16'
+        fields:
+          - from
+        note: 'Klubben 13.12.2026: skadet mot Brann.'
