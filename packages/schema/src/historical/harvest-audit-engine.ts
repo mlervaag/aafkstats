@@ -215,15 +215,16 @@ export function auditHarvestBatch(context: HarvestAuditContext): HarvestAuditRep
   // En kamp som flyttes til ny dato, får ny ID, og funnet som pekte på den gamle, følger
   // med til den nye. Kampen fantes likevel i BASE: den gamle ID-en er borte i HEAD, og
   // BASE hadde en kamp mellom de samme lagene i samme sesong innen en uke. Konkurransen
-  // sammenliknes ikke, for den kan være rettet i mellomtiden.
+  // sammenliknes ikke, for den kan være rettet i mellomtiden. Det samme gjelder når
+  // hjemmelaget rettes: lagene bytter side, men det er samme kamp.
   const DAY = 24 * 60 * 60 * 1000;
   const movedFromBase = (id: string): boolean => {
     const moved = headMatches.get(id);
     if (!moved) return false;
     return [...baseMatches.values()].some((before) =>
       !headMatches.has(before.id) &&
-      before.home.clubId === moved.home.clubId &&
-      before.away.clubId === moved.away.clubId &&
+      ((before.home.clubId === moved.home.clubId && before.away.clubId === moved.away.clubId) ||
+        (before.home.clubId === moved.away.clubId && before.away.clubId === moved.home.clubId)) &&
       before.competition.season === moved.competition.season &&
       Math.abs(Date.parse(before.date) - Date.parse(moved.date)) <= 7 * DAY,
     );
