@@ -11,3 +11,41 @@ opponentSpells:
         fields:
           - opponentSpells
         note: Klubb og årstall fra karriereoversikten i artikkelen.
+transfers:
+  - id: inn-bryne-2026
+    direction: in
+    kind: loan
+    club: Bryne
+    clubId: bryne
+    date: 2026-11-27
+    sources: []
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/magnus-rugland-ree-klar-for-aafk
+        retrievedAt: '2026-12-16'
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: 'Klubben 27.11.2026: Magnus Rugland Ree klar for AaFK. Nødlån fra Bryne ut sesongen.'
+    note: "Hentet etter flere skader blant keeperne, til de tre siste kampene. Også meldt av NRK:
+      https://www.nrk.no/mr/nedrykkstrua-aafk-har-keepertrobbel-_-har-henta-inn-magnus-rugland-ree-pa-nodlan-fra-bryne-1.18089964"
+  - id: ut-bryne-2027
+    direction: out
+    kind: loan_return
+    club: Bryne
+    clubId: bryne
+    date: 2026-12-16
+    season: 2027
+    sources: []
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/takk-for-innsatsen-gutter
+        retrievedAt: '2026-12-16'
+        fields:
+          - direction
+          - club
+          - kind
+        note: 'Klubben 16.12.2026: Takk for innsatsen, gutter! Nødlånet fra Bryne er over, han vender tilbake dit.'
+    note: Nødlån ut sesongen. Klubben oppgir ikke dagen det opphørte, så datoen er meldingen.
