@@ -100,18 +100,19 @@ describe("Medlemsblad 1950 (Vol. 1, nr. 1–6)", () => {
     const trygveOlsen = archive.people.find((p) => p.id === "trygve-olsen");
     expect(trygveOlsen?.roles.some((r) => r.id === "a-lagsspiller-1936" && r.from === "1936")).toBe(true);
 
-    // Overganger høsten 1950
-    const reidar = archive.people.find((p) => p.id === "reidar-skarbovik");
-    expect(reidar?.roles.some((r) => r.id === "overgang-frigg-1950")).toBe(true);
-
-    const hjelle = archive.people.find((p) => p.id === "knut-hjelle");
-    expect(hjelle?.roles.some((r) => r.id === "overgang-volda-1950")).toBe(true);
-
-    const odegaard = archive.people.find((p) => p.id === "helge-odegaard");
-    expect(odegaard?.roles.some((r) => r.id === "overgang-wing-1950")).toBe(true);
-
-    const henriksen = archive.people.find((p) => p.id === "hans-j-henriksen");
-    expect(henriksen?.roles.some((r) => r.id === "overgang-wing-1950")).toBe(true);
+    // Overganger høsten 1950. De sto tidligere også som rollen «Spiller», og
+    // personsida viste dem da to ganger. Nå er de bare overganger.
+    const overganger: [string, string][] = [
+      ["reidar-skarbovik", "ut-frigg-1950"],
+      ["knut-hjelle", "ut-volda-1950"],
+      ["helge-odegaard", "ut-wing-1950"],
+      ["hans-j-henriksen", "ut-wing-1950"],
+    ];
+    for (const [personId, transferId] of overganger) {
+      const person = archive.people.find((p) => p.id === personId);
+      expect(person?.transfers?.some((t) => t.id === transferId && t.date === "1950")).toBe(true);
+      expect(person?.roles.some((r) => r.id.startsWith("overgang-"))).toBe(false);
+    }
 
     // Mary Vegsund: bevart kanonisk rolle formann-dameavdelingen-1949 med kilde og eksplisitt konflikt
     const mary = archive.people.find((p) => p.id === "mary-vegsund");

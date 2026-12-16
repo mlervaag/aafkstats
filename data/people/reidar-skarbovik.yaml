@@ -44,18 +44,6 @@ roles:
           - title
           - from
     note: Debuterte på A-laget i 1933.
-  - id: overgang-frigg-1950
-    category: player
-    title: Spiller
-    from: "1950"
-    to: null
-    sources:
-      - sourceId: medlemsblad-for-aalesunds-fotb-1950-3b73
-        page: "12"
-        fields:
-          - title
-          - from
-    note: Meldte overgang fra AaFK til Frigg høsten 1950.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1950-1573
     page: "6"
@@ -350,8 +338,6 @@ transfers:
     note: Kilden skriver at han «skal no bo i Oslo i et halvt års tid, for videre
       utdannelse i politiyrket» og at han «er no innmeldt i Frigg, der han vokter
       buret i A-laget». Flyttingen er altså begrunnet i utdanning og omtalt som
-      midlertidig. Kilden oppgir høsten, ikke en dag. Samme opplysning står også
-      som rollen «overgang-frigg-1950»; den blir stående til den kan fjernes
-      gjennom bevaringsunntak.
+      midlertidig. Kilden oppgir høsten, ikke en dag.
 reportedTotals:
   - { metric: appearances, value: 220, scope: all_matches, from: 1935, to: 1954, sources: [{ sourceId: medlemsblad-for-aalesunds-fotb-1975-78b5, page: "5", fields: [reportedTotals] }], note: "Kamper på A-laget i alt, etter medlemsbladet da han fylte 60 år." }
