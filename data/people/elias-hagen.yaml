@@ -39,3 +39,21 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Kjetil Rekdal henter Eliteserie-profil (Sportsbibelen, 2026-03-26)
       https://sportsbibelen.no/rekdal-henter-eliteserie-profil/"
+  - id: ut-valerenga-2027
+    direction: out
+    kind: loan_return
+    club: Vålerenga
+    clubId: valerenga
+    date: 2026-12-16
+    season: 2027
+    sources: []
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/takk-for-innsatsen-gutter
+        retrievedAt: '2026-12-16'
+        fields:
+          - direction
+          - club
+          - kind
+        note: 'Klubben 16.12.2026: Takk for innsatsen, gutter! Lånt fra Vålerenga, nå klar for FCSB i Romania.'
+    note: Lånet varte ut sesongen. Klubben skriver at han nå er klar for FCSB i Romania, men ikke hvem som har solgt ham, så overgangen her er tilbake til Vålerenga. Klubben oppgir ikke dagen, så datoen er meldingen.

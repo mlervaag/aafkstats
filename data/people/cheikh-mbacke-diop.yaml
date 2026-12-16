@@ -25,6 +25,24 @@ transfers:
           kilden — meldingen står i notatet.
     note: "Kilden fotnoten peker på: Aalesund låner midtstopper fra Brann (NRK, 2026-08-28)
       https://www.nrk.no/mr/aalesund-laner-midtstopper-fra-brann-1.18006278"
+  - id: ut-brann-2027
+    direction: out
+    kind: loan_return
+    club: Brann
+    clubId: sk-brann
+    date: 2026-12-16
+    season: 2027
+    sources: []
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/takk-for-innsatsen-gutter
+        retrievedAt: '2026-12-16'
+        fields:
+          - direction
+          - club
+          - kind
+        note: 'Klubben 16.12.2026: Takk for innsatsen, gutter! Lånt fra Brann, går tilbake til Bergen.'
+    note: Lånet varte ut sesongen. Klubben oppgir ikke dagen det opphørte, så datoen er meldingen.
 providers: []
 sources: []
 conflicts: []

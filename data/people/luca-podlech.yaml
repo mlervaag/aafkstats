@@ -54,6 +54,23 @@ transfers:
         note: Henter Luca Podlech på lån fra Schalke 04
     note: "Kilden fotnoten peker på: Henter Luca Podlech på lån fra Schalke 04 (Aalesunds FK,
       2026-07-14) https://www.aafk.no/nyheter/henter-luca-podlech-pa-lan-fra-schalke-04"
+  - id: ut-schalke-04-2027
+    direction: out
+    kind: loan_return
+    club: Schalke 04
+    date: 2026-12-16
+    season: 2027
+    sources: []
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/takk-for-innsatsen-gutter
+        retrievedAt: '2026-12-16'
+        fields:
+          - direction
+          - club
+          - kind
+        note: 'Klubben 16.12.2026: Takk for innsatsen, gutter! Lånt fra Schalke 04, har reist tilbake til Tyskland.'
+    note: Lånet varte ut sesongen. Klubben oppgir ikke dagen det opphørte, så datoen er meldingen.
 absences:
   - id: skade-sandefjord-2026
     reason: injury
