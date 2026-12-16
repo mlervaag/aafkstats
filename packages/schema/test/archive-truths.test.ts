@@ -209,7 +209,9 @@ describe("arkivet", () => {
     expect(braatt1921.map((item) => item.score)).toEqual([[4, 1], [4, 0]]);
 
     // De sju kanoniske kampene i 1921–1924 har fått årboka som kilde uten at
-    // noe resultat er endret.
+    // noe resultat er endret. Rapp 1921 og Gjøvik-Lyn 1924 har siden fått
+    // stillingen etter ordinær tid fra Søndmørsposten; de konfliktene er løst,
+    // så ingen av kampene skal ha en åpen uenighet.
     const kanoniske: [string, string][] = [
       ["1921-08-14-aalesunds-fk-rollon", "nff-arbok-1921"],
       ["1921-08-28-aalesunds-fk-rapp", "nff-arbok-1921"],
@@ -223,7 +225,7 @@ describe("arkivet", () => {
     for (const [matchId, sourceId] of kanoniske) {
       const match = archive.matches.find((item) => item.id === matchId);
       expect(match?.sources.map((ref) => ref.sourceId), matchId).toContain(sourceId);
-      expect(match?.conflicts, matchId).toEqual([]);
+      expect(match?.conflicts.filter((conflict) => !conflict.resolved), matchId).toEqual([]);
     }
 
     // Klasse B er klubbhistorikk, ikke A-lagskamper.
