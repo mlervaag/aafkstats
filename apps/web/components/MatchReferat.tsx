@@ -1,6 +1,7 @@
 import { formatDate, formatWeekdayDate } from "@/lib/date";
 import type { Referat, ReferatConditions } from "@/lib/referat-format";
 import styles from "./MatchReferat.module.css";
+import { trackDetails } from "@/lib/analytics-attrs";
 
 /** Så mange avsnitt vises før resten legges bak «Les resten». */
 const VISIBLE_PARAGRAPHS = 3;
@@ -104,7 +105,7 @@ export function MatchReferat({ items }: { items: Referat[] }) {
                     <>
                       <Paragraphs paragraphs={visible} continues={false} />
                       {rest.length > 0 && (
-                        <details className={styles.rest}>
+                        <details className={styles.rest} {...trackDetails("referat")}>
                           <summary>Les resten av teksten</summary>
                           <Paragraphs paragraphs={rest} continues />
                         </details>

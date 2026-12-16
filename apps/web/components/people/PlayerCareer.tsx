@@ -2,6 +2,7 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { formatDateShort } from "@/lib/date";
+import { trackFilterOnce, type FilterKey } from "@/lib/analytics";
 import {
   ASSISTS_FROM_SEASON,
   CARDS_FROM_SEASON,
@@ -30,6 +31,16 @@ import {
 import { ShareButton } from "@/components/ShareButton";
 import styles from "./PlayerCareer.module.css";
 import { ResultBadge } from "@/components/ResultBadge";
+
+/** Filternavnene i adressen er norske; i målingen står de på samme form som resten. */
+const CAREER_FILTER_KEYS: Record<keyof CareerFilters, FilterKey> = {
+  sesong: "season",
+  turnering: "competition",
+  rolle: "role",
+  hendelse: "event",
+  bane: "venue",
+  motstander: "opponent",
+};
 
 /**
  * Kampene til en spiller: nøkkeltall, sesongstripe, filtre og kamplista.
@@ -74,7 +85,10 @@ export function PlayerCareer({
   const toggle = <K extends keyof CareerFilters>(key: K, value: CareerFilters[K]) => {
     const next = { ...filters };
     if (next[key] === value || value === undefined) delete next[key];
-    else next[key] = value;
+    else {
+      next[key] = value;
+      trackFilterOnce("player-career", CAREER_FILTER_KEYS[key]);
+    }
     update(next);
   };
 

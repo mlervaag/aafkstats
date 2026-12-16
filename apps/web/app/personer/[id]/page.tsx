@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { trackDetails } from "@/lib/analytics-attrs";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { getPersonById, getPersonIds, getPersonReportedTotals, getPersonRoles, getPersonSeasons, getPersonAbsences, getPersonTransfers, getSourceTitles, mergeRoleSpells } from "@/lib/people";
@@ -306,7 +307,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
           {/* Fravær er fotnote: sammenfoldet nederst, i samme dempede uttrykk som
               kildeuenighet. Kildene er få og kan ta feil. */}
           {absences.length > 0 ? (
-            <details className="source-disagreement" id="fravaer">
+            <details className="source-disagreement" id="fravaer" {...trackDetails("absence")}>
               <summary>Kjent fravær: {absences.length} {absences.length === 1 ? "oppføring" : "oppføringer"}</summary>
               <div className="source-disagreement-body">
                 <ul className={styles.absenceList}>
@@ -495,7 +496,7 @@ function Transfer({ transfer, titles }: { transfer: PersonTransfer; titles: Map<
             : null}
         </div>
         {hasDetails ? (
-          <details className={styles.transferDetails}>
+          <details className={styles.transferDetails} {...trackDetails("transfer-source")}>
             <summary>Kilde</summary>
             <div>
               {transfer.note ? <p>{transfer.note}</p> : null}

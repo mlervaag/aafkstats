@@ -1,6 +1,7 @@
 import type { OpponentInsights, OpponentStreak, RecordMatch, Tally } from "@aafkstats/query";
 import { formatDateShort } from "@/lib/date";
 import styles from "./OpponentHistory.module.css";
+import { trackOnward } from "@/lib/analytics-attrs";
 import { shootoutWords } from "@/lib/score";
 
 /** Under dette blir tiår, rekker og toppscorere mer støy enn historie. */
@@ -95,7 +96,7 @@ export function OpponentHistory({ insights, opponent }: { insights: OpponentInsi
   const unnamed = insights.goalsScored - insights.goalsWithScorer;
 
   return (
-    <section className="content-section" aria-labelledby="historikk">
+    <section className="content-section" aria-labelledby="historikk" {...trackOnward("opponent-history")}>
       <h2 id="historikk">Historikken</h2>
       <p className={styles.scope}>
         <span className={styles.scopeLabel}>Regnet over</span>{" "}

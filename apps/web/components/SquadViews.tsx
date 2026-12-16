@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useId, useState, type ReactNode } from "react";
+import { trackEvent } from "@/lib/analytics";
 
 /**
  * Stallen i to visninger av de samme spillerne: tallene og kamp for kamp.
@@ -32,7 +33,10 @@ export function SquadViews({ numbers, matches }: { numbers: ReactNode; matches: 
       aria-selected={view === key}
       aria-controls={`${id}-${key}`}
       className="squad-view-tab"
-      onClick={() => setView(key)}
+      onClick={() => {
+        if (key !== view) trackEvent("view-switched", { view: key === "matches" ? "squad-matches" : "squad-numbers" });
+        setView(key);
+      }}
     >
       {label}
     </button>

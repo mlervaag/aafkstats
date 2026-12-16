@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { trackOnward } from "@/lib/analytics-attrs";
 import type { Metadata } from "next";
 import { ERAS, eraOf } from "@/lib/club-history";
 import { RecordMentions } from "@/components/RecordMentions";
@@ -150,7 +151,7 @@ export default async function SeasonPage({ params }: Props) {
             de to sidene ble nevnt der. */}
         {era ? (
           <p className="small muted record-mentions">
-            Kapittel i klubbens historie: <Link href={`/historie#${era.id}`}>{era.title}</Link>
+            Kapittel i klubbens historie: <Link href={`/historie#${era.id}`} {...trackOnward("history-chapter")}>{era.title}</Link>
           </p>
         ) : null}
         <RecordMentions path={`/sesong/${year}`} />

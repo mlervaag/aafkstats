@@ -4,7 +4,8 @@ import { useEffect, useState } from "react";
 import Script from "next/script";
 import { Analytics as VercelAnalytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
-import { externalAnalytics, redactEvent } from "@/lib/analytics";
+import { externalAnalytics, pageTypeOf, redactEvent, trackEvent } from "@/lib/analytics";
+import { DETAILS_ATTR, ONWARD_ATTR, isDetailsBlock, isOnwardBlock } from "@/lib/analytics-attrs";
 
 /**
  * All måling på nettstedet, samlet ett sted.
@@ -25,8 +26,44 @@ export function Analytics() {
       <VercelAnalytics beforeSend={redactEvent} />
       <SpeedInsights />
       <ExternalAnalytics />
+      <MarkedElements />
     </>
   );
+}
+
+/**
+ * Én lytter for alt som er merket med `lib/analytics-attrs`.
+ *
+ * Blokkene og lenkene står mest i serverkomponenter uten eget skript. Klikket
+ * fanges her i stedet, så de kan forbli det. Lytteren ser på klikket før
+ * nettleseren handler på det: for `<details>` betyr det at blokken fortsatt er
+ * lukket når noen trykker for å åpne den. Blokker som åpnes av en lenke til et
+ * anker inni dem (`OpenTargetDetails`), telles ikke. Det er ikke noen som
+ * trykket på dem.
+ */
+function MarkedElements() {
+  useEffect(() => {
+    function onClick(event: MouseEvent) {
+      if (!(event.target instanceof Element)) return;
+      const page = pageTypeOf(window.location.pathname);
+
+      const summary = event.target.closest("summary");
+      const details = summary?.parentElement;
+      if (details instanceof HTMLDetailsElement && !details.open) {
+        const block = details.getAttribute(DETAILS_ATTR);
+        if (isDetailsBlock(block)) trackEvent("details-opened", { block, page });
+        return;
+      }
+
+      const link = event.target.closest("a[href]");
+      if (!link) return;
+      const block = link.closest(`[${ONWARD_ATTR}]`)?.getAttribute(ONWARD_ATTR);
+      if (isOnwardBlock(block)) trackEvent("onward-clicked", { block, page });
+    }
+    document.addEventListener("click", onClick, { capture: true });
+    return () => document.removeEventListener("click", onClick, { capture: true });
+  }, []);
+  return null;
 }
 
 /**
