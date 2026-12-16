@@ -169,7 +169,7 @@ describe("arkivet", () => {
 
     const result = (id: string) => archive.matches.find((item) => item.id === id);
     expect(result("1920-05-23-aalesunds-fk-frigg")).toMatchObject({ home: { score: 3 }, away: { score: 5 } });
-    expect(result("1920-06-20-aalesunds-fk-freidig")).toMatchObject({ home: { score: 2 }, away: { score: 3 } });
+    expect(result("1920-06-20-freidig-aalesunds-fk")).toMatchObject({ home: { score: 3 }, away: { score: 2 } });
 
     const earlyFirstTeam = archive.matches.filter((item) => [1917, 1918, 1919, 1920].includes(item.competition.season));
     expect(earlyFirstTeam.some((item) => item.home.clubId === "aalesund-2" || item.away.clubId === "aalesund-2")).toBe(false);

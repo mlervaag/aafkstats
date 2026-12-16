@@ -1,9 +1,9 @@
-id: 1920-07-11-aalesunds-fk-braatt
+id: 1920-07-11-braatt-aalesunds-fk
 date: 1920-07-11
 status: played
 competition: { id: paivas-pokal, season: 1920, stage: friendly }
-home: { clubId: aalesunds-fk, score: 4 }
-away: { clubId: braatt, score: 1 }
+home: { clubId: braatt, score: 1 }
+away: { clubId: aalesunds-fk, score: 4 }
 sources:
   - { sourceId: nff-arbok-1920, page: "100", fields: [date, competition, home.clubId, away.clubId, home.score, away.score] }
 confidence: confirmed
@@ -18,5 +18,7 @@ providers:
     url: https://www.nb.no/items/8f96e1940d6ae860149f76d5b78813e3?page=3
     retrievedAt: 2026-12-16
     fields:
+      - home.clubId
+      - away.clubId
       - externalReports
-    note: "Avskrevet fra faksimile av Søndmørsposten 1920-07-12, side 4. Notisen sier kampen om Paivapokalen ble spilt i Kristiansund; hjemmebanen er ikke endret her. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
+    note: "Avskrevet fra faksimile av Søndmørsposten 1920-07-12, side 4. Notisen sier kampen om Paivapokalen ble spilt i Kristiansund; derfor står Braatt som hjemmelag. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."

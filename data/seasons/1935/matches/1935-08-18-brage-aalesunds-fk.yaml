@@ -1,0 +1,169 @@
+id: 1935-08-18-brage-aalesunds-fk
+date: 1935-08-18
+dateConfidence: exact
+kickoff: "12:30"
+status: played
+competition:
+  id: nm
+  season: 1935
+  stage: regular_season
+  round: 3
+home:
+  clubId: brage
+  score: 3
+  halfTimeScore: 2
+away:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: 1
+extraTime:
+  home: 0
+  away: 2
+neutralVenue: false
+referee: Kåre Grytting
+events:
+  - minute: 9
+    type: goal
+    team: away
+    player: Ingebrigtsen
+  - minute: 24
+    type: goal
+    team: home
+  - minute: 40
+    type: goal
+    team: home
+  - minute: 55
+    type: missed_penalty
+    team: home
+  - minute: 57
+    type: missed_penalty
+    team: home
+  - minute: 61
+    type: goal
+    team: away
+    player: E. Løvold
+  - minute: 70
+    type: goal
+    team: away
+    player: Olav Skarbøvik
+  - minute: 83
+    type: goal
+    team: home
+  - minute: 85
+    type: missed_penalty
+    team: home
+  - minute: 94
+    type: goal
+    team: away
+    player: Ingebrigtsen
+  - minute: 105
+    type: goal
+    team: away
+    player: Karl Løvold
+externalReports:
+  - publisher: Sunnmørsposten
+    title: Ålesund—Brage 5—3 etter ekstraomganger. Skarbøvik reddet to straffespark fenomenalt
+    url: https://www.nb.no/items/1790becdcaafd9da217c760b94e947b3?page=5
+    date: 1935-08-19
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/1790becdcaafd9da217c760b94e947b3?page=4
+    date: 1935-08-19
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1790becdcaafd9da217c760b94e947b3?page=5
+    retrievedAt: 2026-08-21
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - extraTime
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1790becdcaafd9da217c760b94e947b3?page=4
+    retrievedAt: 2026-12-09
+    fields:
+      - referee
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten 1935-08-19, side 5, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/1790becdcaafd9da217c760b94e947b3?page=4
+    retrievedAt: 2026-12-16
+    fields:
+      - kickoff
+      - events
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1935-08-19, side 5. Avspark kl. 12.30 på Sorgenfri gressbane. Klakken (Ingebrigtsen) 9, Brages y.h. 24, y.v. 40; i 2. omgang Brage-straffe utenfor etter 10 min., reddet av Skarbøvik etter 12 og 40; E. Løvold 16, Olav Skarbøvig 25, Brages i.v. 38. Ekstraomganger: Klakken etter 4 min., Karl Løvold et halvt minutt før pause. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
+sources:
+  - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
+    page: "115"
+    fields:
+      - home.score
+      - away.score
+    note: Cupen. trykt «Brage, Trondhjem 5-3».
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "9"
+    fields:
+      - home.score
+      - away.score
+    note: Cupen. trykt «Brage, Trondheim 5-3».
+  - sourceId: nff-arbok-1935
+    page: 111 (trykt; digital side 131)
+    fields:
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - extraTime
+    note: Diagrammet viser Brage*–Ålesund 3–5 e i runde 2; stjernen markerer hjemmelag.
+confidence: confirmed
+conflicts:
+  - field: competition.round
+    values:
+      - value: 3
+        providerId: nasjonalbiblioteket
+        note: Sunnmørsposten 19. august 1935 og dagens daterte kamp.
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: NFF-årboka 1935, trykt side 111.
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Kildene plasserer kampen i ulike runder.
+  - field: home.clubId
+    values:
+      - value: aalesunds-fk
+        providerId: nasjonalbiblioteket
+        note: Den første innhøstingen av Sunnmørsposten 19. august 1935 (21.8.2026), som satte kampen på Nørvebana.
+      - value: brage
+        providerId: nasjonalbiblioteket
+        note: 'NFF-diagrammets hjemmelagsstjerne, og Sunnmørsposten 19.8.1935 s. 5, lest i faksimile: spilt på Sorgenfri gressbane.'
+    resolved: true
+    chosen: brage
+    chosenProviderId: nasjonalbiblioteket
+    decision: source_priority
+    decidedAt: 2026-12-16
+    reason: Samtidig avisreferat går foran senere oversikter når de er uenige (Magnus, 14.12.2026). Sunnmørsposten 19.8.1935 s. 5, lest i faksimile, sier kampen ble spilt på Sorgenfri gressbane i Trondheim, og NFF-årboka merker Brage som hjemmelag. Den første innhøstingen hadde satt AaFK hjemme på Nørvebana uten at avisa sa det.
+    locked: true
+  - field: away.clubId
+    values:
+      - value: brage
+        providerId: nasjonalbiblioteket
+        note: Den første innhøstingen av Sunnmørsposten 19. august 1935 (21.8.2026), som satte kampen på Nørvebana.
+      - value: aalesunds-fk
+        providerId: nasjonalbiblioteket
+        note: 'NFF-diagrammets hjemmelagsstjerne, og Sunnmørsposten 19.8.1935 s. 5, lest i faksimile: spilt på Sorgenfri gressbane.'
+    resolved: true
+    chosen: aalesunds-fk
+    chosenProviderId: nasjonalbiblioteket
+    decision: source_priority
+    decidedAt: 2026-12-16
+    reason: Samtidig avisreferat går foran senere oversikter når de er uenige (Magnus, 14.12.2026). Sunnmørsposten 19.8.1935 s. 5, lest i faksimile, sier kampen ble spilt på Sorgenfri gressbane i Trondheim, og NFF-årboka merker Brage som hjemmelag. Den første innhøstingen hadde satt AaFK hjemme på Nørvebana uten at avisa sa det.
+    locked: true
+tags: []
+aliases: {}
+manual: []
+note: NM-kamp spilt på Sorgenfri gressbane i Trondheim søndag 18. august 1935. Stillingen ved ordinær tid var 3–3. AaFK vant 5–3 etter ekstraomganger.

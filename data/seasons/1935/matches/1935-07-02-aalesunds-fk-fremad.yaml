@@ -1,5 +1,5 @@
-id: 1935-07-05-aalesunds-fk-fremad
-date: 1935-07-05
+id: 1935-07-02-aalesunds-fk-fremad
+date: 1935-07-02
 dateConfidence: exact
 status: played
 competition:
@@ -35,9 +35,6 @@ events:
 externalReports:
   - publisher: Sunnmørsposten
     title: I en jevnspilt kamp vant igår Ålesund over Fremad med 4—1
-    date: 1935-07-06
-    url: https://www.nb.no/items/c9f16545422d626c6c5e21782839314f?page=5
-  - publisher: Sunnmørsposten
     date: 1935-07-03
     url: https://www.nb.no/items/c9f16545422d626c6c5e21782839314f?page=4
 providers:
@@ -57,12 +54,13 @@ providers:
     url: https://www.nb.no/items/c9f16545422d626c6c5e21782839314f?page=4
     retrievedAt: 2026-12-16
     fields:
+      - date
       - home.halfTimeScore
       - away.halfTimeScore
       - referee
       - events
       - externalReports
-    note: "Avskrevet fra faksimile av Sunnmørsposten 1935-07-03, side 5. Alle fire AaFK-mål i de første 25 minuttene: Ingebrigtsen 3, y.v. E. Løvold 1 (rekkefølge ikke oppgitt). Fremads center scoret i 2. omgangs 40. minutt. Dommer Borch-Walderhaug. Avisa (3.7.) sier kampen ble spilt «igår», dvs. 2. juli. Arkivets lenke ?page=5 er side 6; referatet står på side 5. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1935-07-03, side 5. Alle fire AaFK-mål i de første 25 minuttene: Ingebrigtsen 3, y.v. E. Løvold 1 (rekkefølge ikke oppgitt). Fremads center scoret i 2. omgangs 40. minutt. Dommer Borch-Walderhaug. Avisa (3.7.) sier kampen ble spilt «igår», altså tirsdag 2. juli. Den eldre innhøstingen førte utgaven som 6. juli og lenket til side 6 (?page=5); referatet står på side 5. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
     page: "115"
@@ -77,9 +75,24 @@ sources:
       - away.score
     note: Privatkamp trykt «Fremad, Lillehammer 4-1».
 confidence: confirmed
-conflicts: []
+conflicts:
+  - field: date
+    values:
+      - value: 1935-07-05
+        providerId: nasjonalbiblioteket
+        note: Den første innhøstingen (21.8.2026) førte utgaven som Sunnmørsposten 6. juli 1935 og satte kampen til dagen før.
+      - value: 1935-07-02
+        providerId: nasjonalbiblioteket
+        note: 'Sunnmørsposten 3.7.1935 s. 5, lest i faksimile: kampen ble spilt «igår».'
+    resolved: true
+    chosen: 1935-07-02
+    chosenProviderId: nasjonalbiblioteket
+    decision: source_priority
+    decidedAt: 2026-12-16
+    reason: Utgaven det er snakk om er 3. juli 1935 (URN ..._19350703_...), ikke 6. juli. Avisa sier kampen ble spilt dagen før, tirsdag 2. juli.
+    locked: true
 tags: []
 aliases: {}
 manual: []
 venueId: norvebana
-note: Privatkamp spilt på Nørvebana fredag 5. juli 1935 kl. 20.00.
+note: Privatkamp spilt på Nørvebana tirsdag 2. juli 1935.
