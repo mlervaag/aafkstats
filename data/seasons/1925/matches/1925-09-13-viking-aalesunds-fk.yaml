@@ -9,15 +9,15 @@ competition:
   round: 4
 home:
   clubId: viking
-  score: 2
+  score: 0
   halfTimeScore: 0
 away:
   clubId: aalesunds-fk
-  score: 1
+  score: 0
   halfTimeScore: 0
 extraTime:
-  home: 0
-  away: 0
+  home: 2
+  away: 1
 venueId: stavanger-stadion
 neutralVenue: false
 attendance: 4500
@@ -99,9 +99,69 @@ sources:
       - competition.round
     note: NM-diagrammet er visuelt kontrollert; fotnoten dokumenterer forlenget spilletid.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: home.score
+    values:
+      - value: 2
+        providerId: rsssf
+        note: Cupoversikten fra rsssf fører sluttresultatet etter ekstraomganger som score, uten stillingen etter ordinær tid.
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 16.9.1925 s. 3, lest i faksimile (gjengir Stavanger Aftenblad): 0—0 etter ordinær tid. Helseth scoret i 1. ekstraomgang, Kvammen på straffe og Brodahl i 115. minutt i 2."
+    resolved: true
+    chosen: 0
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-16
+    reason: Arkivet fører stillingen etter ordinær tid i score og målene i ekstraomgangene i extraTime. Samtidig avisreferat går foran senere oversikter når de er uenige (Magnus, 14.12.2026).
+    locked: false
+  - field: away.score
+    values:
+      - value: 1
+        providerId: rsssf
+        note: Cupoversikten fra rsssf fører sluttresultatet etter ekstraomganger som score, uten stillingen etter ordinær tid.
+      - value: 0
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 16.9.1925 s. 3, lest i faksimile (gjengir Stavanger Aftenblad): 0—0 etter ordinær tid. Helseth scoret i 1. ekstraomgang, Kvammen på straffe og Brodahl i 115. minutt i 2."
+    resolved: true
+    chosen: 0
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-16
+    reason: Arkivet fører stillingen etter ordinær tid i score og målene i ekstraomgangene i extraTime. Samtidig avisreferat går foran senere oversikter når de er uenige (Magnus, 14.12.2026).
+    locked: false
+  - field: extraTime.home
+    values:
+      - value: 0
+        providerId: rsssf
+        note: Cupoversikten fra rsssf førte kampen som avgjort etter ekstraomganger, med 0–0 i ekstraomgangene.
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 16.9.1925 s. 3, lest i faksimile (gjengir Stavanger Aftenblad): 0—0 etter ordinær tid. Helseth scoret i 1. ekstraomgang, Kvammen på straffe og Brodahl i 115. minutt i 2."
+    resolved: true
+    chosen: 2
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-16
+    reason: Arkivet fører stillingen etter ordinær tid i score og målene i ekstraomgangene i extraTime. Samtidig avisreferat går foran senere oversikter når de er uenige (Magnus, 14.12.2026).
+    locked: false
+  - field: extraTime.away
+    values:
+      - value: 0
+        providerId: rsssf
+        note: Cupoversikten fra rsssf førte kampen som avgjort etter ekstraomganger, med 0–0 i ekstraomgangene.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 16.9.1925 s. 3, lest i faksimile (gjengir Stavanger Aftenblad): 0—0 etter ordinær tid. Helseth scoret i 1. ekstraomgang, Kvammen på straffe og Brodahl i 115. minutt i 2."
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-16
+    reason: Arkivet fører stillingen etter ordinær tid i score og målene i ekstraomgangene i extraTime. Samtidig avisreferat går foran senere oversikter når de er uenige (Magnus, 14.12.2026).
+    locked: false
 tags: []
 aliases:
   rsssf: 1925-cup-1925-09-13-viking-aalesunds-fk
 manual: []
-note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.
+note: "Resultatet er 2–1 etter ekstraomganger: 0–0 etter ordinær tid og 2–1 i ekstraomgangene, etter Sunnmørsposten 16.9.1925 s. 3."

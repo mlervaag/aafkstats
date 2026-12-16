@@ -9,14 +9,14 @@ competition:
   round: 2
 home:
   clubId: aalesunds-fk
-  score: 5
+  score: 2
   halfTimeScore: 0
 away:
   clubId: rapp
   score: 2
   halfTimeScore: 0
 extraTime:
-  home: 0
+  home: 3
   away: 0
 neutralVenue: false
 referee: Hans Ravn Bredag
@@ -97,9 +97,39 @@ sources:
     note: |
       Manuelt lest av NM-diagrammet. Fotnoten «2» betyr forlenget spilletid, og stjernen fører AaFK som hjemmelag.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: home.score
+    values:
+      - value: 5
+        providerId: rsssf
+        note: Cupoversikten fra rsssf fører sluttresultatet etter ekstraomganger som score, uten stillingen etter ordinær tid.
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: "Søndmørsposten 29.8.1921 s. 3, lest i faksimile: 2—2 etter ordinær tid, Gaaseide utlignet i 89. minutt, og 3—0 i ekstraomgangene."
+    resolved: true
+    chosen: 2
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-16
+    reason: Arkivet fører stillingen etter ordinær tid i score og målene i ekstraomgangene i extraTime. Samtidig avisreferat går foran senere oversikter når de er uenige (Magnus, 14.12.2026).
+    locked: false
+  - field: extraTime.home
+    values:
+      - value: 0
+        providerId: rsssf
+        note: Cupoversikten fra rsssf førte kampen som avgjort etter ekstraomganger, med 0–0 i ekstraomgangene.
+      - value: 3
+        providerId: nasjonalbiblioteket
+        note: "Søndmørsposten 29.8.1921 s. 3, lest i faksimile: 2—2 etter ordinær tid, Gaaseide utlignet i 89. minutt, og 3—0 i ekstraomgangene."
+    resolved: true
+    chosen: 3
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-16
+    reason: Arkivet fører stillingen etter ordinær tid i score og målene i ekstraomgangene i extraTime. Samtidig avisreferat går foran senere oversikter når de er uenige (Magnus, 14.12.2026).
+    locked: false
 tags: []
 aliases:
   rsssf: 1921-cup-1921-08-28-aalesunds-fk-rapp
 manual: []
-note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.
+note: "Resultatet er 5–2 etter ekstraomganger: 2–2 etter ordinær tid og 3–0 i ekstraomgangene, etter Søndmørsposten 29.8.1921 s. 3."

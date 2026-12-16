@@ -8,14 +8,14 @@ competition:
   stage: quarter_final
 home:
   clubId: gjovik-lyn
-  score: 3
+  score: 2
   halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 1
 extraTime:
-  home: 0
+  home: 1
   away: 0
 neutralVenue: false
 attendance: 2500
@@ -78,9 +78,39 @@ sources:
     note: |
       Manuelt lest av NM-diagrammet. Stjernen fører Lyn, Gjøvik som hjemmelag. Årboka teller oppgjøret som fjerde runde, mens kampfila fører det som kvartfinale.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: home.score
+    values:
+      - value: 3
+        providerId: rsssf
+        note: Cupoversikten fra rsssf fører sluttresultatet etter ekstraomganger som score, uten stillingen etter ordinær tid.
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: "Søndmørsposten 9.9.1924 s. 4, lest i faksimile (gjengir Hamar Stiftstidende): 2—2 etter ordinær tid, Lyn utlignet i 80. minutt, og Lyns vinnermål i 2. ekstraomgang."
+    resolved: true
+    chosen: 2
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-16
+    reason: Arkivet fører stillingen etter ordinær tid i score og målene i ekstraomgangene i extraTime. Samtidig avisreferat går foran senere oversikter når de er uenige (Magnus, 14.12.2026).
+    locked: false
+  - field: extraTime.home
+    values:
+      - value: 0
+        providerId: rsssf
+        note: Cupoversikten fra rsssf førte kampen som avgjort etter ekstraomganger, med 0–0 i ekstraomgangene.
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Søndmørsposten 9.9.1924 s. 4, lest i faksimile (gjengir Hamar Stiftstidende): 2—2 etter ordinær tid, Lyn utlignet i 80. minutt, og Lyns vinnermål i 2. ekstraomgang."
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-16
+    reason: Arkivet fører stillingen etter ordinær tid i score og målene i ekstraomgangene i extraTime. Samtidig avisreferat går foran senere oversikter når de er uenige (Magnus, 14.12.2026).
+    locked: false
 tags: []
 aliases:
   rsssf: 1924-cup-1924-09-07-gjovik-lyn-aalesunds-fk
 manual: []
-note: Resultatet er etter ekstraomganger. Kilden oppgir ikke stillingen etter ordinær tid, så fordelingen mellom ordinær tid og ekstraomganger er ukjent.
+note: "Resultatet er 3–2 etter ekstraomganger: 2–2 etter ordinær tid og 1–0 i ekstraomgangene, etter Søndmørsposten 9.9.1924 s. 4."
