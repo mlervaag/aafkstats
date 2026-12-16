@@ -16,4 +16,22 @@
 # `pnpm data:historical-preservation -- --base origin/main --consume`.
 # Fila skal derfor være tom når ingen endring venter. Står et unntak her, er det
 # en dør som står åpen.
-exceptions: []
+exceptions:
+  - entity: match
+    id: 1930-09-14-orn-aalesunds-fk
+    path: neutralVenue
+    change: mutate
+    reason: >
+      Kampen ble spilt på nøytral bane. Sunnmørsposten 15.9.1930 s. 1, avskrevet fra faksimile, er telefonert fra Drammen og sier at AaFK hadde «en meget ærefull dag i Drammen igår». Ørn er fra Horten. Hjemmelaget følger fortsatt NFF-diagrammet.
+    sources:
+      - sourceId: sunnmorsposten-19300915-849901f8d846d7aa2931f39f3a4b6bf9
+        page: "1"
+  - entity: match
+    id: 1934-06-10-brage-aalesunds-fk
+    path: externalReports/1934-06-11
+    change: remove
+    reason: >
+      Kampen har to lenker til Sunnmørsposten 11.6.1934. Den med overskrift peker på side 4 (?page=3), der kampen ikke står; referatet står på side 3 (?page=2). Lenken med overskrift rettes til side 3, og den doble lenken uten overskrift fjernes.
+    sources:
+      - sourceId: sunnmorsposten-19340611-5aabdbf0ab2e2ab7c747eb14b6a27a8a
+        page: "3"
