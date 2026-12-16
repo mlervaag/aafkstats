@@ -1,6 +1,7 @@
 id: 1922-08-20-aalesunds-fk-rollon
 date: 1922-08-20
 dateConfidence: exact
+kickoff: "17:00"
 status: played
 competition:
   id: nm
@@ -107,6 +108,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Søndmørsposten 1922-08-23, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8f33873d5a865be39e06ea8e9a837f17?page=1
+    retrievedAt: 2026-12-16
+    fields:
+      - kickoff
+    note: "Avskrevet fra faksimile av Søndmørsposten 1922-08-23, side 2. «Præcis 5 blaaser dommeren for avspark.» Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: sunnmorsposten-19220821-f56660529b2b0c241f7e29f05d959191
     page: "3"

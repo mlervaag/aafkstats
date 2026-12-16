@@ -20,7 +20,28 @@ extraTime:
   away: 0
 neutralVenue: false
 referee: Hans Ravn Bredag
-events: []
+events:
+  - type: goal
+    team: away
+  - type: goal
+    team: home
+    player: Loe
+  - type: goal
+    team: away
+  - minute: 89
+    type: goal
+    team: home
+    player: Gaaseide
+  - minute: 91
+    type: goal
+    team: home
+    player: Gaaseide
+  - type: goal
+    team: home
+    player: Gaaseide
+  - type: goal
+    team: home
+    player: Johansen
 externalReports:
   - publisher: Søndmørsposten
     url: https://www.nb.no/items/fef7f94cbb1a30a57e78cabcd26d43fc?page=2
@@ -48,6 +69,12 @@ providers:
       - referee
       - externalReports
     note: Lest i faksimile av Søndmørsposten 1921-08-29, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fef7f94cbb1a30a57e78cabcd26d43fc?page=2
+    retrievedAt: 2026-12-16
+    fields:
+      - events
+    note: "Avskrevet fra faksimile av Søndmørsposten 1921-08-29, side 3. 0—0 ved pause. I 2. omgang scoret Rapps høire indre først, Loe utlignet midt i omgangen, Rapps centerløper scoret et kvarter senere, og Gaaseide utlignet til 2—2 med halvannet minutt igjen. I ekstraomgangene scoret Gaaseide etter 1 minutt, og Gaaseide og Johansen i den andre. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
     page: "44"

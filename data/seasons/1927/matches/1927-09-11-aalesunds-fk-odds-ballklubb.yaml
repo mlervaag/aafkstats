@@ -16,6 +16,7 @@ away:
   score: 1
   halfTimeScore: 0
 neutralVenue: false
+attendance: 4500
 referee: Trygve Høgbergh
 events:
   - minute: 67
@@ -49,6 +50,12 @@ providers:
       - events
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1927-09-12, side 3, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b69faa7f6db895bc25dbb27a0a2e2530?page=2
+    retrievedAt: 2026-12-16
+    fields:
+      - attendance
+    note: "Avskrevet fra faksimile av Sunnmørsposten 1927-09-12, side 3. «Ny publikumsrekord. — 4500 mennesker!» Avisa har målet til «Jeja» etter et innkast i 2. omgangs 22. minutt, som arkivet. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: nff-arbok-1927
     page: 182 (trykt; NB-visning 191–192)

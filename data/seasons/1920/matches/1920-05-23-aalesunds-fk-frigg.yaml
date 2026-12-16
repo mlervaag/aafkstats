@@ -1,6 +1,7 @@
 id: 1920-05-23-aalesunds-fk-frigg
 date: 1920-05-23
 dateConfidence: exact
+kickoff: "16:10"
 status: played
 competition:
   id: treningskamp
@@ -15,7 +16,35 @@ away:
   score: 5
   halfTimeScore: 3
 neutralVenue: false
-events: []
+referee: Keller
+events:
+  - minute: 2
+    type: goal
+    team: home
+    player: Ringdal
+  - minute: 7
+    type: goal
+    team: away
+  - minute: 12
+    type: goal
+    team: home
+    player: Seljesæther
+  - type: goal
+    team: away
+  - type: goal
+    team: away
+  - type: goal
+    team: home
+    player: Seljesæther
+  - type: goal
+    team: away
+  - type: goal
+    team: away
+stats:
+  home:
+    corners: 8
+  away:
+    corners: 8
 externalReports:
   - publisher: Søndmørsposten
     url: https://www.nb.no/items/71c0c8d7b650818dd19e84785560bc4b?page=5
@@ -29,6 +58,15 @@ providers:
       - away.halfTimeScore
       - externalReports
     note: Lest i faksimile av Søndmørsposten 1920-05-25, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/71c0c8d7b650818dd19e84785560bc4b?page=5
+    retrievedAt: 2026-12-16
+    fields:
+      - kickoff
+      - referee
+      - events
+      - stats
+    note: "Avskrevet fra faksimile av Søndmørsposten 1920-05-25, side 6. Avspark kl. 4,10. Rekkefølgen i 1. omgang: Ringdal (2 min.), Frigg ved corner (7 min.), Seljesæther 5 min. senere, to Frigg-mål (corner og venstre indre), Seljesæther før pause. Friggs to mål i 2. omgang kom på de første 10 minuttene, ved høire ving og venstre indre. 16 cornere, 4 til hvert lag i hver omgang. Dommer «hr. Keller av Aa. fk.» Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
 sources:
   - sourceId: nff-arbok-1920
     page: "99"
