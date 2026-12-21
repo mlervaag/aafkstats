@@ -26,6 +26,14 @@ cache-headere og en best-effort-grense på 300 kall per avsender per time. Et `4
 har `Retry-After`. Feilsvar mellomlagres aldri. Arkivet bruker ikke Redis eller en separat
 API-database, så fartsgrensen er per kjørende instans og ikke en absolutt global kvote.
 
+Et parameter arkivet ikke kjenner, blir ikke brukt. Svaret sier da hvilke det gjelder i
+`meta.ignoredParameters`, slik at en skrivefeil i et filter ikke ser ut som et riktig svar.
+
+`/matches` og `/matches/{id}` har stillingen ved pause i `aafkHalfTimeScore` og
+`opponentHalfTimeScore`. Kampdetaljene har i tillegg stillingen etter 90 minutter
+(`aafkFullTimeScore`) og straffesparkkonkurransen (`aafkPenalties`). Feltene er `null` når
+kildene ikke oppgir dem.
+
 ## Evidens
 
 `/results` er inngangen for spørsmål om hele historien. Hver rad har

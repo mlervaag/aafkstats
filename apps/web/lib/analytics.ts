@@ -32,7 +32,7 @@ import type { DetailsBlock, OnwardBlock } from "./analytics-attrs";
  */
 interface EventProperties {
   /** Noen sendte inn et spørsmål til AI-en. */
-  "ask-submitted": { source: "form" | "suggestion" | "followup" };
+  "ask-submitted": { source: "form" | "suggestion" | "followup" | "typed-followup" };
   /** Spørsmålet er ferdig besvart — eller feilet. Sier om funksjonen holder. */
   "ask-answered": { status: "ok" | "error"; seconds: number };
   /** Noen klikket seg inn på en kamp fra direktesøket. Målet på om søket traff. */

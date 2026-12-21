@@ -190,20 +190,26 @@ export function computeOnThisDay(db: Db, isoDate: string): OnThisDay | null {
   if (debutsFrom !== null) {
     const debutRows = all<DayRow & { person_id: string | null; person_key: string; name: string; apps: number }>(
       db,
+      // Rangeringen går over alle lagoppstillinger i arkivet. Den tar bare med
+      // nøklene og kobler på kampen etterpå: med hele `matches`-raden i vinduet
+      // brukte spørringen fem ganger så lang tid.
       `WITH counted AS (
-         SELECT a.person_id, a.person_key, a.name, m.*,
-                row_number() OVER (PARTITION BY coalesce(a.person_id, a.person_key) ORDER BY m.date, m.match_id) AS n,
+         SELECT a.person_id, a.person_key, a.name, a.match_id,
+                row_number() OVER (PARTITION BY coalesce(a.person_id, a.person_key) ORDER BY cm.match_date, cm.id) AS n,
                 count(*) OVER (PARTITION BY coalesce(a.person_id, a.person_key)) AS apps
-           FROM core_appearances a JOIN matches m ON m.match_id = a.match_id
-          WHERE ${PLAYED_SQL.replace("status", "m.status")} AND m.${COUNTING_SQL}
+           FROM core_appearances a
+           JOIN core_matches cm ON cm.id = a.match_id
+           JOIN core_competitions c ON c.id = cm.competition_id
+          WHERE ${PLAYED_SQL.replace("status", "cm.status")} AND ${COUNTING_SQL.replace("competition_type", "c.type")}
        )
-       SELECT person_id, person_key,
-              coalesce((SELECT p.name FROM people p WHERE p.id = counted.person_id), name) AS name, apps,
-              match_id, date, season, opponent, is_home, aafk_score, opponent_score, result,
-              competition, competition_type, stage, url, decided_on_penalties, won_on_penalties
-         FROM counted
-        WHERE n = 1 AND apps >= ? AND season > ? AND substr(date, 6, 5) IN (${placeholders}) AND date < ?
-        ORDER BY apps DESC, date`,
+       SELECT counted.person_id, counted.person_key,
+              coalesce((SELECT p.name FROM people p WHERE p.id = counted.person_id), counted.name) AS name, counted.apps,
+              m.match_id, m.date, m.season, m.opponent, m.is_home, m.aafk_score, m.opponent_score, m.result,
+              m.competition, m.competition_type, m.stage, m.url, m.decided_on_penalties, m.won_on_penalties
+         FROM counted JOIN matches m ON m.match_id = counted.match_id
+        WHERE counted.n = 1 AND counted.apps >= ? AND m.season > ?
+          AND substr(m.date, 6, 5) IN (${placeholders}) AND m.date < ?
+        ORDER BY counted.apps DESC, m.date`,
       DEBUT_MIN_APPEARANCES, debutsFrom, ...monthDays, isoDate,
     );
     // `season > debutsFrom`: i den første dekkede sesongen er alle i stallen

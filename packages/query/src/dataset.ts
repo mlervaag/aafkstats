@@ -30,7 +30,8 @@ export interface ViewDoc {
 // Versjon 5 eksponerer kampens provider-proveniens som et eget JSON-felt.
 // Versjon 6 kobler AaFK-spillerne i kamphendelsene til personer og legger til
 // goalscorers, slik at mål fra før lagoppstillingene teller på personen.
-export const DATASET_VERSION = "6";
+// Versjon 7 legger til stillingen ved pause, etter 90 minutter og på straffer.
+export const DATASET_VERSION = "7";
 
 export const views: ViewDoc[] = [
   {
@@ -139,7 +140,9 @@ export const views: ViewDoc[] = [
       "goal_difference er aafk_score minus opponent_score, altså negativ ved tap.",
       "result regnes etter ordinær tid pluss ekstraomgang. En kamp avgjort på straffer har result = 'U'. Bruk won_on_penalties for å se hvem som gikk videre.",
       "Kamper som ennå ikke er spilt har status 'scheduled' og NULL i alle resultatkolonner. Regner du statistikk, filtrer på status IN ('played', 'awarded'). Det er den samme regelen alle aggregatene i datasettet bruker: en kamp avgjort på grønt bord har et resultat og teller med, en avbrutt kamp har ingen sluttstilling og teller ikke.",
-      "confidence sier hvor sikre opplysningene er. 'probable' er vanlig for kamper før 1990. Si fra i svaret når en kamp ikke er 'confirmed'.",
+      "Spør noen om snuoperasjoner eller ledelser ved pause, sammenlign aafk_half_time_score med opponent_half_time_score, og si at kamper uten kjent pausestilling ikke er med. Hvor mange som har den, står i dekningen øverst.",
+      "En kamp med straffesparkkonkurranse har tre stillinger: etter 90 minutter (aafk_full_time_score), etter ekstraomganger (aafk_score) og i konkurransen (aafk_penalties).",
+      "confidence sier hvor langt kontrollen av kampen er kommet, ikke hvor sannsynlig resultatet er. 'probable' er det vanlige for kamper fra 2001 og framover, og betyr at tallene kommer fra en leverandør og ikke er kontrollert mot en kilde til. Det trenger ikke nevnes. 'disputed' betyr at kildene er uenige, og det skal med i svaret.",
       "Kampstatistikken kommer fra FotMob og finnes bare for deler av 2014–2026. Per 11. august 2026 har 276 av 1 353 kamper ballbesittelse, skudd, skudd på mål og cornere; 138 har fouls og offsider; 105 har xG. NULL betyr at kilden ikke leverte feltet, ikke null hendelser.",
       "Dekningen varierer med kildens historiske payload: 2018 og 2019 leverer ingen av de sju feltene, 2021 leverer fire felt for 17 kamper, og 2024/2025 leverer vanligvis bare de fire grunnfeltene. Én 2024-kamp er holdt utenfor fordi FotMob oppgir 32 cornere.",
       "xG kan ikke sammenlignes ukritisk mellom sesonger: FotMob dokumenterer ikke modellversjonen i kampresponsen, og modellen kan ha endret seg. Arkivet lagrer kildens tall, ikke en egen beregning.",
@@ -166,10 +169,16 @@ export const views: ViewDoc[] = [
       { name: "opponent_score", type: "integer", description: "Motstanderens mål, inkludert ekstraomganger." },
       { name: "goal_difference", type: "integer", description: "aafk_score minus opponent_score. Negativ ved tap." },
       { name: "result", type: "text", description: "'S' seier, 'U' uavgjort, 'T' tap. NULL når kampen ikke er spilt." },
+      { name: "aafk_half_time_score", type: "integer", description: "AaFKs mål ved pause. NULL når pausestillingen ikke er kjent." },
+      { name: "opponent_half_time_score", type: "integer", description: "Motstanderens mål ved pause. NULL når pausestillingen ikke er kjent." },
+      { name: "aafk_full_time_score", type: "integer", description: "AaFKs mål etter 90 minutter, altså uten ekstraomganger. NULL når bare sluttresultatet er kjent." },
+      { name: "opponent_full_time_score", type: "integer", description: "Motstanderens mål etter 90 minutter, altså uten ekstraomganger. NULL når bare sluttresultatet er kjent." },
       { name: "after_extra_time", type: "integer (0/1)", description: "Sant når kampen gikk til ekstraomganger. Målene derfra er allerede med i aafk_score." },
       { name: "note", type: "text", description: "Forbehold om denne kampen. Eldre kilder oppgir ofte bare sluttresultatet, ikke stillingen etter ordinær tid. Står det noe her, skal det tas med i svaret." },
       { name: "decided_on_penalties", type: "integer (0/1)", description: "Sant når kampen gikk til straffesparkkonkurranse." },
       { name: "won_on_penalties", type: "integer (0/1)", description: "Ved straffekonkurranse: vant AaFK den? Ellers NULL." },
+      { name: "aafk_penalties", type: "integer", description: "AaFKs mål i straffesparkkonkurransen. NULL uten konkurranse." },
+      { name: "opponent_penalties", type: "integer", description: "Motstanderens mål i straffesparkkonkurransen. NULL uten konkurranse." },
       { name: "venue", type: "text", description: "Stadionnavn slik det var på kampdatoen." },
       { name: "neutral_venue", type: "integer (0/1)", description: "Sant når kampen ble spilt på nøytral bane." },
       { name: "attendance", type: "integer", description: "Tilskuertall. Ofte NULL for eldre kamper." },

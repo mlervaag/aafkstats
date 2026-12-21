@@ -9,6 +9,7 @@ import { GET as getMatches } from "../app/api/v1/matches/route.js";
 import { GET as getMatch } from "../app/api/v1/matches/[id]/route.js";
 import { GET as getCases } from "../app/api/v1/research/cases/route.js";
 import { GET as getCase } from "../app/api/v1/research/cases/[id]/route.js";
+import { QUERY_PARAMETERS } from "../lib/public-api.js";
 import { GET as getOpenApi } from "../app/api/v1/openapi.json/route.js";
 
 const previousDbPath = process.env.AAFK_DB_PATH;
@@ -31,7 +32,7 @@ describe("offentlig REST API v1", () => {
   it("publiserer versjoner, rettigheter, CORS og cache", async () => {
     const response = getMeta(new Request("https://aafkarkivet.no/api/v1/meta", { headers: { "x-real-ip": "meta-test" } }));
     const body = await response.json();
-    expect(body.meta).toMatchObject({ apiVersion: "1", datasetVersion: "6" });
+    expect(body.meta).toMatchObject({ apiVersion: "1", datasetVersion: "7" });
     expect(body.data.coverage.canonicalMatches).toBe(11);
     expect(response.headers.get("access-control-allow-origin")).toBe("*");
     expect(response.headers.get("cache-control")).toContain("s-maxage");
@@ -52,6 +53,33 @@ describe("offentlig REST API v1", () => {
     expect(notFound.status).toBe(404);
     expect(notFound.headers.get("cache-control")).toBe("no-store");
     expect(notFound.headers.get("access-control-allow-origin")).toBe("*");
+  });
+
+  it("sier hvilke parametere som ikke ble brukt", async () => {
+    const unknown = await (await getMatches(new Request("https://aafkarkivet.no/api/v1/matches?opponnent=Brann&limit=1"))).json();
+    expect(unknown.meta.ignoredParameters).toEqual(["opponnent"]);
+    const known = await (await getMatches(new Request("https://aafkarkivet.no/api/v1/matches?opponent=Brann&limit=1"))).json();
+    expect(known.meta.ignoredParameters).toBeUndefined();
+  });
+
+  it("navngir parameteren som har en ugyldig verdi", async () => {
+    const body = await (await getMatches(new Request("https://aafkarkivet.no/api/v1/matches?result=X"))).json();
+    expect(body.error.message).toContain("result");
+  });
+
+  it("gir stillingen ved pause sammen med sluttresultatet", async () => {
+    const body = await (await getMatches(new Request("https://aafkarkivet.no/api/v1/matches?limit=1"))).json();
+    expect(body.data[0]).toHaveProperty("aafkHalfTimeScore");
+    expect(body.data[0]).toHaveProperty("opponentHalfTimeScore");
+  });
+
+  it("dokumenterer nøyaktig de parameterne endepunktene tar", async () => {
+    const document = await getOpenApi(new Request("https://aafkarkivet.no/api/v1/openapi.json")).json();
+    const documented = (path: string) =>
+      (document.paths[path].get.parameters as { name: string }[]).map((parameter) => parameter.name).sort();
+    expect(documented("/matches")).toEqual([...QUERY_PARAMETERS.matches].sort());
+    expect(documented("/results")).toEqual([...QUERY_PARAMETERS.results].sort());
+    expect(documented("/research/cases")).toEqual([...QUERY_PARAMETERS.researchCases].sort());
   });
 
   it("lekker aldri draft, paused eller resolved research cases", async () => {

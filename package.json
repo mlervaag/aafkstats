@@ -80,6 +80,7 @@
     "dev": "pnpm --filter @aafkstats/web run dev",
     "build": "pnpm --filter @aafkstats/web run build",
     "smoke": "pnpm --filter @aafkstats/web run smoke",
+    "chat:check": "pnpm --filter @aafkstats/web run chat:check",
     "data:surname-links": "pnpm --filter @aafkstats/schema run surname-links"
   },
   "devDependencies": {

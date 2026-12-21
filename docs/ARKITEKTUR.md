@@ -385,6 +385,10 @@ Tre ruter gjør noe mer enn å lese:
   samme uansett; det er bare selve kallet som er to. En kort samtale lever bare i
   nettleserkomponenten. Modellen kan registrere ett strukturert oppfølgingsforslag, som ruta
   sender som en egen SSE-hendelse først etter et vellykket hovedsvar.
+  Et fast sett spørsmål med fasit fra arkivet ligger i
+  [`apps/web/lib/chat-check.ts`](../apps/web/lib/chat-check.ts). Kjør
+  `pnpm chat:check --url https://aafkarkivet.no` når prompten, verktøyene eller modellen
+  endres. Det koster ett modellkall per spørsmål og er derfor ikke med i CI.
 - **`/api/contributions`** — tar imot minner, rettelser og manglende opplysninger om kamper, sesonger, personer og
   arkivet som helhet uten innlogging, og oppretter en sak i en separat GitHub-innboks. Den skriver aldri i arkivet.
   Issue-malene i hovedrepoet er et alternativ for den som har GitHub-konto.

@@ -365,11 +365,6 @@ table,
   outline-offset: 1px;
   border-color: transparent;
 }
-.ask-input:disabled {
-  color: var(--muted);
-  background: var(--surface-2);
-  cursor: default;
-}
 .ask-button {
   font: inherit;
   font-weight: 600;
@@ -519,7 +514,9 @@ table,
 .answer-content ol { max-width: var(--measure); padding-left: 1.4rem; }
 .answer-content li + li { margin-top: 0.35rem; }
 
+.conversation:focus { outline: none; }
 .conversation-turn + .conversation-turn { margin-top: 2rem; }
+.ask-next { margin-top: 1.25rem; }
 .conversation-question { margin: 1.25rem 0 0.4rem; }
 .conversation-question + .answer { margin-top: 0; }
 
@@ -1060,7 +1057,6 @@ a.next-match:hover { border-color: var(--accent); background: var(--surface-2); 
   background: #fffcf8;
   border: 0;
 }
-.ask-input:disabled { color: #665e56; background: #eee8df; }
 .ask-input:focus-visible { outline-color: #ffb27f; }
 /* Fargene over er laget for den mørkeblå spørreflaten. Søkedialogen bruker det
    samme feltet på papirflaten, og der ble et kantløst, kremhvitt felt med lys
