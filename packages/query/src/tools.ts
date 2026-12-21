@@ -872,7 +872,7 @@ const searchTransfers = defineTool({
 const SQUAD_EVIDENCE_POLICY = {
   contract: "archive-squad@1",
   players:
-    "Stallen er utledet av lagoppstillingene, som arkivet har fra 2010. En eldre sesong har ingen spillere her, og det er en manglende kilde, ikke en tom tropp.",
+    "Stallen er utledet av lagoppstillingene i sesongens kamper. En sesong uten spillere her er en manglende kilde, ikke en tom tropp. En eldre sesong kan ha lag fra bare én kamp; se coverage.matchesWithLineup.",
   appearances:
     "appearances teller kamper spilleren sto i den oppsatte troppen, ikke spilletid. Benken er med, fordi kilden ikke skiller. Bruk starts når spørsmålet gjelder hvem som spilte.",
   goals: "goals telles fra hendelseslista. En kamp uten registrerte hendelser gir null mål for alle som spilte den.",
@@ -930,6 +930,18 @@ const getSquad = defineTool({
     );
     if (declaredCoaches.isError) return declaredCoaches;
 
+    // Hvor mye av sesongen stallen bygger på. Uten tallet ser 1955, med lag fra
+    // én kamp, like hel ut som 1995.
+    const lineupCoverage = await query(
+      ctx,
+      `SELECT count(*) AS played,
+              sum(match_id IN (SELECT match_id FROM player_matches WHERE season = ${season} AND role = 'start')) AS with_lineup
+       FROM matches WHERE season = ${season} AND result IS NOT NULL`,
+    );
+    if (lineupCoverage.isError) return lineupCoverage;
+    const matchesPlayed = Number(resultRows(lineupCoverage)[0]?.played ?? 0);
+    const matchesWithLineup = Number(resultRows(lineupCoverage)[0]?.with_lineup ?? 0);
+
     const playerRows = resultRows(players);
     const transferRows = resultRows(transfers);
     const derivedRows = resultRows(derivedCoaches);
@@ -944,7 +956,7 @@ const getSquad = defineTool({
         return toolError("SEASON_NOT_FOUND", `Arkivet har ingenting registrert for sesongen ${season}.`, {
           suggestions: [
             "Sjekk årstallet. get_archive_capabilities oppgir hvilke sesonger arkivet dekker.",
-            "Lagoppstillingene starter i 2010. Eldre sesonger har kamper, men ingen stall.",
+            "Mange av de eldste sesongene har kamper, men ingen stall.",
           ],
         });
       }
@@ -962,10 +974,12 @@ const getSquad = defineTool({
         coaches: { derived: derivedRows, declared: declaredRows },
         coverage: {
           lineups: playerRows.length > 0 ? "present" : "missing",
+          matchesPlayed,
+          matchesWithLineup,
           note:
             playerRows.length > 0
-              ? "Stallen er hentet fra lagoppstillingene i sesongens kamper."
-              : "Arkivet har ingen lagoppstillinger for denne sesongen. Oppstillingene starter i 2010, og en tom stall er en manglende kilde, ikke en tom tropp.",
+              ? `Stallen er hentet fra lagoppstillingene i ${matchesWithLineup} av ${matchesPlayed} spilte kamper.`
+              : "Arkivet har ingen lagoppstillinger for denne sesongen. En tom stall er en manglende kilde, ikke en tom tropp.",
         },
         evidencePolicy: SQUAD_EVIDENCE_POLICY,
         transferPolicy: TRANSFER_EVIDENCE_POLICY,

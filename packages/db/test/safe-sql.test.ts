@@ -73,6 +73,12 @@ describe("revealIdentifiers", () => {
     );
   });
 
+  it("viser en streng som i sin helhet er et navn, for SQLite leser den som tabell", () => {
+    const input = "SELECT * FROM 'core_matches'";
+    expect(revealIdentifiers(input)).toContain("core_matches");
+    expect(revealIdentifiers(input)).toHaveLength(input.length);
+  });
+
   it("nøytraliserer fortsatt kommentarer", () => {
     expect(revealIdentifiers("SELECT 1 -- core_matches\nFROM t")).not.toContain("core_matches");
   });
@@ -189,6 +195,15 @@ describe("validateReadOnlySql — det som skal avvises", () => {
     rejects("SELECT * FROM `core_matches`");
     rejects('SELECT name FROM "sqlite_master"');
     rejects("SELECT name FROM [sqlite_master]");
+  });
+
+  it("avviser tabellnavn i enkle anførselstegn, som SQLite også godtar", () => {
+    rejects("SELECT * FROM 'core_matches'");
+    rejects("SELECT * FROM matches, 'core_matches'");
+    rejects("SELECT * FROM matches JOIN 'CORE_people' ON 1");
+    rejects("SELECT * FROM 'main'.'sqlite_master'");
+    rejects("SELECT * FROM 'pragma_database_list'");
+    accepts("SELECT * FROM matches WHERE stage = 'final' AND opponent LIKE '%core_%'");
   });
 
   it("avviser navn gjemt bak syntaks SQLite ikke har", () => {

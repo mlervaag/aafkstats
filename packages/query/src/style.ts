@@ -10,8 +10,9 @@
  *
  * Tankestreken er **riktig** mellom tall, og der skal den stå: resultatet 2–1,
  * årsspennet 1917–2026, datoene 16.–18. mai. Et filter som tok den også, ville
- * gjort alle resultater i arkivet feil. Dette er hele grunnen til at funksjonen
- * ser på konteksten i stedet for å søke og erstatte.
+ * gjort alle resultater i arkivet feil. Den er også riktig mellom to lag, som i
+ * «Brann–AaFK 1–2». Dette er hele grunnen til at funksjonen ser på konteksten i
+ * stedet for å søke og erstatte.
  *
  * ## Hva som ikke er dekket her
  *
@@ -53,6 +54,30 @@ function isNumberRange(text: string, index: number): boolean {
 }
 
 /**
+ * Er streken på plass `index` bindeleddet mellom to lag, som i «Brann–AaFK 1–2»?
+ *
+ * Krever ord tett inntil på begge sider og stor forbokstav eller siffer etter
+ * streken. Lagnavn begynner slik, og setningsfortsettelser i løpende tekst gjør
+ * det nesten aldri. Uten unntaket skrev filteret om kampen til «Brann, AaFK 1–2».
+ * «Molde—en gammel kjenning» er fortsatt tegnsetting.
+ */
+function isFixture(text: string, index: number): boolean {
+  return /[\p{L}\d.)\]]$/u.test(text.slice(0, index)) && /^[\p{Lu}\d[]/u.test(text.slice(index + 1));
+}
+
+/**
+ * Teksten uten mellomrom og tabulatorer på slutten.
+ *
+ * En løkke og ikke `/[ \t]+$/`: uttrykket prøver på nytt fra hvert tegn når
+ * mellomrommene ikke står sist, og blir tregt på lange rekker av dem.
+ */
+function trimTrailingBlanks(text: string): string {
+  let end = text.length;
+  while (end > 0 && (text[end - 1] === " " || text[end - 1] === "\t")) end -= 1;
+  return text.slice(0, end);
+}
+
+/**
  * Fjerner tankestrek brukt som tegnsetting, og lar tallstrek stå.
  *
  * @param text     Svaret slik modellen skrev det.
@@ -79,16 +104,22 @@ export function stripProseDashes(text: string, streaming = false): string {
     if (isNumberRange(text, i)) {
       // Normaliser samtidig formen: alltid tankestrek uten mellomrom mellom tall,
       // slik resultater skrives ellers i arkivet.
-      out = out.replace(/[ \t]+$/, "");
+      out = trimTrailingBlanks(out);
       out += "–";
       i += 1;
       while (i < text.length && (text[i] === " " || text[i] === "\t")) i += 1;
       continue;
     }
 
+    if (isFixture(text, i)) {
+      out += "–";
+      i += 1;
+      continue;
+    }
+
     // Streken skal bort. Mellomrommet foran skal bort med den, ellers blir det
     // « , » igjen der streken sto.
-    const trimmed = out.replace(/[ \t]+$/, "");
+    const trimmed = trimTrailingBlanks(out);
     const previous = trimmed.slice(-1);
     i += 1;
     while (i < text.length && (text[i] === " " || text[i] === "\t")) i += 1;

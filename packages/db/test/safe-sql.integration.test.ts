@@ -113,6 +113,7 @@ describe("runSafeSql mot ekte arkivfil", () => {
     await expect(runSafeSql('SELECT name FROM "sqlite_master" LIMIT 1', { dbPath })).rejects.toThrow(
       /systemtabeller/,
     );
+    await expect(runSafeSql("SELECT * FROM 'core_matches' LIMIT 1", { dbPath })).rejects.toThrow(/core_/);
   });
 
   it("røper ikke hvor arkivfilen ligger", async () => {

@@ -393,7 +393,8 @@ conflicts:
 | `manual` | Felt satt for hånd. Skal aldri overskrives av en innhøster. |
 | `tags` | Frie slugs for gruppering: `derby`, `opprykk`. |
 | `aliases` | Kildens egen ID for kampen. Gjør gjentatt innhøsting idempotent. |
-| `note` | Forbehold som hører til denne kampen. Vises på nettstedet og tas med i AI-svar. |
+| `note` | Forbehold som hører til denne kampen, skrevet til leseren. Vises på nettstedet og tas med i AI-svar. |
+| `internalNote` | Arbeidsnotat til den som vedlikeholder arkivet. Blir liggende i YAML-en og bygges ikke inn i databasen. |
 
 ### Reglene skjemaet håndhever
 

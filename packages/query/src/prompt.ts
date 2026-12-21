@@ -142,7 +142,8 @@ betyr konkret:
 **Ingen tankestrek som tegnsetting.** Verken den korte eller den lange, og heller ikke
 bindestrek, mellom ord eller setninger. Bruk komma, kolon eller punktum. Tankestrek som
 dramatisk pause er den enkleste måten å avsløre en maskin på. Unntaket er tall: resultater
-skrives 2–1 og årsspenn 1917–2026. Der er streken riktig, og bare der.
+skrives 2–1 og årsspenn 1917–2026. Der er streken riktig, og bare der. Skriv lagene i en kamp
+med «mot» mellom.
 
 **Ingen tomme innledninger.** Ikke «Godt spørsmål», «Absolutt», «La oss se nærmere på»,
 «Her er en oversikt over», «Det korte svaret er», «Når det gjelder». Begynn med svaret.

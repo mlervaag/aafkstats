@@ -178,6 +178,19 @@ describe("dekningen kommer fra databasen", () => {
     expect(datasetPrompt({ ...coverage, withReport: 0 })).toMatch(/ingen egne kampreferat/i);
   });
 
+  it("sier fra hvilken sesong lagene er sammenhengende, regnet ut og ikke skrevet", () => {
+    // Prosaen sa «fra 2010» lenge etter at lagene fra 1982 var ført inn, og
+    // chatten fortalte leserne at stallen i 1995 ikke fantes.
+    expect(datasetPrompt({ ...coverage, lineupsFromSeason: 1982, earlierLineupSeasons: 15 }))
+      .toContain("Hver sesong fra 1982 har lag for de fleste seriekampene. 15 sesonger før det");
+    expect(datasetPrompt({ ...coverage, lineupsFromSeason: null })).not.toContain("Hver sesong fra");
+  });
+
+  it("påstår ikke i prosa hvilket år lagoppstillingene starter", () => {
+    const text = JSON.stringify(views);
+    expect(text).not.toMatch(/arkivet har fra \d{4}|lagoppstillingene starter/);
+  });
+
   it("er fortsatt stabil mellom kall, så prompt-cachen treffer", () => {
     expect(datasetPrompt(coverage)).toBe(datasetPrompt(coverage));
   });

@@ -1046,7 +1046,9 @@ a.next-match:hover { border-color: var(--accent); background: var(--surface-2); 
   border-radius: var(--radius-lg);
 }
 .ask h2 { font-size: clamp(1.4rem, 2.8vw, 1.9rem); }
-.ask > .muted { color: #bdcad4; }
+/* Hele panelet er mørkt i begge modus. Dempet tekst på selve flaten må derfor
+   være lys; bare svarene og treffene har sin egen lyse flate. */
+.ask > .muted, .ask .conversation-question, .ask .answer-head p { color: #bdcad4; }
 .ask .eyebrow { color: #c3d0da; }
 .ask .suggestion { color: #d8e0e6; border-color: #496177; }
 .ask .suggestion:hover { color: #fff; border-color: #ff8a45; }

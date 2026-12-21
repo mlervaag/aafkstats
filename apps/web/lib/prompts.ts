@@ -101,7 +101,7 @@ function buildPrompts(competitionIds: string, firstSeason: number | null): Contr
     purpose: "Vanligst",
     description:
       `For eldre kamper arkivet ikke har ennå. Kampryggraden rekker tilbake til ${firstSeason ?? "første registrerte sesong"}, `
-      + "men detaljene — mål, oppstillinger, tilskuertall — begynner først rundt 2010.",
+      + "men mange av de eldste kampene mangler mål, oppstillinger og tilskuertall.",
     prompt: `Du skal hjelpe meg å legge til en AaFK-kamp i det åpne arkivet ${REPO}.
 
 Kampen det gjelder: [BESKRIV KAMPEN — dato eller omtrentlig dato, motstander, og hva du vet]

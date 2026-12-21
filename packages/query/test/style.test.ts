@@ -31,6 +31,23 @@ describe("stripProseDashes", () => {
     });
   });
 
+  describe("strek mellom to lag skal stå", () => {
+    it("beholder kampen og resultatet", () => {
+      expect(stripProseDashes("Brann–AaFK 1–2 i 2021.")).toBe("Brann–AaFK 1–2 i 2021.");
+      expect(stripProseDashes("KFUM Oslo–Aalesund endte 0–0.")).toBe("KFUM Oslo–Aalesund endte 0–0.");
+      expect(stripProseDashes("AaFK–Ørsta og Bodø/Glimt–Åsane 2")).toBe("AaFK–Ørsta og Bodø/Glimt–Åsane 2");
+    });
+
+    it("beholder den i en lenketekst", () => {
+      const text = "[Molde FK–AaFK 2–2](https://aafkarkivet.no/kamp/2009-11-08-aalesunds-fk-molde-fk)";
+      expect(stripProseDashes(text)).toBe(text);
+    });
+
+    it("fjerner den fortsatt når det er mellomrom rundt", () => {
+      expect(stripProseDashes("Målene kom sent – Aarøy utlignet.")).toBe("Målene kom sent, Aarøy utlignet.");
+    });
+  });
+
   describe("tankestrek som tegnsetting skal bort", () => {
     it("bytter em-strek mellom ord med komma", () => {
       expect(stripProseDashes("AaFK vant — den første seieren siden mai.")).toBe(

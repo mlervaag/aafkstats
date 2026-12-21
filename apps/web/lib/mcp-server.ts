@@ -185,7 +185,7 @@ function createArchiveServer(context: McpRequestContext) {
           },
           squad: {
             seasons: totals.squadSeasons,
-            note: "Stallen er utledet av lagoppstillingene, som starter i 2010. Eldre sesonger har kamper, men ingen stall.",
+            note: "Stallen er utledet av lagoppstillingene. Mange av de eldste sesongene har kamper, men ingen stall. get_squad sier hvor mange av sesongens kamper den bygger på.",
           },
           standings: {
             seasons: totals.standingsSeasons,

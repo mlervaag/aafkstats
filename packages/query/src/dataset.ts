@@ -376,7 +376,7 @@ export const views: ViewDoc[] = [
       "Stallen per sesong: hvem som var med, hvor mange kamper og hvor mange mål. " +
       "Teller tropper med benken og vet ikke hvilken konkurranse kampene var i. For kamper spilt, eller kamper i en bestemt divisjon eller konkurranse, bruk player_matches.",
     caveats: [
-      "Utledet av lagoppstillingene, som arkivet har fra 2010. Sesonger før det har ingen rader her, og det er en manglende kilde og ikke en tom stall.",
+      "Utledet av lagoppstillingene. Dekningen øverst sier fra hvilken sesong de er sammenhengende. Eldre sesonger kan ha noen få rader fra enkeltkamper eller ingen, og det er en manglende kilde og ikke en tom stall.",
       "appearances teller oppsatte tropper, ikke spilletid. Benken er med, fordi kilden ikke skiller mellom en som satt der og en som kom inn. Bruk starts når spørsmålet gjelder hvem som spilte.",
       "goals teller bare mål i kamper der navnet står i hendelseslista. En kamp uten hendelser gir null mål for alle som spilte den.",
       "person_key slår sammen skrivemåter av samme navn. name er den skrivemåten vi viser.",
@@ -407,7 +407,7 @@ export const views: ViewDoc[] = [
       "i en divisjon, en konkurranse eller en periode. Tallene er de samme som på spillersidene.",
     caveats: [
       "played = 1 betyr at spilleren var på banen: startet, kom inn, eller sto på benken og har mål, kort eller målgivende i kampen. Benk uten noe av dette er played = 0. Tell played = 1 når spørsmålet gjelder kamper spilt.",
-      "Oppstillingene er komplette for toppdivisjonen fra 2003 og for alle seriekamper fra 2010. Før det kommer radene mest fra målscorere i hendelsene (role 'unlisted'), så en karrieretelling før 2003 er et minimum.",
+      "Dekningen øverst sier fra hvilken sesong oppstillingene er sammenhengende. Før den sesongen kommer radene mest fra målscorere i hendelsene (role 'unlisted'), så en karrieretelling for en eldre spiller er et minimum. Slå opp sesongen før du sier at lag mangler.",
       "competition_tier = 1 med competition_type = 'league' er toppdivisjonen (Eliteserien, tidligere Tippeligaen og 1. divisjon). Kvalifiseringskamper har competition_type 'playoff'.",
       "Grupper på person_id når den er satt, ellers person_key. Samme navn i to epoker kan være to personer.",
       "goals og assists er talt fra hendelsene i kampen. Kamper uten hendelser gir null.",
@@ -579,7 +579,7 @@ export const views: ViewDoc[] = [
       "Er spørsmålet hvem som har flest kamper eller mål, tell i player_matches først: kildens tall gjelder bare perioden den dekker.",
     caveats: [
       "value er kildens tall og er ikke regnet ut. archive_value er arkivets telling for samme omfang og periode.",
-      "Forskjellen er som regel hull i arkivet: treningskamper som mangler, eller bytter som ikke er ført før 2010. Det er sjelden en feil i kilden.",
+      "Forskjellen er som regel hull i arkivet: treningskamper som mangler, eller bytter som ikke er ført i eldre kamper. Det er sjelden en feil i kilden.",
       "scope 'all_matches' betyr alle A-lagskampene kilden teller, ofte medregnet treningskamper. archive_value teller da alle kampene arkivet har, også treningskamper.",
       "Bare personer med egen personfil kan ha rader.",
     ],
@@ -663,7 +663,7 @@ export const views: ViewDoc[] = [
       "Utledet av hvem som står oppført på hver kamp, ikke av ansettelsesdatoer. En periode starter på første kamp og slutter på siste, ikke på dagen avtalen ble skrevet.",
       "Et trenerbytte midt i sesongen gir to rader det året. 2023 gir tre.",
       "En trener som kommer tilbake får to rader. Kjetil Rekdal har en periode fra 2010 og en fra 2024.",
-      "Bare fra 2010, som er der lagoppstillingene starter.",
+      "Bare fra 2010, da treneren begynner å stå i laguttaket. For kamper før det, bruk match_coaches.",
     ],
     columns: [
       { name: "person_key", type: "text", description: "Trenerens identitet, normalisert." },
