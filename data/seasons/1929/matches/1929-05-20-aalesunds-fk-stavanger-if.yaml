@@ -1,0 +1,66 @@
+id: 1929-05-20-aalesunds-fk-stavanger-if
+date: 1929-05-20
+dateConfidence: exact
+kickoff: "13:00"
+status: played
+competition:
+  id: treningskamp
+  season: 1929
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: stavanger-if
+  score: 4
+  halfTimeScore: 3
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Sunnmørsposten
+    title: „Rollon“—„Sif“ 3-1 og „Sif“—Aa. F. K. 4-0
+    url: https://www.nb.no/items/a1e0dfcd8b68d032cc5c22568510b153?page=2
+    date: 1929-05-21
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a1e0dfcd8b68d032cc5c22568510b153?page=2
+    retrievedAt: 2026-12-16
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - externalReports
+    note: "Lest i faksimile av Sunnmørsposten 1929-05-21, side 3: «Sif—Å.F.K. 4—0», 3—0 etter første omgang, spilt 2. pinsedag i jubileumsturneringen i Ålesund. Målscorerne er ikke nevnt. Tilskuertallet for dagen (450 og 1000) er ikke fordelt på kampene og er utelatt."
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/98c4a44c3484e5395c54095fc4a704ca?page=3
+    retrievedAt: 2026-12-16
+    fields:
+      - kickoff
+    note: "Sunnmørsposten 1929-05-11, side 4: loddtrekningen satte «Sif»—«Ålesund» til 2. pinsedag kl. 1 em. Sunnmørsposten 1929-05-18, side 7, oppgir Sifs lag (S. Eskeland, Chr. Hinna, Garmann Skjæveland, Rolf Brodahl, Einar Sirevåg m.fl.), og referatet kaller laget «stavangerne»."
+sources:
+  - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
+    page: "86"
+    fields:
+      - home.score
+      - away.score
+    note: Trykt «S. I. F.» 0-4, rett etter Brage-kampen.
+  - sourceId: sunnmorsposten-19290521-a1e0dfcd8b68d032cc5c22568510b153
+    page: "3"
+    fields:
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+note: Jubileumskamp i pinsen spilt 2. pinsedag (mandag 20. mai 1929) i Ålesund. Avisa skriver Sif først etter loddtrekningen; arkivet fører AaFK som vertskap, som i Brage-kampen dagen før.

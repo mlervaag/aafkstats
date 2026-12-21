@@ -15,7 +15,7 @@ away:
   clubId: aalesunds-fk
   score: 2
   halfTimeScore: 0
-neutralVenue: false
+neutralVenue: true
 referee: Lagesen
 events:
   - minute: 30
@@ -72,6 +72,7 @@ providers:
     url: https://www.nb.no/items/849901f8d846d7aa2931f39f3a4b6bf9?page=0
     retrievedAt: 2026-12-16
     fields:
+      - neutralVenue
       - referee
       - events
     note: "Avskrevet fra faksimile av Sunnmørsposten 1930-09-15, side 1. Dommer Lagesen, Drammen. Ørn 1—0 etter 30 min. Jørgen (Hollevik) på heading i 2. omgangs 22. minutt, selvmål 3 min. senere (Otterleis tilbakespill, Hansen siste på ballen), «like etter» Dahl, Klakken (Ingebrigtsen) i 28. minutt, Dahl ett minutt senere, så nr. 5 og 6 uten minutt. Regn, tung og oppbløtt gressbane, «henimot 3000 tilskuere». Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
@@ -93,3 +94,4 @@ tags: []
 aliases:
   rsssf: 1930-cup-1930-09-14-orn-aalesunds-fk
 manual: []
+note: NM 4. runde spilt i Drammen. Sunnmørsposten 15.9.1930 s. 1, telefonert fra Drammen, skriver at AaFK hadde «en meget ærefull dag i Drammen igår»; banen er ikke navngitt. Ørn (Horten) står som hjemmelag etter NFF-diagrammet.
