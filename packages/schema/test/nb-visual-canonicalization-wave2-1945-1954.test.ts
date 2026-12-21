@@ -11,6 +11,13 @@ import {
 } from "../../ingest/src/cli/nb-visual-canonicalization-1945-1984.js";
 import { repoRoot } from "../src/load.js";
 
+/**
+ * Bølgen skrev 36 kamper. Tre av dem har siden fått riktig dato etter Tidens Krav, og
+ * planen kjenner dem derfor ikke igjen: Rollon 8. august, Molde 5. september og KFK
+ * 3. oktober 1948.
+ */
+const STILL_MATCHING = 36 - 3;
+
 describe("NB Visual Review Canonicalization (Wave 2: 1945-1954) - Tests A to S & Guardrails", () => {
   let plan: CanonicalizationResult;
   let manifest: any;
@@ -188,7 +195,7 @@ describe("NB Visual Review Canonicalization (Wave 2: 1945-1954) - Tests A to S &
   // TEST J: Eksisterende exact canonical match gjenbrukes og dupliseres ikke
   it("TEST J: exact canonical matches are reused (already_present) and never duplicated", () => {
     expect(plan.idempotencyCheck.created).toBe(0);
-    expect(plan.idempotencyCheck.alreadyPresent).toBe(36);
+    expect(plan.idempotencyCheck.alreadyPresent).toBe(STILL_MATCHING);
     expect(plan.summary.canonicalMatchesDeleted).toBe(0);
   });
 
@@ -256,7 +263,7 @@ describe("NB Visual Review Canonicalization (Wave 2: 1945-1954) - Tests A to S &
   it("TEST N: idempotency check produces zero new writes", () => {
     expect(plan.idempotencyCheck.filesWritten).toBe(0);
     expect(plan.idempotencyCheck.created).toBe(0);
-    expect(plan.idempotencyCheck.alreadyPresent).toBe(36);
+    expect(plan.idempotencyCheck.alreadyPresent).toBe(STILL_MATCHING);
     expect(plan.idempotencyCheck.sourceResultsLinked).toBe(0);
     expect(plan.idempotencyCheck.observationsCreated).toBe(0);
   });
@@ -332,7 +339,7 @@ describe("NB Visual Review Canonicalization (Wave 2: 1945-1954) - Tests A to S &
     const sourceData = parseYaml(sourceRaw);
 
     const canonicalItems = plan.items.filter((i) => i.action !== "invalid_input");
-    expect(canonicalItems.length).toBe(36);
+    expect(canonicalItems.length).toBe(STILL_MATCHING);
 
     for (const item of canonicalItems) {
       // 1. Match file exists
@@ -372,7 +379,7 @@ describe("NB Visual Review Canonicalization (Wave 2: 1945-1954) - Tests A to S &
   // YEAR CONSISTENCY GUARDRAIL (Section 25)
   it("enforces year consistency guardrail: matchDate year must match source claim season", () => {
     const canonicalItems = plan.items.filter((i) => i.action !== "invalid_input");
-    expect(canonicalItems.length).toBe(36);
+    expect(canonicalItems.length).toBe(STILL_MATCHING);
     for (const item of canonicalItems) {
       const matchYear = parseInt(item.observedEvent.matchDate.substring(0, 4), 10);
       expect(matchYear).toBe(item.season);

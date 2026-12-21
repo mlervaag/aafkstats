@@ -92,7 +92,7 @@ rettes via pull request, og hver rettelse har en historikk.
 
 **Hvorfor en fil og ikke en databasetjeneste.** Dataene endrer seg bare når noen merger en
 PR, og hver merge utløser en ny utrulling. En byggetidsfil er derfor fersk per definisjon —
-og hele arkivet bygges på under ett tidels sekund. Det gir null tjenester å drifte, ingen
+og hele arkivet bygges på et par sekunder. Det gir null tjenester å drifte, ingen
 kaldstart, og tester som kjører likt overalt fordi de bygger sin egen fil. Skrivetilstanden
 som en database ellers ville båret (rate-limiting, bruksmåling) hører hjemme foran
 applikasjonen, ikke inni datasettet.
@@ -302,8 +302,9 @@ Sju kilder er i bruk for kampdata, og de utfyller hverandre gjennom historien:
 
 De tre i midten beriker kamper som finnes fra før: et tomt felt fylles, et felt med verdi
 røres ikke, og er kilden uenig om tilskuertall eller dommer, føres begge verdiene i
-`conflicts[]`. Hvor komplett arkivet er, og hva som står igjen, er gjennomgått i
-[arkivevalueringen](docs/research/ARKIVEVALUERING_2026-12.md).
+`conflicts[]`. Hvor komplett arkivet er nå, og hva som mangler, regnes ut på
+[/mangler](https://aafkarkivet.no/mangler). [Arkivevalueringen](docs/research/ARKIVEVALUERING_2026-12.md)
+viser hvordan det så ut 6. desember 2026, og hvilke kilder som kan fylle hullene.
 
 Dekningsdokumentene sier hvor kildene slutter og hvorfor — det er lettere å lese enn å
 gjenoppdage. Hvilke kilder som kan brukes, og hvordan, er kartlagt i

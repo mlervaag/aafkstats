@@ -213,6 +213,13 @@ vurderes mot de andre kildene før noe endres:
 - `1947-10-26-aalesunds-fk-frigg`: SMP 27.10.1947 har seriekampen Mjøndalen–Frigg samme
   søndag og intet referat fra Ålesund.
 
+Fire av dem ble rettet 22. desember 2026, etter Tidens Krav, som er åpen for alle hos
+Nasjonalbiblioteket: `1948-08-22-kfk-aalesunds-fk` er nå `1948-10-03-aalesunds-fk-kfk`,
+`1948-10-03-molde-fk-aalesunds-fk` er nå `1948-09-05-molde-fk-aalesunds-fk`,
+`1948-08-09-aalesunds-fk-rollon` er nå `1948-08-08-aalesunds-fk-rollon`, og
+`1948-09-12-aalesunds-fk-rollon` er ført som treningskamp med usikker dato. Terminlista for
+1. divisjon 1948–49 står i Tidens Krav 24.7.1948 s. 6.
+
 Datoer der avisa sier noe annet enn kampfila. Datoene er ikke endret, og lesingene har det i notatet:
 
 - `1945-10-20-aalesunds-fk-kfk` og `1946-09-07-aksla-aalesunds-fk`: mandagsavisa sier «i går»,

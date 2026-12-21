@@ -1,0 +1,52 @@
+id: 1948-09-05-molde-fk-aalesunds-fk
+date: 1948-09-05
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1949
+  stage: regular_season
+  round: 3
+  roundDerived: true
+home:
+  clubId: molde-fk
+  score: 2
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/579ffc7742a163edb145ea3839713332?page=5
+    date: 1948-09-06
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/579ffc7742a163edb145ea3839713332?page=5
+    retrievedAt: 2026-12-21
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest på nb.no av en assistent 21. desember 2026; utgaven er åpen for alle. Resultatlista i Tidens Krav mandag 6.9.1948 s. 6 har Molde–Ålesund 2–1, og resultatet står i mer enn førti aviser den dagen. Terminlista for 1. divisjon 1948–49 i Tidens Krav 24.7.1948 s. 6 har Molde–Ålesund 5. september. Kampen lå tidligere på 3. oktober og under sesongen 1948, men 3. oktober møtte AaFK Kristiansund.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "12"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1948 (s. 12) fører «ÅFK—Molde* 1—2» under «1. divisjon», merket som bortekamp.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+internalNote: "Tidligere notat fra innhøstingen, med feil dato: Sunnmørsposten 1948-10-05 s. 2: Kampreferat for Molde mot AaFK (2–1) 1. divisjon spilt 1948-10-03."
