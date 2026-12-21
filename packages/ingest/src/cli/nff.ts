@@ -148,21 +148,26 @@ async function loadSpecs(): Promise<TournamentSpec[]> {
   }];
 }
 
+const NAMED_ENTITIES: Record<string, string> = {
+  nbsp: " ", amp: "&", oslash: "ø", Oslash: "Ø", aring: "å", Aring: "Å", aelig: "æ", AElig: "Æ",
+};
+
+/**
+ * Teksten i et stykke HTML, med tegnkodene løst opp.
+ *
+ * Kodene løses i én gjennomgang med vilje. Løses `&amp;` først, blir
+ * `&amp;oslash;` til `ø`, selv om siden viste teksten «&oslash;».
+ */
 function normalizeText(value: string): string {
   return value
-    .replace(/<script\b[^>]*>[\s\S]*?<\/script>/gi, " ")
-    .replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, " ")
+    .replace(/<script\b[^>]*>[\s\S]*?<\/script\b[^>]*>/gi, " ")
+    .replace(/<style\b[^>]*>[\s\S]*?<\/style\b[^>]*>/gi, " ")
     .replace(/<[^>]+>/g, " ")
-    .replace(/&nbsp;|&#160;/gi, " ")
-    .replace(/&amp;/gi, "&")
-    .replace(/&oslash;|&#248;/gi, "ø")
-    .replace(/&Oslash;|&#216;/gi, "Ø")
-    .replace(/&aring;|&#229;/gi, "å")
-    .replace(/&Aring;|&#197;/gi, "Å")
-    .replace(/&aelig;|&#230;/gi, "æ")
-    .replace(/&AElig;|&#198;/gi, "Æ")
-    .replace(/&#(\d+);/g, (_, n: string) => String.fromCodePoint(Number(n)))
-    .replace(/&#x([0-9a-fA-F]+);/g, (_, n: string) => String.fromCodePoint(parseInt(n, 16)))
+    .replace(/&(?:#(\d+)|#x([0-9a-f]+)|([a-z]+));/gi, (all, dec?: string, hex?: string, name?: string) => {
+      if (dec !== undefined) return String.fromCodePoint(Number(dec));
+      if (hex !== undefined) return String.fromCodePoint(parseInt(hex, 16));
+      return NAMED_ENTITIES[name!] ?? NAMED_ENTITIES[name!.toLowerCase()] ?? all;
+    })
     .replace(/\s+/g, " ")
     .trim();
 }

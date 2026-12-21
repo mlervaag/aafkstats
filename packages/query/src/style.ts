@@ -66,6 +66,18 @@ function isFixture(text: string, index: number): boolean {
 }
 
 /**
+ * Teksten uten mellomrom og tabulatorer på slutten.
+ *
+ * En løkke og ikke `/[ \t]+$/`: uttrykket prøver på nytt fra hvert tegn når
+ * mellomrommene ikke står sist, og blir tregt på lange rekker av dem.
+ */
+function trimTrailingBlanks(text: string): string {
+  let end = text.length;
+  while (end > 0 && (text[end - 1] === " " || text[end - 1] === "\t")) end -= 1;
+  return text.slice(0, end);
+}
+
+/**
  * Fjerner tankestrek brukt som tegnsetting, og lar tallstrek stå.
  *
  * @param text     Svaret slik modellen skrev det.
@@ -92,7 +104,7 @@ export function stripProseDashes(text: string, streaming = false): string {
     if (isNumberRange(text, i)) {
       // Normaliser samtidig formen: alltid tankestrek uten mellomrom mellom tall,
       // slik resultater skrives ellers i arkivet.
-      out = out.replace(/[ \t]+$/, "");
+      out = trimTrailingBlanks(out);
       out += "–";
       i += 1;
       while (i < text.length && (text[i] === " " || text[i] === "\t")) i += 1;
@@ -107,7 +119,7 @@ export function stripProseDashes(text: string, streaming = false): string {
 
     // Streken skal bort. Mellomrommet foran skal bort med den, ellers blir det
     // « , » igjen der streken sto.
-    const trimmed = out.replace(/[ \t]+$/, "");
+    const trimmed = trimTrailingBlanks(out);
     const previous = trimmed.slice(-1);
     i += 1;
     while (i < text.length && (text[i] === " " || text[i] === "\t")) i += 1;
