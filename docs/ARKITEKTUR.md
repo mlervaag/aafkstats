@@ -374,10 +374,10 @@ annet enn å lese arkivet.
 
 Tre ruter gjør noe mer enn å lese:
 
-- **`/api/search`** — direktesøk i kamper, personer og historiske kilder mens brukeren
-  skriver. Ren SQL mot arkivfilen, ingen modell involvert. Det samme søket er tilgjengelig
-  globalt fra mastheaden; språkmodellen startes bare med den eksplisitte handlingen
-  «Spør arkivet». Se [`apps/web/lib/search.ts`](../apps/web/lib/search.ts).
+- **`/api/search`** — direktesøk i alt som har en egen side, mens brukeren skriver. Registeret
+  leses fra arkivfilen én gang og holdes i minnet, og ingen modell er involvert. Det samme søket
+  er tilgjengelig globalt fra mastheaden. Språkmodellen startes når noen velger «Spør arkivet»,
+  eller trykker Enter på et spørsmål. Se [`apps/web/lib/search.ts`](../apps/web/lib/search.ts).
 - **`/api/chat`** — spørrefunksjonen. Streamer SSE, kjører verktøyløkka mot modellen, og
   logger hver spørring til Vercel Logs uten IP. Hvilken modell, og hos hvem, avgjøres av
   hvilken API-nøkkel som er satt — se

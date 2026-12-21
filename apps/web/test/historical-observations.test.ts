@@ -6,7 +6,7 @@ import { loadValidateAndBuild } from "@aafkstats/db/build";
 import { all, open } from "@aafkstats/db";
 import { getMatchObservations, getPersonObservations, getSeasonObservations, getSeasonSources, getVenueObservations } from "../lib/historical-observations.js";
 import { getPersonRoles } from "../lib/people.js";
-import { searchHistoricalObservations } from "../lib/search.js";
+import { searchArchive } from "../lib/search.js";
 import { getSourceObservationUsages } from "../lib/sources.js";
 
 const previousDbPath = process.env.AAFK_DB_PATH;
@@ -72,7 +72,7 @@ describe("historiske observasjoner", () => {
     ["Jangaard krets", "nils-jangaard-kretsinndeling-1919"],
     ["Romsdalsturneen", "georg-haller-romsdalsturneen"],
   ])("søker etter %s", (query, id) => {
-    expect(searchHistoricalObservations(query).map((entry) => entry.observationId)).toContain(id);
+    expect(searchArchive(query).results.filter((hit) => hit.kind === "observation").map((hit) => hit.id)).toContain(id);
   });
 });
 

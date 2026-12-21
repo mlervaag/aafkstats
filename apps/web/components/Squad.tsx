@@ -288,7 +288,7 @@ function Movements({ title, entries, empty }: { title: string; entries: SeasonTr
       ) : (
         <ul className="movement-list">
           {entries.map((entry) => (
-            <li key={`${entry.personId}-${entry.date}-${entry.club ?? ""}`}>
+            <li key={`${entry.personId}-${entry.kind}-${entry.date}-${entry.club ?? ""}`}>
               <Link href={`/personer/${entry.personId}`}>{entry.name}</Link>
               {/* Klubben lenkes bare når den finnes i arkivet. Klubbkatalogen er
                   motstandere, og de fleste overganger går til en klubb AaFK

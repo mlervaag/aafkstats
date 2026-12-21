@@ -1,15 +1,16 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import { DirectResults, directResultCount, openFirstDirectResult, useDirectSearch } from "@/components/DirectSearch";
+import { DirectResults, focusFirstResult, openFirstDirectResult, useDirectSearch } from "@/components/DirectSearch";
 import { useEmptySearchTracking } from "@/lib/analytics";
+import { askOnFrontPage, looksLikeQuestion } from "@/lib/search-question";
 
 export function GlobalSearch() {
   const dialogRef = useRef<HTMLDialogElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const [query, setQuery] = useState("");
   const { data, state, show, fresh } = useDirectSearch(query);
-  useEmptySearchTracking("site", query, fresh && state === "done" && directResultCount(data) === 0);
+  useEmptySearchTracking("site", query, fresh && state === "done" && data.total === 0);
 
   function open() {
     if (dialogRef.current?.open) return;
@@ -50,12 +51,23 @@ export function GlobalSearch() {
   const pendingOpen = useRef<string | null>(null);
   function openFirstResult() {
     const current = query.trim();
+    if (looksLikeQuestion(current)) {
+      ask();
+      return;
+    }
     if (!fresh) {
       pendingOpen.current = current.length >= 2 ? current : null;
       return;
     }
     pendingOpen.current = null;
     openFirstDirectResult(data);
+  }
+  /** Spørsmålet besvares på forsida, der samtalen har plass. */
+  function ask() {
+    const question = query.trim();
+    if (question === "") return;
+    close();
+    askOnFrontPage(question);
   }
   useEffect(() => {
     if (fresh && pendingOpen.current !== null && pendingOpen.current === query.trim()) openFirstResult();
@@ -80,14 +92,11 @@ export function GlobalSearch() {
       >
         <div className="search-dialog-inner">
           <div className="search-dialog-head">
-            <div>
-              <p className="eyebrow">Direktesøk uten AI</p>
-              <h2 id="global-search-title">Søk i hele arkivet</h2>
-            </div>
+            <h2 id="global-search-title">Søk i hele arkivet</h2>
             <button className="search-dialog-close" type="button" onClick={close} aria-label="Lukk søket">×</button>
           </div>
           <p className="small muted">
-            Finn personer, historiske kilder og kamper. Treff vises mens du skriver.
+            Finn motstandere, sesonger, spillere, kamper og historier.
           </p>
           <form onSubmit={(event) => {
             event.preventDefault();
@@ -101,7 +110,7 @@ export function GlobalSearch() {
               type="search"
               value={query}
               maxLength={100}
-              placeholder="Navn, kilde, motstander eller år …"
+              placeholder="Molde, Aarøy, 2009 eller 8. november …"
               aria-controls={show ? "global-search-results" : undefined}
               autoComplete="off"
               enterKeyHint="go"
@@ -114,6 +123,7 @@ export function GlobalSearch() {
                   event.preventDefault();
                   openFirstResult();
                 }
+                focusFirstResult(event, "global-search-results");
               }}
             />
           </form>
@@ -122,8 +132,9 @@ export function GlobalSearch() {
               id="global-search-results"
               data={data}
               state={state}
-              maxMatches={10}
-              emptyText="Ingen direkte treff. Prøv et navn, en motstander, en kildetittel eller et år."
+              query={query}
+              onAsk={ask}
+              emptyText="Ingen treff. Prøv et navn, en motstander, et år eller en dato."
             />
           ) : (
             <p className="search-dialog-hint small muted">Skriv minst to tegn.</p>

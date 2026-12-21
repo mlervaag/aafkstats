@@ -23,6 +23,7 @@
 import { useEffect } from "react";
 import { track } from "@vercel/analytics";
 import type { DetailsBlock, OnwardBlock } from "./analytics-attrs";
+import type { SearchKind } from "./search";
 
 /**
  * Hendelsene vi teller, med de eneste egenskapene hver av dem kan ha.
@@ -32,17 +33,14 @@ import type { DetailsBlock, OnwardBlock } from "./analytics-attrs";
  */
 interface EventProperties {
   /** Noen sendte inn et spørsmål til AI-en. */
-  "ask-submitted": { source: "form" | "suggestion" | "followup" | "typed-followup" };
+  "ask-submitted": { source: "form" | "suggestion" | "followup" | "typed-followup" | "site-search" };
   /** Spørsmålet er ferdig besvart — eller feilet. Sier om funksjonen holder. */
   "ask-answered": { status: "ok" | "error"; seconds: number };
-  /** Noen klikket seg inn på en kamp fra direktesøket. Målet på om søket traff. */
-  "match-opened": { position: number };
-  /** Noen åpnet en person fra direktesøket. Friteksten lagres fortsatt aldri. */
-  "person-opened": { position: number };
-  /** Noen åpnet en historisk kilde fra direktesøket. */
-  "source-opened": { position: number };
-  /** Noen åpnet en historisk observasjon fra direktesøket. */
-  "observation-opened": { position: number };
+  /**
+   * Noen åpnet et treff i direktesøket. Målet på om søket traff: hva slags side det
+   * var, og hvor langt ned i lista. Teksten og hvilket treff det var, lagres aldri.
+   */
+  "search-opened": { kind: SearchKind; position: number };
   /** Modellen foreslo ett konkret neste arkivoppslag. */
   "followup-shown": Record<string, never>;
   /** Brukeren fortsatte med forslaget. */
