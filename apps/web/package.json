@@ -7,7 +7,8 @@
     "build": "pnpm --filter @aafkstats/db run build-archive && tsx scripts/referat.mts && next build",
     "referat": "tsx scripts/referat.mts",
     "start": "next start",
-    "smoke": "tsx scripts/smoke.mts"
+    "smoke": "tsx scripts/smoke.mts",
+    "chat:check": "tsx scripts/chat-check.mts"
   },
   "dependencies": {
     "@aafkstats/db": "workspace:*",

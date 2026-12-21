@@ -1,5 +1,7 @@
 import { loadPublicVerificationCases } from "@aafkstats/query";
-import { apiError, apiOptions, apiRateLimit, apiResponse, integerParam } from "@/lib/public-api";
+import {
+  QUERY_PARAMETERS, apiError, apiOptions, apiRateLimit, apiResponse, ignoredParameters, integerParam,
+} from "@/lib/public-api";
 
 export const runtime = "nodejs";
 
@@ -18,7 +20,9 @@ export function GET(request: Request) {
       .filter((item) => !targetType || item.target.type === targetType)
       .filter((item) => priority === undefined || item.priority === priority)
       .slice(0, limit);
-    return apiResponse(cases, { count: cases.length, nextCursor: null });
+    return apiResponse(cases, {
+      count: cases.length, nextCursor: null, ...ignoredParameters(search, QUERY_PARAMETERS.researchCases),
+    });
   } catch (error) {
     return apiError("invalid_parameter", error instanceof Error ? error.message : "Ugyldig parameter.");
   }

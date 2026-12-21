@@ -649,9 +649,24 @@ SELECT
   m.opponent_score,
   m.goal_difference,
   m.result,
+  -- Stillingen underveis, vendt mot AaFK som resten av viewet.
+  CASE WHEN m.is_home = 1 THEN m.home_ht_score ELSE m.away_ht_score END AS aafk_half_time_score,
+  CASE WHEN m.is_home = 1 THEN m.away_ht_score ELSE m.home_ht_score END AS opponent_half_time_score,
+  -- Stillingen etter 90 minutter. Er den ulik og ekstraomgangene ført 0–0, kjenner
+  -- kilden bare sluttresultatet, og da er stillingen etter 90 minutter ukjent. Er
+  -- ekstraomgangene ført med mål, er den kjent: et returoppgjør kan gå til
+  -- ekstraomganger på 3–1.
+  CASE WHEN m.after_extra_time = 1 AND m.home_score <> m.away_score
+            AND coalesce(m.home_et_score, 0) + coalesce(m.away_et_score, 0) = 0 THEN NULL
+       WHEN m.is_home = 1 THEN m.home_score ELSE m.away_score END AS aafk_full_time_score,
+  CASE WHEN m.after_extra_time = 1 AND m.home_score <> m.away_score
+            AND coalesce(m.home_et_score, 0) + coalesce(m.away_et_score, 0) = 0 THEN NULL
+       WHEN m.is_home = 1 THEN m.away_score ELSE m.home_score END AS opponent_full_time_score,
   m.after_extra_time,
   m.decided_on_pens   AS decided_on_penalties,
   m.won_on_pens       AS won_on_penalties,
+  CASE WHEN m.is_home = 1 THEN m.home_pens ELSE m.away_pens END AS aafk_penalties,
+  CASE WHEN m.is_home = 1 THEN m.away_pens ELSE m.home_pens END AS opponent_penalties,
   m.venue_name        AS venue,
   m.neutral_venue,
   m.attendance,

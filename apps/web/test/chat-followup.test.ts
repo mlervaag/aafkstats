@@ -85,9 +85,10 @@ describe("samtalehistorikk", () => {
 describe("systemprompten", () => {
   const prompt = systemPrompt();
 
-  it("gjør oppfølging til et sjeldent, strukturert unntak", () => {
+  it("holder oppfølging utenfor svarteksten og krever et konkret neste oppslag", () => {
     expect(prompt).toContain("suggest_follow_up");
-    expect(prompt).toContain("Som hovedregel avslutter du");
+    expect(prompt).toContain("Ikke avslutt vanlig svartekst med et spørsmål");
+    expect(prompt).toContain("Peker svaret på ett konkret neste oppslag");
     expect(prompt).toContain("aldri også stå som siste setning");
     expect(prompt).toContain("Ikke bruk suggest_follow_up for å holde samtalen i gang");
   });

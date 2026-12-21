@@ -26,6 +26,8 @@ export interface DatasetCoverage {
   /** Kamper med minst én registrert hendelse. */
   withEvents: number;
   withAttendance: number;
+  /** Kamper der stillingen ved pause er kjent. */
+  withHalfTime: number;
   withLineups: number;
   /**
    * Første sesong i den sammenhengende rekka der minst halvparten av
@@ -76,6 +78,9 @@ export function readCoverage(db: Db): DatasetCoverage {
     firstSeason: base?.first ?? null,
     lastSeason: base?.last ?? null,
     opponents: n(`SELECT count(*) AS n FROM opponents WHERE played > 0`),
+    withHalfTime: n(
+      `SELECT count(*) AS n FROM matches WHERE ${PLAYED_SQL} AND aafk_half_time_score IS NOT NULL`,
+    ),
     // Hendelser ligger i sitt eget view, én rad per hendelse, derfor DISTINCT.
     withEvents: n(`SELECT count(DISTINCT match_id) AS n FROM match_events`),
     withAttendance: n(`SELECT count(*) AS n FROM matches WHERE ${PLAYED_SQL} AND attendance IS NOT NULL`),
@@ -169,6 +174,7 @@ export function coverageFacts(c: DatasetCoverage): string[] {
     `${c.withEvents} kamper (${share(c.withEvents)}) har hendelser som mål og kort. Dekningen følger kilden, ikke kalenderen.`,
     `${c.withLineups} kamper har lagoppstilling.${lineupSpan(c)}`,
     `${c.withAttendance} kamper har tilskuertall.`,
+    `${c.withHalfTime} kamper (${share(c.withHalfTime)}) har stillingen ved pause.`,
     `${c.people} personer og ${c.personRoles} kontrollerte roller eller verv finnes i personregisteret.`,
     `${c.personConflicts} uenigheter om personroller er registrert.`,
     `${c.sourceResults} kampresultater fra historiske kilder finnes uten full kampkobling.`,

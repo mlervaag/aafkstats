@@ -84,14 +84,51 @@ export function booleanParam(search: URLSearchParams, name: string): boolean | u
   throw new Error(`${name} må være true eller false.`);
 }
 
-export async function runPublicTool(name: PublicToolName, input: unknown): Promise<Response> {
+/** Parameterne hvert endepunkt tar. OpenAPI-kontrakten skal ha nøyaktig de samme. */
+export const QUERY_PARAMETERS = {
+  matches: [
+    "season", "seasonFrom", "seasonTo", "opponent", "competitionType", "isHome", "result",
+    "minGoalDifference", "maxGoalDifference", "limit",
+  ],
+  results: ["season", "seasonFrom", "seasonTo", "opponent", "opponentClubId", "result", "ranking", "limit"],
+  researchCases: ["category", "targetType", "priority", "limit"],
+} as const;
+
+/**
+ * Parametere vi ikke kjenner, som metadata i svaret.
+ *
+ * `?opponnent=Brann` ga de tjue siste kampene, uten et ord om at filteret ikke ble
+ * brukt. Svaret er fortsatt 200, for en klient som sender noe ekstra skal ikke
+ * slutte å virke, men den kan nå se det.
+ */
+export function ignoredParameters(search: URLSearchParams, known: readonly string[]): Record<string, unknown> {
+  const ignored = [...new Set(search.keys())].filter((name) => !known.includes(name));
+  return ignored.length > 0 ? { ignoredParameters: ignored } : {};
+}
+
+export async function runPublicTool(
+  name: PublicToolName,
+  input: unknown,
+  extraMeta: Record<string, unknown> = {},
+): Promise<Response> {
   const result = await executePublicTool(name, input);
   if (result.isError) {
-    const { error } = result.content as { error?: { code?: string; message?: string } };
-    return apiError(error?.code ?? "invalid_request", error?.message ?? "Spørringen kunne ikke kjøres.");
+    const { error } = result.content as {
+      error?: { code?: string; message?: string; issues?: { path?: PropertyKey[] }[] };
+    };
+    // «Ugyldige parametere.» alene lot klienten gjette hvilken av dem det gjaldt.
+    const fields = [...new Set((error?.issues ?? []).map((issue) => String(issue.path?.[0] ?? "")).filter(Boolean))];
+    const message = error?.message ?? "Spørringen kunne ikke kjøres.";
+    return apiError(
+      error?.code ?? "invalid_request",
+      fields.length > 0 ? `${message} Ugyldig verdi i ${fields.join(", ")}.` : message,
+    );
   }
   const content = result.content as { rows?: unknown[]; rowCount?: number };
-  return apiResponse(content.rows ?? content, { count: content.rowCount ?? (content.rows?.length ?? 1) });
+  return apiResponse(content.rows ?? content, {
+    count: content.rowCount ?? (content.rows?.length ?? 1),
+    ...extraMeta,
+  });
 }
 
 export const publicApiInfo = {

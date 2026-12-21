@@ -83,14 +83,19 @@ function pickSuggestions(pool: readonly string[], count: number): string[] {
   return copy.slice(0, count);
 }
 
-type AskSource = "form" | "suggestion" | "followup";
+type AskSource = "form" | "suggestion" | "followup" | "typed-followup";
+
+/** Kildene som bygger videre på samtalen, og derfor sender med historikken. */
+const CONTINUES: ReadonlySet<AskSource> = new Set(["followup", "typed-followup"]);
 
 /**
  * Direkte person-, kilde- og kampsøk, og en avgrenset arkivsamtale.
  *
- * Hovedfeltet starter en samtale. Etter første svar eier resultatflaten
- * interaksjonen: brukeren kan ta én strukturert oppfølging eller starte på nytt.
- * Det hindrer at et tilfeldig tastetrykk sletter et svar som fortsatt er kontekst.
+ * Hovedfeltet starter en samtale. Etter første spørsmål tar samtalen over plassen:
+ * leseren kan ta oppfølgingen modellen foreslår, skrive sin egen under svaret,
+ * eller starte på nytt. Søkefeltet er borte så lenge, slik at et tilfeldig
+ * tastetrykk ikke sletter et svar som fortsatt er kontekst. Et låst felt ville
+ * sett ut som om samtalen ikke tok imot flere spørsmål.
  */
 export function AskBox() {
   const [question, setQuestion] = useState("");
@@ -103,6 +108,8 @@ export function AskBox() {
   );
   const [activeTool, setActiveTool] = useState<string | null>(null);
   const [copiedTurnId, setCopiedTurnId] = useState<string | null>(null);
+  const [nextQuestion, setNextQuestion] = useState("");
+  const conversationRef = useRef<HTMLDivElement>(null);
   const inputRef = useRef<HTMLInputElement>(null);
   const askRef = useRef<AbortController | null>(null);
   const turnSequence = useRef(0);
@@ -120,7 +127,7 @@ export function AskBox() {
     fresh: searchFresh,
   } = useDirectSearch(question, hasConversation);
   // Søket Enter gjaldt, ikke bare at Enter ble trykket. Et flagg alene overlevde
-  // «Nytt spørsmål» og omskriving, og sendte da neste søk av gårde uoppfordret
+  // «Nytt søk» og omskriving, og sendte da neste søk av gårde uoppfordret
   // — i verste fall to bokstaver som et spørsmål til språkmodellen.
   const pendingSubmit = useRef<string | null>(null);
   useEffect(() => {
@@ -160,6 +167,7 @@ export function AskBox() {
     askRef.current = null;
     pendingSubmit.current = null;
     setQuestion("");
+    setNextQuestion("");
     setTurns([]);
     setActiveTool(null);
     setCopiedTurnId(null);
@@ -183,8 +191,11 @@ export function AskBox() {
       followUp: null,
       state: "loading",
     };
-    const baseTurns = source === "followup" ? previousTurns : [];
+    const baseTurns = CONTINUES.has(source) ? previousTurns : [];
     setTurns([...baseTurns, turn]);
+    // Knappen eller feltet spørsmålet kom fra, forsvinner nå. Uten dette havner
+    // tastaturbrukeren øverst på siden igjen.
+    if (baseTurns.length === 0) requestAnimationFrame(() => conversationRef.current?.focus());
     setActiveTool(null);
     setCopiedTurnId(null);
 
@@ -307,6 +318,14 @@ export function AskBox() {
     void ask(followUp.yesPrompt, "followup", previousTurns);
   }
 
+  /** Spørsmålet leseren skriver selv under svaret. */
+  function askNext() {
+    const next = nextQuestion.trim();
+    if (next === "" || isLoading) return;
+    setNextQuestion("");
+    void ask(next, "typed-followup", turns.map((turn) => ({ ...turn, followUp: null })));
+  }
+
   function declineFollowUp(turnId: string) {
     trackEvent("followup-no", {});
     setTurns((current) => current.map((turn) =>
@@ -331,63 +350,62 @@ export function AskBox() {
   return (
     <section className="ask" aria-labelledby="sporre">
       <h2 id="sporre">Søk i arkivet</h2>
-      <p className="prose muted">
-        Skriv <strong>Haller</strong>, <strong>formann 1961</strong> eller <strong>2013 Tromsø</strong> for
-        direkte treff på personer, kilder og kamper. Trykk Enter for å åpne det første
-        treffet, eller velg «Spør arkivet» for et svar fra språkmodellen. Uten direkte
-        treff sender Enter spørsmålet til arkivet.
-      </p>
+      {!hasConversation && (<>
+        <p className="prose muted">
+          Skriv <strong>Haller</strong>, <strong>formann 1961</strong> eller <strong>2013 Tromsø</strong> for
+          direkte treff på personer, kilder og kamper. Trykk Enter for å åpne det første
+          treffet, eller velg «Spør arkivet» for et svar fra språkmodellen. Uten direkte
+          treff sender Enter spørsmålet til arkivet.
+        </p>
 
-      <form className="ask-form" onSubmit={(event) => {
-        event.preventDefault();
-        submitFromKeyboard();
-      }}>
-        <input
-          ref={inputRef}
-          className="ask-input"
-          type="search"
-          value={question}
-          maxLength={1000}
-          placeholder="Søk i arkivet …"
-          aria-label="Søk i arkivet"
-          // Bare mens lista finnes. En peker til en id som ikke står i
-          // dokumentet er en feil skjermlesere melder fra om.
-          aria-controls={showSearch ? "direkte-treff" : undefined}
-          autoComplete="off"
-          enterKeyHint="search"
-          disabled={hasConversation}
-          onChange={(event) => {
-            pendingSubmit.current = null;
-            setQuestion(event.target.value);
-          }}
-          onKeyDown={(event) => {
-            if (event.key === "Escape") reset();
-            if (event.key === "Enter" && !event.nativeEvent.isComposing) {
-              event.preventDefault();
-              submitFromKeyboard();
-            }
-          }}
-        />
-        <button
-          className="ask-button"
-          type="button"
-          disabled={isLoading || hasConversation || question.trim() === ""}
-          onClick={() => void ask(question, "form")}
-        >
-          {isLoading ? "Svarer …" : "Spør arkivet"}
-        </button>
-      </form>
+        <form className="ask-form" onSubmit={(event) => {
+          event.preventDefault();
+          submitFromKeyboard();
+        }}>
+          <input
+            ref={inputRef}
+            className="ask-input"
+            type="search"
+            value={question}
+            maxLength={1000}
+            placeholder="Søk i arkivet …"
+            aria-label="Søk i arkivet"
+            // Bare mens lista finnes. En peker til en id som ikke står i
+            // dokumentet er en feil skjermlesere melder fra om.
+            aria-controls={showSearch ? "direkte-treff" : undefined}
+            autoComplete="off"
+            enterKeyHint="search"
+            onChange={(event) => {
+              pendingSubmit.current = null;
+              setQuestion(event.target.value);
+            }}
+            onKeyDown={(event) => {
+              if (event.key === "Escape") reset();
+              if (event.key === "Enter" && !event.nativeEvent.isComposing) {
+                event.preventDefault();
+                submitFromKeyboard();
+              }
+            }}
+          />
+          <button
+            className="ask-button"
+            type="button"
+            disabled={question.trim() === ""}
+            onClick={() => void ask(question, "form")}
+          >
+            Spør arkivet
+          </button>
+        </form>
 
-      {showSearch && (
-        <DirectResults
-          id="direkte-treff"
-          data={directResults}
-          state={searchState}
-          emptyText="Ingen direkte treff. Du kan justere søket eller spørre arkivet."
-        />
-      )}
+        {showSearch && (
+          <DirectResults
+            id="direkte-treff"
+            data={directResults}
+            state={searchState}
+            emptyText="Ingen direkte treff. Du kan justere søket eller spørre arkivet."
+          />
+        )}
 
-      {!hasConversation && (
         <div className="suggestions" role="group" aria-label="Forslag til spørsmål">
           {suggestions.map((suggestion) => (
             <button
@@ -403,18 +421,18 @@ export function AskBox() {
             </button>
           ))}
         </div>
-      )}
+      </>)}
 
       {hasConversation && (
         <div className="answer-head">
-          <p className="small muted">Aktiv arkivsamtale</p>
+          <p className="small muted">Samtale med arkivet</p>
           <button type="button" className="answer-reset" onClick={reset}>
-            Nytt spørsmål
+            Nytt søk
           </button>
         </div>
       )}
 
-      <div className="conversation">
+      <div className="conversation" ref={conversationRef} tabIndex={-1}>
         {turns.map((turn, index) => {
           const visibleAnswer = stripProseDashes(turn.answer, turn.state === "loading");
           const isActive = index === turns.length - 1;
@@ -485,6 +503,28 @@ export function AskBox() {
           );
         })}
       </div>
+
+      {hasConversation && (
+        <form className="ask-form ask-next" onSubmit={(event) => {
+          event.preventDefault();
+          askNext();
+        }}>
+          <input
+            className="ask-input"
+            type="text"
+            value={nextQuestion}
+            maxLength={1000}
+            placeholder="Spør videre om svaret …"
+            aria-label="Still et oppfølgingsspørsmål"
+            autoComplete="off"
+            enterKeyHint="send"
+            onChange={(event) => setNextQuestion(event.target.value)}
+          />
+          <button className="ask-button" type="submit" disabled={isLoading || nextQuestion.trim() === ""}>
+            {isLoading ? "Svarer …" : "Spør videre"}
+          </button>
+        </form>
+      )}
     </section>
   );
 }

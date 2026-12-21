@@ -28,6 +28,7 @@ import {
   parseFollowUp,
 } from "@/lib/chat-followup";
 import {
+  FINAL_ROUND_NOTE,
   MAX_ITERATIONS,
   MAX_TOKENS,
   wrapToolResult,
@@ -57,7 +58,7 @@ openaiTools.push({
   type: "function",
   name: FOLLOW_UP_TOOL_NAME,
   description:
-    "Registrer ett konkret og vesentlig ja/nei-forslag til neste arkivoppslag. Brukes sjelden og gjør ikke databaseoppslag.",
+    "Registrer ett konkret og vesentlig ja/nei-forslag til neste arkivoppslag. Gjør ikke databaseoppslag. Kall det sammen med eller etter oppslagene, før svarteksten.",
   parameters: followUpJsonSchema,
   strict: true,
 });
@@ -83,12 +84,18 @@ export async function runOpenAI(setup: ChatSetup, run: ChatRun): Promise<ChatRes
   let inputTokens = 0;
   let outputTokens = 0;
 
-  for (let round = 0; round < MAX_ITERATIONS; round++) {
+  // Én runde mer enn taket. Den siste kjøres uten verktøy: bruker modellen opp alle
+  // rundene på oppslag, må den svare med det den har funnet. Uten den ble svaret
+  // tomt. Samme sikring som i chat-anthropic.ts.
+  for (let round = 0; round <= MAX_ITERATIONS; round++) {
+    const finalRound = round === MAX_ITERATIONS;
+    if (finalRound) input.push({ role: "user", content: FINAL_ROUND_NOTE });
     const stream = await client.responses.create({
       model: setup.model,
       instructions: systemPrompt(datasetCoverage()),
       input,
       tools: openaiTools,
+      ...(finalRound ? { tool_choice: "none" as const } : {}),
       // Tenkning på «medium», som hos Anthropic og av samme grunn: et spørsmål som
       // må oversettes til SQL over seks views er ikke et oppslag, men det er heller
       // ikke et resonnement som tåler å koste det «high» koster.
@@ -134,9 +141,7 @@ export async function runOpenAI(setup: ChatSetup, run: ChatRun): Promise<ChatRes
     }
 
     const calls = final.output.filter((item) => item.type === "function_call");
-    // Ingen verktøykall betyr at modellen er ferdig. Er runden brukt opp mens den
-    // fortsatt kaller verktøy, stopper løkka her — samme tak som Anthropic-veien
-    // har i max_iterations, og samme utfall: svaret blir det som er strømmet ut.
+    // Ingen verktøykall betyr at modellen er ferdig.
     if (calls.length === 0) break;
 
     for (const call of calls) {

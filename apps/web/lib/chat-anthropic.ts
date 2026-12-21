@@ -47,7 +47,7 @@ export async function runAnthropic(setup: ChatSetup, run: ChatRun): Promise<Chat
   const followUpTool = betaZodTool({
     name: FOLLOW_UP_TOOL_NAME,
     description:
-      "Registrer ett konkret og vesentlig ja/nei-forslag til neste arkivoppslag. Brukes sjelden og gjør ikke databaseoppslag.",
+      "Registrer ett konkret og vesentlig ja/nei-forslag til neste arkivoppslag. Gjør ikke databaseoppslag. Kall det sammen med eller etter oppslagene, før svarteksten.",
     inputSchema: z.object({
       question: z.string().trim().min(1).max(MAX_FOLLOW_UP_QUESTION_CHARS),
       yesLabel: z.string().trim().min(1).max(MAX_FOLLOW_UP_LABEL_CHARS),
