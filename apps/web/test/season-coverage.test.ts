@@ -29,10 +29,11 @@ describe("hva dekningsmerket kan si", () => {
    * Nevneren fantes, den ble bare ikke brukt.
    */
   it("kjenner nevneren for en sesong uten rundetall", () => {
-    // 1955 var eksempelet til rundene 1952–1988 ble nummerert etter kamprekkefølgen.
-    // 1949 har fortsatt bare løsrevne kamper, men tabellen sier ti.
-    const season = loadSeason(1949)!;
-    const league = season.summaries.find((entry) => entry.competitionId === "forstedivisjon")!;
+    // 1955 var eksempelet til rundene 1952–1988 ble nummerert etter kamprekkefølgen,
+    // og 1949 til de tre siste seriekampene fikk riktig dato. 1948 har fortsatt bare
+    // løsrevne kamper, men tabellen sier ti.
+    const season = loadSeason(1948)!;
+    const league = season.summaries.find((entry) => entry.competitionId === "norgesserien")!;
     expect(league.coverage).toBe("isolated");
     expect(league.played).toBeGreaterThan(0);
     expect(league.played).toBeLessThanOrEqual(10);

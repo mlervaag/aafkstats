@@ -1,0 +1,94 @@
+id: 1948-10-03-aalesunds-fk-kfk
+date: 1948-10-03
+dateConfidence: exact
+status: played
+competition:
+  id: forstedivisjon
+  season: 1949
+  stage: regular_season
+  round: 5
+  roundDerived: true
+home:
+  clubId: aalesunds-fk
+  score: 1
+  halfTimeScore: 0
+away:
+  clubId: kfk
+  score: 1
+  halfTimeScore: 0
+venueId: norvebana
+neutralVenue: false
+attendance: 1500
+referee: Caspar Smidt
+events:
+  - minute: 65
+    type: goal
+    team: home
+    player: Per Mogstad
+  - type: goal
+    team: away
+    player: Brun
+externalReports:
+  - publisher: Sunnmørsposten
+    url: https://www.nb.no/items/eb0da9e52128e8e55e61d2d3328c11fc?page=1
+    date: 1948-10-04
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/807f69a3ee19b6c984f0e8bbd8ba5102?page=0
+    date: 1948-10-04
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/eb0da9e52128e8e55e61d2d3328c11fc?page=1
+    retrievedAt: 2026-12-10
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - venueId
+      - attendance
+      - referee
+      - events
+      - externalReports
+    note: Lest i faksimile av Sunnmørsposten mandag 4.10.1948 s. 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. AaFK og KFK spilte 1–1 i 1. divisjon på Nørve søndag 3. oktober for om lag 1500 tilskuere, 0–0 ved pause. Per Mogstad scoret i det 65. minutt og Brun utlignet. Dommeren kom fra Molde. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/807f69a3ee19b6c984f0e8bbd8ba5102?page=0
+    retrievedAt: 2026-12-21
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest på nb.no av en assistent 21. desember 2026; utgaven er åpen for alle. Tippekupongen for 3.10.1948 i Tidens Krav 4.10.1948 s. 1 har Ålesund–Kristiansund 1–1. Terminlista for 1. divisjon 1948–49 i Tidens Krav 24.7.1948 s. 6 har Ålesund–Kristiansund 3. oktober. Kampen lå tidligere som bortekamp 22. august og under sesongen 1948.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "12"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1948 (s. 12) fører «KFK 1—1» under «1. divisjon», uten stjerne.
+  - sourceId: sunnmorsposten-19481004-eb0da9e52128e8e55e61d2d3328c11fc
+    page: "2"
+    fields:
+      - date
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - venueId
+      - events
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+internalNote: "Tidligere notat fra innhøstingen, med feil dato og hjemmelag: Sunnmørsposten 1948-08-23 s. 3: Kampreferat for KFK mot AaFK (1–1) 1. divisjon spilt 1948-08-22."

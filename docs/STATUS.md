@@ -3,8 +3,8 @@
 Hva arkivet er nå, og hva som gjenstår. Kort med vilje: en lang statusfil blir ikke
 oppdatert, og en status ingen oppdaterer er verre enn ingen.
 
-Tallene her er de eneste håndskrevne i dokumentasjonen. Alt annet regnes ut av databasen
-ved bygging. Kjør `pnpm validate` for dagens tall.
+Tallene her er de eneste håndskrevne i dokumentasjonen, og hvert av dem har dato. Alt annet
+regnes ut av databasen ved bygging. Kjør `pnpm validate` for dagens tall.
 
 ## Hva som står
 
@@ -13,7 +13,7 @@ ved bygging. Kjør `pnpm validate` for dagens tall.
 | Fakta | Kamper, sesonger, tabeller, hendelser, lagoppstillinger og kampstatistikk. Ryggraden, og den er på plass |
 | Kilde | Dataleverandører og historiske publikasjoner som hvert sitt objekt, med sidehenvisning per opplysning, kildekonflikter som bevares, og faktakandidater fra Nasjonalbiblioteket |
 | Klubb | Personer, roller og verv, organisasjon, stiftere, heder og hjemmebaner |
-| Fortelling | **Nesten tomt.** Ingen kampreferat ennå |
+| Fortelling | Så vidt i gang. Sju historier står på `/historier`. Ingen egne kampreferat ennå |
 | Maskinlesing | Offentlig REST API v1 og stateless MCP står. MCP kan sende avgrensede researchfunn til samme redaksjonelle innboks som nettsiden |
 
 Skillet mellom kanoniske kamper og kildedokumenterte resultater er det som gjør at eldre
@@ -71,20 +71,19 @@ Desember 2026 ble arkivet gjennomgått for bredde, dybde, kvalitet og kilder. Ev
 og det som ble gjort etterpå står i
 [ARKIVEVALUERING_2026-12.md](research/ARKIVEVALUERING_2026-12.md). Kort:
 
-- 2001–2009 gikk fra bare resultater til målscorere, tilskuertall og pause for fire av
-  fem kamper. Før 2001 er det fortsatt nesten bare resultater.
-- 42 sesonger er komplette. Før 1982 har arkivet rundt en tredel av seriekampene
-  sluttabellene sier ble spilt.
+- 78 av 82 seriesesonger er komplette per 22. desember 2026. Alle fra 1949 og framover har
+  hver kamp sluttabellen sier ble spilt. 1920, 1945, 1946 og 1948 mangler rundenummer eller kamper.
+- Fra 1982 har nesten alle kamper hendelser, og de fleste har lagoppstilling og tilskuertall.
+  Før 1982 har tre av fire kamper hendelser, men nesten ingen har lagoppstilling.
 - Nasjonalbibliotekets API gir ikke lenger tekst rundt et søketreff, så den maskinelle
   avisløypa for Sunnmørsposten står stille; se
   [NB_CANONICAL_NEWSPAPER_ENRICHMENT.md](NB_CANONICAL_NEWSPAPER_ENRICHMENT.md). I stedet
   leses avisa i faksimile med innlogget tilgang: 2000–2009 er ført. Åpne riksaviser kan
   fortsatt leses maskinelt.
-- 54 uavgjorte kildekonflikter står på kampene. 13 om tilskuertall og dommer er avgjort med
-  Dagsavisens resultatboks som tredje kilde. Det er et avgrenset unntak fra regelen under om
-  at maskinen ikke avgjør konflikter, og hver avgjørelse sier at den er maskinell.
-- Norgesserien 1937–1948 er egen konkurranse på nivå 1, ført på sluttåret. Seriekampene
-  1949–1962 står fortsatt på kalenderåret, mens tabellene står på sluttåret.
+- 93 uavgjorte kildekonflikter står på kampene per 22. desember 2026. 173 er avgjort, og hver
+  avgjørelse sier hvilken kilde som avgjorde og om den er maskinell.
+- Norgesserien 1937–1948 er egen konkurranse på nivå 1. Når serien gikk over årsskiftet, står
+  både kampene og tabellen på sluttåret: høsten 1948 hører til sesongen 1949.
 - Gjennomgangen av arbeidet 7. desember, med det som bør rettes i arbeidsmåten og det som
   er rettet, står i kapittel 15 i evalueringen. Kort: lesefilene sier hvem som leste, og
   bare det et menneske har lest eller kontrollert får `confidence: high`. Et unntak fra

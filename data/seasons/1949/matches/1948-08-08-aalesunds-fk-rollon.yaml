@@ -1,11 +1,13 @@
-id: 1948-08-09-aalesunds-fk-rollon
-date: 1948-08-09
+id: 1948-08-08-aalesunds-fk-rollon
+date: 1948-08-08
 dateConfidence: exact
 status: played
 competition:
   id: forstedivisjon
-  season: 1948
+  season: 1949
   stage: regular_season
+  round: 1
+  roundDerived: true
 home:
   clubId: aalesunds-fk
   score: 6
@@ -26,12 +28,26 @@ externalReports:
   - publisher: Sunnmørsposten
     url: https://www.nb.no/items/f8b97f7dc5dd646025cc4ccc3181a3bd?page=2
     date: 1948-08-09
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/b7b01407ae8e995d6e0ab4e3ad33bc49?page=1
+    date: 1948-08-09
 providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b7b01407ae8e995d6e0ab4e3ad33bc49?page=1
+    retrievedAt: 2026-12-21
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+    note: Lest på nb.no av en assistent 21. desember 2026; utgaven er åpen for alle. Tidens Krav mandag 9.8.1948 s. 2 sier at Ålesund slo Rollon 6–3 i en 1. divisjonskamp i Ålesund «igår», altså søndag 8. august. Sunnmørsposten har samme dag i utgavene 9.8 og 10.8. Terminlista for 1. divisjon 1948–49 i Tidens Krav 24.7.1948 s. 6 har Ålesund–Rollon 8. august. Kampen lå tidligere på 9. august og under sesongen 1948.
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/f54e090366a31bf62854d5ddd9e7d71e?page=3
     retrievedAt: 2026-08-22
     fields:
-      - date
       - status
       - competition
       - home.clubId
@@ -50,7 +66,13 @@ providers:
     note: Lest i faksimile av Sunnmørsposten 1948-08-09, side 3, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
-    fields: []
+    page: "12"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1948 (s. 12) fører «ÅFK—Rollon 6—3» under «1. divisjon», uten stjerne.
   - sourceId: sunnmorsposten-19480810-f54e090366a31bf62854d5ddd9e7d71e
     page: "3"
     fields:
@@ -61,4 +83,4 @@ conflicts: []
 tags: []
 aliases: {}
 manual: []
-internalNote: "Sunnmørsposten 1948-08-10 s. 3: Kampreferat for AaFK mot Rollon (6–3) 1. divisjon spilt 1948-08-09."
+internalNote: "Tidligere notat fra innhøstingen, med feil dato: Sunnmørsposten 1948-08-10 s. 3: Kampreferat for AaFK mot Rollon (6–3) 1. divisjon spilt 1948-08-09."

@@ -85,8 +85,8 @@ teller på kanten, og kostnadstaket ligger hos modelleverandøren. Se
 [`apps/web/lib/rate-limit.ts`](../apps/web/lib/rate-limit.ts) for hvordan det henger sammen,
 og hva reservelaget i minnet faktisk er verdt.
 
-Hele arkivet — 1 723 kamper — bygges lokalt til én liten SQLite-fil. Byggetid og filstørrelse
-varierer med maskin og SQLite-versjon og oppgis derfor ikke som faste arkivfakta.
+Hele arkivet bygges lokalt til én liten SQLite-fil på et par sekunder. Hvor mye det rommer, står
+i «Arkivet i tall» i [README](../README.md), der tallene regnes ut. Byggetid og filstørrelse varierer med maskin og SQLite-versjon og oppgis derfor ikke som faste arkivfakta.
 
 ## Lag for lag
 
