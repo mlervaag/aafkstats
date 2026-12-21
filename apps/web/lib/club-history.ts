@@ -37,6 +37,11 @@ export interface HistoryYear {
   matches: number;
   /** Hvor langt AaFK kom i NM det året, fra kvartfinalen og ut. */
   cup: "won" | "final" | "semi_final" | "quarter_final" | null;
+  /**
+   * Finnes det en sesongside for året? 1914 og krigsårene 1941–1944 har verken
+   * kamper, tabell eller kilderesultater, og en lenke dit gir 404.
+   */
+  hasPage: boolean;
 }
 
 export interface HomeGround {
@@ -353,6 +358,15 @@ export function computeClubHistory(db: Db, lastYear = new Date().getFullYear()):
     if (!current || RANK[stage] > RANK[current]) cupBest.set(r.season, stage);
   }
   const end = Math.max(lastYear, ...leagues.keys(), ...matchCounts.keys());
+  // Samme utvalg som loadSeasonYears() bygger sesongsidene fra.
+  const pages = new Set(all<{ season: number }>(db,
+    `SELECT season FROM seasons
+      UNION
+     SELECT season FROM source_results
+      WHERE match_id IS NULL
+        AND (result_group_id IS NULL OR result_group_id NOT IN (
+          SELECT result_group_id FROM source_results WHERE match_id IS NOT NULL AND result_group_id IS NOT NULL))`,
+  ).map((r) => r.season));
 
   const years: HistoryYear[] = [];
   for (let year = firstYear; year <= end; year += 1) {
@@ -369,6 +383,7 @@ export function computeClubHistory(db: Db, lastYear = new Date().getFullYear()):
       played: played.get(year) ?? null,
       cup: cupBest.get(year) ?? null,
       matches: matchCounts.get(year) ?? 0,
+      hasPage: pages.has(year),
     });
   }
 

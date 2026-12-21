@@ -10,8 +10,9 @@
  *
  * Tankestreken er **riktig** mellom tall, og der skal den stå: resultatet 2–1,
  * årsspennet 1917–2026, datoene 16.–18. mai. Et filter som tok den også, ville
- * gjort alle resultater i arkivet feil. Dette er hele grunnen til at funksjonen
- * ser på konteksten i stedet for å søke og erstatte.
+ * gjort alle resultater i arkivet feil. Den er også riktig mellom to lag, som i
+ * «Brann–AaFK 1–2». Dette er hele grunnen til at funksjonen ser på konteksten i
+ * stedet for å søke og erstatte.
  *
  * ## Hva som ikke er dekket her
  *
@@ -53,6 +54,18 @@ function isNumberRange(text: string, index: number): boolean {
 }
 
 /**
+ * Er streken på plass `index` bindeleddet mellom to lag, som i «Brann–AaFK 1–2»?
+ *
+ * Krever ord tett inntil på begge sider og stor forbokstav eller siffer etter
+ * streken. Lagnavn begynner slik, og setningsfortsettelser i løpende tekst gjør
+ * det nesten aldri. Uten unntaket skrev filteret om kampen til «Brann, AaFK 1–2».
+ * «Molde—en gammel kjenning» er fortsatt tegnsetting.
+ */
+function isFixture(text: string, index: number): boolean {
+  return /[\p{L}\d.)\]]$/u.test(text.slice(0, index)) && /^[\p{Lu}\d[]/u.test(text.slice(index + 1));
+}
+
+/**
  * Fjerner tankestrek brukt som tegnsetting, og lar tallstrek stå.
  *
  * @param text     Svaret slik modellen skrev det.
@@ -83,6 +96,12 @@ export function stripProseDashes(text: string, streaming = false): string {
       out += "–";
       i += 1;
       while (i < text.length && (text[i] === " " || text[i] === "\t")) i += 1;
+      continue;
+    }
+
+    if (isFixture(text, i)) {
+      out += "–";
+      i += 1;
       continue;
     }
 

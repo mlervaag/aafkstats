@@ -285,6 +285,21 @@ function isMatchMoveField(options: StructuralDiffOptions, path: string): boolean
   return options.movedMatch === true && options.domain === "match" && MATCH_MOVE_FIELDS.has(path);
 }
 
+/**
+ * Et kampnotat som er flyttet fra `note` til `internalNote`, ordrett.
+ *
+ * Arbeidsnotater fra innhøstingen sto i `note` og ble vist til leserne. Å flytte
+ * teksten dit den hører hjemme mister ingenting, og `note` kan samtidig få en
+ * setning som er skrevet til leseren. Kravet er at hele den gamle teksten fortsatt
+ * finnes i fila; en omskrivning uten den stanses som før.
+ */
+function isNoteMovedToInternal(path: string, baseRaw: unknown, headRaw: unknown): boolean {
+  if (path !== "note" || !isPlainObject(baseRaw) || !isPlainObject(headRaw)) return false;
+  return typeof baseRaw.note === "string"
+    && typeof headRaw.internalNote === "string"
+    && headRaw.internalNote.includes(baseRaw.note.trim());
+}
+
 interface StructuralRemoval {
   path: string;
   changeType: "remove" | "mutate";
@@ -974,6 +989,7 @@ export function runArchivePreservationAudit(
       });
       for (const removal of removals) {
         const normalizedPath = removal.path.replace(/^\//, "") || "root";
+        if (input.domain === "match" && isNoteMovedToInternal(normalizedPath, baseRaw, headRaw)) continue;
 
         // Special handling for match source unlinking caused by verified coordinate migration
         if (

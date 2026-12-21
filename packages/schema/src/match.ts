@@ -276,7 +276,16 @@ export const match = z
     aliases: z.record(z.union([z.string(), z.number()])).default({}),
     /** Felt satt for hånd. Skal aldri overskrives av en scraper. */
     manual: z.array(z.string()).default([]),
+    /** Forbehold leseren skal se. Vises på kampsiden og går til AI-svarene. */
     note: z.string().optional(),
+    /**
+     * Arbeidsnotat for den som vedlikeholder arkivet: hvor en opplysning ble
+     * funnet, hva innhøsteren hoppet over, hva som bør sjekkes. Eget felt fordi
+     * slike notater sto i `note` og ble vist midt i toppen av kampsiden. Det
+     * bygges ikke inn i databasen, og når derfor verken nettstedet, API-et eller
+     * chatten.
+     */
+    internalNote: z.string().optional(),
   })
   .strict()
   .superRefine((value, ctx) => {

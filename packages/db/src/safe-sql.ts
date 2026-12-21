@@ -137,7 +137,8 @@ export function stripLiterals(sql: string): string {
  * Setningsdeling og nøkkelord skal lese `"rar;kolonne"` som ett navn — der er
  * blanking riktig. Navnekontrollen skal derimot se *inn* i navnet, for SQLite lar
  * enhver identifikator siteres: `FROM "core_matches"` og `FROM [core_matches]` og
- * `FROM \`core_matches\`` treffer alle samme tabell som den usiterte varianten.
+ * `FROM \`core_matches\`` treffer alle samme tabell som den usiterte varianten. Det
+ * gjør også `FROM 'core_matches'`, selv om enkle anførselstegn ellers betyr tekst.
  * Blankes de, ser filteret ingenting og slipper spørringen gjennom.
  *
  * Selve sitattegnene erstattes med mellomrom slik at lengden — og dermed
@@ -192,8 +193,12 @@ export function revealIdentifiers(sql: string): string {
       continue;
     }
 
-    // Tekststrenger er data og skal fortsatt nøytraliseres — en motstander som
-    // skriver 'core_matches' som streng har ikke rørt en tabell.
+    // Tekststrenger er som regel data og nøytraliseres. Unntaket er en streng som
+    // i sin helhet er et navn: SQLite godtar enkle anførselstegn rundt tabellnavn,
+    // så FROM 'core_matches' leser tabellen. Hvor i setningen strengen står, er
+    // vanskelig å avgjøre uten en parser (FROM matches, 'core_matches' virker
+    // også), så navnet vises uansett plassering. Prisen er at en spørring ikke kan
+    // sammenligne med strengen 'core_matches', og det har den ingen grunn til.
     if (ch === "'") {
       let j = i + 1;
       while (j < sql.length) {
@@ -203,7 +208,8 @@ export function revealIdentifiers(sql: string): string {
           break;
         } else j++;
       }
-      out += blank(j - i);
+      const inner = sql.slice(i + 1, j - 1);
+      out += /^[A-Za-z_]\w*$/.test(inner) ? ` ${inner} ` : blank(j - i);
       i = j;
       continue;
     }

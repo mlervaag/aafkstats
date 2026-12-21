@@ -211,9 +211,11 @@ describe("verktøy mot ekte arkivfil", () => {
     const content = (await call("get_squad", { season: 2024 })).content as {
       players: Record<string, unknown>[];
       transfers: { in: unknown[]; out: unknown[] };
-      coverage: { lineups: string };
+      coverage: { lineups: string; matchesPlayed: number; matchesWithLineup: number };
     };
     expect(content.players.length).toBeGreaterThan(0);
+    expect(content.coverage.matchesWithLineup).toBeGreaterThan(0);
+    expect(content.coverage.matchesWithLineup).toBeLessThanOrEqual(content.coverage.matchesPlayed);
     expect(content.players[0]).toHaveProperty("appearances");
     expect(content.coverage.lineups).toBe("present");
     expect(content.transfers.in).toHaveLength(1);

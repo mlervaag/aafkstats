@@ -27,6 +27,11 @@ describe("historiesiden mot hele arkivet", () => {
     expect(history.kretsmester.map((k) => k.year)).toEqual(KRETSMESTER.map((k) => k.year));
   });
 
+  it("vet hvilke år som ikke har noen sesongside", () => {
+    // Fem lenker på hundreårslinja ga 404.
+    expect(history.years.filter((y) => !y.hasPage).map((y) => y.year)).toEqual([1914, 1941, 1942, 1943, 1944]);
+  });
+
   it("har de to cupgullene med riktige resultater", () => {
     const golds = history.cupRuns.filter((r) => r.stage === "final" && r.won);
     expect(golds.map((g) => [g.edition, g.opponent, g.score])).toEqual([

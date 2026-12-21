@@ -20,7 +20,8 @@ import styles from "./CenturyLine.module.css";
  * hvert år får seks piksler i høyden. Begge tegnes fra de samme feltene
  * («lanes»), så de kan ikke vise forskjellige ting.
  *
- * Hvert år er en lenke til sesongsiden, med en tittel som sier hva året var.
+ * Hvert år er en lenke til sesongsiden, med en tittel som sier hva året var. År
+ * uten sesongside har tittelen, men ingen lenke.
  */
 
 type Orientation = "horizontal" | "vertical";
@@ -241,12 +242,15 @@ function Drawing({ history, orientation }: { history: ClubHistory; orientation: 
       {/* Ett treffområde per år, over alt annet, med en tittel som sier hva året var. */}
       {years.map((y) => {
         const r = box(y.year, y.year + 1, { key: "", label: "", from: g.lanes.cup!.from, to: g.lanes.krets!.to });
-        return (
-          <a key={y.year} href={`/sesong/${y.year}`} className={styles.year}>
+        const area = (
+          <>
             <title>{describe(y, kretsYears.has(y.year))}</title>
             <rect {...r} />
-          </a>
+          </>
         );
+        return y.hasPage
+          ? <a key={y.year} href={`/sesong/${y.year}`} className={styles.year}>{area}</a>
+          : <g key={y.year} className={styles.year}>{area}</g>;
       })}
 
       {/* Smal skjerm: tiårene står i kapittelkolonnen, så lenge de ikke kolliderer med et kapittelskille. */}

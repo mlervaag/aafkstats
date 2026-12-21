@@ -494,8 +494,6 @@ async function generate(spec: TournamentSpec, root: string, overwrite: boolean, 
       tags: [],
       aliases: { [SOURCE_ID]: match.matchNumber },
       manual: [],
-      note:
-        "Bane og klokkeslett er utelatt. Kontroller disse feltene manuelt før eventuell import.",
     }, overwrite);
   }
 

@@ -37,6 +37,7 @@ import { SourceDisagreement } from "@/components/SourceDisagreement";
 import { getMatchInsights } from "@aafkstats/query/services/match-insights";
 import { hasInsights, insightRows } from "@/lib/match-insights";
 import { MatchInsightRows } from "@/components/MatchInsights";
+import { confidenceNote, conflictFieldName, conflictSummary, countSources } from "@/lib/match-text";
 
 /**
  * Alle kampsidene forhåndsgenereres.
@@ -397,7 +398,7 @@ function loadCoach(matchId: string): MatchCoach | undefined {
 const COACH_BASIS: Record<MatchCoach["basis"], string | null> = {
   registered: null,
   adjacent: "samme trener kampen før og etter",
-  period: "etter trenerperioden",
+  period: "regnet ut fra årene i jobben",
 };
 
 function json<T>(value: string | null, fallback: T): T {
@@ -898,7 +899,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         {/* Sikkerheten sto som en rad i faktalista, over tilskuertallet, og sa
             «Foreløpig» på nesten hver eneste kamp. Den hører til kildene: det er
             der den betyr noe, og der en leser leter etter den. */}
-        <p className="small muted">{confidenceNote(match.confidence, played)}</p>
+        <p className="small muted">{confidenceNote(match.confidence, played, countSources(providers, sources))}</p>
       </section>
 
       {(meetings.previous || meetings.next || sameDay > 0 || recordMentions.length > 0 || storyMentions.length > 0 || milestoneEra || showCupRun || hasInsights(insights)) && (
@@ -986,26 +987,6 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
 }
 
 /**
- * Feltet i en konflikt, slik en leser sier det i en setning: «Kildene er uenige
- * om tilskuertallet». Kolonnenavnet (`attendance`) er en intern nøkkel og står
- * ikke på siden.
- */
-function conflictFieldName(field: string): string {
-  if (field === "attendance") return "tilskuertallet";
-  if (field === "referee") return "dommeren";
-  if (field === "date") return "datoen";
-  if (field === "venueId") return "stadion";
-  if (field === "status") return "om kampen ble spilt";
-  if (field === "competition.round") return "runden";
-  if (/^(home|away)\.score$/.test(field)) return "resultatet";
-  if (/^(home|away)\.halfTimeScore$/.test(field)) return "pausestillingen";
-  if (/^(home|away)\.clubId$/.test(field)) return "lagene";
-  if (field.startsWith("lineups")) return "lagoppstillingen";
-  if (field.startsWith("events")) return "kamphendelsene";
-  return field;
-}
-
-/**
  * Overskriften over verdiene til ett felt inne i den åpnede uenigheten. Her er
  * det plass til å si nøyaktig hva det gjelder, også hvilken hendelse.
  */
@@ -1015,6 +996,8 @@ function conflictHeading(field: string, events: EventRow[], homeName: string, aw
   if (side && field.endsWith(".score")) return `Mål for ${team(side)}`;
   if (side && field.endsWith(".halfTimeScore")) return `Pausestilling for ${team(side)}`;
   if (side && field.endsWith(".clubId")) return side === "home" ? "Hjemmelaget" : "Bortelaget";
+  const extraTime = /^extraTime\.(home|away)$/.exec(field)?.[1];
+  if (extraTime) return `Mål i ekstraomgangene for ${team(extraTime)}`;
   const lineup = /^lineups\.(home|away)/.exec(field);
   if (lineup) return `Lagoppstillingen til ${team(lineup[1]!)}`;
   if (field === "events") return "Kamphendelsene";
@@ -1036,18 +1019,6 @@ function conflictHeading(field: string, events: EventRow[], homeName: string, aw
   return name[0]!.toUpperCase() + name.slice(1);
 }
 
-/**
- * Én setning om hva kildene er uenige om. Står synlig når uenigheten er lukket.
- * Er alle avgjort, står den i fortid: arkivet har da valgt, og uenigheten er
- * kildehistorikk.
- */
-function conflictSummary(conflicts: ConflictRow[]): string {
-  const names = [...new Set(conflicts.map((conflict) => conflictFieldName(conflict.field)))];
-  const what = names.length === 1 ? names[0] : `${names.slice(0, -1).join(", ")} og ${names.at(-1)}`;
-  const open = conflicts.some((conflict) => !conflict.resolved);
-  return `Kildene ${open ? "er" : "var"} uenige om ${what}`;
-}
-
 /** Hva slags avgjørelse som ble tatt. Grunnlaget hører til begrunnelsen. */
 function decisionText(decision: string): string {
   switch (decision) {
@@ -1061,26 +1032,6 @@ function decisionText(decision: string): string {
       return "Avgjort";
   }
 }
-
-function confidenceNote(confidence: string, played: boolean): string {
-  // En kamp på terminlista er ikke usikker fordi den mangler resultat. Den er
-  // ikke spilt, og «hentet fra én kilde» hører ikke hjemme under en dato som
-  // klubben selv har publisert.
-  if (!played) {
-    return confidence === "confirmed"
-      ? "Dato og motstander er hentet fra terminlista. Resultatet kommer når kampen er spilt."
-      : "Dato og motstander er foreløpige, og kan bli endret.";
-  }
-  switch (confidence) {
-    case "confirmed":
-      return "Opplysningene er bekreftet mot kilden over.";
-    case "disputed":
-      return "Kildene er uenige om noe i denne kampen. Se hva det gjelder lenger opp på siden.";
-    default:
-      return "Opplysningene er foreløpige, og hentet fra én kilde.";
-  }
-}
-
 
 /** «Vet du hvem?» ved et AaFK-mål uten fullt, kjent navn. */
 function ScorerAsk({ event, aafkSide, linked, matchId, title }: {

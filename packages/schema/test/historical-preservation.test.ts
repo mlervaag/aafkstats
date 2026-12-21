@@ -515,3 +515,22 @@ describe("Historical Preservation (PR #158)", () => {
   });
 });
 
+
+describe("kampnotat flyttet til internalNote", () => {
+  const audit = (head: Record<string, unknown>) => runArchivePreservationAudit([{
+    domain: "match",
+    base: new Map([["1990-05-01-a-b", { id: "1990-05-01-a-b", status: "played", note: "Bane og klokkeslett er utelatt." }]]),
+    head: new Map([["1990-05-01-a-b", { id: "1990-05-01-a-b", status: "played", ...head }]]),
+  }]);
+
+  it("er ikke tap når den gamle teksten står ordrett i internalNote", () => {
+    expect(audit({ internalNote: "Bane og klokkeslett er utelatt." }).destructiveChanges).toBe(0);
+    expect(audit({ note: "Spilt på Nørve.", internalNote: "Bane og klokkeslett er utelatt." }).destructiveChanges).toBe(0);
+  });
+
+  it("er tap når teksten er borte eller omskrevet", () => {
+    expect(audit({}).destructiveChanges).toBe(1);
+    expect(audit({ note: "Noe annet." }).destructiveChanges).toBe(1);
+    expect(audit({ note: "Noe annet.", internalNote: "Bane er utelatt." }).destructiveChanges).toBe(1);
+  });
+});
