@@ -2,7 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import { stripProseDashes } from "@aafkstats/query/style";
-import { DirectResults, directResultCount, openFirstDirectResult, useDirectSearch } from "@/components/DirectSearch";
+import { DirectResults, focusFirstResult, openFirstDirectResult, useDirectSearch } from "@/components/DirectSearch";
 import { ThinkingLine } from "@/components/ThinkingLine";
 import {
   historyFromTurns,
@@ -12,6 +12,7 @@ import {
 } from "@/lib/chat-followup";
 import { trackEvent } from "@/lib/analytics";
 import { absolutizeAnswerLinks, shareableAnswerText } from "@/lib/chat-answer";
+import { looksLikeQuestion, onHandedOverQuestion } from "@/lib/search-question";
 
 interface ExecutedQuery {
   sql: string;
@@ -25,50 +26,41 @@ interface ExecutedQuery {
  * SUGGESTION_COUNT), men trekker et nytt, tilfeldig utvalg for hvert besøk slik
  * at flaten føles levende og folk oppdager flere sider av arkivet over tid.
  *
- * Alle spørsmålene er valgt så språkmodellen faktisk kan svare på dem ut fra
- * datamodellen: kamper, resultater, motstandere, tilskuertall, konkurranser,
- * spillere, trenere og styre-/organisasjonsroller.
+ * Alle spørsmålene kan besvares ut fra arkivet, og er slike en supporter ville
+ * stilt. Spørsmål om selve datasettet («hvor mange kamper er registrert?») hører
+ * hjemme på /data.
  */
 const SUGGESTION_POOL = [
   // Kamper og resultater
   "Hva er den eldste kampen i arkivet?",
   "Hvilken motstander har vi tapt flest ganger mot?",
   "Hvilken motstander har vi møtt flest ganger?",
-  "Hva er AaFKs største seier i arkivet?",
-  "Hva er AaFKs største tap i arkivet?",
-  "Hvor mange kamper er registrert totalt?",
-  "Hvor mange kamper vant AaFK i 2013?",
+  "Hva er AaFKs største seier i seriespill?",
   "Hvilke lag har AaFK aldri slått?",
-  "Hvor mange ganger har AaFK spilt mot Molde?",
+  "Hvordan har det gått i kampene mot Molde?",
   "Hvordan har det gått i kampene mot Brann?",
-  "Hvor mange uavgjorte kamper er registrert?",
-  "Hvilken sesong scoret AaFK flest mål?",
   "Hva var resultatet sist AaFK møtte Rosenborg?",
-  "Hvilke cupkamper finnes i arkivet?",
-  "Hvor mange kamper er spilt på bortebane?",
+  "Når snudde AaFK sist 0–2 ved pause til seier?",
+  "Hvordan gikk cupfinalen i 2009?",
+  "Hvilke straffekonkurranser har AaFK vunnet?",
+  "Hva er den lengste rekka uten tap i serien?",
   // Tilskuere
   "Hvilken kamp hadde flest tilskuere?",
-  "Hva er det høyeste tilskuertallet i arkivet?",
-  "Hva var gjennomsnittlig tilskuertall i 2013?",
+  "Hvor mange så hjemmekampene i 2013?",
   // Sesonger og konkurranser
-  "Hvilke sesonger dekker arkivet?",
-  "Hvilke turneringer har AaFK deltatt i?",
-  "Hvor mange sesonger er registrert i arkivet?",
+  "Hvilken sesong scoret AaFK flest seriemål?",
   "Hvordan gikk 2011-sesongen?",
+  "Når rykket AaFK opp til øverste divisjon?",
+  "Hvordan gikk det i Europa League?",
   // Personer, trenere og spillere
+  "Hvem har spilt flest seriekamper for AaFK?",
+  "Hvem har scoret flest seriemål for AaFK?",
+  "Hvem scoret på straffer i cupfinalen 2009?",
+  "Hvem var trener på 1990-tallet?",
   "Hvem var formann i 1961?",
-  "Hvilke trenere er registrert på 1960-tallet?",
-  "Hvem har vært trener for AaFK?",
-  "Hvilke personer er registrert som hedersmedlemmer?",
-  "Hvem satt i hovedstyret på 1950-tallet?",
-  "Hvilke spillere er registrert i arkivet?",
-  "Hvem er registrert som stiftere av klubben?",
-  "Hvilke roller er registrert for personer i arkivet?",
-  "Hvem var formann lengst?",
-  // Målscorere og hendelser
-  "Hvem har scoret mål for AaFK i arkivet?",
-  "Hvilke kamper har registrerte målscorere?",
-  "Hvor mange røde kort er registrert?",
+  "Hvem har vært formann lengst?",
+  "Hvem stiftet klubben?",
+  "Hvilke hedersmedlemmer har klubben?",
 ];
 
 const SUGGESTION_COUNT = 4;
@@ -83,7 +75,7 @@ function pickSuggestions(pool: readonly string[], count: number): string[] {
   return copy.slice(0, count);
 }
 
-type AskSource = "form" | "suggestion" | "followup" | "typed-followup";
+type AskSource = "form" | "suggestion" | "followup" | "typed-followup" | "site-search";
 
 /** Kildene som bygger videre på samtalen, og derfor sender med historikken. */
 const CONTINUES: ReadonlySet<AskSource> = new Set(["followup", "typed-followup"]);
@@ -118,6 +110,12 @@ export function AskBox() {
     setSuggestions(pickSuggestions(SUGGESTION_POOL, SUGGESTION_COUNT));
   }, []);
 
+  // Søket i toppmenyen sender spørsmål hit. Lytteren settes opp én gang, så den må
+  // hente dagens `ask` og ikke den fra første opptegning.
+  const askLatest = useRef<(question: string) => void>(() => undefined);
+  useEffect(() => { askLatest.current = (handedOver) => void ask(handedOver, "site-search"); });
+  useEffect(() => onHandedOverQuestion((handedOver) => askLatest.current(handedOver)), []);
+
   const hasConversation = turns.length > 0;
   const isLoading = turns.some((turn) => turn.state === "loading");
   const {
@@ -139,11 +137,15 @@ export function AskBox() {
   }, [searchFresh]);
 
   /**
-   * Enter åpner første direktetreff. Finnes det ingen, sto man tidligere fast:
-   * ingenting skjedde, selv om teksten tydelig var et spørsmål. Da sendes det
-   * videre til arkivet i stedet, som om knappen var trykket.
+   * Enter åpner første treff. Er teksten et spørsmål, eller finnes det ingen
+   * treff, går den til arkivet i stedet, som om knappen var trykket.
    */
   function submitFromKeyboard() {
+    if (looksLikeQuestion(question)) {
+      pendingSubmit.current = null;
+      void ask(question, "form");
+      return;
+    }
     if (!searchFresh) {
       // Enter kom før svaret på det som står i feltet. Da venter vi på det i
       // stedet for å åpne et treff fra forrige søk eller ikke gjøre noe.
@@ -151,7 +153,7 @@ export function AskBox() {
       return;
     }
     pendingSubmit.current = null;
-    if (directResultCount(directResults) > 0) {
+    if (directResults.total > 0) {
       openFirstDirectResult(directResults);
     } else if (question.trim() !== "" && !isLoading) {
       void ask(question, "form");
@@ -352,10 +354,8 @@ export function AskBox() {
       <h2 id="sporre">Søk i arkivet</h2>
       {!hasConversation && (<>
         <p className="prose muted">
-          Skriv <strong>Haller</strong>, <strong>formann 1961</strong> eller <strong>2013 Tromsø</strong> for
-          direkte treff på personer, kilder og kamper. Trykk Enter for å åpne det første
-          treffet, eller velg «Spør arkivet» for et svar fra språkmodellen. Uten direkte
-          treff sender Enter spørsmålet til arkivet.
+          Søk på et navn, en motstander, et år eller en dato. Du kan også stille et
+          spørsmål, så svarer en språkmodell ut fra arkivet.
         </p>
 
         <form className="ask-form" onSubmit={(event) => {
@@ -368,7 +368,7 @@ export function AskBox() {
             type="search"
             value={question}
             maxLength={1000}
-            placeholder="Søk i arkivet …"
+            placeholder="Molde, Aarøy, 2009 …"
             aria-label="Søk i arkivet"
             // Bare mens lista finnes. En peker til en id som ikke står i
             // dokumentet er en feil skjermlesere melder fra om.
@@ -381,6 +381,7 @@ export function AskBox() {
             }}
             onKeyDown={(event) => {
               if (event.key === "Escape") reset();
+              focusFirstResult(event, "direkte-treff");
               if (event.key === "Enter" && !event.nativeEvent.isComposing) {
                 event.preventDefault();
                 submitFromKeyboard();
@@ -400,9 +401,10 @@ export function AskBox() {
         {showSearch && (
           <DirectResults
             id="direkte-treff"
+            query={question}
             data={directResults}
             state={searchState}
-            emptyText="Ingen direkte treff. Du kan justere søket eller spørre arkivet."
+            emptyText="Ingen treff i søket. Spør arkivet, eller prøv et navn, et år eller en dato."
           />
         )}
 

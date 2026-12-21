@@ -5,10 +5,11 @@ import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { loadValidateAndBuild } from "@aafkstats/db/build";
 import { canonicalClubKey, clubNameForms } from "@aafkstats/schema";
 import { loadOpponent, loadOpponents, loadOpponentIds, loadStandings, loadSeason } from "../lib/archive.js";
-import { searchMatches } from "../lib/search.js";
+import { searchArchive } from "../lib/search.js";
 import { groupUnlinkedResults } from "../components/UnlinkedResults.js";
 
 const previousDbPath = process.env.AAFK_DB_PATH;
+const searchMatches = (query: string) => searchArchive(query).results.flatMap((hit) => hit.match ?? []);
 beforeAll(async () => {
   const dbPath = join(mkdtempSync(join(tmpdir(), "aafk-kfk-kbk-test-")), "archive.sqlite");
   await loadValidateAndBuild(resolve(import.meta.dirname, "../../../data"), dbPath);
@@ -119,7 +120,8 @@ describe("KFK og KBK klubbidentitet og historikkskille", () => {
   it("finner KFK-kamper i søk ved søk på KFK, K.F.K. og KBK-kamper ved KBK", () => {
     const kfkMatches = searchMatches("KFK");
     expect(kfkMatches.length).toBeGreaterThan(0);
-    expect(kfkMatches.some((m) => m.date.startsWith("1925-08-30"))).toBe(true);
+    // Lista viser de nyeste kampene. De eldste finnes med år, og på siden om motstanderen.
+    expect(searchMatches("KFK 1925").some((m) => m.date.startsWith("1925-08-30"))).toBe(true);
 
     const kfkDotMatches = searchMatches("K.F.K.");
     expect(kfkDotMatches.length).toBeGreaterThan(0);

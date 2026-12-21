@@ -5,10 +5,11 @@ import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { loadValidateAndBuild } from "@aafkstats/db/build";
 import { clubNameForms } from "@aafkstats/schema";
 import { loadSeason, loadStandings } from "../lib/archive.js";
-import { searchMatches } from "../lib/search.js";
+import { searchArchive } from "../lib/search.js";
 import { groupUnlinkedResults } from "../components/UnlinkedResults.js";
 
 const previousDbPath = process.env.AAFK_DB_PATH;
+const searchMatches = (query: string) => searchArchive(query).results.flatMap((hit) => hit.match ?? []);
 beforeAll(async () => {
   const dbPath = join(mkdtempSync(join(tmpdir(), "aafk-opponents-test-")), "archive.sqlite");
   await loadValidateAndBuild(resolve(import.meta.dirname, "../../../data"), dbPath);

@@ -60,9 +60,12 @@ og `.js`-importer må kunne løses til `.ts` fordi arbeidspakkene distribueres s
 
 ## De to API-rutene
 
-**`/api/search`** er direktesøket i hovedfeltet. Ren SQL mot arkivfilen, ingen modell
-involvert: skriver du «molde 2019» blir årstallet et sesongfilter og resten et navnesøk.
-Treffene vises mens du skriver; Enter sender i stedet spørsmålet til AI-søket.
+**`/api/search`** er direktesøket i hovedfeltet og i toppmenyen, uten språkmodell. Alt med en
+egen side ligger i det samme registeret (sesonger, motstandere, personer, hjemmebaner,
+historier, kamper, observasjoner og kilder), og lista er sortert etter hvor godt navnet passer.
+«Molde» gir siden om Molde først, «molde 2019» kampene det året, og «8. november 2009» kampen
+den dagen. Navn uten æ, ø og å treffer, og ingen treff gir i stedet navnene som likner.
+Treffene vises mens du skriver, og Enter åpner det første. Et spørsmål går til `/api/chat`.
 
 **`/api/chat`** er spørrefunksjonen. Den kjører verktøyløkka mot modellen (maks fem runder),
 streamer svaret som SSE, og viser SQL-en ved siden av svaret. Et ferdig svar kan kopieres.

@@ -1,26 +1,24 @@
 "use client";
 
-import { useDeferredValue, useEffect, useState } from "react";
-import type { SearchMatch, SearchObservation, SearchPerson, SearchSource } from "@/lib/search";
+import { useDeferredValue, useEffect, useState, type KeyboardEvent } from "react";
+import type { SearchHit, SearchKind, SearchMatch, SearchResults } from "@/lib/search";
 import { trackEvent } from "@/lib/analytics";
 import { formatDateShort, formatObservationDate } from "@/lib/date";
 import { readableScore, shootoutFrom } from "@/lib/score";
 import { ResultBadge } from "./ResultBadge";
 
-export interface DirectSearchData {
-  matches: SearchMatch[];
-  people: SearchPerson[];
-  sources: SearchSource[];
-  observations: SearchObservation[];
-}
+const EMPTY_RESULTS: SearchResults = { results: [], total: 0, approximate: false };
 
-const EMPTY_RESULTS: DirectSearchData = { matches: [], people: [], sources: [], observations: [] };
+/** Grensen i `/api/search`. Lengre tekst er et spørsmål, og ikke noe å slå opp. */
+const MAX_QUERY = 100;
+/** Så mange treff vises før «Vis flere». Nok til å fylle flaten uten at den må rulles. */
+const FIRST_SHOWN = 8;
 
 export type DirectSearchState = "idle" | "loading" | "done" | "error";
 
 export function useDirectSearch(query: string, disabled = false) {
   const deferredQuery = useDeferredValue(query);
-  const [data, setData] = useState<DirectSearchData>(EMPTY_RESULTS);
+  const [data, setData] = useState<SearchResults>(EMPTY_RESULTS);
   // Hvilket søk `data` er svaret på. Forrige treffliste blir stående mens neste
   // søk går, så lista ikke blinker — men da må Enter vite at den er utdatert.
   const [resultQuery, setResultQuery] = useState("");
@@ -28,9 +26,9 @@ export function useDirectSearch(query: string, disabled = false) {
 
   useEffect(() => {
     const value = deferredQuery.trim();
-    if (disabled || value.length < 2) {
+    if (disabled || value.length < 2 || value.length > MAX_QUERY) {
       setData(EMPTY_RESULTS);
-      setResultQuery("");
+      setResultQuery(value.length > MAX_QUERY ? value : "");
       setState("idle");
       return;
     }
@@ -43,13 +41,7 @@ export function useDirectSearch(query: string, disabled = false) {
           signal: controller.signal,
         });
         if (!response.ok) throw new Error("Søket feilet");
-        const result = (await response.json()) as Partial<DirectSearchData>;
-        setData({
-          matches: result.matches ?? [],
-          people: result.people ?? [],
-          sources: result.sources ?? [],
-          observations: result.observations ?? [],
-        });
+        setData((await response.json()) as SearchResults);
         setResultQuery(value);
         setState("done");
       } catch (error) {
@@ -69,10 +61,11 @@ export function useDirectSearch(query: string, disabled = false) {
   }, [deferredQuery, disabled]);
 
   const current = query.trim();
+  const shownLength = deferredQuery.trim().length;
   return {
     data,
     state,
-    show: !disabled && deferredQuery.trim().length >= 2,
+    show: !disabled && shownLength >= 2 && shownLength <= MAX_QUERY,
     /**
      * Sant når trefflista er svaret på det som står i feltet nå. Uten denne
      * åpnet Enter første treff fra forrige søk hvis man skrev fort og trykket
@@ -82,171 +75,151 @@ export function useDirectSearch(query: string, disabled = false) {
   };
 }
 
-export function directResultCount(data: DirectSearchData): number {
-  return data.people.length + data.observations.length + data.sources.length + data.matches.length;
-}
-
-export interface DirectResultTarget {
-  kind: "person" | "source" | "match" | "observation";
-  url: string;
-  position: number;
-}
-
-export function firstDirectResult(data: DirectSearchData): DirectResultTarget | null {
-  if (data.people[0]) return { kind: "person", url: data.people[0].url, position: 1 };
-  if (data.observations[0]) return { kind: "observation", url: data.observations[0].url, position: 1 };
-  if (data.sources[0]) return { kind: "source", url: data.sources[0].url, position: 1 };
-  if (data.matches[0]) return { kind: "match", url: data.matches[0].url, position: 1 };
-  return null;
-}
-
 /**
- * Åpner første direktetreff med den samme målingen som et museklikk.
+ * Åpner første treff med den samme målingen som et museklikk.
  *
  * Enter-stien gikk tidligere rett til URL-en og hoppet dermed over Analytics.
- * Trefftypen og plasseringen er nok til å måle om søket virker; teksten og
- * identiteten til treffet skal aldri følge med.
  */
-export function openFirstDirectResult(data: DirectSearchData): void {
-  const target = firstDirectResult(data);
-  if (!target) return;
-  if (target.kind === "person") trackEvent("person-opened", { position: target.position });
-  else if (target.kind === "source") trackEvent("source-opened", { position: target.position });
-  else if (target.kind === "match") trackEvent("match-opened", { position: target.position });
-  else if (target.kind === "observation") trackEvent("observation-opened", { position: target.position });
-  window.location.assign(target.url);
+export function openFirstDirectResult(data: SearchResults): void {
+  const first = data.results[0];
+  if (!first) return;
+  trackEvent("search-opened", { kind: first.kind, position: 1 });
+  window.location.assign(first.url);
 }
+
+/** Pil ned i søkefeltet går til første treff, så lista kan brukes uten mus. */
+export function focusFirstResult(event: KeyboardEvent<HTMLInputElement>, resultsId: string): void {
+  if (event.key !== "ArrowDown") return;
+  const first = document.getElementById(resultsId)?.querySelector<HTMLAnchorElement>("a");
+  if (!first) return;
+  event.preventDefault();
+  first.focus();
+}
+
+function moveBetweenResults(event: KeyboardEvent<HTMLUListElement>): void {
+  if (event.key !== "ArrowDown" && event.key !== "ArrowUp") return;
+  const links = [...event.currentTarget.querySelectorAll<HTMLAnchorElement>("a")];
+  const next = links[links.indexOf(document.activeElement as HTMLAnchorElement) + (event.key === "ArrowDown" ? 1 : -1)];
+  event.preventDefault();
+  next?.focus();
+}
+
+const KIND_LABELS: Record<SearchKind, string> = {
+  season: "Sesong",
+  opponent: "Motstander",
+  person: "Person",
+  venue: "Bane",
+  story: "Historie",
+  day: "Dato",
+  page: "Side",
+  match: "Kamp",
+  observation: "Omtale",
+  source: "Kilde",
+};
 
 export function DirectResults({
   id,
+  query,
   data,
   state,
   emptyText,
-  maxMatches = 40,
+  onAsk,
 }: {
   id: string;
-  data: DirectSearchData;
+  query: string;
+  data: SearchResults;
   state: DirectSearchState;
   emptyText: string;
-  maxMatches?: number;
+  /** Sender teksten til språkmodellen. Utelates der knappen allerede står ved feltet. */
+  onAsk?: () => void;
 }) {
-  const total = directResultCount(data);
-  const shownTotal = data.people.length + data.observations.length + data.sources.length + Math.min(data.matches.length, maxMatches);
-  const resultCount = shownTotal < total ? `${total} treff · viser ${shownTotal}` : `${total} treff`;
+  // Hvilket søk lista er brettet ut for. Et nytt søk starter sammenfoldet igjen.
+  const [expandedFor, setExpandedFor] = useState<string | null>(null);
+  const expanded = expandedFor === query;
+  const shown = expanded ? data.results : data.results.slice(0, FIRST_SHOWN);
+  const heading = data.approximate ? "Fant ikke akkurat det. Mente du:" : "Treff i arkivet";
   return (
     <div id={id} className="live-results">
       <div className="live-results-heading">
-        <strong>Direkte treff</strong>
+        <strong>{heading}</strong>
         {/* Bare tellingen leses opp. Lå hele lista i den levende regionen, fikk
             skjermleseren opptil førti treff opplest på nytt for hvert tastetrykk. */}
-        <span className="small muted" role="status">
-          {state === "loading" ? "Søker …" : state === "error" ? "Feil" : resultCount}
+        <span className="small muted live-count" role="status">
+          {state === "loading" ? "Søker …" : state === "error" ? "Feil" : `${data.total} treff`}
         </span>
       </div>
       {state === "error" ? (
         <p className="small muted live-empty" role="alert">
           Søket feilet. Sjekk nettforbindelsen og prøv igjen.
         </p>
-      ) : state === "done" && total === 0 ? (
+      ) : state === "done" && data.total === 0 ? (
         <p className="small muted live-empty">{emptyText}</p>
       ) : (
-        <ul className="match-results">
-          {data.people.map((person, index) => (
-            <PersonResult key={person.personId} person={person} position={index + 1} />
-          ))}
-          {data.observations.map((observation, index) => (
-            <ObservationResult key={observation.observationId} observation={observation} position={index + 1} />
-          ))}
-          {data.sources.map((source, index) => (
-            <SourceResult key={source.sourceId} source={source} position={index + 1} />
-          ))}
-          {data.matches.slice(0, maxMatches).map((match, index) => (
-            <MatchResult key={match.matchId} match={match} position={index + 1} />
+        <ul className="match-results" onKeyDown={moveBetweenResults}>
+          {shown.map((hit, position) => (
+            <li key={`${hit.kind}:${hit.id}`}>
+              {hit.match
+                ? <MatchResult hit={hit} match={hit.match} position={position + 1} />
+                : <PageResult hit={hit} position={position + 1} />}
+            </li>
           ))}
         </ul>
+      )}
+      {(onAsk || data.results.length > shown.length) && (
+        <div className="live-results-foot">
+          {data.results.length > shown.length && (
+            <button type="button" className="live-more" onClick={() => setExpandedFor(query)}>
+              Vis {data.results.length - shown.length} treff til
+            </button>
+          )}
+          {onAsk && (
+            <button type="button" className="live-ask" onClick={onAsk}>
+              Spør arkivet om «{query.trim()}»
+            </button>
+          )}
+        </div>
       )}
     </div>
   );
 }
 
 /**
- * Beskrivelsen er hele observasjonsteksten, ofte flere setninger. Den kuttes
- * visuelt etter tre linjer: treffet skal kjennes igjen, ikke leses i søket.
- * Datoen vises som ellers i arkivet og ikke som rå ISO-dato.
+ * Alt som ikke er en kamp. Omtaler kan være flere setninger, og kuttes visuelt
+ * etter to linjer: treffet skal kjennes igjen, ikke leses i søket.
  */
-function ObservationResult({ observation, position }: { observation: SearchObservation; position: number }) {
-  return <li><a
-    className="person-result-link"
-    href={observation.url}
-    onClick={() => trackEvent("observation-opened", { position })}
-  >
-    <span className="result-kind">Observasjon</span>
-    <strong>{observation.title}</strong>
-    <span className="small muted result-excerpt">{observation.description}</span>
-    {observation.date ? <span className="num muted">{formatObservationDate(observation.date)}</span> : null}
-  </a></li>;
-}
-
-function PersonResult({ person, position }: { person: SearchPerson; position: number }) {
+function PageResult({ hit, position }: { hit: SearchHit; position: number }) {
+  const when = hit.period ?? (hit.date ? formatObservationDate(hit.date) : null);
   return (
-    <li>
-      <a
-        className="person-result-link"
-        href={person.url}
-        onClick={() => trackEvent("person-opened", { position })}
-      >
-        <span className="result-kind">Person</span>
-        <strong>{person.name}</strong>
-        <span className="small muted">{person.description}</span>
-        {person.period ? <span className="num muted">{person.period}</span> : null}
-      </a>
-    </li>
+    <a className="person-result-link" href={hit.url} onClick={() => trackEvent("search-opened", { kind: hit.kind, position })}>
+      <span className="result-kind">{KIND_LABELS[hit.kind]}</span>
+      <strong>{hit.title}</strong>
+      <span className="small muted result-excerpt">{hit.description}</span>
+      {when ? <span className="num muted">{when}</span> : null}
+    </a>
   );
 }
 
-function SourceResult({ source, position }: { source: SearchSource; position: number }) {
-  return (
-    <li>
-      <a
-        className="person-result-link"
-        href={source.url}
-        onClick={() => trackEvent("source-opened", { position })}
-      >
-        <span className="result-kind">Kilde</span>
-        <strong>{source.title}</strong>
-        <span className="small muted">{source.description}</span>
-      </a>
-    </li>
-  );
-}
-
-function MatchResult({ match, position }: { match: SearchMatch; position: number }) {
+function MatchResult({ hit, match, position }: { hit: SearchHit; match: SearchMatch; position: number }) {
   const { score, qualifier, label } = readableScore(match);
   const upcoming = match.status === "scheduled";
   return (
-    <li>
-      <a
-        className="match-result-link"
-        href={match.url}
-        onClick={() => trackEvent("match-opened", { position })}
-      >
-        <span className="num muted">{formatDateShort(match.date)}</span>
-        <span className="result-opponent">
-          {match.result
-            ? <ResultBadge result={match.result} shootout={shootoutFrom(match)} />
-            : upcoming
-              ? <span className="result-badge result-upcoming" aria-hidden="true">·</span>
-              : null}
-          {match.isHome ? "AaFK – " : ""}{match.opponent}{match.isHome ? "" : " – AaFK"}
-        </span>
-        <strong className="score" title={label}>
-          {score}
-          {qualifier ? <span className="score-qualifier"> {qualifier}</span> : null}
-        </strong>
-        <span className="small muted">
-          {upcoming ? "Ikke spilt · " : ""}{match.competition}
-        </span>
-      </a>
-    </li>
+    <a className="match-result-link" href={hit.url} onClick={() => trackEvent("search-opened", { kind: "match", position })}>
+      <span className="num muted">{formatDateShort(match.date)}</span>
+      <span className="result-opponent">
+        {match.result
+          ? <ResultBadge result={match.result} shootout={shootoutFrom(match)} />
+          : upcoming
+            ? <span className="result-badge result-upcoming" aria-hidden="true">·</span>
+            : null}
+        {hit.title}
+      </span>
+      <strong className="score" title={label}>
+        {score}
+        {qualifier ? <span className="score-qualifier"> {qualifier}</span> : null}
+      </strong>
+      <span className="small muted">
+        {upcoming ? "Ikke spilt · " : ""}{match.competition}
+      </span>
+    </a>
   );
 }
