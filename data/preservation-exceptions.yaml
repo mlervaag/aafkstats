@@ -16,4 +16,95 @@
 # `pnpm data:historical-preservation -- --base origin/main --consume`.
 # Fila skal derfor være tom når ingen endring venter. Står et unntak her, er det
 # en dør som står åpen.
-exceptions: []
+exceptions:
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1948/results/claimId=srcclaim-86be68d2bc5bfa815098526f5258637a/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på kampen 1948-08-09-aalesunds-fk-rollon, som får ny ID 1948-08-08-aalesunds-fk-rollon når dato, hjemmelag og sesong rettes etter samtidige aviser.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "12"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1948/results/claimId=srcclaim-6fbecdcaf2801a1c106b86e164746506/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på kampen 1948-10-03-molde-fk-aalesunds-fk, som får ny ID 1948-09-05-molde-fk-aalesunds-fk når dato, hjemmelag og sesong rettes etter samtidige aviser.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "12"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1948/results/claimId=srcclaim-f2f9a6f39fd6e2e8fbd11f472c9648f9/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på kampen 1948-08-22-kfk-aalesunds-fk, som får ny ID 1948-10-03-aalesunds-fk-kfk når dato, hjemmelag og sesong rettes etter samtidige aviser.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "12"
+  - entity: match
+    id: 1948-08-09-aalesunds-fk-rollon
+    path: file
+    change: delete_file
+    reason: >
+      Datoen og sesongen er feil. Tidens Krav mandag 9.8.1948 s. 2 sier at Ålesund slo Rollon 6–3 i 1. divisjon «igår», altså søndag 8. august, og Sunnmørsposten 9.8 og 10.8.1948 har samme dag. Terminlista i Tidens Krav 24.7.1948 s. 6 har kampen 8. august. Kampen hører til sesongen 1948–49 og føres på nytt som 1948-08-08-aalesunds-fk-rollon under 1949, med samme resultat.
+    sources:
+      - sourceId: sunnmorsposten-19480810-f54e090366a31bf62854d5ddd9e7d71e
+        page: "3"
+  - entity: match
+    id: 1948-08-22-kfk-aalesunds-fk
+    path: file
+    change: delete_file
+    reason: >
+      Datoen, hjemmelaget og sesongen er feil. Sunnmørsposten 4.10.1948 s. 2, lest i faksimile, har AaFK–KFK 1–1 i 1. divisjon på Nørve søndag 3. oktober. Tidens Krav 4.10.1948 s. 1 har Ålesund–Kristiansund 1–1, og terminlista i samme avis 24.7.1948 s. 6 har kampen den dagen. Kampen føres på nytt som 1948-10-03-aalesunds-fk-kfk under 1949, med samme resultat.
+    sources:
+      - sourceId: sunnmorsposten-19481004-eb0da9e52128e8e55e61d2d3328c11fc
+        page: "2"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "12"
+  - entity: match
+    id: 1948-09-12-aalesunds-fk-rollon
+    path: competition/id
+    change: mutate
+    reason: >
+      Medlemsbladet 1965 s. 12 fører «ÅFK—Rollon 1—0» som nr. 11, blant privatkampene, og ikke under 1. divisjon. AaFKs to seriekamper mot Rollon i sesongen 1948–49 ble spilt 8. august 1948 og 8. mai 1949. Kampen er derfor en treningskamp.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "12"
+  - entity: match
+    id: 1948-09-12-aalesunds-fk-rollon
+    path: competition/stage
+    change: mutate
+    reason: >
+      Medlemsbladet 1965 s. 12 fører «ÅFK—Rollon 1—0» som nr. 11, blant privatkampene, og ikke under 1. divisjon. AaFKs to seriekamper mot Rollon i sesongen 1948–49 ble spilt 8. august 1948 og 8. mai 1949. Kampen er derfor en treningskamp.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "12"
+  - entity: match
+    id: 1948-09-12-aalesunds-fk-rollon
+    path: confidence
+    change: mutate
+    reason: >
+      Medlemsbladet 1965 s. 12 fører «ÅFK—Rollon 1—0» som nr. 11, blant privatkampene, og ikke under 1. divisjon. AaFKs to seriekamper mot Rollon i sesongen 1948–49 ble spilt 8. august 1948 og 8. mai 1949. Resultatet står bare der, og Sunnmørsposten 13.9.1948 nevner ingen slik kamp. Datoen er derfor usikker.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "12"
+  - entity: match
+    id: 1948-10-03-molde-fk-aalesunds-fk
+    path: file
+    change: delete_file
+    reason: >
+      Datoen og sesongen er feil. Tidens Krav 6.9.1948 s. 6 har Molde–Ålesund 2–1 fra søndag 5. september, og terminlista i samme avis 24.7.1948 s. 6 har kampen den dagen. 3. oktober møtte AaFK Kristiansund på Nørve. Kampen føres på nytt som 1948-09-05-molde-fk-aalesunds-fk under 1949, med samme resultat.
+    sources:
+      - sourceId: sunnmorsposten-19481004-eb0da9e52128e8e55e61d2d3328c11fc
+        page: "2"
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "12"
+  - entity: match
+    id: 1954-06-20-aalesunds-fk-aksla
+    path: events[5]
+    change: remove
+    reason: >
+      Selvmålet er ført på feil lag. Sunnmørsposten 21.6.1954 s. 2 sier at Aksla fikk trøstemålet ved en AaFK-back. Arkivet fører selvmål på laget som fikk målet, altså bortelaget Aksla, slik resultatet 5–1 krever. Hendelsen føres på nytt med riktig lag.
