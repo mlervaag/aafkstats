@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import styles from "./Season.module.css";
 import { ResultBadge } from "@/components/ResultBadge";
 import type { Shootout } from "@/lib/score";
@@ -52,6 +52,10 @@ export interface MatchFilter {
  *
  * Standardvalget er de tellende kampene. Treningskampene er med, men et klikk
  * unna, slik at mars ikke starter med fire kamper som ikke betyr noe.
+ *
+ * Valget står i adressen (`?kamper=nm`), så det overlever tilbakeknappen fra en
+ * kampside og følger med når noen deler lenken. Det leses etter hydrering: sida er
+ * bygget på forhånd og kjenner ikke adressen.
  */
 export function SeasonMatches({
   matches,
@@ -63,6 +67,19 @@ export function SeasonMatches({
   initial: string;
 }) {
   const [active, setActive] = useState(initial);
+  useEffect(() => {
+    const wanted = new URLSearchParams(window.location.search).get("kamper");
+    if (wanted && filters.some((f) => f.key === wanted)) setActive(wanted);
+  }, [filters]);
+  const choose = (key: string) => {
+    setActive(key);
+    const url = new URL(window.location.href);
+    if (key === initial) url.searchParams.delete("kamper");
+    else url.searchParams.set("kamper", key);
+    // Erstatter, legger ikke til: tilbakeknappen skal ut av sida, ikke gjennom
+    // hvert filter leseren har prøvd.
+    window.history.replaceState(window.history.state, "", url);
+  };
   const filter = filters.find((f) => f.key === active) ?? filters[0];
   const shown = filter && filter.groups.length > 0
     ? matches.filter((m) => filter.groups.includes(m.group))
@@ -85,7 +102,7 @@ export function SeasonMatches({
               type="button"
               className={styles.chip}
               aria-pressed={f.key === filter?.key}
-              onClick={() => setActive(f.key)}
+              onClick={() => choose(f.key)}
             >
               {f.label}<span className={styles.chipCount}>{f.count}</span>
             </button>

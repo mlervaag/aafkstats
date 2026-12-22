@@ -82,7 +82,7 @@ const checks: Check[] = [
   {
     page: "personer/fixture-spiller-b",
     must: [
-      "Spiller i AaFK-arkivet", "Utledet av lagoppstillingene",
+      "Spiller i AaFK-arkivet", "Kjent bare fra lagoppstillingene",
       "Kampene", "Kamper spilt", "Fortell om spilleren",
     ],
     // En utledet side har ingen kilde for noe av dette, og skal ikke påstå det.
@@ -96,7 +96,7 @@ const checks: Check[] = [
       "Hjemmebaner", "Kråmyra stadion", "Publikumsrekord", "Milepæler", "1977",
       // Banen er stedet hendelsen skjedde, og skal vise de kildeførte funnene
       // om seg selv i stedet for å la dem stå bare på personen eller sesongen.
-      "Historiske observasjoner", "Rekordoppmøte på Kråmyra mot Molde",
+      "Fra kildene", "Rekordoppmøte på Kråmyra mot Molde",
     ],
   },
   {
@@ -186,7 +186,7 @@ const checks: Check[] = [
     // leste relasjonen. Uten en røyktest her er det ingenting som merker om den
     // faller ut igjen.
     page: "kamp/1998-05-24-aalesunds-fk-molde-fk",
-    must: ["Historiske observasjoner", "Rekordoppmøte på Kråmyra mot Molde"],
+    must: ["Fra kildene", "Rekordoppmøte på Kråmyra mot Molde"],
   },
   {
     page: "kamp/2024-11-24-sk-brann-aalesunds-fk",

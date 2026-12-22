@@ -87,19 +87,23 @@ export default function Home() {
   return (
     <>
       <section className="hero">
-        <div>
+        <div className="hero-text">
           <p className="eyebrow">Uoffisielt historisk arkiv</p>
           <h1>Aalesunds Fotballklubbs historie</h1>
           {/* «Serie og cup» sto her mens arkivet også hadde europacup og
               treningskamper. Setningen leses av hver besøkende og var det siste
               stedet dekningen fortsatt ble påstått for hånd. */}
           <p className="lede">
-            Kamper, sesonger, spillere, trenere, klubbens ledere og kildene bak, fra{" "}
-            {totals.first?.slice(0, 4) ?? "-"} til {totals.last?.slice(0, 4) ?? "-"}. Kampene
-            dekker foreløpig {coveredCompetitions()}.
-            Søk etter kamper og personer, eller still et spørsmål med egne ord.
+            Kamper, spillere, trenere og ledere fra {totals.first?.slice(0, 4) ?? "-"} til{" "}
+            {totals.last?.slice(0, 4) ?? "-"}, med kilden bak hver opplysning. Kampene
+            dekker {coveredCompetitions()}.
           </p>
         </div>
+        {/* Søket står rett etter overskriften i dokumentet, fordi det er det de
+            fleste kommer for. På telefon lå det under seks tall og var først
+            synlig etter at man hadde rullet. På store skjermer legger rutenettet
+            det i full bredde under tallene. */}
+        <AskBox />
         {/* Tallene har vært fire stykker der det fjerde bare gjentok årstallet fra
             avsnittet over. Neste kamp står der i stedet: det er den ene
             opplysningen som endrer seg mellom besøkene. */}
@@ -123,15 +127,14 @@ export default function Home() {
               som binder dem sammen leses som en feil. Her står forskjellen. */}
           {(totals.upcoming > 0 || totals.otherStatus > 0) && (
             <p className="small muted hero-stats-note">
-              {count(totals.played)} spilte · {totals.upcoming} på terminlista
+              {count(totals.played)} spilte
+              {totals.upcoming > 0 ? ` · ${totals.upcoming} på terminlista` : ""}
               {totals.otherStatus > 0 ? ` · ${totals.otherStatus} med annen status` : ""}
             </p>
           )}
           <NextMatch match={next} />
         </div>
       </section>
-
-      <AskBox />
 
       <section className="home-grid content-section">
         <div>

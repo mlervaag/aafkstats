@@ -40,6 +40,10 @@
 
 .source {
   color: var(--muted);
+  /* Trykkflaten må være minst 24 piksler høy, selv om nummeret er lite. */
+  display: inline-block;
+  padding: 0.3rem 0.35rem;
+  margin: -0.3rem 0;
   font-size: 0.8rem;
   white-space: nowrap;
 }

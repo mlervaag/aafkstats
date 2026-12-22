@@ -96,13 +96,36 @@ function SnapshotList({ snapshots, sourceTitles }: {
     const key = `${entry.snapshot_date}|${entry.organization_name}`;
     groups.set(key, [...(groups.get(key) ?? []), entry]);
   }
+  // Samlet per tiår. Over sytti lister etter hverandre fylte 65 skjermer på en
+  // telefon, og det meste av siden var da mellom formennene og stifterne.
+  const decades = new Map<number, [string, OrganizationSnapshotPerson[]][]>();
+  for (const group of groups) {
+    const decade = Math.floor(Number(group[1][0]!.snapshot_date.slice(0, 4)) / 10) * 10;
+    decades.set(decade, [...(decades.get(decade) ?? []), group]);
+  }
+  return (
+    <div className={styles.snapshotDecades}>
+      {[...decades].sort(([a], [b]) => b - a).map(([decade, inDecade]) => (
+        <details className={styles.roleDisclosure} key={decade}>
+          <summary>{decade}-tallet · {inDecade.length} {inDecade.length === 1 ? "liste" : "lister"}</summary>
+          <SnapshotCards groups={inDecade} sourceTitles={sourceTitles} />
+        </details>
+      ))}
+    </div>
+  );
+}
+
+function SnapshotCards({ groups, sourceTitles }: {
+  groups: [string, OrganizationSnapshotPerson[]][];
+  sourceTitles: Map<string, string>;
+}) {
   return (
     <div className={styles.snapshotGrid}>
-      {[...groups.entries()].map(([key, entries]) => {
+      {groups.map(([key, entries]) => {
         const first = entries[0]!;
         return (
           <section className={styles.snapshotCard} key={key}>
-            <p className="eyebrow">Organisasjonsbilde · {day(first.snapshot_date)}</p>
+            <p className="eyebrow">{day(first.snapshot_date)}</p>
             <h3>{first.organization_name}</h3>
             <ol className={styles.snapshotPeople}>
               {entries.map((entry) => (
@@ -144,9 +167,8 @@ export default function OrganizationPage() {
           <p className="eyebrow">Klubben</p>
           <h1>Organisasjon</h1>
           <p className={styles.lead}>
-            Følg klubbens øverste ledere, se hvem som drev og utviklet klubben, eller gå til
-            et dokumentert organisasjonsbilde fra én bestemt dato. Historiske titler beholdes
-            slik kilden skrev dem.
+            Formenn, styrer, trenere og hederstegn gjennom klubbens historie. Titlene står slik
+            kilden skrev dem.
           </p>
         </div>
         <div className={styles.coverage}>
@@ -163,7 +185,7 @@ export default function OrganizationPage() {
         sections={[
           { id: "ledere", label: "Øverste ledere", count: chairs.length },
           { id: "styreverv", label: "Øvrige styreverv", count: board.length },
-          { id: "organisasjonsbilder", label: "Organisasjonsbilder", count: snapshotMoments },
+          { id: "organisasjonsbilder", label: "Hvem satt når", count: snapshotMoments },
           { id: "drift", label: "Drift og utvikling", count: administration.length },
           { id: "sportslig", label: "Sportslig apparat", count: sporting.length },
           { id: "stifterne", label: "Stifterne", count: founders.length },
@@ -202,8 +224,8 @@ export default function OrganizationPage() {
       {snapshots.length > 0 ? (
         <section className={styles.sportSection} id="organisasjonsbilder">
           
-          <h2>Organisasjonsbilder</h2>
-          <p className={styles.sectionLead}>Disse kildene viser hvem som hadde en rolle på én bestemt dato. Datoen er ikke tolket som når arbeidsforholdet startet eller sluttet.</p>
+          <h2>Hvem satt når?</h2>
+          <p className={styles.sectionLead}>Lister fra kildene over hvem som hadde et verv på én bestemt dato. De sier ikke når vervet begynte eller sluttet.</p>
           <SnapshotList snapshots={snapshots} sourceTitles={sourceTitles} />
         </section>
       ) : null}

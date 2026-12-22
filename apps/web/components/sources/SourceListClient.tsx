@@ -47,7 +47,7 @@ const SOURCE_GROUP_ORDER = [
  * Utgiveren står allerede i dataene, og er det som faktisk skiller dem.
  */
 const GROUP_SPLIT = 40;
-const GROUP_PREVIEW = 24;
+const GROUP_PREVIEW = 8;
 
 const UNKNOWN_PUBLISHER = "Uten oppgitt utgiver";
 const UNDATED = "udatert";

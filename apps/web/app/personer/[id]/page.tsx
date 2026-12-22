@@ -121,7 +121,7 @@ function derivedDescription(player: DerivedPlayer, matches: PlayerMatch[]): stri
     : ` ${player.firstSeason}–${player.lastSeason}`;
   const goals = career.goals > 0 ? `, ${career.goals} mål` : "";
   return `${player.name}: ${career.played} ${career.played === 1 ? "kamp" : "kamper"} for AaFK${span}${goals}. `
-    + "Utledet av lagoppstillingene i AaFK-arkivet.";
+    + (player.fromEventsOnly ? "Kjent fra målene i kampreferatene." : "Utledet av lagoppstillingene i AaFK-arkivet.");
 }
 
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
@@ -361,7 +361,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
             ) : null}
             {person.role_count > 0 ? <div><dt>Kildeførte roller</dt><dd>{person.role_count}</dd></div> : null}
             {transfers.length > 0 ? <div><dt>Overganger</dt><dd>{transfers.length}</dd></div> : null}
-            {observations.length > 0 ? <div><dt>Historiske observasjoner</dt><dd>{observations.length}</dd></div> : null}
+            {observations.length > 0 ? <div><dt>Funn i kildene</dt><dd>{observations.length}</dd></div> : null}
             {person.mentions.length > 0 ? (
               <div><dt>Omtalt i</dt><dd>{person.mentions.length} {person.mentions.length === 1 ? "publikasjon" : "publikasjoner"}</dd></div>
             ) : null}
@@ -738,6 +738,8 @@ function DerivedPlayerPage({ player }: { player: DerivedPlayer }) {
   const career = totals(matches);
   const nameForms = getDerivedPlayerNameForms(player.personKey);
   const initials = player.name.split(/\s+/).slice(0, 2).map((part) => part[0]).join("");
+  // «Ingebrigtsen» og «E. Løvold» er ikke nok til å skille to personer.
+  const surnameOnly = !/\s/.test(player.name.replace(/^(\S\.\s*)+/, ""));
 
   return (
     <article>
@@ -784,13 +786,22 @@ function DerivedPlayerPage({ player }: { player: DerivedPlayer }) {
 
       <div className={styles.derivedNote}>
         <section className={styles.dataGap}>
-          <h2>Utledet av lagoppstillingene</h2>
-          <p>
-            Arkivet har ingen egen personfil for {player.name}. Alt på denne sida er
-            regnet ut fra lagoppstillingene i kampene, og derfor står det ingenting her
-            om posisjon, nasjonalitet eller draktnummer. En personfil ville lagt til
-            nettopp det, med kilde.
-          </p>
+          <h2>{player.fromEventsOnly ? "Kjent bare fra målene" : "Kjent bare fra lagoppstillingene"}</h2>
+          {player.fromEventsOnly ? (
+            <p>
+              Arkivet kjenner {player.name} fra kampreferatene og har ingen lagoppstilling
+              {surnameOnly ? (
+                <>. Kildene skriver bare etternavnet, så målene kan tilhøre flere spillere
+                med samme navn. Vet du hvem det var, hører vi gjerne fra deg.</>
+              ) : <> der navnet står. Kampene uten mål mangler derfor trolig.</>}
+            </p>
+          ) : (
+            <p>
+              Alt på denne sida er regnet ut fra lagoppstillingene i kampene. Derfor står det
+              ingenting her om posisjon, nasjonalitet eller draktnummer. Vet du noe om{" "}
+              {player.name}, hører vi gjerne fra deg.
+            </p>
+          )}
           {nameForms.length > 1 && (
             <p className="small muted">
               Kildene skriver navnet på {nameForms.length} måter: {nameForms.join(", ")}.

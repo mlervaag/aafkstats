@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import { ArchiveTabs } from "@/components/ArchiveTabs";
+import { SectionIndex } from "@/components/SectionIndex";
 import { SourceChips } from "@/components/SourceChips";
 import { getSourceTitles } from "@/lib/people";
 import { getHomeVenues } from "@/lib/venues";
@@ -77,6 +78,11 @@ export default function HomeVenuesPage() {
 
       <ArchiveTabs current="/hjemmebaner" />
 
+      <SectionIndex
+        label="Banene på denne sida"
+        sections={venues.map((venue) => ({ id: venue.id, label: venue.name }))}
+      />
+
       <div className={styles.grid}>
         {venues.map((venue) => <VenueCard key={venue.id} venue={venue} titles={titles} />)}
       </div>
@@ -149,7 +155,7 @@ function VenueCard({ venue, titles }: { venue: HomeVenue; titles: Map<string, st
           observasjonene er kildeført prosa om det samme stedet, og lå tidligere
           bare på personen eller sesongen — så banen som faktisk var stedet,
           viste ingenting. */}
-      <HistoricalObservations observations={observations} titles={titles} className={styles.observations} level={3} />
+      <HistoricalObservations observations={observations} titles={titles} className={styles.observations} level={3} shortened />
 
       {venue.note ? <p className="small muted">{venue.note}</p> : null}
 

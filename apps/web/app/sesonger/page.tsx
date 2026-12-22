@@ -4,6 +4,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { collectionJsonLd } from "@/lib/jsonld";
 import { CompetitionSpread, CoverageSummary } from "@/components/Coverage";
 import { loadSeasonYears } from "@/lib/archive";
+import { getClubHistory } from "@/lib/club-history";
 import { loadSeasonRegister } from "@/lib/season-register";
 import { SeasonRegister } from "@/components/SeasonRegister";
 import styles from "./page.module.css";
@@ -21,7 +22,11 @@ export default function SeasonsPage() {
   const years = loadSeasonYears();
   const register = loadSeasonRegister();
   const journey = getSeasonJourney();
-  const top = journey.topTierSeasons;
+  // Alle årene på øverste nivå, også 1947/48 i Norgesserien, så tallet er det
+  // samme som på /historie. Sesongreisen under begynner først i 1949.
+  const top = getClubHistory().totals.topTierSeasons;
+  const withMatches = years.filter((year) => year.totalMatches > 0).length;
+  const resultOnly = register.years - withMatches;
   const firstRun = journey.seasons[0]?.season;
 
   return (
@@ -37,8 +42,9 @@ export default function SeasonsPage() {
       <header className="page-intro">
         <h1>Sesonger</h1>
         <p className="lede">
-          {register.years} år med kamper, fra {register.first} til {register.last}.
-          {firstRun ? <> Seriespill hvert år siden {firstRun}, {top} sesonger av dem på øverste nivå.</> : null}
+          {withMatches} år med kamper, fra {register.first} til {register.last}
+          {resultOnly > 0 ? <>, og {resultOnly} år der arkivet bare har et resultat</> : null}.
+          {firstRun ? <> Seriespill hvert år siden {firstRun}, og {top} sesonger på øverste nivå i alt.</> : null}
           {" "}Velg et år for kamper, tabell og kilder.
         </p>
       </header>

@@ -37,6 +37,19 @@ export interface EventPerson {
   personId?: string;
 }
 
+const PLACEHOLDERS = new Set(["", "tbd", "tba", "ukjent", "unknown", "nn"]);
+
+/**
+ * Sant når navnet ikke er et navn, men noe kilden eller innhøstingen har satt i
+ * stedet for et.
+ *
+ * `<TBD>` står på to mål fra 2026. Uten dette ble den en egen spiller med to mål,
+ * i målscorerlista og på /spillere.
+ */
+export function isPlaceholderName(name: string | undefined): boolean {
+  return name === undefined || PLACEHOLDERS.has(name.replace(/[<>.?\s]/g, "").toLowerCase());
+}
+
 const linkKey = (matchId: string, eventIndex: number, field: EventPersonField) => `${matchId}|${eventIndex}|${field}`;
 
 /** Hendelse → personfil, fra personfilenes `matchEvents`. */
@@ -95,7 +108,7 @@ export function ourEventPeople(match: Match, links?: Map<string, string>): Event
     if (eventStaffRole(match, event)) return;
     const base = { matchId: match.id, season: match.competition.season, date: match.date, eventIndex, type: event.type };
     const push = (field: EventPersonField, name: string | undefined) => {
-      if (!name) return;
+      if (name === undefined || isPlaceholderName(name)) return;
       const personId = links?.get(linkKey(match.id, eventIndex, field));
       out.push({ ...base, field, name, ...(personId === undefined ? {} : { personId }) });
     };
@@ -182,7 +195,7 @@ export function unlinkedScorers(archive: Pick<Archive, "matches" | "people">): U
   for (const match of played) {
     for (const event of match.events) {
       if (!SCORING.has(event.type) || !isOurEvent(match, event)) continue;
-      if (!event.player) {
+      if (isPlaceholderName(event.player)) {
         anonymousGoals += 1;
         continue;
       }

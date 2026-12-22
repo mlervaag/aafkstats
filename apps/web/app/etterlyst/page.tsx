@@ -37,6 +37,28 @@ function AskRow({ ask }: { ask: WantedAsk }) {
   );
 }
 
+/** Så mange spørsmål står åpne. 241 målscorere på rad er ikke en invitasjon. */
+const OPEN = 8;
+
+function AskList({ asks, more }: { asks: WantedAsk[]; more: (count: number) => string }) {
+  const rest = asks.slice(OPEN);
+  return (
+    <>
+      <ol className={styles.list}>
+        {asks.slice(0, OPEN).map((ask) => <AskRow key={ask.id} ask={ask} />)}
+      </ol>
+      {rest.length > 0 && (
+        <details className="show-rest">
+          <summary>{more(rest.length)}</summary>
+          <ol className={styles.list} start={OPEN + 1}>
+            {rest.map((ask) => <AskRow key={ask.id} ask={ask} />)}
+          </ol>
+        </details>
+      )}
+    </>
+  );
+}
+
 /**
  * Alt arkivet etterlyser, med det nyeste først. Et spørsmål om en kamp fra i
  * fjor har flere som kan svare enn et fra 1920, og bør stå der folk ser det.
@@ -78,9 +100,7 @@ export default function WantedPage() {
           <p className={styles.groupIntro}>
             Mål der kilden bare gir etternavnet, eller ikke noe navn i det hele tatt.
           </p>
-          <ol className={styles.list}>
-            {scorers.map((ask) => <AskRow key={ask.id} ask={ask} />)}
-          </ol>
+          <AskList asks={scorers} more={(count) => `Vis ${nf.format(count)} mål til`} />
         </section>
       )}
 
@@ -94,9 +114,7 @@ export default function WantedPage() {
             Sesonger der AaFK hadde to eller tre trenere uten at arkivet vet når de byttet. Til da
             står kampene ikke på noen av dem.
           </p>
-          <ol className={styles.list}>
-            {coaches.map((ask) => <AskRow key={ask.id} ask={ask} />)}
-          </ol>
+          <AskList asks={coaches} more={(count) => `Vis ${count} sesonger til`} />
         </section>
       )}
 

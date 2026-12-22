@@ -2,11 +2,15 @@
 
 import Link from "next/link";
 import { useDeferredValue, useMemo, useState } from "react";
+import { fold } from "@/lib/fold";
 import type { PersonSummary } from "@/lib/people";
+import styles from "./PeopleDirectory.module.css";
 
 /** En person i registeret, med kamptallene slik spillersiden teller dem. */
-export type DirectoryPerson = PersonSummary & { played: number; goals: number; firstPlayed: number | null; lastPlayed: number | null };
-import styles from "./PeopleDirectory.module.css";
+export type DirectoryPerson = PersonSummary & { played: number; goals: number; firstPlayed: number | null; lastPlayed: number | null;
+  /** Kampene klubben har oppgitt, for spillere arkivet ikke har kampene til. */
+  reported: { value: number; from: number | null; to: number | null } | null;
+};
 
 const FILTERS = [
   { id: "all", label: "Alle" },
@@ -35,13 +39,9 @@ const POSITION_LABELS: Record<string, string> = {
   angrep: "Angrep",
 };
 
-function searchable(value: string): string {
-  return value.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLocaleLowerCase("nb");
-}
-
 function belongsTo(person: DirectoryPerson, filter: FilterId): boolean {
   if (filter === "all") return true;
-  if (filter === "player") return person.played > 0 || person.appearances > 0 || person.position !== null || person.role_categories.includes("player");
+  if (filter === "player") return person.played > 0 || person.appearances > 0 || person.reported !== null || person.position !== null || person.role_categories.includes("player");
   if (filter === "coach") return person.role_categories.includes("coach");
   if (filter === "honorary") return person.role_categories.includes("honorary");
   return person.role_categories.some((role) => ["board", "administration", "sporting_staff", "founder", "project"].includes(role));
@@ -56,7 +56,7 @@ function belongsTo(person: DirectoryPerson, filter: FilterId): boolean {
  */
 function surname(name: string): string {
   const parts = name.trim().split(/\s+/);
-  // Ikke gjennom `searchable`: den folder bort diakritiske tegn, og da havner
+  // Ikke gjennom `fold`: den folder bort diakritiske tegn, og da havner
   // «Åkeby» mellom «Agdestein» og «Amdam». Å er en egen bokstav sist i
   // alfabetet, og en norsk leser ser det med én gang.
   return [parts.at(-1) ?? name, ...parts.slice(0, -1)].join(" ");
@@ -82,6 +82,8 @@ function groups(people: DirectoryPerson[]): [string, DirectoryPerson[]][] {
 /** Hvor mange personer som vises før «vis flere». */
 const PAGE = 100;
 
+const kamper = (n: number) => `${n} ${n === 1 ? "kamp" : "kamper"}`;
+
 /**
  * Én linje om hva arkivet faktisk har på personen.
  *
@@ -90,17 +92,18 @@ const PAGE = 100;
  * Nå står kampene spilt, talt likt med spillersiden (spillerindeksen).
  */
 function summary(person: DirectoryPerson): string {
-  if (person.played > 0) return `${person.played} ${person.played === 1 ? "kamp" : "kamper"}${person.goals > 0 ? ` · ${person.goals} mål` : ""}`;
+  if (person.played > 0) return `${kamper(person.played)}${person.goals > 0 ? ` · ${person.goals} mål` : ""}`;
   if (person.appearances > 0) return "I kamptroppen, uten spilte kamper";
   if (person.role_count > 0) return `${person.role_count} ${person.role_count === 1 ? "kildeført rolle" : "kildeførte roller"}`;
-  return "Ingen kamper i arkivet";
+  if (person.reported) return `${kamper(person.reported.value)} ifølge klubben`;
+  return "";
 }
 
 function period(person: DirectoryPerson): string | null {
   // Kampene først: en målscorer fra 1950-tallet står ikke i noen kamptropp,
   // men har spilt. Indeksen kjenner ham; people-viewet gjør det ikke.
-  const from = person.firstPlayed ?? person.first_season ?? (person.first_role_year ? Number(person.first_role_year) : null);
-  const to = person.lastPlayed ?? person.last_season ?? (person.last_role_year ? Number(person.last_role_year) : null);
+  const from = person.firstPlayed ?? person.first_season ?? (person.first_role_year ? Number(person.first_role_year) : null) ?? person.reported?.from ?? null;
+  const to = person.lastPlayed ?? person.last_season ?? (person.last_role_year ? Number(person.last_role_year) : null) ?? person.reported?.to ?? null;
   if (from === null) return null;
   return to !== null && to !== from ? `${from}–${to}` : String(from);
 }
@@ -118,13 +121,13 @@ export function PeopleDirectory({ people }: { people: DirectoryPerson[] }) {
   ), [people]);
 
   const visible = useMemo(() => {
-    const needle = searchable(deferredQuery.trim());
+    const needle = fold(deferredQuery.trim());
     return people
       .filter((person) => {
         if (!belongsTo(person, filter)) return false;
         if (!needle) return true;
         const labels = person.role_categories.map((role) => ROLE_LABELS[role] ?? role);
-        return searchable([person.name, person.nationality, person.position, ...labels].filter(Boolean).join(" ")).includes(needle);
+        return fold([person.name, person.nationality, person.position, ...labels].filter(Boolean).join(" ")).includes(needle);
       })
       .sort((a, b) => surname(a.name).localeCompare(surname(b.name), "nb"));
   }, [deferredQuery, filter, people]);
@@ -174,7 +177,7 @@ export function PeopleDirectory({ people }: { people: DirectoryPerson[] }) {
               <ol>
                 {group.map((person) => {
                   const labels = new Set(person.role_categories.map((role) => ROLE_LABELS[role] ?? role));
-                  if (person.played > 0 || person.appearances > 0 || person.position) labels.add(POSITION_LABELS[person.position ?? ""] ?? "Spiller");
+                  if (person.played > 0 || person.appearances > 0 || person.position || person.reported) labels.add(POSITION_LABELS[person.position ?? ""] ?? "Spiller");
                   return (
                     <li key={person.id}>
                       <Link href={`/personer/${person.id}`} className={styles.row}>

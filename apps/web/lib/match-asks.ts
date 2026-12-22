@@ -10,14 +10,12 @@
  * spørringer per side, så byggetiden står seg.
  */
 
+import { isPlaceholderName } from "@aafkstats/schema";
+
+export { isPlaceholderName };
+
 /** Målhendelsene som har en målscorer på AaFKs side. Selvmål er motstanderens. */
 const SCORING_TYPES = new Set(["goal", "penalty_goal"]);
-
-/**
- * Plassholdere kildene eller innhøstingen har satt i stedet for et navn.
- * `<TBD>` står i to kamper fra 2026 og ble vist som den sto.
- */
-const PLACEHOLDER = /^\s*<?\s*(tbd|tba|ukjent|unknown|n\.?\s?n\.?|\?+)\s*>?\s*$/i;
 
 export type ScorerGap = "unknown" | "surname";
 
@@ -27,11 +25,6 @@ export interface GoalEventLike {
   minute?: number;
   stoppage?: number;
   player?: string;
-}
-
-/** Sant når navnet ikke er et navn, men en plassholder for et ukjent. */
-export function isPlaceholderName(name: string | undefined): boolean {
-  return name === undefined || name.trim() === "" || PLACEHOLDER.test(name);
 }
 
 /**

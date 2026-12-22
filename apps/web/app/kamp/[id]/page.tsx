@@ -37,6 +37,8 @@ import { SourceDisagreement } from "@/components/SourceDisagreement";
 import { getMatchInsights } from "@aafkstats/query/services/match-insights";
 import { hasInsights, insightRows } from "@/lib/match-insights";
 import { MatchInsightRows } from "@/components/MatchInsights";
+import { scorerLines } from "@/lib/og/match";
+import { isGoal, runningScores } from "@/lib/running-score";
 import { confidenceNote, conflictFieldName, conflictSummary, countSources } from "@/lib/match-text";
 
 /**
@@ -556,6 +558,9 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
   const awayFull = hasScore ? match.away_score! + (match.away_et_score ?? 0) : null;
   const score = homeFull === null || awayFull === null ? "–" : `${homeFull}–${awayFull}`;
 
+  const scoreAfter = runningScores(events, homeFull, awayFull);
+  const scorers = homeFull === null || awayFull === null ? null : scorerLines(events, homeFull, awayFull);
+
   const afterExtraTime = match.home_et_score !== null || match.away_et_score !== null;
   const extraTimeGoals = (match.home_et_score ?? 0) > 0 || (match.away_et_score ?? 0) > 0;
   const shootout = match.home_pens !== null && match.away_pens !== null;
@@ -626,6 +631,16 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
           </strong>
           <span className="scoreboard-team">{match.away_name}</span>
         </h1>
+        {/* Bare når hvert mål har en målscorer. Hele hendelsesforløpet står under. */}
+        {scorers && (
+          <div className="scoreboard-scorers small">
+            {[{ team: match.home_name, lines: scorers.home }, { team: match.away_name, lines: scorers.away }].map(({ team, lines }, index) => (
+              <ul key={index} aria-label={`Målscorere for ${team}`}>
+                {lines.map((line) => <li key={line}>{line}</li>)}
+              </ul>
+            ))}
+          </div>
+        )}
         {status && (
           <p className={`match-status match-status-${match.status}`}>
             <strong>{status.label}.</strong> {status.note}
@@ -742,10 +757,6 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         </SourceDisagreement>
       )}
 
-      <MatchReferat items={referat} />
-
-      <MatchNewspaperArticles articles={newspaperArticles} />
-
       {/* Hendelser, oppstilling og statistikk finnes ikke før kampen er spilt.
           «Ingen hendelser registrert» under en kamp som er tre uker unna er ikke
           en opplysning, det er en tom seksjon som ser ut som et hull. */}
@@ -773,11 +784,15 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         {events.length === 0 ? <p className="muted">Ingen hendelser registrert.</p> : (
           <ol className="timeline">
             {events.map((event, index) => (
-              <li key={`${event.minute ?? "u"}-${event.stoppage ?? 0}-${event.type}-${index}`}>
+              <li
+                key={`${event.minute ?? "u"}-${event.stoppage ?? 0}-${event.type}-${index}`}
+                className={isGoal(event) ? (event.team === aafkSide ? "timeline-goal timeline-goal-ours" : "timeline-goal") : undefined}
+              >
                 {event.minute === undefined
                   ? <span className="event-time num" title="Kilden oppgir ikke minuttet">–</span>
                   : <span className="event-time num">{event.minute}{event.stoppage ? `+${event.stoppage}` : ""}′</span>}
                 <span>
+                  {scoreAfter[index] ? <span className="timeline-score num">{scoreAfter[index]}</span> : null}
                   <strong>{eventNames[event.type] ?? event.type}</strong>{" "}
                   {isPlaceholderName(event.player)
                     ? "Ukjent spiller"
@@ -850,57 +865,9 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         </section>
       )}
 
-      <HistoricalObservations observations={observations} titles={getSourceTitles()} className="" />
+      <MatchReferat items={referat} />
 
-      <Contributions contributions={contributions} />
-
-      <section>
-        <h2>Kilder</h2>
-        {thanked.length > 0 && (
-          <p className="match-thanks">
-            Takk til {thanked.length === 1 ? thanked[0] : `${thanked.slice(0, -1).join(", ")} og ${thanked.at(-1)}`}, som
-            meldte inn opplysninger om denne kampen.
-          </p>
-        )}
-        {providers.length === 0 && sources.length === 0 ? <p className="muted">Ingen kilde registrert.</p> : (
-          <>
-            {sources.length > 0 && (
-              <>
-                <h3 style={{ fontSize: "1.1rem", margin: "1rem 0 0.5rem 0" }}>Historiske kilder</h3>
-                <ul>
-                  {sources.map((source, i) => (
-                    <li key={`source-${source.sourceId}-${i}`}>
-                      <Link href={`/kilder/${source.sourceId}`}>{sourceInfos.get(source.sourceId) || source.sourceId}</Link>
-                      {source.page && <span className="muted"> · Side {source.page}</span>}
-                      {source.note && <span className="muted"> · {publicSourceNote(source.note)}</span>}
-                    </li>
-                  ))}
-                </ul>
-              </>
-            )}
-
-            {providers.length > 0 && (
-              <>
-                <h3 style={{ fontSize: "1.1rem", margin: "1rem 0 0.5rem 0" }}>Datakilder</h3>
-                <ul>
-                  {providers.map((p, i) => (
-                    <li key={`provider-${p.providerId}-${i}`}>
-                      {p.url ? <a href={p.url} rel="noreferrer">{providerInfos.get(p.providerId) || p.providerId}</a> : (providerInfos.get(p.providerId) || p.providerId)}
-                      {p.contributor ? ` · meldt inn av ${p.contributor}` : ""}
-                      {p.retrievedAt ? ` · hentet ${formatDate(p.retrievedAt)}` : ""}
-                      <span className="muted"> · {p.fields.length} {p.fields.length === 1 ? "dokumentert felt" : "dokumenterte felt"}</span>
-                    </li>
-                  ))}
-                </ul>
-              </>
-            )}
-          </>
-        )}
-        {/* Sikkerheten sto som en rad i faktalista, over tilskuertallet, og sa
-            «Foreløpig» på nesten hver eneste kamp. Den hører til kildene: det er
-            der den betyr noe, og der en leser leter etter den. */}
-        <p className="small muted">{confidenceNote(match.confidence, played, countSources(providers, sources))}</p>
-      </section>
+      <HistoricalObservations observations={observations} titles={getSourceTitles()} className="" shortened />
 
       {(meetings.previous || meetings.next || sameDay > 0 || recordMentions.length > 0 || storyMentions.length > 0 || milestoneEra || showCupRun || hasInsights(insights)) && (
         <section className="match-context" aria-label="Rundt kampen">
@@ -973,6 +940,59 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         </section>
       )}
 
+      <Contributions contributions={contributions} />
+
+      {/* Alt om hvor opplysningene kommer fra står samlet her. Avisartiklene sto før
+          mellom kampfaktaene og målene, og på mobil fylte de en hel skjerm. */}
+      <MatchNewspaperArticles articles={newspaperArticles} />
+
+      <section>
+        <h2>Kilder</h2>
+        {thanked.length > 0 && (
+          <p className="match-thanks">
+            Takk til {thanked.length === 1 ? thanked[0] : `${thanked.slice(0, -1).join(", ")} og ${thanked.at(-1)}`}, som
+            meldte inn opplysninger om denne kampen.
+          </p>
+        )}
+        {providers.length === 0 && sources.length === 0 ? <p className="muted">Ingen kilde registrert.</p> : (
+          <>
+            {sources.length > 0 && (
+              <>
+                <h3 style={{ fontSize: "1.1rem", margin: "1rem 0 0.5rem 0" }}>Historiske kilder</h3>
+                <ul>
+                  {sources.map((source, i) => (
+                    <li key={`source-${source.sourceId}-${i}`}>
+                      <Link href={`/kilder/${source.sourceId}`}>{sourceInfos.get(source.sourceId) || source.sourceId}</Link>
+                      {source.page && <span className="muted"> · Side {source.page}</span>}
+                      {source.note && <span className="muted"> · {publicSourceNote(source.note)}</span>}
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+
+            {providers.length > 0 && (
+              <>
+                <h3 style={{ fontSize: "1.1rem", margin: "1rem 0 0.5rem 0" }}>Datakilder</h3>
+                <ul>
+                  {uniqueProviders(providers).map((p, i) => (
+                    <li key={`provider-${p.providerId}-${i}`}>
+                      {p.url ? <a href={p.url} rel="noreferrer">{providerInfos.get(p.providerId) || p.providerId}</a> : (providerInfos.get(p.providerId) || p.providerId)}
+                      {p.contributor ? ` · meldt inn av ${p.contributor}` : ""}
+                      {p.retrievedAt ? ` · hentet ${formatDate(p.retrievedAt)}` : ""}
+                    </li>
+                  ))}
+                </ul>
+              </>
+            )}
+          </>
+        )}
+        {/* Sikkerheten sto som en rad i faktalista, over tilskuertallet, og sa
+            «Foreløpig» på nesten hver eneste kamp. Den hører til kildene: det er
+            der den betyr noe, og der en leser leter etter den. */}
+        <p className="small muted">{confidenceNote(match.confidence, played, countSources(providers, sources))}</p>
+      </section>
+
       <nav className="match-nav" aria-label="Kampen før og etter" {...trackOnward("match-nav")}>
         {previous
           ? <a href={`/kamp/${previous.id}`}>← {previous.opponent_name}<span className="small muted"> {formatDateShort(previous.match_date)}</span></a>
@@ -984,6 +1004,22 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
       </nav>
     </article>
   );
+}
+
+/**
+ * Samme datakilde én gang, med datoen den sist ble lest.
+ *
+ * Kilden føres på nytt hver gang noe hentes fra den, så Nasjonalbiblioteket kunne
+ * stå tre ganger under en kamp. Et bidrag fra skjemaet har et navn og slås ikke sammen.
+ */
+function uniqueProviders(providers: ProviderRef[]): ProviderRef[] {
+  const latest = new Map<string, ProviderRef>();
+  for (const provider of providers) {
+    const key = [provider.providerId, provider.url ?? "", provider.contributor ?? ""].join("|");
+    const seen = latest.get(key);
+    if (!seen || (provider.retrievedAt ?? "") > (seen.retrievedAt ?? "")) latest.set(key, provider);
+  }
+  return [...latest.values()];
 }
 
 /**

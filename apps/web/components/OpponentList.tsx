@@ -2,37 +2,46 @@
 
 import { useMemo, useState } from "react";
 import type { OpponentSummary } from "@/lib/archive";
+import { fold } from "@/lib/fold";
 
 type SortKey = "name" | "played" | "wins" | "losses";
 
 const SORTS: { key: SortKey; label: string }[] = [
-  { key: "name", label: "Alfabetisk" },
   { key: "played", label: "Flest kamper" },
   { key: "wins", label: "Flest seire" },
   { key: "losses", label: "Flest tap" },
+  { key: "name", label: "Alfabetisk" },
 ];
+
+/**
+ * Så mange lag vises før «Vis alle».
+ *
+ * Hele lista er over 30 skjermer på en telefon, og halvparten av lagene har AaFK
+ * møtt én eller to ganger. De som er igjen, finnes med søket eller ett trykk.
+ */
+const PREVIEW = 40;
 
 /**
  * Lista over alle motstanderne arkivet har møtt.
  *
- * Sto som 165 rader i alfabetisk rekkefølge uten annen vei inn enn å rulle. Det
- * er en oppslagsbok, ikke en side: «hvem har vi møtt flest ganger» og «hvor står
- * vi mot Brann» er de to spørsmålene lista faktisk får, og ingen av dem lot seg
- * besvare uten å lese alt. Filteret svarer på det andre, sorteringen på det første.
+ * «Hvem har vi møtt flest ganger» og «hvor står vi mot Brann» er de to spørsmålene
+ * lista får. Rekkefølgen svarer på det første og søket på det andre. Lista begynte
+ * før på A, og da var Aberdeen og Aksla det første leseren møtte.
  *
  * Målene lå allerede i `opponents`-viewet og ble ikke vist noe sted. En
  * innbyrdes statistikk uten målforskjell er halve tabellen.
  */
 export function OpponentList({ opponents }: { opponents: OpponentSummary[] }) {
   const [query, setQuery] = useState("");
-  const [sort, setSort] = useState<SortKey>("name");
+  const [sort, setSort] = useState<SortKey>("played");
+  const [all, setAll] = useState(false);
 
   const visible = useMemo(() => {
-    const needle = query.trim().toLowerCase();
+    const needle = fold(query.trim());
     const filtered = needle === ""
       ? opponents
       : opponents.filter((o) =>
-          o.opponent.toLowerCase().includes(needle) || (o.city ?? "").toLowerCase().includes(needle),
+          fold(o.opponent).includes(needle) || fold(o.city ?? "").includes(needle),
         );
     const sorted = [...filtered];
     // Alfabetisk er allerede rekkefølgen fra basen. De tre andre sorterer
@@ -43,6 +52,7 @@ export function OpponentList({ opponents }: { opponents: OpponentSummary[] }) {
     }
     return sorted;
   }, [opponents, query, sort]);
+  const shown = all || query.trim() !== "" ? visible : visible.slice(0, PREVIEW);
 
   return (
     <>
@@ -82,7 +92,7 @@ export function OpponentList({ opponents }: { opponents: OpponentSummary[] }) {
         <p className="prose">Ingen lag matcher søket.</p>
       ) : (
         <div className="opponent-list">
-          {visible.map((opponent) => (
+          {shown.map((opponent) => (
             <a href={opponent.url} key={opponent.id}>
               <span>
                 <strong>{opponent.opponent}</strong>
@@ -109,6 +119,11 @@ export function OpponentList({ opponents }: { opponents: OpponentSummary[] }) {
             </a>
           ))}
         </div>
+      )}
+      {shown.length < visible.length && (
+        <button type="button" className="show-all" onClick={() => setAll(true)}>
+          Vis alle {visible.length} lagene
+        </button>
       )}
     </>
   );

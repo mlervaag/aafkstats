@@ -46,7 +46,7 @@
 .barYear { color: var(--muted); font-family: var(--font-mono); font-size: 0.7rem; }
 
 /* ── Filtre ───────────────────────────────────────────────────────── */
-.filters { display: grid; gap: 0.55rem; margin-top: 1.2rem; padding: 0.9rem 1rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); }
+.filters { display: grid; grid-template-columns: minmax(0, 1fr); gap: 0.55rem; margin-top: 1.2rem; padding: 0.9rem 1rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); }
 .filterRow { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem; }
 .chips { display: flex; flex-wrap: wrap; gap: 0.4rem; min-width: 0; }
 .filterLabel { width: 6.5rem; color: var(--muted); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }

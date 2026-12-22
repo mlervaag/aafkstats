@@ -3,6 +3,7 @@ import { pageMetadata } from "@/lib/metadata";
 import { exampleQueries, views } from "@aafkstats/query/dataset";
 import { CompetitionTable, DatasetHighlights } from "@/components/CoverageNote";
 import { JsonLd } from "@/components/JsonLd";
+import { OpenTargetDetails } from "@/components/OpenTargetDetails";
 import { loadCoverage } from "@/lib/archive";
 import { datasetJsonLd } from "@/lib/jsonld";
 
@@ -74,24 +75,15 @@ export default function DataPage() {
         da den ble spilt. Les <a href="/kilder#datakilder">kilder og forbehold</a> før du gjenbruker data.
       </p>
 
-      <nav aria-label="Tabeller" style={{ margin: "2rem 0" }}>
-        <ul style={{ paddingLeft: "1.1rem" }}>
-          {views.map((v) => (
-            <li key={v.name}>
-              <a href={`#${v.name.replace(".", "-")}`}>
-                <code>{v.name}</code>
-              </a>{" "}
-              <span className="muted">· {v.summary.split(".")[0]}.</span>
-            </li>
-          ))}
-        </ul>
-      </nav>
-
+      <h2 style={{ marginTop: "3rem" }}>Tabellene</h2>
+      <p className="prose">
+        {views.length} tabeller kan spørres. Trykk på en tabell for feltene og det du bør vite før du teller.
+      </p>
       {views.map((view) => (
-        <section key={view.name} id={view.name.replace(".", "-")} style={{ marginTop: "3rem" }}>
-          <h2>
-            <code>{view.name}</code>
-          </h2>
+        <details key={view.name} id={view.name.replace(".", "-")} className="dataset-view">
+          <summary>
+            <code>{view.name}</code> <span className="muted">{view.summary.split(".")[0]}.</span>
+          </summary>
           <p className="prose">{view.summary}</p>
 
           {view.caveats && view.caveats.length > 0 && (
@@ -130,8 +122,9 @@ export default function DataPage() {
               </tbody>
             </table>
           </div>
-        </section>
+        </details>
       ))}
+      <OpenTargetDetails />
 
       <section style={{ marginTop: "3rem" }}>
         <h2>Eksempelspørringer</h2>
@@ -140,14 +133,12 @@ export default function DataPage() {
           slik det ser ut nå.
         </p>
         {exampleQueries.map((ex) => (
-          <div key={ex.question} style={{ marginTop: "1.5rem" }}>
-            <p className="prose">
-              <strong>{ex.question}</strong>
-            </p>
+          <details key={ex.question} className="dataset-view">
+            <summary>{ex.question}</summary>
             <div className="queries">
               <pre tabIndex={0}>{ex.sql}</pre>
             </div>
-          </div>
+          </details>
         ))}
       </section>
 

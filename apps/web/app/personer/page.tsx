@@ -4,7 +4,7 @@ import { JsonLd } from "@/components/JsonLd";
 import { collectionJsonLd } from "@/lib/jsonld";
 import { ArchiveTabs } from "@/components/ArchiveTabs";
 import { PeopleDirectory } from "@/components/people/PeopleDirectory";
-import { getPeople, getPersonRoles } from "@/lib/people";
+import { getPeople, getPersonRoles, getReportedAppearances } from "@/lib/people";
 import { derivedAsSummaries } from "@/lib/derived-players";
 import { contributionIssueUrl } from "@/lib/contribution-links";
 import { getPlayerIndex } from "@/lib/player-register";
@@ -26,6 +26,7 @@ export default function PeoplePage() {
   // Kamptallene fra spillerindeksen, så registeret sier det samme som
   // spillersiden personen lenker til.
   const stats = new Map(getPlayerIndex().map((entry) => [entry.id, entry]));
+  const reported = getReportedAppearances();
   const people = [...getPeople(), ...derivedAsSummaries()]
     .map((person) => {
       const entry = stats.get(person.id);
@@ -35,6 +36,7 @@ export default function PeoplePage() {
         goals: entry?.goals ?? 0,
         firstPlayed: entry?.firstSeason ?? null,
         lastPlayed: entry?.lastSeason ?? null,
+        reported: reported.get(person.id) ?? null,
       };
     })
     .sort((a, b) => a.name.localeCompare(b.name, "nb"));

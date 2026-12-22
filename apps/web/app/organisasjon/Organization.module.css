@@ -26,6 +26,8 @@
 .roleDisclosure { margin-top: 1rem; }
 .roleDisclosure > summary { color: var(--accent); cursor: pointer; font-weight: 750; }
 .roleDisclosure[open] > summary { margin-bottom: 0.5rem; }
+.snapshotDecades { margin-top: 1rem; border-top: 1px solid var(--border); }
+.snapshotDecades > details { margin: 0; padding: 0.7rem 0; border-bottom: 1px solid var(--border); }
 .snapshotGrid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr)); gap: 1rem; margin-top: 1.5rem; }
 .snapshotCard { padding: 1.2rem; border: 1px solid var(--border); background: var(--surface-2); }
 .snapshotCard h3 { margin: 0.15rem 0 1rem; }

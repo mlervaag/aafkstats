@@ -87,7 +87,7 @@ export default function PlayersPage() {
         <p className="eyebrow">{playing.length.toLocaleString("nb-NO")} spillere</p>
         <h1>Spillere</h1>
         <p className="lead">
-          Alle som står med minst én kamp for AaFK i arkivet, fra {firstSeason}-årene til i dag.
+          Alle som står med minst én kamp for AaFK i arkivet, fra {firstSeason} til i dag.
           I {currentSeason} er {usedNow} spillere brukt. Hver spiller har en egen side med
           kampene sesong for sesong. For de eldste årene kjenner arkivet ofte bare målscorerne.
         </p>
