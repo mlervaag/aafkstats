@@ -1,9 +1,11 @@
 import type { Metadata } from "next";
 import { trackOnward } from "@/lib/analytics-attrs";
+import { Fragment } from "react";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/metadata";
 import { formatDayMonth } from "@/lib/date";
-import { groupByMonth, loadNews, type NewsEntry } from "@/lib/nytt";
+import { groupByMonth, linkNames, loadNews, uniqueNames, type NewsEntry } from "@/lib/nytt";
+import { getPeople } from "@/lib/people";
 import styles from "./Nytt.module.css";
 
 export const metadata: Metadata = pageMetadata(
@@ -35,6 +37,7 @@ const REPO = "https://github.com/mlervaag/aafkstats";
  */
 export default function NewsPage() {
   const months = groupByMonth(loadNews());
+  const names = uniqueNames(getPeople());
   return (
     <>
       <header className="page-intro">
@@ -50,11 +53,11 @@ export default function NewsPage() {
         return (
           <section className={styles.month} key={month.key} aria-labelledby={`maaned-${month.key}`}>
             <h2 id={`maaned-${month.key}`}>{month.label}</h2>
-            {open.length > 0 ? <NewsList entries={open} /> : null}
+            {open.length > 0 ? <NewsList entries={open} names={names} /> : null}
             {rest.length > 0 ? (
               <details className="show-rest">
                 <summary>{open.length > 0 ? `Vis ${rest.length} til fra ${month.label.toLowerCase()}` : `Vis ${rest.length} ${rest.length === 1 ? "endring" : "endringer"}`}</summary>
-                <NewsList entries={rest} />
+                <NewsList entries={rest} names={names} />
               </details>
             ) : null}
           </section>
@@ -64,7 +67,7 @@ export default function NewsPage() {
   );
 }
 
-function NewsList({ entries }: { entries: NewsEntry[] }) {
+function NewsList({ entries, names }: { entries: NewsEntry[]; names: Map<string, string> }) {
   return (
     <ol className={styles.list}>
       {entries.map((entry, index) => (
@@ -73,7 +76,9 @@ function NewsList({ entries }: { entries: NewsEntry[] }) {
           <p className={styles.text}>
             {/* Hele linja er lenken: den sier allerede hva som er nytt, og en
                 egen «Se her»-lenke ville bare gjentatt den. */}
-            {entry.link ? <Link className={styles.link} href={entry.link} {...trackOnward("news")}>{entry.text}</Link> : entry.text}
+            {entry.link ? <Link className={styles.link} href={entry.link} {...trackOnward("news")}>{entry.text}</Link> : linkNames(entry.text, names).map((part, i) => (
+              part.href ? <Link key={i} href={part.href} {...trackOnward("news")}>{part.text}</Link> : <Fragment key={i}>{part.text}</Fragment>
+            ))}
             {entry.thanks ? <> <span className={styles.thanks}>Takk til {entry.thanks}.</span></> : null}
             {entry.pr ? (
               <>

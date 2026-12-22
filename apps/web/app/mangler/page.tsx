@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { HelpTabs } from "@/components/HelpTabs";
 import { VerificationExperience } from "@/components/verifications/VerificationExperience";
 import { VerificationHistory } from "@/components/verifications/VerificationHistory";
 import { pageMetadata } from "@/lib/metadata";
@@ -15,6 +16,7 @@ export default function VerificationPage() {
   const cases = loadVerificationCases("all").filter((item) => item.publishedAt !== null);
   return (
     <>
+      <HelpTabs current="/mangler" />
       <VerificationExperience cases={cases.filter((item) => item.status === "open")} />
       <VerificationHistory cases={cases} />
     </>

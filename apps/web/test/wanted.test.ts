@@ -4,7 +4,7 @@ import { join, resolve } from "node:path";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { loadValidateAndBuild } from "@aafkstats/db/build";
 import { providerRef } from "@aafkstats/schema";
-import { loadWanted, loadWantedAsk } from "../lib/wanted.js";
+import { askForSeason, askOfTheDay, loadWanted, loadWantedAsk } from "../lib/wanted.js";
 
 /**
  * «Etterlyst» bygges av arkivet slik det er. Testene holder på formen, ikke på
@@ -51,6 +51,21 @@ describe("etterlyst", () => {
     const first = loadWanted().asks[0]!;
     expect(loadWantedAsk(first.id)).toEqual(first);
     expect(loadWantedAsk("finnes-ikke")).toBeUndefined();
+  });
+
+  it("velger samme spørsmål hele dagen og et nytt dagen etter, fra år noen kan huske", () => {
+    const { asks } = loadWanted();
+    const today = askOfTheDay(asks, "2026-12-22")!;
+    expect(askOfTheDay(asks, "2026-12-22")).toEqual(today);
+    expect(askOfTheDay(asks, "2026-12-23")!.id).not.toBe(today.id);
+    expect(today.year).toBeGreaterThanOrEqual(1960);
+    expect(askOfTheDay([], "2026-12-22")).toBeUndefined();
+  });
+
+  it("finner et spørsmål for sesongen, og ingenting når sesongen ikke har noen", () => {
+    const first = loadWanted().asks[0]!;
+    expect(askForSeason(first.season)!.season).toBe(first.season);
+    expect(askForSeason(1800)).toBeUndefined();
   });
 
   it("holder kampene uten noen kjent målscorer utenfor spørsmålene med egen adresse", () => {

@@ -11,6 +11,10 @@ import { nowInOslo } from "@/lib/date";
 import { getOnThisDay } from "@aafkstats/query";
 import { loadCoverage, loadNextMatch, loadOverview } from "@/lib/archive";
 import { getPlayerIndex } from "@/lib/player-register";
+import { StoryCards } from "@/components/StoryCards";
+import { WantedQuestion } from "@/components/WantedQuestion";
+import { featuredStories, loadStories } from "@/lib/stories";
+import { askOfTheDay, loadWanted } from "@/lib/wanted";
 import { getSources } from "@/lib/sources";
 import type { Metadata } from "next";
 
@@ -84,6 +88,8 @@ export default function Home() {
   // /spillere og /kilder aldri viser to ulike tall for det samme.
   const players = getPlayerIndex().filter((entry) => entry.played > 0).length;
   const sources = getSources().length;
+  const stories = featuredStories(loadStories(), today, 3);
+  const ask = askOfTheDay(loadWanted().asks, today);
   return (
     <>
       <section className="hero">
@@ -166,14 +172,31 @@ export default function Home() {
           <a href="/organisasjon"><strong>Organisasjon</strong><span>Styrer og verv, kildeført over tid</span></a>
           <a href="/hjemmebaner"><strong>Hjemmebaner</strong><span>Nørvebana, Aksla, Kråmyra og Color Line</span></a>
           <h3 className="subsection-heading">Hjelp arkivet</h3>
-          <a href="/etterlyst"><strong>Etterlyst</strong><span>Målscorere og trenerbytter arkivet ikke kjenner</span></a>
-          <a href="/bidra"><strong>Bidra</strong><span>Del minner, rett feil og tips oss om kilder</span></a>
+          <a href="/bidra"><strong>Bidra</strong><span>Svar på et spørsmål, rett en feil eller del et minne</span></a>
         </nav>
       </section>
 
       {onThisDay && <OnThisDay day={onThisDay} today={today} sharePath={dayPath(today.slice(5))} />}
 
+      <section className="content-section" aria-labelledby="stories-title">
+        <div className="section-heading">
+          <div><h2 id="stories-title">Historier fra arkivet</h2></div>
+          <a href="/historier">Alle historiene →</a>
+        </div>
+        <StoryCards stories={stories} />
+      </section>
+
       <HomePlayers />
+
+      {ask ? (
+        <section className="content-section" aria-labelledby="ask-title">
+          <div className="section-heading">
+            <div><h2 id="ask-title">Vet du dette?</h2></div>
+            <a href="/etterlyst">Alle spørsmålene →</a>
+          </div>
+          <WantedQuestion ask={ask} />
+        </section>
+      ) : null}
 
       <section className="public-access content-section" aria-labelledby="public-access-title">
         <div className="section-heading">

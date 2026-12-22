@@ -260,6 +260,27 @@ export function loadStories(dir = storiesDir()): Story[] {
     .sort((a, b) => b.date.localeCompare(a.date));
 }
 
+/** Dager mellom to datoer i året, uten hensyn til årstallet. */
+function daysApart(a: string, b: string): number {
+  const day = (iso: string) => Date.parse(`2000-${iso.slice(5, 10)}T00:00:00Z`) / 86_400_000;
+  const apart = Math.abs(day(a) - day(b));
+  return Math.min(apart, 366 - apart);
+}
+
+/**
+ * Historiene som løftes fram på forsida.
+ *
+ * De som handlet om denne uka i et tidligere år, står først. Resten bytter plass
+ * hver uke, så den som kommer tilbake ser noe nytt uten at noen må velge.
+ */
+export function featuredStories(stories: Story[], isoDate: string, count: number): Story[] {
+  const week = Math.floor(Date.parse(`${isoDate}T00:00:00Z`) / (7 * 86_400_000));
+  const near = stories.filter((story) => daysApart(story.date, isoDate) <= 7);
+  const rest = stories.filter((story) => !near.includes(story));
+  const start = rest.length > 0 ? (week * count) % rest.length : 0;
+  return [...near, ...rest.slice(start), ...rest.slice(0, start)].slice(0, count);
+}
+
 export function getStory(slug: string): Story | undefined {
   return loadStories().find((story) => story.slug === slug);
 }

@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { pageMetadata } from "@/lib/metadata";
 import { PromptCard } from "@/components/PromptCard";
 import { GapNote } from "@/components/CoverageNote";
@@ -6,7 +7,10 @@ import { contributionIssueUrl } from "@/lib/contribution-links";
 import { contributionPrompts } from "@/lib/prompts";
 import { CONTACT_EMAIL } from "@/lib/site";
 import { loadVerificationCases } from "@/lib/verifications";
-import { ContributeVerificationCard } from "@/components/verifications/ContributeVerificationCard";
+import { HelpTabs } from "@/components/HelpTabs";
+import { WantedQuestion } from "@/components/WantedQuestion";
+import { nowInOslo } from "@/lib/date";
+import { askOfTheDay, loadWanted } from "@/lib/wanted";
 import { ContributionButton } from "@/components/ContributionButton";
 
 export const metadata: Metadata = pageMetadata(
@@ -16,74 +20,82 @@ export const metadata: Metadata = pageMetadata(
   "website",
 );
 
+// Spørsmålet på siden bytter hver dag.
+export const revalidate = 86400;
+
+/**
+ * Én side med tre veier inn, etter hva leseren har.
+ *
+ * Siden åpnet med kontrollsakene, som krever en halvtime og innlogging hos
+ * Nasjonalbiblioteket. De fleste som trykker «Bidra», husker noe eller har sett en
+ * feil. De får nå sine valg først, og det første er et spørsmål de kan svare på
+ * uten å gå videre.
+ */
 export default function ContributePage() {
-  const verificationCases = loadVerificationCases("open");
-  const estimatedMinutes = verificationCases.map((item) => item.estimatedMinutes);
-  const researchCaseCount = verificationCases.filter((item) => item.researchTask).length;
-  const newspaperCaseCount = verificationCases.filter((item) => item.newspaper && !item.researchTask).length;
-  const directCaseCount = verificationCases.filter((item) => !item.newspaper && !item.researchTask).length;
+  const { asks } = loadWanted();
+  const ask = askOfTheDay(asks, nowInOslo().date);
+  const cases = loadVerificationCases("open");
+  const minutes = cases.map((item) => item.estimatedMinutes);
+  const shortest = Math.min(...minutes);
+  const longest = Math.max(...minutes);
 
   return (
     <>
       <header className="page-intro">
-        <h1>Hva vil du bidra med?</h1>
+        <h1>Hjelp arkivet</h1>
         <p className="lede">
-          Du trenger ingen konto. Del et minne, rett en feil eller fyll et hull rett fra
-          kampen, sesongen eller personen det gjelder. Har du litt mer tid, kan du
-          kontrollere en konkret sak i en historisk kilde.
-        </p>
-        <p>
-          <a href="/etterlyst">Se hva arkivet etterlyser</a>: målscorere vi bare kjenner
-          etternavnet til, og trenerbytter uten dato.
+          Du trenger ingen konto, og ett navn eller én dato er nok. Alt kontrolleres før det
+          blir en del av arkivet.
         </p>
       </header>
+      <HelpTabs current="/bidra" />
 
-      <ContributeVerificationCard
-        openCaseIds={verificationCases.map((item) => item.id)}
-        researchCaseCount={researchCaseCount}
-        newspaperCaseCount={newspaperCaseCount}
-        directCaseCount={directCaseCount}
-        minimumMinutes={estimatedMinutes.length ? Math.min(...estimatedMinutes) : 0}
-        maximumMinutes={estimatedMinutes.length ? Math.max(...estimatedMinutes) : 0}
-      />
-
-      <div className="contribute-grid">
+      <div className="contribute-ways">
         <section className="archive-card">
-          <span className="card-kicker">Uten konto</span>
-          <h2>Fortell, rett eller fyll inn</h2>
+          <h2>Jeg husker eller vet noe</h2>
+          {ask ? <WantedQuestion ask={ask} /> : null}
           <p>
-            Finn kampen, sesongen eller personen det gjelder, og trykk «Bidra». Der velger du
-            om det er et minne, noe som er feil eller noe som mangler. Der arkivet vet at noe
-            mangler, som en målscorer eller en dato for et trenerbytte, står spørsmålet ved
-            hullet.
+            <Link href="/etterlyst">Se alle {asks.length.toLocaleString("nb-NO")} spørsmålene</Link>, eller{" "}
+            <ContributionButton
+              scope="archive"
+              targetId="arkivet"
+              title="Arkivet"
+              kind="memory"
+              variant="inline"
+              label="fortell om noe annet"
+            />
           </p>
-          <nav className="contribution-template-links" aria-label="Finn siden du vil bidra på">
-            <a href="/sesonger">Finn kamp eller sesong</a>
-            <a href="/personer">Finn person</a>
+        </section>
+        <section className="archive-card">
+          <h2>Jeg har sett en feil</h2>
+          <p>
+            Finn kampen, sesongen eller personen det gjelder, og trykk «Bidra» der. Da følger
+            det med hva feilen handler om.
+          </p>
+          <nav className="contribution-template-links" aria-label="Finn siden med feilen">
+            <Link href="/sesonger">Finn kamp eller sesong</Link>
+            <Link href="/personer">Finn person</Link>
             <ContributionButton
               scope="archive"
               targetId="arkivet"
               title="Arkivet"
               kind="correction"
               variant="inline"
-              label="Gjelder det noe annet? Skriv det her"
+              label="Finner du ikke siden? Skriv det her"
             />
           </nav>
         </section>
         <section className="archive-card">
-          <span className="card-kicker">Har du GitHub-konto?</span>
-          <h2>Bruk de fulle skjemaene</h2>
+          <h2>Jeg vil lete i gamle aviser</h2>
           <p>
-            For større rettelser og nye data har skjemaene på GitHub egne felt for alt vi
-            trenger. De krever konto, men du slipper å kunne arkivets filformat.
+            Du får ett spørsmål og avissiden der svaret trolig står.
+            {cases.length > 0
+              ? ` ${cases.length} saker er åpne, og de tar ${shortest === longest ? shortest : `${shortest}–${longest}`} minutter hver.`
+              : " Akkurat nå er alle sakene tatt."}
           </p>
-          <nav className="contribution-template-links" aria-label="GitHub-skjema for bidrag">
-            <a href={contributionIssueUrl("datafeil")}>Meld en feil</a>
-            <a href={contributionIssueUrl("manglende-kamp")}>Meld en kamp som mangler</a>
-            <a href={contributionIssueUrl("manglende-person")}>Meld en person som mangler</a>
-            <a href={contributionIssueUrl("ny-kilde")}>Legg til kampdetaljer</a>
-            <a href={contributionIssueUrl("klubbidentitet")}>Meld feil klubb eller navn</a>
-            <a href={contributionIssueUrl("ny-arkivkilde")}>Tips om en kilde</a>
+          <nav className="contribution-template-links" aria-label="Avissakene">
+            <Link href="/mangler">Få en sak</Link>
+            <Link href="/mangler/saker">Velg sak selv</Link>
           </nav>
         </section>
       </div>
@@ -105,6 +117,22 @@ export default function ContributePage() {
         <summary>Andre måter å bidra på</summary>
         <div className="advanced-contribution-content">
       <section className="prose-stack">
+        <h2>Bruk skjemaene på GitHub</h2>
+        <p>
+          For større rettelser og nye data har skjemaene på GitHub egne felt for alt vi
+          trenger. De krever konto, men du slipper å kunne arkivets filformat.
+        </p>
+        <nav className="contribution-template-links" aria-label="GitHub-skjema for bidrag">
+          <a href={contributionIssueUrl("datafeil")}>Meld en feil</a>
+          <a href={contributionIssueUrl("manglende-kamp")}>Meld en kamp som mangler</a>
+          <a href={contributionIssueUrl("manglende-person")}>Meld en person som mangler</a>
+          <a href={contributionIssueUrl("ny-kilde")}>Legg til kampdetaljer</a>
+          <a href={contributionIssueUrl("klubbidentitet")}>Meld feil klubb eller navn</a>
+          <a href={contributionIssueUrl("ny-arkivkilde")}>Tips om en kilde</a>
+        </nav>
+      </section>
+
+      <section className="content-section prose-stack">
         <h2>Send e-post</h2>
         <p>
           Har du bilder, dokumenter, et tips som ikke passer i skjemaene, eller vil du
@@ -202,11 +230,8 @@ export default function ContributePage() {
         <h2>Hva som mangler mest</h2>
         <GapNote />
         <p>
-          Den komplette <a href="/mangler/oversikt">mangellista</a> viser historiske resultater
-          som trenger identifisering, kampdetaljer som mangler og kildekonflikter
-          som må avklares. For korte, konkrete oppgaver kan du bruke{" "}
-          <a href="/mangler">kontrollkøen</a>, eller gå rett til{" "}
-          <a href="/mangler/saker?type=avisresearch">avisresearch</a>.
+          <a href="/mangler/oversikt">Alle hullene arkivet kjenner</a> står samlet, også
+          resultatene som mangler dato og kildene som er uenige.
         </p>
       </section>
         </div>

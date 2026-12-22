@@ -123,6 +123,43 @@ export function sortNews(entries: NewsEntry[]): NewsEntry[] {
   return [...entries].sort((a, b) => b.date.localeCompare(a.date) || rank(b) - rank(a));
 }
 
+/** Et stykke av linja: vanlig tekst, eller et navn med side i arkivet. */
+export interface NewsPart { text: string; href?: string }
+
+/**
+ * Personnavnene i linja, som lenker.
+ *
+ * Under halvparten av linjene har `link`, og de andre nevner ofte en spiller ved
+ * navn uten vei videre. Bare fullt navn, slik personfila skriver det, og bare når
+ * én person har det. Et etternavn alene kan være hvem som helst.
+ */
+export function linkNames(text: string, people: Map<string, string>): NewsPart[] {
+  const parts: NewsPart[] = [];
+  let rest = text;
+  for (;;) {
+    let first: { at: number; name: string } | null = null;
+    for (const name of people.keys()) {
+      const at = rest.indexOf(name);
+      if (at === -1) continue;
+      // Lengste navn vinner når to begynner likt: «Karl Johan Johannessen».
+      if (first === null || at < first.at || (at === first.at && name.length > first.name.length)) first = { at, name };
+    }
+    if (first === null) break;
+    if (first.at > 0) parts.push({ text: rest.slice(0, first.at) });
+    parts.push({ text: first.name, href: `/personer/${people.get(first.name)}` });
+    rest = rest.slice(first.at + first.name.length);
+  }
+  if (rest) parts.push({ text: rest });
+  return parts;
+}
+
+/** Navn på minst to ord som bare én personfil har. */
+export function uniqueNames(people: { id: string; name: string }[]): Map<string, string> {
+  const count = new Map<string, number>();
+  for (const person of people) count.set(person.name, (count.get(person.name) ?? 0) + 1);
+  return new Map(people.filter((p) => p.name.includes(" ") && count.get(p.name) === 1).map((p) => [p.name, p.id]));
+}
+
 /** Linjene delt opp per måned, i den rekkefølgen de kommer inn. */
 export function groupByMonth(entries: NewsEntry[]): NewsMonth[] {
   const months: NewsMonth[] = [];

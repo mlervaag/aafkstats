@@ -8,7 +8,7 @@ import { getStoryMentions } from "../lib/story-mentions";
 import { getPlayerMatches } from "@aafkstats/query/services/player-matches";
 import { archivePathExists } from "../lib/archive-link.js";
 import { playedSeasonSpan, totals } from "../lib/player-career.js";
-import { loadStories, parseInline, runChecks, storyLinks, storyReferences, type Story } from "../lib/stories.js";
+import { featuredStories, loadStories, parseInline, runChecks, storyLinks, storyReferences, type Story } from "../lib/stories.js";
 
 const appDir = resolve(import.meta.dirname, "../app");
 const storiesDir = resolve(import.meta.dirname, "../content/historier");
@@ -115,5 +115,23 @@ describe("lenkene i teksten", () => {
     expect(parseInline("Tapte [1–6 for Skarbøvik](/kamp/x) i regn.")).toEqual([
       { text: "Tapte " }, { text: "1–6 for Skarbøvik", href: "/kamp/x" }, { text: " i regn." },
     ]);
+  });
+});
+
+describe("featuredStories", () => {
+  const stories = loadStories();
+
+  it("setter historien fra denne uka i et tidligere år først", () => {
+    const story = stories.at(-1)!;
+    const anniversary = `2030-${story.date.slice(5)}`;
+    const near = stories.filter((s) => s.date.slice(5, 7) === story.date.slice(5, 7));
+    expect(near.map((s) => s.slug)).toContain(featuredStories(stories, anniversary, 3)[0]!.slug);
+  });
+
+  it("gir ulike historier uke for uke, uten gjentak i samme utvalg", () => {
+    const a = featuredStories(stories, "2030-01-07", 3).map((s) => s.slug);
+    const b = featuredStories(stories, "2030-01-14", 3).map((s) => s.slug);
+    expect(new Set(a).size).toBe(3);
+    expect(a).not.toEqual(b);
   });
 });
