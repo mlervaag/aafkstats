@@ -18,7 +18,7 @@ import { formatMonthYear } from "@/lib/date";
  */
 
 /** Lengre enn dette er ikke lenger en linje, men et avsnitt. */
-export const MAX_TEXT_LENGTH = 180;
+const MAX_TEXT_LENGTH = 180;
 
 /**
  * Ord som hører hjemme i PR-en, ikke i en logg for lesere.
@@ -76,7 +76,7 @@ export interface NewsMonth {
  * Bare cwd-baserte kandidater, av samme grunn som `archivePath()`: koden kjører
  * både inne i Next-bunten, der cwd er `apps/web`, og under Vitest fra roten.
  */
-export function newsDir(): string {
+function newsDir(): string {
   const candidates = [
     resolve(process.cwd(), "content/nytt"),
     resolve(process.cwd(), "apps/web/content/nytt"),

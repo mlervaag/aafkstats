@@ -126,7 +126,7 @@ kontrollerer kilden og avgjør om arkivet skal endres. Se [API-kontrakten](docs/
 
 ## Kom i gang
 
-Krever [Node 22+](https://nodejs.org) og [pnpm 10+](https://pnpm.io).
+Krever [Node](https://nodejs.org) 22 eller nyere (siden og CI kjører 24, se `.nvmrc`) og [pnpm 10+](https://pnpm.io).
 
 ```sh
 git clone https://github.com/mlervaag/aafkstats.git

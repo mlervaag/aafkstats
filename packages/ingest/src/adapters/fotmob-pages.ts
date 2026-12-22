@@ -66,8 +66,3 @@ export async function fetchFotmobWithPageFallback<T>(
     return parsePageProps<T>(await fetchText(pageUrl, options), pageUrl);
   }
 }
-
-/** Bare til tester. */
-export function resetFallbackWarning(): void {
-  warned = false;
-}

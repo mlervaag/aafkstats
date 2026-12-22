@@ -47,19 +47,18 @@
     "nb-visual-canonicalization": "tsx src/cli/nb-visual-canonicalization-1945-1984.ts",
     "nb-community-research": "tsx src/cli/nb-community-research.ts",
     "sfk-annual-reports": "tsx src/cli/sfk-annual-reports.ts",
-
     "sfk-annual-report-analysis": "tsx src/cli/sfk-annual-report-analysis.ts",
     "sfk-annual-report-candidates": "tsx src/cli/sfk-annual-report-candidates.ts",
     "sfk-annual-report-ocr": "tsx src/cli/sfk-annual-report-ocr.ts"
   },
   "dependencies": {
     "@aafkstats/schema": "workspace:*",
-    "@napi-rs/canvas": "^1.0.6",
-    "pdfjs-dist": "^6.2.108",
+    "@napi-rs/canvas": "^1.2.1",
+    "pdfjs-dist": "^6.5.438",
     "tesseract.js": "^7.0.0",
-    "yaml": "^2.6.1"
+    "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "tsx": "^4.19.2"
+    "tsx": "^4.23.16"
   }
 }

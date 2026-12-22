@@ -1,10 +1,10 @@
 import type { Source } from "@aafkstats/schema";
 
-export const PROVIDER_ID = "sunnmore-fotballkrets";
-export const SERIES_SOURCE_ID = "sunnmore-fotballkrets-arsrapporter";
+const PROVIDER_ID = "sunnmore-fotballkrets";
+const SERIES_SOURCE_ID = "sunnmore-fotballkrets-arsrapporter";
 export const INDEX_URL =
   "https://www.fotball.no/kretser/sunnmore/om-kretsen/historie/arsrapporter/";
-export const KNOWN_BASELINE = { from: 1952, through: 2025, count: 74 } as const;
+const KNOWN_BASELINE = { from: 1952, through: 2025, count: 74 } as const;
 
 export interface AnnualReportLink {
   year: number;

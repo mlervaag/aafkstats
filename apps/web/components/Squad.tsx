@@ -266,7 +266,7 @@ function movementCount(transfers: SeasonTransfer[]): string {
  * en sesong uten bevegelser. Derfor er det ingen totalsum her som kan leses som
  * «så mange kom og gikk det året».
  */
-export function SquadMovements({ transfers, season }: { transfers: SeasonTransfer[]; season: number }) {
+function SquadMovements({ transfers, season }: { transfers: SeasonTransfer[]; season: number }) {
   if (transfers.length === 0) return null;
   const inbound = transfers.filter((entry) => entry.direction === "in");
   const outbound = transfers.filter((entry) => entry.direction === "out");

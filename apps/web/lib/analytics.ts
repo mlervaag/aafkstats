@@ -217,7 +217,7 @@ export function trackFilterOnce(list: FilterList, filter: FilterKey): void {
  * Hvor lenge et tomt søk må bli stående før det telles. Kortere, og hvert
  * halvskrevne ord på vei mot et treff ville blitt talt som et bom.
  */
-export const EMPTY_SEARCH_DELAY_MS = 1500;
+const EMPTY_SEARCH_DELAY_MS = 1500;
 
 /**
  * Teller et søk som står uten treff. `query` brukes bare til å starte telleren

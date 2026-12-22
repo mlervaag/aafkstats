@@ -49,7 +49,7 @@ const MCP_JSON_COLUMNS = new Set([
 ]);
 
 /** Gjør SQLite-JSON og interne stier direkte brukbare for en ekstern MCP-klient. */
-export function mcpPublicValue(value: unknown, key = ""): unknown {
+function mcpPublicValue(value: unknown, key = ""): unknown {
   if (typeof value === "string" && MCP_JSON_COLUMNS.has(key)) {
     try { return mcpPublicValue(JSON.parse(value), key); } catch { return value; }
   }

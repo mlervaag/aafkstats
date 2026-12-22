@@ -20,7 +20,7 @@ export interface SeasonCoverage {
   withLineup: number;
 }
 
-export function getSeasonCoverage(): SeasonCoverage[] {
+function getSeasonCoverage(): SeasonCoverage[] {
   const db = open();
   try {
     return all<SeasonCoverage>(
@@ -44,7 +44,7 @@ export function getSeasonCoverage(): SeasonCoverage[] {
  * Over 60 % og ikke 50 %: 1922 har oppstilling i én av to kamper, og sto da som
  * like godt kjent som 1985.
  */
-export function lineupsKnown(coverage: Pick<SeasonCoverage, "matches" | "withLineup">): boolean {
+function lineupsKnown(coverage: Pick<SeasonCoverage, "matches" | "withLineup">): boolean {
   return coverage.matches > 0 && coverage.withLineup / coverage.matches >= 0.6;
 }
 
@@ -77,7 +77,7 @@ export function toPlayerRow(entry: PlayerIndexEntry): PlayerRow {
 }
 
 /** Spilleren i indeksen med denne adressen, eller undefined. */
-export function getPlayerIndexEntry(id: string): PlayerIndexEntry | undefined {
+function getPlayerIndexEntry(id: string): PlayerIndexEntry | undefined {
   return getPlayerIndex().find((entry) => entry.id === id);
 }
 

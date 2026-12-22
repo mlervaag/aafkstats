@@ -52,10 +52,10 @@ export interface Allocation {
 /** Over dette blir fullstendig søk unødvendig dyrt, og grådig tildeling overtar. */
 const BRUTE_FORCE_LIMIT = 6;
 /** Minste kant-score som kreves for at en hendelse skal kunne tildeles en hypotese. */
-export const MINIMUM_EDGE_SCORE = 45;
+const MINIMUM_EDGE_SCORE = 45;
 /** Marginen mot nest beste alternativ som kreves for high confidence. */
-export const HIGH_MARGIN = 8;
-export const MEDIUM_MARGIN = 4;
+const HIGH_MARGIN = 8;
+const MEDIUM_MARGIN = 4;
 
 
 function scoreMatches(scoreFound: [number, number], expectedScore: readonly [number, number]): boolean {
@@ -74,7 +74,7 @@ function scoreMatches(scoreFound: [number, number], expectedScore: readonly [num
  * 2. Merk at et avvikende resultat ikke gir straffefradrag (kilden kan ta
  *    feil av sifrene), men treff gir positiv uttelling.
  */
-export function edgeScore(hypothesis: MatchHypothesis, event: NewspaperEvent): number {
+function edgeScore(hypothesis: MatchHypothesis, event: NewspaperEvent): number {
   const best = event.evidence[0];
 
   if (!best) return 0;

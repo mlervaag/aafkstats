@@ -84,7 +84,7 @@ export function opponentKey(match: Pick<PlayerMatch, "opponentClubId" | "opponen
   return match.opponentClubId ?? match.opponent;
 }
 
-export function matchesFilters(match: PlayerMatch, filters: CareerFilters): boolean {
+function matchesFilters(match: PlayerMatch, filters: CareerFilters): boolean {
   if (filters.sesong !== undefined && match.season !== filters.sesong) return false;
   if (filters.turnering && competitionGroup(match) !== filters.turnering) return false;
   switch (filters.rolle) {

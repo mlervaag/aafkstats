@@ -117,6 +117,6 @@ function monthCounts(archive: Archive, query: PlanQuery): Map<number, number> {
 
 const MONTH_NAMES = ["januar", "februar", "mars", "april", "mai", "juni", "juli", "august", "september", "oktober", "november", "desember"];
 
-export function monthName(month: number): string {
+function monthName(month: number): string {
   return MONTH_NAMES[month - 1] ?? String(month);
 }

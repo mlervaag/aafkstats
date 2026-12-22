@@ -116,7 +116,7 @@ function weekdayEvidence(text: string, issueDate: Date): TemporalEvidence | unde
   };
 }
 
-export function parseCompact(issued: string): Date | undefined {
+function parseCompact(issued: string): Date | undefined {
   if (!/^\d{8}$/.test(issued)) return undefined;
   const date = new Date(Date.UTC(Number(issued.slice(0, 4)), Number(issued.slice(4, 6)) - 1, Number(issued.slice(6, 8))));
   return Number.isNaN(date.getTime()) ? undefined : date;

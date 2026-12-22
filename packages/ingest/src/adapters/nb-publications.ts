@@ -7,7 +7,7 @@ import type { Archive } from "@aafkstats/schema/load";
 import type { FactCandidate, Match, PublicationExtraction, Source } from "@aafkstats/schema";
 import type { SearchHit } from "./nb-search.js";
 
-export const NB_PUBLICATIONS_ADAPTER = "nb-publications@1";
+const NB_PUBLICATIONS_ADAPTER = "nb-publications@1";
 
 interface CatalogItem {
   id: string;

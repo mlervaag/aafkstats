@@ -1,9 +1,7 @@
 import type { Metadata } from "next";
 import { publicSourceNote } from "@/lib/source-note";
-import { PLAYED_SQL, all, one, open } from "@aafkstats/db";
 import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
-import { cache } from "react";
 import { formatDate, formatDateShort, formatDayMonth } from "@/lib/date";
 import { ContributionButton } from "@/components/ContributionButton";
 import { isPlaceholderName, joinNorwegian, missingFacts, missingScorersPrompt, scorerGap, scorerPrompt, unknownAafkGoals } from "@/lib/match-asks";
@@ -38,6 +36,12 @@ import { getMatchInsights } from "@aafkstats/query/services/match-insights";
 import { hasInsights, insightRows } from "@/lib/match-insights";
 import { MatchInsightRows } from "@/components/MatchInsights";
 import { scorerLines } from "@/lib/og/match";
+import {
+  getMatch, loadCoach, loadCupRun, loadMeetings, loadNames, loadNeighbours, loadSameDayCount, loadShootoutKicks, parseJson,
+} from "@/lib/match-detail";
+import type {
+  ConflictRow, CupStep, EventRow, Lineup, MatchCoach, MatchDetail, ProviderRef, ShootoutKickRow, SourceRef, TeamStats,
+} from "@/lib/match-detail";
 import { isGoal, runningScores } from "@/lib/running-score";
 import { confidenceNote, conflictFieldName, conflictSummary, countSources } from "@/lib/match-text";
 
@@ -52,56 +56,6 @@ export function generateStaticParams(): { id: string }[] {
   return loadMatchIndex().map((match) => ({ id: match.matchId }));
 }
 
-interface EventRow {
-  /** Mangler når kilden bare gir målscorerne. Da står målene i kildens rekkefølge. */
-  minute?: number;
-  stoppage?: number;
-  type: string;
-  team: "home" | "away";
-  player?: string;
-  assist?: string;
-  playerOff?: string;
-  /** Satt når kortet gikk til treneren eller andre på benken, ikke en spiller. */
-  staff?: "coach" | "assistant_coach" | "team_official";
-}
-
-interface Lineup {
-  formation?: string;
-  starters: string[];
-  subs: string[];
-  coach?: string;
-}
-
-interface TeamStats {
-  possession?: number;
-  shots?: number;
-  shotsOnTarget?: number;
-  corners?: number;
-  fouls?: number;
-  offsides?: number;
-  xg?: number;
-}
-
-interface ProviderRef {
-  providerId: string;
-  url?: string;
-  retrievedAt?: string;
-  fields: string[];
-  /** Navnet til den som meldte inn opplysningen, for bidrag fra skjemaet. */
-  contributor?: string;
-}
-
-interface SourceRef {
-  sourceId: string;
-  page?: string;
-  note?: string;
-}
-
-interface SourceDetailInfo {
-  id: string;
-  title: string;
-}
-
 /**
  * Linja under resultatet i en straffekamp. Stillingen står fra
  * hjemmelagets side som resultatet ellers, så hvem som vant må stå i ord: «4–3»
@@ -112,44 +66,6 @@ function shootoutLine(match: Pick<MatchDetail, "is_home" | "home_pens" | "away_p
   const ours = match.is_home ? match.home_pens : match.away_pens;
   const theirs = match.is_home ? match.away_pens : match.home_pens;
   return `Avgjort på straffespark ${match.home_pens}–${match.away_pens}, AaFK ${ours > theirs ? "vant" : "tapte"}`;
-}
-
-interface MatchDetail {
-  id: string;
-  season: number;
-  opponent_club_id: string;
-  opponent_name: string;
-  is_home: number;
-  match_date: string;
-  kickoff: string | null;
-  status: string;
-  competition_name: string;
-  round: number | null;
-  round_derived: number;
-  home_name: string;
-  away_name: string;
-  home_score: number | null;
-  away_score: number | null;
-  home_ht_score: number | null;
-  away_ht_score: number | null;
-  venue_id: string | null;
-  venue_name: string | null;
-  attendance: number | null;
-  referee: string | null;
-  events: string;
-  lineups: string | null;
-  stats: string | null;
-  providers: string;
-  external_reports: string;
-  conflicts: string;
-  sources: string;
-  confidence: string;
-  stage: string | null;
-  home_et_score: number | null;
-  away_et_score: number | null;
-  home_pens: number | null;
-  away_pens: number | null;
-  note: string | null;
 }
 
 /** Sluttspillstadium skrevet ut. Cupkamper viser dette i stedet for et rundenummer. */
@@ -167,207 +83,10 @@ const stageNames: Record<string, string> = {
   friendly: "Treningskamp",
 };
 
-function loadMatch(id: string): MatchDetail | undefined {
-  const db = open();
-  try {
-    return one<MatchDetail>(
-      db,
-      `SELECT m.id, m.season, m.opponent_club_id, m.opponent_name, m.is_home,
-              m.match_date, m.kickoff, m.status, m.competition_name, m.round, m.round_derived, m.stage,
-              h.name AS home_name, a.name AS away_name, m.home_score, m.away_score,
-              m.home_ht_score, m.away_ht_score, m.home_et_score, m.away_et_score,
-              m.home_pens, m.away_pens,
-              m.venue_id, m.venue_name, m.attendance, m.referee, m.note,
-              m.events, m.lineups, m.stats, m.external_reports, m.providers, m.sources, m.conflicts, m.confidence
-       FROM core_matches m
-       JOIN core_clubs h ON h.id = m.home_club_id
-       JOIN core_clubs a ON a.id = m.away_club_id
-       WHERE m.id = ?`,
-      id,
-    );
-  } finally {
-    db.close();
-  }
-}
-
-const getMatch = cache(loadMatch);
-
-interface ConflictValue {
-  value: string | number | null;
-  providerId: string;
-  note?: string;
-}
-
-interface ConflictRow {
-  field: string;
-  values: ConflictValue[];
-  resolved: boolean;
-  chosen?: string | number | null;
-  chosenProviderId?: string;
-  decision: string;
-  decidedAt?: string;
-  reason?: string;
-  locked: boolean;
-  note?: string;
-}
-
-interface Neighbour {
-  id: string;
-  match_date: string;
-  opponent_name: string;
-}
-
-/**
- * Kampen før og etter, i samme sesong og samme konkurranse.
- *
- * Kampsiden var en blindvei: eneste vei videre var tilbakeknappen. Serien leses
- * som en rekkefølge, og det er den rekkefølgen som skal kunne følges.
- *
- * Er kampen den første eller siste i konkurransen den sesongen, er neste steg
- * AaFKs kamp før eller etter, uansett konkurranse. Ellers sluttet veien på
- * cupfinalen 2009 og på siste serierunde hvert år.
- */
-function loadNeighbours(match: MatchDetail): { previous?: Neighbour; next?: Neighbour } {
-  const db = open();
-  try {
-    const sameCompetition = (direction: "<" | ">") =>
-      `SELECT id, match_date, opponent_name FROM core_matches
-        WHERE season = ? AND competition_id = (SELECT competition_id FROM core_matches WHERE id = ?)
-          AND match_date ${direction} ?
-        ORDER BY match_date ${direction === "<" ? "DESC" : "ASC"} LIMIT 1`;
-    const anyMatch = (direction: "<" | ">") =>
-      `SELECT id, match_date, opponent_name FROM core_matches
-        WHERE match_date ${direction} ? AND id <> ?
-        ORDER BY match_date ${direction === "<" ? "DESC" : "ASC"}, id LIMIT 1`;
-    const find = (direction: "<" | ">") =>
-      one<Neighbour>(db, sameCompetition(direction), match.season, match.id, match.match_date) ??
-      one<Neighbour>(db, anyMatch(direction), match.match_date, match.id);
-    return { previous: find("<"), next: find(">") };
-  } finally {
-    db.close();
-  }
-}
-
-interface Meetings {
-  previous?: Neighbour;
-  next?: Neighbour;
-  total: number;
-}
-
-/**
- * Møtet før og etter med samme motstander.
- *
- * Det er det folk slår opp etter en kamp mot Molde: hvordan gikk det sist?
- * Motstandersiden har hele lista, men å finne nabokampen der krever at man vet
- * hvor i lista man er.
- */
-function loadMeetings(match: MatchDetail): Meetings {
-  const db = open();
-  try {
-    const sql = (direction: "<" | ">") =>
-      `SELECT id, match_date, opponent_name FROM core_matches
-        WHERE opponent_club_id = ? AND id <> ? AND match_date ${direction} ?
-          AND (${PLAYED_SQL} OR status = 'scheduled')
-        ORDER BY match_date ${direction === "<" ? "DESC" : "ASC"} LIMIT 1`;
-    const total = one<{ n: number }>(db, `SELECT count(*) AS n FROM core_matches WHERE opponent_club_id = ? AND ${PLAYED_SQL}`, match.opponent_club_id)?.n ?? 0;
-    return {
-      previous: one<Neighbour>(db, sql("<"), match.opponent_club_id, match.id, match.match_date),
-      next: one<Neighbour>(db, sql(">"), match.opponent_club_id, match.id, match.match_date),
-      total,
-    };
-  } finally {
-    db.close();
-  }
-}
-
-/**
- * Hvor mange andre kamper som er spilt samme dag og måned i et annet år.
- *
- * Lenken til «På denne dagen» vises bare når det finnes noe der. Ellers viser
- * den siden uka rundt datoen, og lenken ville lovet mer enn den holder.
- */
-function loadSameDayCount(match: MatchDetail): number {
-  const db = open();
-  try {
-    return one<{ n: number }>(
-      db,
-      `SELECT count(*) AS n FROM core_matches
-        WHERE ${PLAYED_SQL} AND aafk_score IS NOT NULL
-          AND substr(match_date, 6, 5) = substr(?, 6, 5) AND substr(match_date, 1, 4) <> substr(?, 1, 4)`,
-      match.match_date, match.match_date,
-    )?.n ?? 0;
-  } finally {
-    db.close();
-  }
-}
-
-interface CupStep {
-  id: string;
-  match_date: string;
-  opponent_name: string;
-  stage: string | null;
-  round: number | null;
-}
-
-/**
- * AaFKs vei gjennom cupen det året kampen ble spilt, runde for runde.
- *
- * En cupkamp leses som ett steg i en rekke: hvem slo de ut for å komme hit,
- * og hvor endte det? Sesongsiden har kampene, men blandet med serien. Høstcupen
- * fra 2025 er sin egen utgave, samme regel som sesongsidene.
- */
-function loadCupRun(match: MatchDetail): CupStep[] {
-  const db = open();
-  try {
-    const competition = one<{ competition_id: string }>(db, "SELECT competition_id FROM core_matches WHERE id = ?", match.id)?.competition_id;
-    if (competition !== "nm") return [];
-    const edition = cupEdition(match.season, match.match_date);
-    return all<CupStep>(
-      db,
-      `SELECT id, match_date, opponent_name, stage, round FROM core_matches
-        WHERE competition_id = 'nm' AND season = ? AND ${PLAYED_SQL}
-        ORDER BY match_date, id`,
-      match.season,
-    ).filter((step) => cupEdition(match.season, step.match_date) === edition);
-  } finally {
-    db.close();
-  }
-}
-
 /** «1. runde», «Kvartfinale». Runde uten nummer står uten etikett. */
 function cupStepLabel(step: CupStep): string | null {
   if (step.stage && step.stage !== "regular_season") return stageNames[step.stage] ?? null;
   return step.round ? `${step.round}. runde` : null;
-}
-
-interface MatchCoach {
-  person_id: string;
-  name: string;
-  basis: "registered" | "adjacent" | "period";
-}
-
-interface ShootoutKickRow {
-  kick_number: number;
-  team: "aafk" | "opponent";
-  player: string | null;
-  person_id: string | null;
-  outcome: "scored" | "saved" | "missed";
-  note: string | null;
-}
-
-/** Sparkene i straffesparkkonkurransen, i den rekkefølgen de ble tatt. */
-function loadShootoutKicks(matchId: string): ShootoutKickRow[] {
-  const db = open();
-  try {
-    return all<ShootoutKickRow>(
-      db,
-      `SELECT kick_number, team, player, person_id, outcome, note
-         FROM shootout_kicks WHERE match_id = ? ORDER BY kick_number`,
-      matchId,
-    );
-  } finally {
-    db.close();
-  }
 }
 
 const shootoutOutcomeNames: Record<ShootoutKickRow["outcome"], string> = {
@@ -376,37 +95,11 @@ const shootoutOutcomeNames: Record<ShootoutKickRow["outcome"], string> = {
   missed: "Bom",
 };
 
-/**
- * AaFKs trener i kampen, slik trenersidene fordeler kampene.
- *
- * Bare der personen er kjent. Grunnlaget vises, fordi «etter perioden» er en
- * slutning fra når treneren hadde jobben, ikke noe kampkilden sier.
- */
-function loadCoach(matchId: string): MatchCoach | undefined {
-  const db = open();
-  try {
-    return one<MatchCoach>(
-      db,
-      `SELECT mc.person_id, p.name, mc.basis FROM core_match_coaches mc
-         JOIN core_people p ON p.id = mc.person_id
-        WHERE mc.match_id = ? AND mc.basis IN ('registered', 'adjacent', 'period')`,
-      matchId,
-    );
-  } finally {
-    db.close();
-  }
-}
-
 const COACH_BASIS: Record<MatchCoach["basis"], string | null> = {
   registered: null,
   adjacent: "samme trener kampen før og etter",
   period: "regnet ut fra årene i jobben",
 };
-
-function json<T>(value: string | null, fallback: T): T {
-  if (!value) return fallback;
-  try { return JSON.parse(value) as T; } catch { return fallback; }
-}
 
 const staffNames: Record<NonNullable<EventRow["staff"]>, string> = {
   coach: "trener",
@@ -496,16 +189,16 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
   // Publikumsrekorden fra 1962 lå i arkivet uten å stå på kampen den gjaldt.
   const observations = getMatchObservations(match.id);
 
-  const events = json<EventRow[]>(match.events, []);
+  const events = parseJson<EventRow[]>(match.events, []);
   const shootoutKicks = loadShootoutKicks(match.id);
   // Bare AaFKs side lenkes; se loadMatchPlayerLinks.
   const aafkSide = match.is_home ? "home" : "away";
   const playerLinks = loadMatchPlayerLinks(match.id);
   const absences = getMatchAbsences(match.id);
   const noLinks = new Map<string, string>();
-  const lineups = json<{ home?: Lineup; away?: Lineup }>(match.lineups, {});
-  const stats = json<{ home?: TeamStats; away?: TeamStats }>(match.stats, {});
-  const providers = json<ProviderRef[]>(match.providers, []);
+  const lineups = parseJson<{ home?: Lineup; away?: Lineup }>(match.lineups, {});
+  const stats = parseJson<{ home?: TeamStats; away?: TeamStats }>(match.stats, {});
+  const providers = parseJson<ProviderRef[]>(match.providers, []);
   // Avisfaksimilene skilles på lenken til Nasjonalbiblioteket, ikke på avisnavnet.
   // Sidene fra før 1927 står under det gamle navnet Søndmørsposten og forsvant da
   // filteret var avisnavnet; databaseoppslag som NIFS hører ikke hjemme her.
@@ -513,43 +206,16 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
   // Siden den står i sin helhet, trengs ikke lenken til samme side i lista under.
   const referat = getMatchReferat(match.id);
   const transcribedPages = new Set(referat.map((item) => item.nbUrl));
-  const allNewspaperArticles = json<NewspaperReport[]>(match.external_reports, [])
+  const allNewspaperArticles = parseJson<NewspaperReport[]>(match.external_reports, [])
     .filter((report) => report.url?.startsWith("https://www.nb.no/"));
   const newspaperArticles = allNewspaperArticles.filter((report) => !transcribedPages.has(report.url!));
   const newspaperPublishers = [...new Set(allNewspaperArticles.map((report) => report.publisher))];
-  const sources = json<SourceRef[]>(match.sources, []);
-  const conflicts = json<ConflictRow[]>(match.conflicts, []);
+  const sources = parseJson<SourceRef[]>(match.sources, []);
+  const conflicts = parseJson<ConflictRow[]>(match.conflicts, []);
 
-  const db = open();
-  const sourceInfos = new Map<string, string>();
-  const providerInfos = new Map<string, string>();
-  try {
-    const sourceIds = [...new Set(sources.map((source) => source.sourceId))];
-    if (sourceIds.length > 0) {
-      const placeholders = sourceIds.map(() => "?").join(",");
-      for (const row of all<SourceDetailInfo>(
-        db,
-        `SELECT id, title FROM core_sources WHERE id IN (${placeholders})`,
-        ...sourceIds,
-      )) {
-        sourceInfos.set(row.id, row.title);
-      }
-    }
+  const sourceInfos = loadNames("core_sources", sources.map((source) => source.sourceId));
+  const providerInfos = loadNames("core_providers", providers.map((provider) => provider.providerId));
 
-    const providerIds = [...new Set(providers.map((provider) => provider.providerId))];
-    if (providerIds.length > 0) {
-      const placeholders = providerIds.map(() => "?").join(",");
-      for (const row of all<{ id: string; name: string }>(
-        db,
-        `SELECT id, name FROM core_providers WHERE id IN (${placeholders})`,
-        ...providerIds,
-      )) {
-        providerInfos.set(row.id, row.name);
-      }
-    }
-  } finally {
-    db.close();
-  }
   // Overskriftsresultatet er sluttresultatet. home_score er stillingen etter
   // ordinær tid, så ekstraomgangsmålene må legges til — ellers står en cupkamp
   // som endte 2-1 på overtid oppført som 1-1.

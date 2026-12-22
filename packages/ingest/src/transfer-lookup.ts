@@ -38,7 +38,7 @@ export interface WikipediaArticle {
  * kan ingen kontrollere hva arkivet faktisk leste. Mangler nummeret, lenker vi
  * til artikkelen ved navn i stedet for å skrive `oldid=undefined`.
  */
-export function permalink(article: Pick<WikipediaArticle, "title" | "revid">): string {
+function permalink(article: Pick<WikipediaArticle, "title" | "revid">): string {
   if (article.revid === undefined) {
     return `https://en.wikipedia.org/wiki/${encodeURIComponent(article.title.replace(/ /g, "_"))}`;
   }
@@ -53,7 +53,7 @@ export function permalink(article: Pick<WikipediaArticle, "title" | "revid">): s
  * klubben en melding den ikke har skrevet. Et ugyldig eller manglende URL gir
  * nei, ikke et unntak.
  */
-export function isClubSite(url: string | undefined): boolean {
+function isClubSite(url: string | undefined): boolean {
   if (url === undefined) return false;
   let host: string;
   try {
@@ -65,7 +65,7 @@ export function isClubSite(url: string | undefined): boolean {
 }
 
 /** ID-en overgangen får i personfila. Stabil, og lesbar i en diff. */
-export function transferId(row: Pick<WikipediaTransferRow, "direction" | "club" | "kind">, season: number, taken: Set<string>): string {
+function transferId(row: Pick<WikipediaTransferRow, "direction" | "club" | "kind">, season: number, taken: Set<string>): string {
   const side = row.direction === "in" ? "inn" : "ut";
   const what = row.club ? slugify(row.club) : row.kind;
   let candidate = `${side}-${what || row.kind}-${season}`;
@@ -165,7 +165,7 @@ export function clubIndex(archive: Archive): Map<string, string> {
 }
 
 /** Personfil-ID-er slått opp på hver skrivemåte som er ført på personen. */
-export function personIndex(archive: Archive): Map<string, string> {
+function personIndex(archive: Archive): Map<string, string> {
   const index = new Map<string, string>();
   for (const person of archive.people) {
     for (const form of [person.name, ...person.names]) index.set(personKey(form), person.id);

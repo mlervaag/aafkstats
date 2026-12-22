@@ -929,7 +929,7 @@ export function loadOpponent(id: string): {
 const ABBREVIATION = /^[A-ZÆØÅ]{2,5}$|^[A-ZÆØÅ]\.\s?\S/;
 const REGISTER_NAME = /\s-\s|\(|\bMEN\b|\s\d+$/;
 
-export function standingsName(team: string, clubId: string | null, name: string | null, shortName: string | null): string {
+function standingsName(team: string, clubId: string | null, name: string | null, shortName: string | null): string {
   if (clubId === "aalesunds-fk") return "AaFK";
   if (!name) return team;
   if (!ABBREVIATION.test(team.trim()) && !REGISTER_NAME.test(team)) return team;

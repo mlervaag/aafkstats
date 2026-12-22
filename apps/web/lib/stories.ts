@@ -237,7 +237,7 @@ export type StoryBlock = z.infer<typeof blockSchema>;
 export type StoryCheck = z.infer<typeof checkSchema>;
 
 /** `content/historier/`, enten bygget kjører fra apps/web eller fra roten. */
-export function storiesDir(): string {
+function storiesDir(): string {
   const candidates = [resolve(process.cwd(), "content/historier"), resolve(process.cwd(), "apps/web/content/historier")];
   return candidates.find((dir) => existsSync(dir)) ?? candidates[0]!;
 }
@@ -529,7 +529,7 @@ export function loadSeasonXg(db: DatabaseSync): SeasonXg[] {
  * startoppstillingen, bytter og røde kort, med 90 minutter per kamp og uten tilleggstid. En innbytter
  * som kom inn i det 90. minutt, får ett minutt.
  */
-export function loadLeagueMinutes(db: DatabaseSync, personId: string, season: number, tier: number) {
+function loadLeagueMinutes(db: DatabaseSync, personId: string, season: number, tier: number) {
   const apps = db.prepare(
     `SELECT a.match_id, a.role FROM core_appearances a JOIN matches m USING (match_id)
       WHERE a.person_id = ? AND a.season = ? AND m.competition_type = 'league' AND m.competition_tier = ? AND m.status = 'played'

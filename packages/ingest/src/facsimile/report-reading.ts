@@ -91,7 +91,7 @@ const SCORERS_SCHEMA = {
 } as const;
 
 /** Svarformen modellen er bundet til. Strengt skjema, så svaret aldri må tolkes. */
-export const READING_SCHEMA = {
+const READING_SCHEMA = {
   type: "object",
   additionalProperties: false,
   required: [

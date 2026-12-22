@@ -73,7 +73,7 @@ export function newEnrichmentReport(): EnrichmentReport {
  * blir stående tom og listet i rapporten — å opprette baner hører ikke hjemme
  * i en berikelse.
  */
-export function resolveVenue(archive: Archive, name: string): string | undefined {
+function resolveVenue(archive: Archive, name: string): string | undefined {
   const key = (value: string) => value.toLowerCase().replace(/\s+stadion$/u, "").replace(/\s+/g, " ").trim();
   const wanted = key(name);
   const hits = archive.venues.filter((venue) =>
@@ -83,7 +83,7 @@ export function resolveVenue(archive: Archive, name: string): string | undefined
 }
 
 /** Navnet slik en kilde uten æ, ø og å ville skrevet det. */
-export function foldNordic(name: string): string {
+function foldNordic(name: string): string {
   return name.toLowerCase().replace(/ø/g, "oe").replace(/å/g, "aa").replace(/æ/g, "ae");
 }
 

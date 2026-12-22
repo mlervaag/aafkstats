@@ -84,7 +84,7 @@ export interface FactCoverage {
  * mål uten navn finnes i de fleste moderne sesonger; de skal ikke gi forbehold
  * på hvert eneste mål-faktum.
  */
-export const SCORER_COVERAGE = 0.9;
+const SCORER_COVERAGE = 0.9;
 
 export function factCaveat(
   id: HighlightId,
@@ -161,7 +161,7 @@ export function matchLine(match: PlayerMatch): string | null {
  * som kjent; de har ingen AaFK-scorer å mangle. Samme regel som toppscoreren på
  * sesongbildet (`lib/og/season.ts`).
  */
-export function loadScorerCoverage(): Map<number, number> {
+function loadScorerCoverage(): Map<number, number> {
   const db = open();
   try {
     const rows = all<{ season: number; goals: number; named: number }>(

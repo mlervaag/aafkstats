@@ -23,7 +23,7 @@ export const MAX_HISTORY_TOTAL_CHARS = 12_000;
  * lengdegrensene over bare rådgivende: en avsender kan sende hundre megabyte,
  * og vi har allerede lest og parset alt sammen før første kontroll kjører.
  */
-export const MAX_BODY_BYTES = 64 * 1024;
+const MAX_BODY_BYTES = 64 * 1024;
 
 /**
  * POST-rutene tar bare JSON.
