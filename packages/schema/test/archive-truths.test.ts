@@ -31,6 +31,52 @@ describe("arkivet", () => {
     expect(issues.map((issue) => `${issue.file} ${issue.path}: ${issue.message}`)).toEqual([]);
   });
 
+  /**
+   * Sluttabellen og kampene kommer fra hver sin kilde. Når arkivet har alle
+   * kampene, skal seire, uavgjorte, tap og mål bli det samme begge veier. Gjør de
+   * ikke det, er enten en kamp eller tabellen ført feil.
+   *
+   * Avvikene under er undersøkt. Et nytt avvik skal forklares her, ikke skjules.
+   */
+  const KNOWN_TABLE_GAPS: Record<string, string> = {
+    "sondmore-kreds-klasse-a 1920":
+      "Årboka fører Rollon–AaFK 1–4 i tabellen. Søndmørsposten dagen etter kampen har 0–3, og arkivet følger avisa.",
+    "forstedivisjon 1953":
+      "CFK–AaFK 10.8.1952 er ført 3–1 etter Tidens Krav. Tabellen går bare opp om den telte som seier uten mål.",
+  };
+
+  it("lar AaFKs rad i sluttabellene stemme med kampene", () => {
+    const gaps: string[] = [];
+    for (const table of archive.standings) {
+      const row = table.table.find((entry) => entry.clubId === "aalesunds-fk");
+      if (!row) continue;
+      const sum = { played: 0, wins: 0, draws: 0, losses: 0, goalsFor: 0, goalsAgainst: 0 };
+      for (const match of archive.matches) {
+        if (match.competition.id !== table.competitionId || match.competition.season !== table.season) continue;
+        if ((match.competition.stage ?? "regular_season") !== "regular_season") continue;
+        if (match.status !== "played" && match.status !== "awarded") continue;
+        const [us, them] = match.home.clubId === "aalesunds-fk" ? [match.home, match.away] : [match.away, match.home];
+        if (typeof us.score !== "number" || typeof them.score !== "number") continue;
+        sum.played += 1;
+        sum.goalsFor += us.score;
+        sum.goalsAgainst += them.score;
+        sum[us.score > them.score ? "wins" : us.score < them.score ? "losses" : "draws"] += 1;
+      }
+      const keys = Object.keys(sum) as (keyof typeof sum)[];
+      // Mangler det kamper, kan ingen sum være større enn tabellens.
+      const fits = sum.played === row.played
+        ? keys.every((key) => sum[key] === row[key])
+        : keys.every((key) => sum[key] <= row[key]);
+      const name = `${table.competitionId} ${table.season}`;
+      if (!fits && !(name in KNOWN_TABLE_GAPS)) {
+        gaps.push(`${name}: tabellen har ${keys.map((key) => row[key]).join("-")}, kampene ${keys.map((key) => sum[key]).join("-")}`);
+      }
+      // Er avviket rettet, skal forklaringen bort.
+      if (fits && name in KNOWN_TABLE_GAPS) gaps.push(`${name}: stemmer nå, fjern unntaket`);
+    }
+    expect(gaps).toEqual([]);
+  });
+
   it("har én klubb per kanonisk identitet", () => {
     const byIdentity = new Map<string, string[]>();
     for (const club of archive.clubs) {

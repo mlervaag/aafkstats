@@ -309,9 +309,9 @@ export function loadCoach(matchId: string): MatchCoach | undefined {
   }
 }
 
-const NAME_COLUMN = { core_sources: "title", core_providers: "name" } as const;
+const NAME_COLUMN = { core_sources: "title", core_providers: "name", core_clubs: "name" } as const;
 
-/** Navnet på hver kilde eller leverandør kampen viser til, slått opp i ett kall. */
+/** Navnet på hver kilde, leverandør eller klubb kampen viser til, slått opp i ett kall. */
 export function loadNames(table: keyof typeof NAME_COLUMN, ids: string[]): Map<string, string> {
   const unique = [...new Set(ids)];
   if (unique.length === 0) return new Map();

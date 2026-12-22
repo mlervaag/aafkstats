@@ -27,7 +27,7 @@ export default function AboutPage() {
             <p>
               Kamper og sesonger, motstandere, personer, organisasjon, hjemmebaner og
               historiske kilder. Dekningen varierer: noen år har komplette seriesesonger,
-              andre bare enkeltkamper eller kildedokumenterte resultater.
+              andre bare enkeltkamper eller løse resultater fra gamle kilder.
             </p>
           </section>
           <section>

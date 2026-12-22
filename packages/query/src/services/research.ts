@@ -1,4 +1,5 @@
 import { all, one, open } from "@aafkstats/db";
+import { publicSourceNote } from "../source-note.js";
 import type { NbCommunityResearchTask, NewspaperVerification, VerificationCategory, VerificationStatus } from "@aafkstats/schema";
 
 export interface VerificationEvidenceSource {
@@ -49,9 +50,13 @@ function targetHref(type: CaseRow["target_type"], id: string): string {
 
 function hydrate(row: CaseRow, sourceRows: Map<string, { title: string; href: string | null }>, providerRows: Map<string, { title: string; href: string | null }>): VerificationCaseView {
   const refs = parseJson<SourceRef[]>(row.sources, []);
+  const titles = new Map([...sourceRows].map(([id, source]) => [id, source.title]));
+  const plain = (text: string) => publicSourceNote(text, titles);
+  const task = parseJson<NbCommunityResearchTask | null>(row.research_task, null);
+  const resolution = parseJson<VerificationCaseView["resolution"]>(row.resolution, null);
   return {
-    id: row.id, status: row.status, category: row.category, claim: row.claim,
-    question: row.question, context: row.context, whyItMatters: row.why_it_matters,
+    id: row.id, status: row.status, category: row.category, claim: plain(row.claim),
+    question: row.question, context: plain(row.context), whyItMatters: row.why_it_matters,
     yesMeaning: row.yes_meaning, noMeaning: row.no_meaning,
     inconclusiveMeaning: row.inconclusive_meaning ?? "Dokumentasjonen er ikke tydelig nok til å bestemme svaret.",
     instructions: parseJson<string[]>(row.instructions, []),
@@ -60,14 +65,14 @@ function hydrate(row: CaseRow, sourceRows: Map<string, { title: string; href: st
       const kind = ref.sourceId ? "source" : "provider";
       const id = ref.sourceId ?? ref.providerId ?? `ukjent-${index}`;
       const entry = kind === "source" ? sourceRows.get(id) : providerRows.get(id);
-      return { key: `${kind}:${id}:${ref.page ?? ""}:${index}`, kind, id, title: entry?.title ?? id, page: ref.page ?? null, role: ref.role, note: ref.note ?? null, href: entry?.href ?? null };
+      return { key: `${kind}:${id}:${ref.page ?? ""}:${index}`, kind, id, title: entry?.title ?? id, page: ref.page ?? null, role: ref.role, note: ref.note ? plain(ref.note) : null, href: entry?.href ?? null };
     }),
     searchHint: row.search_hint,
     newspaper: parseJson<NewspaperVerification | null>(row.newspaper, null),
-    researchTask: parseJson<NbCommunityResearchTask | null>(row.research_task, null),
+    researchTask: task && { ...task, observedEvent: { ...task.observedEvent, description: plain(task.observedEvent.description) } },
     estimatedMinutes: row.estimated_minutes, priority: row.priority, revision: row.revision,
     publishedAt: row.published_at,
-    resolution: parseJson<VerificationCaseView["resolution"]>(row.resolution, null), href: row.url,
+    resolution: resolution && { ...resolution, reason: plain(resolution.reason) }, href: row.url,
   };
 }
 

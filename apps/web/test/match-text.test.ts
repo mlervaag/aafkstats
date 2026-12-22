@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { confidenceNote, conflictFieldName, conflictSummary, countSources } from "../lib/match-text.js";
+import { confidenceNote, conflictFieldName, conflictSummary, conflictValue, countSources } from "../lib/match-text.js";
 
 describe("kildesetningen på kampsiden", () => {
   it("sier ikke «én kilde» når lista over har flere", () => {
@@ -42,5 +42,22 @@ describe("uenigheter mellom kildene", () => {
       { field: "extraTime.home", resolved: true },
       { field: "extraTime.away", resolved: true },
     ])).toBe("Kildene var uenige om resultatet og ekstraomgangene");
+  });
+});
+
+describe("verdiene i en uenighet", () => {
+  const clubs = new Map([["valder", "Valder"]]);
+
+  it("skriver klubber, hendelser, status og datoer med ord", () => {
+    expect(conflictValue("home.clubId", "valder", clubs)).toBe("Valder");
+    expect(conflictValue("events[2].type", "penalty_goal", clubs)).toBe("Straffemål");
+    expect(conflictValue("status", "abandoned", clubs)).toBe("avbrutt");
+    expect(conflictValue("date", "1920-06-13", clubs)).toBe("13. juni 1920");
+  });
+
+  it("lar tall og navn stå, også når verdien mangler", () => {
+    expect(conflictValue("attendance", 0, clubs)).toBe("0");
+    expect(conflictValue("referee", "Per Kvendset", clubs)).toBe("Per Kvendset");
+    expect(conflictValue("home.score", null, clubs)).toBe("ingen verdi");
   });
 });

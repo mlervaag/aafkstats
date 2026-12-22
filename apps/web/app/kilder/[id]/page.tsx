@@ -52,7 +52,7 @@ export async function generateMetadata({ params }: { params: Promise<{ id: strin
     source.title,
     sourceDescription({
       title: source.title,
-      description: source.description,
+      description: source.description ? publicSourceNote(source.description) : source.description,
       year: source.year,
       publisher: source.publisher,
       issues: children.length,
@@ -126,7 +126,7 @@ export default async function SourceDetailPage({ params }: { params: Promise<{ i
 
         <div>
           {source.description && (
-            <p className={`lead ${styles.lead}`}>{source.description}</p>
+            <p className={`lead ${styles.lead}`}>{publicSourceNote(source.description)}</p>
           )}
 
           <div className={styles.facts}>
@@ -264,7 +264,7 @@ export default async function SourceDetailPage({ params }: { params: Promise<{ i
 
       {resultUsages.length > 0 && (
         <section className={styles.section}>
-          <h2>Kildedokumenterte resultater ({resultUsages.reduce((sum, row) => sum + row.results, 0)})</h2>
+          <h2>Resultater fra kilden ({resultUsages.reduce((sum, row) => sum + row.results, 0)})</h2>
           <p className="prose muted">Resultatlistene mangler full kampdato og hjemme/borte, og holdes derfor adskilt fra den offisielle kampstatistikken.</p>
           <div className={styles.cardGrid}>
             {resultUsages.map((row) => (

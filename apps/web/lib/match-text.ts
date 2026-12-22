@@ -1,3 +1,5 @@
+import { formatDate } from "./date";
+
 /**
  * Setningene kampsiden skriver om sine egne kilder.
  *
@@ -86,4 +88,44 @@ export function confidenceNote(confidence: string, played: boolean, sourceCount:
   return sourceCount === 1
     ? "Opplysningene er hentet fra én kilde, og er ikke kontrollert mot flere."
     : "Arkivet har ikke registrert hvor opplysningene kommer fra.";
+}
+
+/** Hendelsene i kampen, slik de står på siden. */
+export const eventNames: Record<string, string> = {
+  goal: "Mål",
+  own_goal: "Selvmål",
+  penalty_goal: "Straffemål",
+  missed_penalty: "Straffebom",
+  yellow_card: "Gult kort",
+  second_yellow_card: "Andre gule",
+  red_card: "Rødt kort",
+  substitution: "Bytte",
+  var_decision: "VAR",
+};
+
+/** Hvordan kampen gikk, når det er det kildene er uenige om. */
+const STATUS_NAMES: Record<string, string> = {
+  played: "spilt",
+  awarded: "avgjort uten spill",
+  abandoned: "avbrutt",
+  cancelled: "avlyst",
+  postponed: "utsatt",
+  scheduled: "ikke spilt",
+};
+
+/**
+ * Verdien en kilde oppgir, i leserens ord.
+ *
+ * De fleste er tall og navn og står som de er. Klubber, hendelser, datoer og
+ * kampstatus ligger som koder i arkivet, og sto slik på siden: «valder»,
+ * «penalty_goal».
+ */
+export function conflictValue(field: string, value: string | number | null, clubs: ReadonlyMap<string, string>): string {
+  if (value === null) return "ingen verdi";
+  const text = String(value);
+  if (field.endsWith(".clubId")) return clubs.get(text) ?? text;
+  if (field.endsWith(".type")) return eventNames[text] ?? text;
+  if (field === "status") return STATUS_NAMES[text] ?? text;
+  if (field === "date" && /^\d{4}-\d{2}-\d{2}$/.test(text)) return formatDate(text);
+  return text;
 }

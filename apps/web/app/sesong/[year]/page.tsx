@@ -1,3 +1,4 @@
+import { publicSourceNote } from "@/lib/source-note";
 import Link from "next/link";
 import { trackOnward } from "@/lib/analytics-attrs";
 import type { Metadata } from "next";
@@ -67,7 +68,7 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   // adresse og en beskrivelse med «0 resultater».
   if (!data) return { title: "Fant ikke siden" };
   const lead = data.summaries[0];
-  if (!lead) return pageMetadata(`Sesongen ${year}`, `${data.sourceResults.length} kildedokumenterte AaFK-resultater fra ${year}.`, `/sesong/${year}`);
+  if (!lead) return pageMetadata(`Sesongen ${year}`, `${data.sourceResults.length} AaFK-resultater fra ${year} i historiske kilder.`, `/sesong/${year}`);
   return pageMetadata(
     seasonTitle({ ...lead, year: lead.season }),
     seasonDescription({ ...lead, year: lead.season }),
@@ -207,7 +208,7 @@ export default async function SeasonPage({ params }: Props) {
         ))}
         {summaries.filter((summary) => summary.note).map((summary) => (
           <div className="notice prose" style={{ marginTop: "1rem" }} key={`note-${summary.competitionId}`}>
-            <strong>Forbehold{summaries.length > 1 ? ` om ${summary.competition}` : ""}:</strong> {summary.note}
+            <strong>Forbehold{summaries.length > 1 ? ` om ${summary.competition}` : ""}:</strong> {publicSourceNote(summary.note!)}
           </div>
         ))}
       </section>
@@ -751,7 +752,7 @@ function DeclaredSquads({ squads, titles }: { squads: DeclaredSquad[]; titles: M
                 ))}
               </p>
             ))}
-            {squad.note ? <p className="small muted">{squad.note}</p> : null}
+            {squad.note ? <p className="small muted">{publicSourceNote(squad.note)}</p> : null}
             <SourceChips refs={squad.sources} titles={titles} />
           </div>
         );
