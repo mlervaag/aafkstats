@@ -57,10 +57,9 @@ const SOURCE_ID = /(?<![\w/.-])[a-z0-9æøå]+(?:-[a-z0-9æøå]+)+(?![\w-])/g;
 export function publicSourceNote(note: string, titles?: ReadonlyMap<string, string>): string {
   const known = PUBLIC_NOTES[note.trim()];
   if (known) return known;
-  let text = note
-    // Registreringen la til hvorfor et navn ikke er koblet til en klubb, med
-    // id-er fra datamodellen. Det er et arbeidsnotat, ikke noe om kampen.
-    .replace(/\s*Ikke koblet til klubb:.*$/s, "")
+  // Registreringen la til hvorfor et navn ikke er koblet til en klubb, med
+  // id-er fra datamodellen. Det er et arbeidsnotat, ikke noe om kampen.
+  let text = note.split("Ikke koblet til klubb:", 1)[0]!.trimEnd()
     // Notatet ble da sitert i fnutter, som blir stående alene uten forklaringen.
     .replace(/^'(.*)'$/s, "$1")
     // «skann 44» er nummeret på bildet i Nasjonalbibliotekets skanning av

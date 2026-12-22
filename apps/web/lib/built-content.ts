@@ -27,13 +27,35 @@ const LEAKS: RegExp[] = [
  */
 export const DEVELOPER_PAGES = new Set(["/data", "/utviklere", "/api-docs"]);
 
+/** Elementer der innholdet ikke er løpende tekst. */
+const NOT_PROSE = new Set(["script", "style", "template", "code", "pre"]);
+
 /** Teksten leseren ser, uten kode, kommentarer og nettadresser. */
 export function visibleTextOf(html: string): string {
-  return html
-    .replace(/<(script|style|template|code|pre)\b[\s\S]*?<\/\1>/g, " ")
-    // React deler tekst med tomme kommentarer. De skal ikke dele ord.
-    .replace(/<!--[\s\S]*?-->/g, "")
-    .replace(/<[^>]+>/g, " ")
+  let text = "";
+  let at = 0;
+  while (at < html.length) {
+    const open = html.indexOf("<", at);
+    if (open < 0) {
+      text += html.slice(at);
+      break;
+    }
+    text += html.slice(at, open);
+    if (html.startsWith("<!--", open)) {
+      // React deler tekst med tomme kommentarer. De skal ikke dele ord.
+      const end = html.indexOf("-->", open);
+      if (end < 0) break;
+      at = end + 3;
+      continue;
+    }
+    const close = html.indexOf(">", open);
+    if (close < 0) break;
+    text += " ";
+    const name = /^<([a-z]+)/i.exec(html.slice(open, open + 12))?.[1]?.toLowerCase() ?? "";
+    const end = NOT_PROSE.has(name) ? html.indexOf(`</${name}>`, close) : -1;
+    at = end < 0 ? close + 1 : end + name.length + 3;
+  }
+  return text
     .replace(/&(?:nbsp|#160|#xa0);/gi, " ")
     .replace(/&(?:quot|#x27|#39);/gi, "'")
     .replace(/&amp;/g, "&")
