@@ -38,7 +38,7 @@ export const OG = {
 };
 
 export const SERIF = "Serif";
-export const SANS = "Sans";
+const SANS = "Sans";
 
 /**
  * Tegner et bilde med arkivets skrifter.

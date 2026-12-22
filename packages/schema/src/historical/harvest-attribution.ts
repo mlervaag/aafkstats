@@ -202,7 +202,7 @@ function targetKey(entity: string, id: string, path?: string): string {
  * Et target uten `path` dekker hele entiteten, inkludert underelementer — et
  * funn som oppretter en person står også inne for personens rolle.
  */
-export function buildFindingCoverage(findings: HarvestFinding[]): {
+function buildFindingCoverage(findings: HarvestFinding[]): {
   exact: Set<string>;
   whole: Set<string>;
   containers: Set<string>;

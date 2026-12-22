@@ -67,7 +67,7 @@ export async function discoverRange(options: DiscoveryOptions): Promise<Discover
   return found;
 }
 
-export async function discoverYear(year: number, options: DiscoveryOptions): Promise<DiscoveredPage[]> {
+async function discoverYear(year: number, options: DiscoveryOptions): Promise<DiscoveredPage[]> {
   let index: string;
   try {
     index = await fetchText(`${BASE}/${year}/index.html`, { refresh: options.refresh });

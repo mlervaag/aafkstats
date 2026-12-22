@@ -41,9 +41,6 @@ export interface TeamPairScoreBinding {
   nonSenior: boolean;
 }
 
-/** Tegnene OCR bruker mellom måltallene. */
-const SEPARATORS = "-–—−:";
-
 /**
  * Et resultat er to korte tallgrupper med skilletegn imellom. Gruppene får
  * inneholde de bokstavene OCR forveksler med siffer, men ikke bare bokstaver —
@@ -64,11 +61,6 @@ export function parseScores(text: string): ParsedScore[] {
   }
 
   return scores;
-}
-
-/** Sant hvis resultatet står i teksten, i den rekkefølgen. */
-export function containsScore(text: string, score: readonly [number, number]): boolean {
-  return parseScores(text).some((parsed) => parsed.home === score[0] && parsed.away === score[1]);
 }
 
 /**
@@ -223,7 +215,7 @@ export function isRetrospectiveTeamPairContext(context: string, opponentNames: s
   });
 }
 
-export function isNonSeniorTeamPairContext(context: string): boolean {
+function isNonSeniorTeamPairContext(context: string): boolean {
   return NON_SENIOR.test(context);
 }
 
@@ -311,4 +303,4 @@ function digitsFrom(group: string): number | undefined {
   return Number.isInteger(value) && value <= 30 ? value : undefined;
 }
 
-export { SEPARATORS };
+;

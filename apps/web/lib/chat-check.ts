@@ -99,7 +99,7 @@ export const CHECK_QUESTIONS: readonly CheckQuestion[] = [
  * Holdes til hele ord, så «kandidat» ikke stanser «kandidatur» og «rad» ikke stanser
  * «på rad». `rad` er derfor ikke med i det hele tatt.
  */
-export const INTERNAL_WORDS =
+const INTERNAL_WORDS =
   /\b(?:kanonisk\w*|kildedokumentert\w*|source_claim|canonical_match|probable|confirmed|disputed|has_conflicts|competition_type|maskinelt løst\w*|resolved_\w+)\b/iu;
 
 /** Lenker og skrivemåter skal ikke avgjøre om svaret er riktig. */

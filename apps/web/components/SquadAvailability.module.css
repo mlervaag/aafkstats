@@ -62,8 +62,6 @@
 @media (prefers-color-scheme: dark) {
   .legend, .grid { --sub-mix: 62%; --bench-mix: 22%; }
 }
-:global(:root[data-theme="light"]) .legend, :global(:root[data-theme="light"]) .grid { --sub-mix: 38%; --bench-mix: 30%; }
-:global(:root[data-theme="dark"]) .legend, :global(:root[data-theme="dark"]) .grid { --sub-mix: 62%; --bench-mix: 22%; }
 
 .start { background: var(--accent-2); }
 .sub { background: color-mix(in srgb, var(--accent-2) var(--sub-mix), var(--surface)); }

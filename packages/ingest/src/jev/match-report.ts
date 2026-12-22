@@ -30,9 +30,9 @@ import { normalizeName } from "../adapters/nb-newspaper-blocks.js";
 import type { JevQuestion } from "./newspaper-pilot.js";
 
 /** Over dette leses et Noul som ja. */
-export const YES = 0.7;
+const YES = 0.7;
 /** Under dette leses et Noul som nei. Mellom de to er spørsmålet ikke avgjort. */
-export const NO = 0.3;
+const NO = 0.3;
 
 export type Verdict = "yes" | "no" | "unsettled";
 

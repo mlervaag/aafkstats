@@ -87,11 +87,11 @@ export function createIssueCache(): IssueCache {
   return new Map();
 }
 
-export function cacheKey(query: SourceResultQuery, newspaper: string, options: DiscoveryOptions): string {
+function cacheKey(query: SourceResultQuery, newspaper: string, options: DiscoveryOptions): string {
   return [newspaper, query.year, query.opponent.toLocaleLowerCase("nb"), options.from ?? "", options.to ?? ""].join("|");
 }
 
-export async function discoverNewspaperIssues(
+async function discoverNewspaperIssues(
   query: SourceResultQuery,
   options: DiscoveryOptions = {},
 ): Promise<DiscoveredIssue[]> {
@@ -383,7 +383,7 @@ export async function discoverForGroup(
 /** Utgaver per måned som får OCR-oppslag i første pass. */
 const PER_MONTH = 2;
 
-export function spreadOverMonths(
+function spreadOverMonths(
   candidates: Array<{ issue: DiscoveredIssue; evidence: NewspaperEvidence }>,
   hypothesisCount: number,
   perHypothesis: number,

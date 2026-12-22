@@ -17,9 +17,9 @@ export interface OpponentCard {
 }
 
 /** Flere ruter enn dette blir for små til å lese i en feed. */
-export const MAX_STRIP = 60;
+const MAX_STRIP = 60;
 
-export function opponentCard(summary: OpponentSummary, matches: ArchiveMatch[]): OpponentCard {
+function opponentCard(summary: OpponentSummary, matches: ArchiveMatch[]): OpponentCard {
   // Nyeste først fra databasen; stripa leses fra venstre, eldst først.
   const chronological = [...matches].sort((a, b) => a.date.localeCompare(b.date));
   const decided = chronological.filter((m) => m.result !== null);

@@ -76,14 +76,3 @@ export function parseNote(note: string | undefined): NoteHints {
 
   return hints;
 }
-
-/**
- * Kampen ble spilt borte, sett fra AaFK, ut fra hvordan avisa skriver den.
- *
- * Avisa fører alltid hjemmelaget først: «Raufoss—ÅFK» er bortekamp, «ÅFK-HØDD»
- * er hjemmekamp. Rekkefølgen er derfor et selvstendig belegg — og et sted den
- * retrospektive lista kan tas i å ta feil.
- */
-export function homeAwayFromOrder(firstTeamIsAafk: boolean): HomeAwayHint {
-  return firstTeamIsAafk ? "home" : "away";
-}

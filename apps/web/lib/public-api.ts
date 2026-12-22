@@ -40,7 +40,7 @@ function publicValue(value: unknown, key = ""): unknown {
   return value;
 }
 
-export function apiMeta(extra: Record<string, unknown> = {}) {
+function apiMeta(extra: Record<string, unknown> = {}) {
   return { apiVersion: API_VERSION, datasetVersion: DATASET_VERSION, ...extra };
 }
 

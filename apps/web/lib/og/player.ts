@@ -182,7 +182,7 @@ export function loadLineupCoverage(): Map<number, number> {
  * og `played` i `lib/player-career.ts`), og målene telles som i `totals`. Bildet
  * og siden kan da ikke vise hvert sitt tall.
  */
-export function loadPlayerSeasons(who: PlayerIdentity): PlayerCardInput["seasons"] {
+function loadPlayerSeasons(who: PlayerIdentity): PlayerCardInput["seasons"] {
   const bySeason = new Map<number, { season: number; played: number; goals: number }>();
   for (const match of getPlayerMatches(who)) {
     const row = bySeason.get(match.season) ?? { season: match.season, played: 0, goals: 0 };

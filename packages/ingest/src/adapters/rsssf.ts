@@ -69,9 +69,6 @@ export const AAFK_SOURCE_NAME = "Aalesund";
  */
 export type RsssfDivision = string;
 
-/** De vanlige, for hjelpetekst og validering i CLI-en. */
-export const COMMON_DIVISIONS = ["Premier", "First", "Cup"] as const;
-
 export interface RsssfFetchOptions {
   season: number;
   division: RsssfDivision;

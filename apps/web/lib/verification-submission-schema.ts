@@ -1,7 +1,7 @@
 import { nbCommunityResearchSubmission } from "@aafkstats/schema";
 import { z } from "zod4";
 
-export const verificationEvidenceSchema = z.discriminatedUnion("kind", [
+const verificationEvidenceSchema = z.discriminatedUnion("kind", [
   z.object({
     kind: z.literal("listed_source"),
     sourceKey: z.string().min(1).max(240),

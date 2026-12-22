@@ -178,7 +178,7 @@ function countMentions(text: string, forms: string[]): number {
 }
 
 /** Aalesunds FK slik avisa skriver det: «Aalesund», «Ålesunds», «Aa. f.k.», «Å. F. K.». */
-export function mentionsAafk(text: string): boolean {
+function mentionsAafk(text: string): boolean {
   return /(^| )(ålesunds?|å ?f ?k|a ?f ?k)( |$)/.test(normalizeName(text));
 }
 

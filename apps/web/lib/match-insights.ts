@@ -17,14 +17,14 @@ export interface InsightRows {
 }
 
 /** Tabellsetningen venter til tredje seriekamp: «0 poeng etter 1 kamp» sier ingenting. */
-export const TABLE_FROM_ROUND = 3;
+const TABLE_FROM_ROUND = 3;
 
 function personPart(player: InsightPlayer): Part {
   return player.id ? { text: player.name, href: `/personer/${player.id}` } : { text: player.name };
 }
 
 /** «A», «A og B», «A, B og C», som lenker. */
-export function namesParts(players: InsightPlayer[]): Part[] {
+function namesParts(players: InsightPlayer[]): Part[] {
   const parts: Part[] = [];
   players.forEach((player, i) => {
     if (i > 0) parts.push({ text: i === players.length - 1 ? " og " : ", " });

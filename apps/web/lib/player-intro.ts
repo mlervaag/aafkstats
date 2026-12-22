@@ -31,7 +31,7 @@ const POSITION_WORDS: Record<string, string> = {
 };
 
 /** Rangeringer over denne plassen nevnes ikke. */
-export const RANK_LIMIT = 50;
+const RANK_LIMIT = 50;
 
 /** «3.-plass for kamper», «delt 7.-plass for mål», «flest mål av alle». */
 export function placeText(rank: PlayerRank, what: "kamper" | "mål"): string {

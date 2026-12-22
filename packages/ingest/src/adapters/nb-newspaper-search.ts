@@ -107,7 +107,7 @@ export function newspaperSearchQueries(opponent: string, opponentAliases: string
  * «vi spurte om feil avis». Derfor finnes `newspaperTitleCandidates`, og derfor
  * prøver oppslaget det andre navnet når det første ikke gir en eneste utgave.
  */
-export const NEWSPAPER_TITLES = [
+const NEWSPAPER_TITLES = [
   { title: "Søndmørsposten", from: 1914, to: 1926 },
   { title: DEFAULT_NEWSPAPER, from: 1927, to: null },
 ] as const;

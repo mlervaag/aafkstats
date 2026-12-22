@@ -23,7 +23,7 @@ import type { Archive } from "@aafkstats/schema/load";
 import { AAFK_CLUB_ID, flattenSourceResults } from "@aafkstats/schema";
 import type { Club, Match } from "@aafkstats/schema";
 
-export const NB_NEWSPAPER_BATCH_ADAPTER = "canonical-newspaper-enrichment@2";
+const NB_NEWSPAPER_BATCH_ADAPTER = "canonical-newspaper-enrichment@2";
 
 /**
  * Avisdekning for én kamp av gangen, over en liste arkivet selv definerer.

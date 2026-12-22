@@ -37,7 +37,7 @@ import { personIndex } from "./person-index.js";
  */
 
 /** Hvor mange sesonger unna det fulle navnet må være nevnt. */
-export const NEARBY = 3;
+const NEARBY = 3;
 
 export interface SurnameLink {
   matchId: string;

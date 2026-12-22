@@ -158,8 +158,3 @@ interface PersonSummaryLike {
   last_role_year: string | null;
   role_categories: string[];
 }
-
-/** Antall utledede spillere, uten å laste hele lista. */
-export function countDerivedPlayers(): number {
-  return getDerivedPlayers().length;
-}

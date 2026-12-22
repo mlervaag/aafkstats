@@ -58,7 +58,7 @@ export interface SourceResultQuery extends NewspaperQuery {
  * overtar senere. Alle tas med — de koster ingenting i et navnetreff. Bare
  * «AFK» alene er utelatt: den formen dukker opp i altfor mye annet.
  */
-export const AAFK_NEWSPAPER_ALIASES = [
+const AAFK_NEWSPAPER_ALIASES = [
   "Aalesund",
   "Aalesunds",
   "ÅFK",
@@ -79,7 +79,7 @@ export interface SelectOptions {
   sourceId?: string;
 }
 
-export function sourceResultQueries(archive: Archive, options: SelectOptions): SourceResultQuery[] {
+function sourceResultQueries(archive: Archive, options: SelectOptions): SourceResultQuery[] {
   const clubs = new Map(archive.clubs.map((club) => [club.id, club]));
   const aafkAliases = [...new Set([...clubNames(clubs.get(AAFK_CLUB_ID)), ...AAFK_NEWSPAPER_ALIASES])];
   const queries: SourceResultQuery[] = [];
@@ -178,7 +178,7 @@ export function withSiblings(archive: Archive, options: SelectOptions): Map<stri
  * fordelingen, ikke tre. Da vet discovery dessuten før søket at kildene selv er
  * uenige, og avisa kan bli den som avgjør.
  */
-export function hypothesisId(query: SourceResultQuery): string {
+function hypothesisId(query: SourceResultQuery): string {
   return query.resultGroupId ?? `${query.ref.sourceId}#${query.ref.season}-${query.ref.no}`;
 }
 

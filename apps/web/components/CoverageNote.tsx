@@ -1,5 +1,5 @@
 import { open } from "@aafkstats/db";
-import { coverageFacts, readCoverage } from "@aafkstats/query/coverage";
+import { readCoverage } from "@aafkstats/query/coverage";
 import type { DatasetCoverage } from "@aafkstats/query/coverage";
 import { TYPE_WORDS } from "@/components/Coverage";
 import { loadCoverage } from "@/lib/archive";
@@ -17,7 +17,7 @@ const n = (value: number) => value.toLocaleString("nb-NO");
  * innhøsting. Her finnes de ett sted, og de kan ikke bli utdaterte uten at
  * dataene faktisk endrer seg.
  */
-export function coverageSentence(c: ArchiveCoverage): string {
+function coverageSentence(c: ArchiveCoverage): string {
   const span =
     c.firstSeason && c.lastSeason
       ? c.firstSeason === c.lastSeason
@@ -126,31 +126,6 @@ export function CoverageNote({ heading = true }: { heading?: boolean }) {
 }
 
 /**
- * Dekningspåstandene modellen får, vist for mennesker.
- *
- * Nøyaktig de samme setningene, fra nøyaktig den samme funksjonen. Det er hele
- * poenget: den som lurer på hva spørrefunksjonen tror om arkivet, kan lese det
- * her og se at det stemmer med tallene lenger oppe på siden.
- */
-export function PromptCoverage() {
-  const db = open();
-  let facts: string[];
-  try {
-    facts = coverageFacts(readCoverage(db));
-  } finally {
-    db.close();
-  }
-
-  return (
-    <ul className="prose" style={{ paddingLeft: "1.1rem" }}>
-      {facts.map((fact) => (
-        <li key={fact}>{fact}</li>
-      ))}
-    </ul>
-  );
-}
-
-/**
  * De viktigste dekningsmålene for en leser som vil forstå datasettet.
  *
  * Systemprompten trenger alle de tekniske dekningsfaktaene. På datasiden er
@@ -202,33 +177,5 @@ export function DatasetHighlights() {
         ikke finnes, bare at ingen kilde vi har, oppgir den.
       </p>
     </>
-  );
-}
-
-/**
- * Forskjellen på et representert år og en komplett sesong.
- *
- * «87 sesonger» betyr her 87 år med minst én registrert kamp, og en
- * leser som ser tallet på forsiden har ingen grunn til å lese det slik. Setningen
- * her sier begge tallene ved siden av hverandre, regnet ut av arkivet selv.
- */
-export function SeasonDepth() {
-  const db = open();
-  let c: DatasetCoverage;
-  try {
-    c = readCoverage(db);
-  } finally {
-    db.close();
-  }
-
-  return (
-    <p className="prose">
-      {c.years} år har minst én registrert kamp. Det betyr ikke at alle disse sesongene er
-      komplette. Av de {c.finishedLeagueSeasons} avsluttede serieårene arkivet har, er{" "}
-      {c.completeLeagueSeasons} merket som komplette, altså med alle runder fra den første
-      til den siste uten hull. Resten har kamper, men ikke hele rekka. En sesong som fortsatt
-      pågår, holdes utenfor, siden den ikke kan være komplett ennå. Cupen kan ikke måles på
-      samme måte, for der slutter sesongen når laget ryker ut.
-    </p>
   );
 }

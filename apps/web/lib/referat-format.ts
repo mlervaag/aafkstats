@@ -15,12 +15,12 @@ import { parseArchiveYaml } from "@aafkstats/schema/yaml";
  */
 
 /** Hvor langt en avskrift har kommet. Bare `publisert` kommer med i bygget. */
-export const REFERAT_STATUSES = ["utkast", "lest_mot_faksimile", "publisert", "trukket"] as const;
+const REFERAT_STATUSES = ["utkast", "lest_mot_faksimile", "publisert", "trukket"] as const;
 
 /** Hvor mye av teksten tillatelsen åpner for. */
-export const REFERAT_DISPLAYS = ["fulltekst", "utdrag", "henvisning"] as const;
+const REFERAT_DISPLAYS = ["fulltekst", "utdrag", "henvisning"] as const;
 
-export const REFERAT_KINDS = ["referat", "forhand", "intervju", "kommentar", "notis"] as const;
+const REFERAT_KINDS = ["referat", "forhand", "intervju", "kommentar", "notis"] as const;
 
 const isoDate = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 const person = z.object({ by: z.string().min(1), date: isoDate, method: z.string().optional() });
@@ -29,7 +29,7 @@ const person = z.object({ by: z.string().min(1), date: isoDate, method: z.string
  * Vær og bane slik referatet beskriver dem, med faste ord så de kan telles og
  * sammenlignes. Ikke målinger: værlagene fra MET og ERA5 er egne kilder.
  */
-export const REFERAT_CONDITIONS = {
+const REFERAT_CONDITIONS = {
   overall: ["godt", "brukbart", "dårlig"],
   sky: ["sol", "skyet"],
   precipitation: ["ingen", "byger", "regn", "kraftig_regn", "sludd", "snø"],
@@ -68,7 +68,7 @@ const extraction = z
   })
   .strict();
 
-export const referatFrontmatter = z.object({
+const referatFrontmatter = z.object({
   id: z.string().regex(/^[a-z0-9]+(?:-[a-z0-9]+)*$/),
   publisher: z.string().min(1),
   date: isoDate,

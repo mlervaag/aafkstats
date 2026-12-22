@@ -239,7 +239,7 @@ export function technicalCoverageReport(analyses: AnnualReportTechnicalAnalysis[
   ].join("\n");
 }
 
-export function signalNames(signals: AnnualReportSignals): AnnualReportSignalName[] {
+function signalNames(signals: AnnualReportSignals): AnnualReportSignalName[] {
   return (Object.keys(signals) as AnnualReportSignalName[]).filter((name) => signals[name]);
 }
 

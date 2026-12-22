@@ -181,7 +181,7 @@ export async function fetchSquadAt(
  * Avgrensningen er nødvendig fordi radleseren ellers plukker opp rader fra alle
  * tabeller på sida.
  */
-export function sectionNamed(wikitext: string, heading: string): string | undefined {
+function sectionNamed(wikitext: string, heading: string): string | undefined {
   const start = new RegExp(`^==\\s*${heading}\\s*==\\s*$`, "im").exec(wikitext);
   if (!start) return undefined;
   const rest = wikitext.slice(start.index + start[0].length);
@@ -214,7 +214,7 @@ export interface WikipediaCoachSpell {
  *
  * Merknadskolonnen leses ikke. Den er prosa, og prosa på Wikipedia er CC BY-SA.
  */
-export function parseCoachTable(wikitext: string): WikipediaCoachSpell[] {
+function parseCoachTable(wikitext: string): WikipediaCoachSpell[] {
   const spells: WikipediaCoachSpell[] = [];
 
   for (const row of wikitext.split("|-").slice(1)) {
