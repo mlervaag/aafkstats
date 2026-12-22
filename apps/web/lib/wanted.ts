@@ -35,6 +35,8 @@ export interface WantedAsk {
   /** Til sortering: kampdatoen, eller sesongen som årstall. */
   sortKey: string;
   year: number;
+  /** Sesongen spørsmålet hører til. Før 1962 gikk den fra høst til vår. */
+  season: number;
 }
 
 /**
@@ -100,6 +102,7 @@ function coachAsks(): WantedAsk[] {
       formTitle: `Sesongen ${label}`,
       sortKey: String(season),
       year: season,
+      season,
     };
   });
 }
@@ -173,6 +176,7 @@ function scorerAsks(): { asks: WantedAsk[]; withoutScorers: MatchWithoutScorers[
         formTitle: `${row.home_name} mot ${row.away_name} ${formatDateShort(row.match_date)}`,
         sortKey: row.match_date,
         year: Number(row.match_date.slice(0, 4)),
+        season: row.season,
       });
     }
   }
@@ -194,6 +198,28 @@ export function loadWanted(): WantedOverview {
     withoutScorers: scorers.withoutScorers.sort((a, b) => b.date.localeCompare(a.date)),
   };
   return cached;
+}
+
+/** Eldre enn dette husker få noe selv. Spørsmålene står på Etterlyst, men velges ikke for forsida. */
+const REMEMBERED_FROM = 1960;
+
+/**
+ * Dagens spørsmål: ett, og et nytt hver dag.
+ *
+ * Følger datoen og ikke tilfeldigheten, så siden er den samme for alle hele
+ * dagen, og mellomlagringen kan stå. 7 er bare et steg som hopper forbi de
+ * andre målene i samme kamp.
+ */
+export function askOfTheDay(asks: WantedAsk[], isoDate: string): WantedAsk | undefined {
+  const pool = asks.filter((ask) => ask.year >= REMEMBERED_FROM);
+  if (pool.length === 0) return asks[0];
+  const day = Math.floor(Date.parse(`${isoDate}T00:00:00Z`) / 86_400_000);
+  return pool[(day * 7) % pool.length];
+}
+
+/** Et spørsmål fra denne sesongen, til hjelpeseksjonen på sesongsida. */
+export function askForSeason(season: number): WantedAsk | undefined {
+  return loadWanted().asks.find((ask) => ask.season === season);
 }
 
 export function loadWantedAsk(id: string): WantedAsk | undefined {

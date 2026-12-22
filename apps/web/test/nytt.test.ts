@@ -3,7 +3,7 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import { nowInOslo } from "../lib/date.js";
-import { INTERNAL_TERMS, groupByMonth, loadNews, sortNews, type NewsEntry } from "../lib/nytt.js";
+import { INTERNAL_TERMS, groupByMonth, linkNames, loadNews, sortNews, uniqueNames, type NewsEntry } from "../lib/nytt.js";
 
 /**
  * «Nytt i arkivet» er skrevet for hånd i hver PR. Testene her er det som holder
@@ -103,6 +103,29 @@ describe("groupByMonth", () => {
     expect(months.map((month) => [month.label, month.entries.length])).toEqual([
       ["Desember 2026", 2],
       ["November 2026", 1],
+    ]);
+  });
+});
+
+describe("linkNames", () => {
+  const people = uniqueNames([
+    { id: "arne-finsnes", name: "Arne Finsnes" },
+    { id: "karl-johan", name: "Karl Johan" },
+    { id: "karl-johan-johannessen", name: "Karl Johan Johannessen" },
+    { id: "jan-hansen-1950", name: "Jan Hansen" },
+    { id: "jan-hansen-1990", name: "Jan Hansen" },
+    { id: "ronaldo", name: "Ronaldo" },
+  ]);
+
+  it("lenker fullt navn og lar resten stå, også med eieform", () => {
+    expect(linkNames("Med Arne Finsnes' 28 mål i 1960.", people)).toEqual([
+      { text: "Med " }, { text: "Arne Finsnes", href: "/personer/arne-finsnes" }, { text: "' 28 mål i 1960." },
+    ]);
+  });
+
+  it("velger det lengste navnet, og lar navn på to personer eller ett ord være", () => {
+    expect(linkNames("Karl Johan Johannessen, Jan Hansen og Ronaldo.", people)).toEqual([
+      { text: "Karl Johan Johannessen", href: "/personer/karl-johan-johannessen" }, { text: ", Jan Hansen og Ronaldo." },
     ]);
   });
 });

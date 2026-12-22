@@ -3,6 +3,7 @@ import { formatDayMonth } from "@/lib/date";
 import { ShareButton } from "@/components/ShareButton";
 import styles from "./OnThisDay.module.css";
 import { ResultBadge } from "@/components/ResultBadge";
+import { getStoryMentions } from "@/lib/story-mentions";
 
 function yearsAgo(date: string, today: string): string {
   const years = Number(today.slice(0, 4)) - Number(date.slice(0, 4));
@@ -54,6 +55,8 @@ export function OnThisDay({ day, today, showHeading = true, sharePath }: {
     ? formatDayMonth(today)
     : `${formatDayMonth(`2000-${day.monthDays[0]}`)}–${formatDayMonth(`2000-${day.monthDays.at(-1)}`)}`;
   const { counting } = day;
+  // Historiene kampene på lista står i. Uten dette fant ingen dem herfra.
+  const stories = new Map(day.highlights.flatMap((match) => getStoryMentions(match.url)).map((story) => [story.slug, story.title]));
   const feats = day.debuts.length + day.hattricks.length > 0;
   return (
     <section className={`content-section ${styles.section}`} aria-labelledby="on-this-day-title">
@@ -74,8 +77,8 @@ export function OnThisDay({ day, today, showHeading = true, sharePath }: {
           : `Ingen kamp på selve datoen, men ${day.total} ${day.total === 1 ? "kamp" : "kamper"} i uka rundt`}
         {counting.played > 0 && counting.played < day.total
           ? `. I de ${counting.played} som teller (treningskamper holdt utenfor): `
-          : counting.played > 0 ? ": " : "."}
-        {counting.played > 0 && `${counting.wins} ${counting.wins === 1 ? "seier" : "seire"}, ${counting.draws} uavgjort og ${counting.losses} tap.`}
+          : counting.played > 1 ? ": " : "."}
+        {(counting.played > 1 || (counting.played > 0 && counting.played < day.total)) && `${counting.wins} ${counting.wins === 1 ? "seier" : "seire"}, ${counting.draws} uavgjort og ${counting.losses} tap.`}
       </p>
       <div className={feats ? styles.grid : undefined}>
         <ol className={styles.matches}>
@@ -122,6 +125,13 @@ export function OnThisDay({ day, today, showHeading = true, sharePath }: {
           </div>
         )}
       </div>
+      {stories.size > 0 && (
+        <p className={styles.stories}>
+          Les mer i {[...stories].map(([slug, title], index) => (
+            <span key={slug}>{index > 0 ? " og " : ""}<a href={`/historier/${slug}`}>{title}</a></span>
+          ))}
+        </p>
+      )}
     </section>
   );
 }

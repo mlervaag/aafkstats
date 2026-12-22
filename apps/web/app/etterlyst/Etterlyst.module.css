@@ -17,8 +17,6 @@
 .question a { color: inherit; text-decoration: none; }
 .question a:hover { text-decoration: underline; text-underline-offset: 0.15em; }
 .context { margin: 0.25rem 0 0; color: var(--muted); font-size: 0.9rem; }
-.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 1.25rem; margin-top: 0.55rem; font-size: 0.92rem; }
-.actions > a { color: var(--muted); text-underline-offset: 0.18em; }
 
 .decades { margin-top: 0.8rem; }
 .decades details { border-bottom: 1px solid var(--border); }
@@ -37,6 +35,4 @@
 
 @media (max-width: 42rem) {
   .question { font-size: 1.1rem; }
-  .actions { gap: 0.25rem 1rem; }
-  .actions > * { min-height: 2.75rem; display: inline-flex; align-items: center; }
 }

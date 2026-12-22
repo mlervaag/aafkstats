@@ -20,13 +20,12 @@ const primary: NavigationLink[] = [
   { href: "/rekorder", label: "Rekorder", active: (path) => path === "/rekorder" },
   { href: "/klubben", label: "Klubben", active: (path) => path === "/personer" || ["/klubben", "/historie", "/historier", "/trenere", "/organisasjon", "/hjemmebaner"].some((root) => path === root || path.startsWith(`${root}/`)) },
   { href: "/kilder", label: "Kilder", active: (path) => path === "/kilder" || path.startsWith("/kilder/") },
-  { href: "/bidra", label: "Bidra", active: (path) => path === "/bidra", className: "nav-cta" },
+  // Én vei inn. Etterlyst, avissakene og mangellista er faner under Bidra.
+  { href: "/bidra", label: "Bidra", active: (path) => ["/bidra", "/etterlyst", "/mangler"].some((root) => path === root || path.startsWith(`${root}/`)), className: "nav-cta" },
 ];
 
 const project: NavigationLink[] = [
   { href: "/nytt", label: "Nytt i arkivet", active: (path) => path === "/nytt" },
-  { href: "/etterlyst", label: "Etterlyst", active: (path) => path === "/etterlyst" || path.startsWith("/etterlyst/") },
-  { href: "/mangler", label: "Kontroller en sak", active: (path) => path === "/mangler" || path.startsWith("/mangler/") },
   { href: "/data", label: "Datasettet", active: (path) => path === "/data" },
   { href: "/utviklere", label: "For utviklere", active: (path) => path === "/utviklere" },
   { href: "/om", label: "Om arkivet", active: (path) => path === "/om" },

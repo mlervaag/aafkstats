@@ -1,3 +1,4 @@
+import { HelpTabs } from "@/components/HelpTabs";
 import { ContributionButton } from "@/components/ContributionButton";
 import { loadMissingOverview } from "@/lib/missing";
 import styles from "./Missing.module.css";
@@ -62,6 +63,7 @@ export function MissingOverviewContent() {
           fra saken det gjelder.
         </p>
       </header>
+      <HelpTabs current="/mangler/oversikt" />
 
       <section className={styles.principle} aria-labelledby="mangler-betyr">
         <h2 id="mangler-betyr">«Mangler» betyr ikke «skjedde ikke»</h2>

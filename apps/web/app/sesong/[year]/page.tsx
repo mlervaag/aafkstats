@@ -3,7 +3,11 @@ import { trackOnward } from "@/lib/analytics-attrs";
 import type { Metadata } from "next";
 import { ERAS, eraOf } from "@/lib/club-history";
 import { RecordMentions } from "@/components/RecordMentions";
-import { StoryMentions } from "@/components/StoryMentions";
+import { StoryCards } from "@/components/StoryCards";
+import { WantedQuestion } from "@/components/WantedQuestion";
+import { getStoryMentions } from "@/lib/story-mentions";
+import { getStory } from "@/lib/stories";
+import { askForSeason } from "@/lib/wanted";
 import { notFound } from "next/navigation";
 import { CoverageTag, SeasonCoverageTag, SeasonMeasure } from "@/components/Coverage";
 import { Contributions } from "@/components/Contributions";
@@ -84,6 +88,8 @@ export default async function SeasonPage({ params }: Props) {
   const coaches = loadSeasonCoaches(year);
   const declaredCoaches = loadDeclaredCoaches(year);
   const gaps = loadSeasonGaps(year);
+  const ask = askForSeason(year);
+  const stories = getStoryMentions(`/sesong/${year}`).flatMap((mention) => getStory(mention.slug) ?? []);
   const seasonCoverage = loadSeasonCoverage(year);
   const squad = loadSquad(year);
   const transfers = loadTransfers(year);
@@ -156,7 +162,6 @@ export default async function SeasonPage({ params }: Props) {
           </p>
         ) : null}
         <RecordMentions path={`/sesong/${year}`} />
-        <StoryMentions path={`/sesong/${year}`} />
         <div className={styles.headerMeta}>
           {/* Merket for året står ved årstallet. Merket ved hver konkurranse
               under sier hva den ene konkurransen har. */}
@@ -180,6 +185,13 @@ export default async function SeasonPage({ params }: Props) {
         const label = sourceId ? shortTitle(sourceTitles.get(sourceId) ?? sourceId) : "kilden";
         return <Facts facts={facts} scorers={scorers} reportedAttendance={reported ? { value: reported.value, label } : null} />;
       })()}
+
+      {stories.length > 0 ? (
+        <section className="content-section" aria-labelledby="historien">
+          <div className="section-heading"><div><h2 id="historien">{stories.length === 1 ? "Historien" : "Historiene"} fra {year}</h2></div></div>
+          <StoryCards stories={stories} />
+        </section>
+      ) : null}
 
       <section className="content-section">
         <h2 className="sr-only">Sesongen i tall</h2>
@@ -299,6 +311,7 @@ export default async function SeasonPage({ params }: Props) {
         {lead ? (
           <section className="content-section season-help">
             <h2>Kan du hjelpe oss å dokumentere {year} bedre?</h2>
+            {ask ? <div className={styles.seasonAsk}><WantedQuestion ask={ask} /></div> : null}
             <SeasonGaps year={year} gaps={gaps} />
           </section>
         ) : null}

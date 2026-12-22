@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { ContributionButton } from "@/components/ContributionButton";
-import { ShareButton } from "@/components/ShareButton";
+import { HelpTabs } from "@/components/HelpTabs";
+import { WantedQuestion } from "@/components/WantedQuestion";
 import { pageMetadata } from "@/lib/metadata";
 import { loadWanted, withoutScorersPrompt, type WantedAsk } from "@/lib/wanted";
 import styles from "./Etterlyst.module.css";
@@ -16,25 +17,7 @@ export const metadata: Metadata = pageMetadata(
 const nf = new Intl.NumberFormat("nb-NO");
 
 function AskRow({ ask }: { ask: WantedAsk }) {
-  return (
-    <li className={styles.item}>
-      <p className={styles.question}><Link href={`/etterlyst/${ask.id}`}>{ask.question}</Link></p>
-      <p className={styles.context}>{ask.context}</p>
-      <div className={styles.actions}>
-        <ContributionButton
-          scope={ask.scope}
-          targetId={ask.targetId}
-          title={ask.formTitle}
-          kind="missing"
-          variant="inline"
-          prompt={`${ask.question} ${ask.group === "trenerbytte" ? ask.context : ""}`.trim()}
-          label="Jeg vet svaret"
-        />
-        <ShareButton path={`/etterlyst/${ask.id}`} title={ask.question} text={ask.context} />
-        <Link href={ask.href}>{ask.group === "trenerbytte" ? "Se trenerne" : "Se kampen"}</Link>
-      </div>
-    </li>
-  );
+  return <li className={styles.item}><WantedQuestion ask={ask} /></li>;
 }
 
 /** Så mange spørsmål står åpne. 241 målscorere på rad er ikke en invitasjon. */
@@ -85,11 +68,10 @@ export default function WantedPage() {
         </p>
         <p className="small muted">
           Svarene kontrolleres mot kildene før arkivet endres. Oppgir du navnet ditt, takker
-          vi deg på siden det gjelder og i <Link href="/nytt">Nytt i arkivet</Link>. Vil du
-          heller lete i gamle aviser, har <Link href="/mangler">kontrollkøen</Link> konkrete
-          saker med kilden klar.
+          vi deg på siden det gjelder og i <Link href="/nytt">Nytt i arkivet</Link>.
         </p>
       </header>
+      <HelpTabs current="/etterlyst" />
 
       {scorers.length > 0 && (
         <section aria-labelledby="malscorere">
