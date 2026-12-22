@@ -118,7 +118,7 @@ export default function CoachesPage() {
           <thead>
             <tr>
               <th scope="col">Trener</th>
-              <th scope="col">Sesonger</th>
+              <th scope="col" className={styles.wide}>Sesonger</th>
               <th scope="col" className="num">Kamper</th>
               <th scope="col" className="num">S–U–T</th>
               <th scope="col" className="num">Seire</th>
@@ -140,8 +140,11 @@ export default function CoachesPage() {
                     ) : spell.personId ? (
                       <Link href={`/personer/${spell.personId}`}>{spell.name}</Link>
                     ) : spell.name}
+                    {/* På telefon står årene under navnet. Som egen kolonne
+                        skjøv de seier og tap ut av skjermen uten at det syntes. */}
+                    <span className={styles.seasonsBelow}>{seasons(spell)}</span>
                   </th>
-                  <td>{seasons(spell)}</td>
+                  <td className={styles.wide}>{seasons(spell)}</td>
                   <td className="num">{spell.matches}</td>
                   <td className="num">{spell.wins}–{spell.draws}–{spell.losses}</td>
                   <td className="num">{unresolved ? "–" : `${Math.round((100 * spell.wins) / spell.matches)} %`}</td>

@@ -10,6 +10,8 @@ export interface DerivedPlayer {
   goals: number;
   firstSeason: number;
   lastSeason: number;
+  /** Sant når spilleren bare er kjent fra hendelser (mål), aldri fra et laguttak. */
+  fromEventsOnly: boolean;
 }
 
 export interface PlayerWithoutMatches {
@@ -28,8 +30,16 @@ interface DerivedRow {
   goals: number;
   first_season: number;
   last_season: number;
+  events_only: number;
 }
 
+/**
+ * Stallen først, så målscorerne som aldri står i et laguttak.
+ *
+ * `squad` bygger på laguttakene. En målscorer fra 1929 står bare i referatet, og
+ * falt derfor ut her, mens spillerlista tok ham med. Resultatet var over tretti
+ * lenker på /spillere til sider som ikke fantes.
+ */
 const DERIVED_SQL = `
   SELECT person_key,
          min(name)         AS name,
@@ -37,9 +47,24 @@ const DERIVED_SQL = `
          sum(starts)       AS starts,
          sum(goals)        AS goals,
          min(season)       AS first_season,
-         max(season)       AS last_season
+         max(season)       AS last_season,
+         0                 AS events_only
     FROM squad
    WHERE person_id IS NULL
+   GROUP BY person_key
+  UNION ALL
+  SELECT person_key,
+         min(name),
+         count(DISTINCT match_id),
+         0,
+         sum(goals),
+         min(season),
+         max(season),
+         1
+    FROM player_matches
+   WHERE person_id IS NULL
+     AND played = 1
+     AND person_key NOT IN (SELECT person_key FROM squad WHERE person_id IS NULL)
    GROUP BY person_key`;
 
 /** Spillere arkivet kjenner fra kampene, men som ikke har en personfil. */
@@ -57,6 +82,7 @@ export function getDerivedPlayers(): DerivedPlayer[] {
         goals: row.goals,
         firstSeason: row.first_season,
         lastSeason: row.last_season,
+        fromEventsOnly: row.events_only === 1,
       }))
       .filter((player) => player.id !== "" && !taken.has(player.id))
       .sort((a, b) => b.appearances - a.appearances || a.name.localeCompare(b.name, "nb"));

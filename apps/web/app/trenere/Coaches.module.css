@@ -54,8 +54,10 @@
 @media (max-width: 50rem) {
   .header { grid-template-columns: minmax(0, 1fr); gap: 1rem; }
 }
+.seasonsBelow { display: none; }
 @media (max-width: 42rem) {
   .wide { display: none; }
+  .seasonsBelow { display: block; color: var(--muted); font-style: normal; font-weight: 400; font-size: 0.8rem; }
   .table { font-size: 0.86rem; }
   .table th, .table td { padding: 0.5rem 0.35rem; }
 }

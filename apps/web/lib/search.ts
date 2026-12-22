@@ -1,6 +1,7 @@
 import { statSync } from "node:fs";
 import { all, archivePath, open, type Db } from "@aafkstats/db";
 import { daySlug } from "./day-path.js";
+import { fold } from "./fold.js";
 import { loadStories } from "./stories.js";
 
 /**
@@ -173,24 +174,6 @@ export function opponentTerms(parsed: ParsedSearch): string[] {
     previousWasSelf = isSelf;
   }
   return kept.length > 0 || parsed.years.length > 0 || parsed.day !== null ? kept : parsed.terms;
-}
-
-/**
- * Samme form for «Aarøy», «Årøy», «aaroy» og «Aaroey».
- *
- * Mange skriver uten æ, ø og å, og klubber og spillere er stavet på flere måter i
- * kildene. Begge sider av sammenligningen går gjennom denne, så det gjør ikke noe
- * at resultatet ikke er et ord.
- */
-export function fold(value: string): string {
-  return value
-    .toLocaleLowerCase("nb")
-    .replace(/æ/g, "ae")
-    .replace(/ø/g, "o")
-    .normalize("NFD")
-    .replace(/\p{Diacritic}/gu, "")
-    .replace(/a[ae]/g, "a")
-    .replace(/oe/g, "o");
 }
 
 const words = (folded: string) => folded.split(/[^\p{L}\p{N}]+/u).filter(Boolean);

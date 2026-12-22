@@ -96,7 +96,10 @@ export function getDerivedPlayerNameForms(personKey: string): string[] {
   try {
     return all<{ name: string }>(
       db,
-      `SELECT DISTINCT name FROM core_appearances WHERE person_key = ? ORDER BY name`,
+      `SELECT name FROM core_appearances WHERE person_key = ?
+        UNION SELECT name FROM core_event_people WHERE person_key = ?
+        ORDER BY name`,
+      personKey,
       personKey,
     ).map((row) => row.name);
   } finally {

@@ -229,6 +229,30 @@ export interface PersonReportedTotal {
 }
 
 /** Summer en publikasjon oppgir for personen, med arkivets egen telling ved siden av. */
+/**
+ * Kampene klubben selv har oppgitt for hver spiller, høyeste tall per person.
+ *
+ * Rundt 70 spillere fra 1950- til 1970-årene kjenner arkivet bare fra medlemsbladets
+ * kampstatistikk. Registeret sa «Ingen kamper i arkivet» om dem, og det er sant,
+ * men det høres ut som om de aldri spilte.
+ */
+export function getReportedAppearances(): Map<string, { value: number; from: number | null; to: number | null }> {
+  const db = open();
+  try {
+    return new Map(
+      all<{ person_id: string; value: number; year_from: number | null; year_to: number | null }>(
+        db,
+        `SELECT person_id, max(value) AS value, year_from, year_to
+           FROM person_reported_totals
+          WHERE metric = 'appearances' AND scope = 'all_matches'
+          GROUP BY person_id`,
+      ).map((row) => [row.person_id, { value: row.value, from: row.year_from, to: row.year_to }]),
+    );
+  } finally {
+    db.close();
+  }
+}
+
 export function getPersonReportedTotals(personId: string): PersonReportedTotal[] {
   const db = open();
   try {

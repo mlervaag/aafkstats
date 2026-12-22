@@ -87,4 +87,22 @@ describe("hendelser kobles til personer i byggesteget", () => {
       db.close();
     }
   });
+
+  it("lar en plassholder være et mål uten kjent scorer", async () => {
+    const archive = await loadArchive(resolve(import.meta.dirname, "../../../fixtures/data"));
+    const homeId = "1998-05-24-aalesunds-fk-molde-fk";
+    archive.matches = archive.matches.map((m) => m.id === homeId
+      ? { ...m, lineups: undefined, events: [{ type: "goal" as const, team: "home" as const, player: "<TBD>", minute: 58 }] }
+      : m);
+    const dbPath = join(mkdtempSync(join(tmpdir(), "aafk-placeholder-")), "archive.sqlite");
+    buildArchive(archive, dbPath);
+    const db = openForBuild(dbPath);
+    try {
+      expect(db.prepare("SELECT player, minute, person_key FROM match_events WHERE match_id = ?").all(homeId))
+        .toEqual([{ player: null, minute: 58, person_key: null }]);
+      expect(db.prepare("SELECT count(*) AS n FROM goalscorers WHERE person_key = 'tbd'").get()).toEqual({ n: 0 });
+    } finally {
+      db.close();
+    }
+  });
 });

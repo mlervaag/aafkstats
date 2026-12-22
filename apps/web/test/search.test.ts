@@ -4,7 +4,8 @@ import { join, resolve } from "node:path";
 import { performance } from "node:perf_hooks";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { loadValidateAndBuild } from "@aafkstats/db/build";
-import { fold, opponentTerms, parseSearchQuery, searchArchive } from "../lib/search.js";
+import { fold } from "../lib/fold.js";
+import { opponentTerms, parseSearchQuery, searchArchive } from "../lib/search.js";
 import { looksLikeQuestion } from "../lib/search-question.js";
 
 const previousDbPath = process.env.AAFK_DB_PATH;

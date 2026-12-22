@@ -857,6 +857,28 @@ th { font-weight: 600; }
   border-bottom: 1px solid var(--border);
 }
 .event-time { color: var(--muted); text-align: right; }
+/* Målene er det leseren ser etter. Kort og bytter står i samme liste, men dempet
+   gjennom at målene har flate og stilling. */
+.timeline-goal { background: var(--surface-2); }
+.timeline-goal-ours { background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent); }
+.timeline-score {
+  display: inline-block;
+  min-width: 2.6rem;
+  margin-right: 0.5rem;
+  font-weight: 700;
+}
+/* Kampen er vist fra hjemmelagets side, så scorerne står under hvert sitt lag. */
+.scoreboard-scorers {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0 clamp(3rem, 12vw, 8rem);
+  max-width: 44rem;
+  margin: 0 auto 1rem;
+  color: var(--muted);
+}
+.scoreboard-scorers ul { list-style: none; margin: 0; padding: 0; }
+.scoreboard-scorers ul:first-child { text-align: right; }
+.scoreboard-scorers ul:last-child { text-align: left; }
 .two-column {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
@@ -926,6 +948,7 @@ th { font-weight: 600; }
   .stats-table thead th, .stats-table td:first-child { white-space: normal; }
   .match-header { padding: 1.25rem 0.75rem; }
   .scoreboard { grid-template-columns: 1fr; gap: 0; }
+  .scoreboard-scorers { gap: 0 1.5rem; }
   .two-column { grid-template-columns: 1fr; }
   .facts { grid-template-columns: 6rem minmax(0, 1fr); }
   footer { margin-top: 2.5rem; }
@@ -1015,10 +1038,12 @@ main.wrap { padding-top: clamp(2.5rem, 6vw, 4.5rem); }
 .hero {
   display: grid;
   grid-template-columns: minmax(0, 1.45fr) minmax(15rem, 0.75fr);
+  grid-template-areas: "text side" "ask ask";
   align-items: start;
-  gap: clamp(2rem, 6vw, 5rem);
-  padding-bottom: clamp(2rem, 5vw, 4rem);
+  gap: clamp(2rem, 4vw, 3.5rem) clamp(2rem, 6vw, 5rem);
 }
+.hero-text { grid-area: text; }
+.hero .ask { grid-area: ask; min-width: 0; }
 /* Ingressoverskriften er stor fordi den er sidens tittel, ikke fordi den skal
    fylle skjermen. Tallet i den er poenget — over ~3,5rem slutter den å lese som
    en setning og begynner å lese som et banner. */
@@ -1036,7 +1061,7 @@ main.wrap { padding-top: clamp(2.5rem, 6vw, 4.5rem); }
 .hero-stats dd { margin: 0.15rem 0 0; font-family: var(--font-display); font-size: 1.7rem; font-variant-numeric: tabular-nums; }
 /* Seks tall i tre spalter og to rader, med neste kamp under. Tallene er faste opplysninger;
    kampen er den som endrer seg, og den står derfor for seg selv. */
-.hero-side { display: flex; flex-direction: column; gap: 1rem; }
+.hero-side { grid-area: side; display: flex; flex-direction: column; gap: 1rem; }
 .hero-stats { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 /* Skiller «Kamper» i ruta over fra de spilte kampene dekningsnotisen lenger nede
    teller. To ulike tall om det samme leses ellers som en feil. */
@@ -1429,6 +1454,7 @@ footer { margin-top: 0; padding: 0 0 3rem; color: var(--muted); background: none
 @media (max-width: 50rem) {
   .hero, .home-grid, .scope-note, .article-grid { grid-template-columns: 1fr; }
   .public-access-grid { grid-template-columns: 1fr; }
+  .hero { grid-template-areas: "text" "ask" "side"; }
   .hero-stats { max-width: 30rem; }
   .season-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .masthead { position: static; }
@@ -1441,7 +1467,7 @@ footer { margin-top: 0; padding: 0 0 3rem; color: var(--muted); background: none
 @media (max-width: 42rem) {
   main.wrap { padding-top: 1.75rem; }
   .hero h1 { font-size: clamp(1.75rem, 8vw, 2.6rem); }
-  .hero { gap: 1.6rem; padding-bottom: 2rem; }
+  .hero { gap: 1.6rem; }
   .hero-stats { max-width: none; }
   .hero-stats div { padding: 0.7rem 0.65rem; }
   .hero-stats dt { font-size: 0.65rem; letter-spacing: 0.045em; }
@@ -2377,6 +2403,33 @@ footer { margin-top: 0; padding: 0 0 3rem; color: var(--muted); background: none
 /* Knappen har gjort jobben sin når lista er åpen. */
 .historical-observation-more[open] > summary { display: none; }
 .historical-observation-more > .historical-observation-list { margin-top: 1.25rem; }
+/* «Vis resten» under en lang liste. Samme uttrykk enten lista ligger klar i siden
+   (details) eller tegnes når leseren ber om den (button). */
+.show-rest > summary,
+.show-all {
+  display: block;
+  width: 100%;
+  min-height: 2.75rem;
+  margin-top: 0.75rem;
+  padding: 0.6rem 0;
+  color: var(--accent);
+  background: none;
+  border: 0;
+  border-top: 1px dashed var(--muted);
+  font: inherit;
+  font-size: 0.95rem;
+  font-weight: 650;
+  text-align: left;
+  cursor: pointer;
+}
+.show-rest > summary { list-style: none; }
+.show-rest > summary::-webkit-details-marker { display: none; }
+.show-rest > summary:hover, .show-all:hover { text-decoration: underline; }
+.show-rest[open] > summary { display: none; }
+/* Tabellene og eksemplene på /data. Forklaringen leses én om gangen. */
+.dataset-view { border-bottom: 1px solid var(--border); }
+.dataset-view > summary { padding: 0.75rem 0; cursor: pointer; }
+.dataset-view[open] { padding-bottom: 1.5rem; }
 /* Merknad fra stallista, under navnet: «Forlot klubben i løpet av sesongen.» */
 .squad-note { display: block; color: var(--muted); font-size: 0.8rem; font-weight: 400; }
 .squad-declared { margin-top: 0.75rem; }

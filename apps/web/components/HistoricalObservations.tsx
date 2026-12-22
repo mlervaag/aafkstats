@@ -11,9 +11,9 @@ import { formatObservationDate } from "@/lib/date";
  * banekort på hjemmebanesiden, der `h2` allerede er banenavnet. Uten dette valget
  * ville kortet fått to `h2` på samme nivå med ulik betydning.
  */
-export function HistoricalObservations({ observations, titles, className = "content-section", level = 2, heading = "Historiske observasjoner", id, shortened = false }: {
+export function HistoricalObservations({ observations, titles, className = "content-section", level = 2, heading = "Fra kildene", id, shortened = false }: {
   observations: HistoricalObservation[]; titles: Map<string, string>; className?: string; level?: 2 | 3;
-  /** Sesongsida kaller det «Fra kildene»: der står det ved siden av tall fra samme år. */
+  /** Overskriften. «Observasjoner» er datamodellens ord og sier ikke leseren noe. */
   heading?: string; id?: string;
   /** Lange lister kortes ned: de første vises, resten står bak en kuttlinje. */
   shortened?: boolean;

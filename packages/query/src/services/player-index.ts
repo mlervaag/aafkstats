@@ -133,7 +133,7 @@ export function collectPlayers(db: Db): CollectedPlayers {
   const names = new Map(all<{ id: string; name: string }>(db, "SELECT id, name FROM people").map((row) => [row.id, row.name]));
   const derivedNames = new Map(all<{ person_key: string; name: string }>(
     db,
-    "SELECT person_key, min(name) AS name FROM squad WHERE person_id IS NULL GROUP BY person_key",
+    "SELECT person_key, min(name) AS name FROM player_matches WHERE person_id IS NULL GROUP BY person_key",
   ).map((row) => [row.person_key, row.name]));
 
   const players = new Map<string, CollectedPlayer>();

@@ -7,7 +7,7 @@ import type { NewspaperArticle } from "@/lib/newspaper-articles";
 import styles from "./NewspaperArticleArchive.module.css";
 
 /** Hvor mange artikler som vises før «vis flere». */
-const PAGE = 40;
+const PAGE = 20;
 
 function matchLabel(article: NewspaperArticle): string {
   const aafk = article.aafkScore ?? "–";
@@ -81,7 +81,7 @@ function byYear(articles: NewspaperArticle[]): [number, NewspaperArticle[]][] {
  * tallet har over femti sider, 1920-tallet fem. Da er en sammenklappet
  * tiårsbolk feil verktøy — den skjuler halve arkivet bak ett klikk og gir
  * likevel en liste ingen skanner ferdig. Registeret filtrerer i stedet på tiår,
- * søker på motstander og dato, og viser førti sider om gangen gruppert på år.
+ * søker på motstander og dato, og viser tjue sider om gangen gruppert på år.
  */
 export function NewspaperArticleArchive({ articles }: { articles: NewspaperArticle[] }) {
   const [query, setQuery] = useState("");

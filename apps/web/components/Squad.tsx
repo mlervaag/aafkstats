@@ -40,7 +40,7 @@ export function SeasonCoaches({
             <CoachName name={spell.name} personId={spell.personId} />
           </span>
         ))}{" "}
-        <span className="coach-declared">oppgitt, ikke utledet av kampene</span>
+        <span className="coach-declared">etter klubbens trenerliste</span>
       </p>
     );
   }

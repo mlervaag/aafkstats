@@ -2,15 +2,12 @@
 
 import Link from "next/link";
 import { useDeferredValue, useEffect, useId, useMemo, useState } from "react";
+import { fold } from "@/lib/fold";
 import type { PlayerRow, TimelineSeason } from "@/lib/player-register";
 import styles from "./PlayerExplorer.module.css";
 import { trackFilterOnce, useEmptySearchTracking } from "@/lib/analytics";
 
 export type ExplorerSeason = TimelineSeason;
-
-function searchable(value: string): string {
-  return value.normalize("NFD").replace(/\p{Diacritic}/gu, "").toLocaleLowerCase("nb");
-}
 
 function span(row: Pick<PlayerRow, "first" | "last">): string {
   if (row.first === null || row.last === null) return "bare på benken";
@@ -19,6 +16,19 @@ function span(row: Pick<PlayerRow, "first" | "last">): string {
 
 function kamper(n: number): string {
   return `${n} ${n === 1 ? "kamp" : "kamper"}`;
+}
+
+/** Fra og med denne andelen av den som spilte mest, har ruta lys tekst. */
+const STRONG = 0.45;
+
+/**
+ * Hvor mye farge ruta får, i prosent.
+ *
+ * Hopper over 60–75: der er flaten for mørk for mørk tekst og for lys for lys
+ * tekst, i begge modus. Kontrasten var 3,4 på det svakeste.
+ */
+function tileStrength(share: number): number {
+  return Math.round(share < STRONG ? 25 + share * 75 : 76 + ((share - STRONG) / (1 - STRONG)) * 24);
 }
 
 /** Dekningen av en sesong, sagt med ord, til skjermlesere og verktøytips. */
@@ -38,9 +48,9 @@ export function PlayerFinder({ rows }: { rows: PlayerRow[] }) {
   const [query, setQuery] = useState("");
   const deferred = useDeferredValue(query);
   const id = useId();
-  const keys = useMemo(() => rows.map((row) => searchable(row.name)), [rows]);
+  const keys = useMemo(() => rows.map((row) => fold(row.name)), [rows]);
   const hits = useMemo(() => {
-    const words = searchable(deferred.trim()).split(/\s+/).filter(Boolean);
+    const words = fold(deferred.trim()).split(/\s+/).filter(Boolean);
     if (words.length === 0) return [];
     return rows
       .filter((_, index) => words.every((word) => keys[index]!.split(/[\s-]+/).some((part) => part.startsWith(word))))
@@ -263,8 +273,8 @@ export function PlayerDecades({
                         return (
                           <span
                             key={year}
-                            className={`${styles.cell} ${styles.cellOn}${strength >= 0.45 ? ` ${styles.cellStrong}` : ""}`}
-                            style={{ ["--strength" as string]: `${Math.round(25 + strength * 75)}%` }}
+                            className={`${styles.cell} ${styles.cellOn}${strength >= STRONG ? ` ${styles.cellStrong}` : ""}`}
+                            style={{ ["--strength" as string]: `${tileStrength(strength)}%` }}
                             title={`${year}: ${kamper(season.played)}${season.goals > 0 ? `, ${season.goals} mål` : ""}`}
                           >
                             <span className={styles.cellNumber}>{season.played}</span>

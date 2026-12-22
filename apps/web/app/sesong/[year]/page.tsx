@@ -115,6 +115,7 @@ export default async function SeasonPage({ params }: Props) {
     { id: "kamper", label: "Kamper", show: overview.matches.length > 0 },
     { id: "tabell", label: "Tabell", show: standings.table.length > 0 },
     { id: "spillere", label: "Spillere", show: hasPlayers },
+    { id: "fra-kildene", label: "Fra kildene", show: observations.length > 0 },
     { id: "kilder", label: "Kilder", show: hasSources },
   ].filter((entry) => entry.show);
 
@@ -199,8 +200,6 @@ export default async function SeasonPage({ params }: Props) {
         ))}
       </section>
 
-      <HistoricalObservations observations={observations} titles={sourceTitles} heading="Fra kildene" id="fra-kildene" shortened />
-
       {overview.matches.length > 0 ? (
         <section className="content-section" id="kamper">
           <h2 className="section-heading">
@@ -266,6 +265,8 @@ export default async function SeasonPage({ params }: Props) {
         // trenger dem som egen seksjon.
         return declared.length > 0 && squad.length === 0 ? <DeclaredSquads squads={declared} titles={sourceTitles} /> : null;
       })()}
+
+      <HistoricalObservations observations={observations} titles={sourceTitles} heading="Fra kildene" id="fra-kildene" shortened />
 
       <div id="kilder">
         {seasonSources.length > 0 ? (

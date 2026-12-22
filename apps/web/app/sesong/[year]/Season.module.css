@@ -36,7 +36,7 @@
 .jump::-webkit-scrollbar { display: none; }
 @media (max-width: 42rem) {
   .jump .chip { padding: 0 0.7rem; font-size: 0.85rem; }
-  .jump { position: sticky; top: 0; z-index: 5; margin-inline: -1rem; padding-inline: 1rem; }
+  .jump { position: sticky; top: 0; z-index: 5; margin-inline: -0.9rem; padding-inline: 0.9rem; }
 }
 .chip {
   display: inline-flex;
@@ -252,7 +252,7 @@
 /* ── Kampene ─────────────────────────────────────────────────────────── */
 .filters { display: flex; flex-wrap: wrap; gap: 0.4rem; margin: 0 0 1rem; }
 @media (max-width: 42rem) {
-  .filters { flex-wrap: nowrap; overflow-x: auto; margin-inline: -1rem; padding-inline: 1rem; scrollbar-width: none; }
+  .filters { flex-wrap: nowrap; overflow-x: auto; margin-inline: -0.9rem; padding-inline: 0.9rem; scrollbar-width: none; }
 }
 .month {
   margin: 1.4rem 0 0;

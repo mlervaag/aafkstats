@@ -6,6 +6,7 @@ import {
   attributeCoaches,
   completeness,
   eventStaffRole,
+  isPlaceholderName,
   missingFields,
   nameAt,
   ourEventPeople,
@@ -586,9 +587,11 @@ export function buildArchive(archive: Archive, outPath: string): BuildResult {
         competitionName, opponentName, venueName,
         // Kort til treneren får `staff` også når kilden ikke merket det, så
         // kampsida og match_events viser hvem det gjaldt.
+        // En plassholder i stedet for et navn lagres som et mål uten kjent scorer.
         json(m.events.map((e) => {
           const staff = eventStaffRole(m, e);
-          return staff && !e.staff ? { ...e, staff } : e;
+          const event = staff && !e.staff ? { ...e, staff } : e;
+          return event.player !== undefined && isPlaceholderName(event.player) ? { ...event, player: undefined } : event;
         })), m.lineups ? json(m.lineups) : null, m.stats ? json(m.stats) : null,
         m.report?.summary ?? null, m.report?.body ?? null, m.report?.byline ?? null,
         json(m.externalReports ?? []), json(m.providers ?? []), json(m.sources ?? []), m.confidence, json(m.conflicts ?? []),

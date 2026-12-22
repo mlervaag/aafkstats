@@ -296,7 +296,7 @@ export default async function SourceDetailPage({ params }: { params: Promise<{ i
 
       {observationUsages.length > 0 && (
         <section className={styles.section}>
-          <h2>Historiske observasjoner dokumentert av kilden ({observationUsages.length})</h2>
+          <h2>Dette forteller kilden ({observationUsages.length})</h2>
           <ol className="archive-match-list">
             {observationUsages.map((observation) => (
               <li key={observation.id}>

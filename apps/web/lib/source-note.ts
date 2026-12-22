@@ -11,6 +11,8 @@ const PUBLIC_NOTES: Record<string, string> = {
     "Avissiden er funnet ved søk i Nasjonalbibliotekets tekstgjenkjenning, med begge lagnavn på riktig dato. Faksimilen er ikke kontrollert manuelt.",
   "OCR-bandingen gjelder begge klubber, men resultatet avviker fra canonical. Ingen automatisk overskriving.":
     "Avissiden nevner begge lagene, men resultatet i teksten avviker fra arkivet. Arkivet er ikke endret.",
+  "Rapporten oppgir finalen som Molde–AaFK 6–7; canonical-kampen beholder ordinær score 2–2 og straffesparkkonkurranse 5–4.":
+    "Rapporten oppgir finalen som Molde–AaFK 6–7, med målene fra straffesparkkonkurransen lagt til. Arkivet skiller 2–2 i kampen fra 5–4 på straffer.",
 };
 
 export function publicSourceNote(note: string): string {

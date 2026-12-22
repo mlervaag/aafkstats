@@ -130,6 +130,13 @@ describe("personfiler uten kamper", () => {
  * av dem `/personer/[id]` faktisk genererer.
  */
 describe("spillerlenker", () => {
+  it("har en side for hver spiller på /spillere, også målscorerne uten laguttak", async () => {
+    const { getPlayerIndex } = await import("../lib/player-register.js");
+    const { getPersonIds } = await import("../lib/people.js");
+    const pages = new Set([...getPersonIds(), ...getDerivedPlayers().map((player) => player.id)]);
+    expect(getPlayerIndex().filter((entry) => !pages.has(entry.id)).map((entry) => entry.id)).toEqual([]);
+  });
+
   it("peker bare på personsider som finnes", async () => {
     const { loadMatchPlayerLinks, loadSquad } = await import("../lib/archive.js");
     const { getPersonIds } = await import("../lib/people.js");
