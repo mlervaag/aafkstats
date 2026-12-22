@@ -3,6 +3,7 @@ import { SourceChips } from "./SourceChips";
 import { trackDetails } from "@/lib/analytics-attrs";
 import type { HistoricalObservation } from "@/lib/historical-observations";
 import { formatObservationDate } from "@/lib/date";
+import { publicSourceNote } from "@/lib/source-note";
 
 /**
  * Overskriftsnivået følger siden, ikke komponenten.
@@ -26,8 +27,8 @@ export function HistoricalObservations({ observations, titles, className = "cont
   const item = (observation: HistoricalObservation) => <li id={`observasjon-${observation.id}`} key={observation.id}>
     {observation.date ? <time className="num muted" dateTime={observation.date}>{formatObservationDate(observation.date)}</time> : null}
     <ItemHeading>{observation.title}</ItemHeading>
-    <p>{observation.text}</p>
-    {observation.note ? <p className="small muted">{observation.note}</p> : null}
+    <p>{publicSourceNote(observation.text)}</p>
+    {observation.note ? <p className="small muted">{publicSourceNote(observation.note)}</p> : null}
     <SourceChips refs={observation.sources} titles={titles} />
   </li>;
   return <section className={className || undefined} id={id}>

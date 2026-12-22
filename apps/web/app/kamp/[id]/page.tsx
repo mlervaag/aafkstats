@@ -43,7 +43,7 @@ import type {
   ConflictRow, CupStep, EventRow, Lineup, MatchCoach, MatchDetail, ProviderRef, ShootoutKickRow, SourceRef, TeamStats,
 } from "@/lib/match-detail";
 import { isGoal, runningScores } from "@/lib/running-score";
-import { confidenceNote, conflictFieldName, conflictSummary, countSources } from "@/lib/match-text";
+import { confidenceNote, conflictFieldName, conflictSummary, conflictValue, countSources, eventNames } from "@/lib/match-text";
 
 /**
  * Alle kampsidene forhåndsgenereres.
@@ -105,18 +105,6 @@ const staffNames: Record<NonNullable<EventRow["staff"]>, string> = {
   coach: "trener",
   assistant_coach: "assistenttrener",
   team_official: "lagleder",
-};
-
-const eventNames: Record<string, string> = {
-  goal: "Mål",
-  own_goal: "Selvmål",
-  penalty_goal: "Straffemål",
-  missed_penalty: "Straffebom",
-  yellow_card: "Gult kort",
-  second_yellow_card: "Andre gule",
-  red_card: "Rødt kort",
-  substitution: "Bytte",
-  var_decision: "VAR",
 };
 
 /**
@@ -215,6 +203,8 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
 
   const sourceInfos = loadNames("core_sources", sources.map((source) => source.sourceId));
   const providerInfos = loadNames("core_providers", providers.map((provider) => provider.providerId));
+  const clubNames = loadNames("core_clubs", conflicts.filter((conflict) => conflict.field.endsWith(".clubId"))
+    .flatMap((conflict) => conflict.values.map((entry) => String(entry.value))));
 
   // Overskriftsresultatet er sluttresultatet. home_score er stillingen etter
   // ordinær tid, så ekstraomgangsmålene må legges til — ellers står en cupkamp
@@ -331,7 +321,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
         )}
         {/* Forbehold som hører til kampen selv. Typisk fra eldre kilder som bare
             oppgir sluttresultatet. Lagres det uten å vises, er det like borte. */}
-        {match.note && <p className="small muted match-note">{match.note}</p>}
+        {match.note && <p className="small muted match-note">{publicSourceNote(match.note)}</p>}
         {allNewspaperArticles.length > 0 ? (
           <div style={{ marginTop: "0.9rem" }}>
             <NewspaperArticleBadge
@@ -405,18 +395,18 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
                     entry.value === conflict.chosen;
                   return (
                     <li key={`${entry.providerId}-${String(entry.value)}-${valueIndex}`}>
-                      <strong className="num">{entry.value === null ? "ingen verdi" : String(entry.value)}</strong>
+                      <strong className="num">{conflictValue(conflict.field, entry.value, clubNames)}</strong>
                       <span className="muted"> · {providerInfos.get(entry.providerId) ?? sourceInfos.get(entry.providerId) ?? entry.providerId}</span>
                       {chosen && <span className="conflict-chosen"> · arkivet bruker denne</span>}
-                      {entry.note && <span className="small muted conflict-note">{entry.note}</span>}
+                      {entry.note && <span className="small muted conflict-note">{publicSourceNote(entry.note)}</span>}
                     </li>
                   );
                 })}
               </ul>
               <p className="small muted">
                 {conflict.resolved
-                  ? <>{decisionText(conflict.decision)}{conflict.decidedAt ? `, ${formatDate(conflict.decidedAt)}` : ""}. {conflict.reason}{conflict.locked ? " Verdien er låst mot ny innhøsting." : ""}</>
-                  : <>Ingen har tatt stilling ennå. Begge verdiene står, og arkivet velger ikke etter kildeprioritet av seg selv.{conflict.note ? ` ${conflict.note}` : ""}</>}
+                  ? <>{decisionText(conflict.decision)}{conflict.decidedAt ? `, ${formatDate(conflict.decidedAt)}` : ""}. {conflict.reason ? publicSourceNote(conflict.reason) : null}{conflict.locked ? " Verdien er låst mot ny innhøsting." : ""}</>
+                  : <>Ingen har tatt stilling ennå. Begge verdiene står, og arkivet velger ikke etter kildeprioritet av seg selv.{conflict.note ? ` ${publicSourceNote(conflict.note)}` : ""}</>}
               </p>
             </div>
           ))}

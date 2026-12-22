@@ -114,13 +114,13 @@ export function MissingOverviewContent() {
           </div>
           <p>
             Disse resultatene står i historiske kilder, men mangler sikker dato,
-            hjemme–borte-status eller annen informasjon som trengs for å bli en
-            kanonisk kamp. Sesongsiden viser hvert resultat og den konkrete kilden.
+            hjemme- eller bortelag eller andre opplysninger som trengs for å føre dem
+            som egne kamper. Sesongsiden viser hvert resultat og den konkrete kilden.
           </p>
         </div>
         {missing.historicalResults.total === 0 ? (
           <Done>
-            Alle kildedokumenterte resultater er identifisert og knyttet til en kamp.
+            Alle resultatene fra kildene er knyttet til en kamp.
           </Done>
         ) : (
           <>

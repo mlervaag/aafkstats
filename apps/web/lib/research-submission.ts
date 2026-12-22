@@ -7,7 +7,7 @@ export function validateResearchSubmission(
   if (!research || research.category !== task.category) return "Research-svaret passer ikke til denne saken.";
   if (!task.expectedAnswerShape.includes(research.answer)) return "Svaralternativet hører ikke til denne saken.";
   const needsSelection = research.answer === "matched_source_result" || research.answer === "matched_other_source_result";
-  if (needsSelection && !research.selectedSourceResult) return "Velg hvilken kildedokumentert oppføring svaret gjelder.";
+  if (needsSelection && !research.selectedSourceResult) return "Velg hvilken oppføring i arkivet svaret gjelder.";
   if (research.selectedSourceResult && !task.candidateOptions.some((option) =>
     option.sourceId === research.selectedSourceResult?.sourceId && option.no === research.selectedSourceResult?.no)) {
     return "Den valgte oppføringen hører ikke til denne saken.";

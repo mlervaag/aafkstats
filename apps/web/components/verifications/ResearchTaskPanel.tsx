@@ -70,7 +70,7 @@ export function ResearchTaskPanel({ task, answer, selectedSourceResultKey, disab
       </section>
 
       <section className={styles.claims} aria-labelledby="research-claims-title">
-        <p>Arkivets kildedokumenterte {task.sourceResults.length === 1 ? "oppføring sier" : "oppføringer sier"}</p>
+        <p>Arkivets {task.sourceResults.length === 1 ? "oppføring sier" : "oppføringer sier"}</p>
         <h3 id="research-claims-title">Kildepåstander – ikke ferdig etablert kamphistorikk</h3>
         <ul>{task.sourceResults.map((item) => <li key={optionKey(item)}>{item.label}</li>)}</ul>
       </section>
@@ -126,7 +126,7 @@ export function ResearchTaskPanel({ task, answer, selectedSourceResultKey, disab
               return <button key={key} type="button" className={selected ? styles.selected : undefined} aria-pressed={selected} disabled={disabled} onClick={() => onChoose("matched_other_source_result", key)}><strong>En annen oppføring: #{option.no}</strong><span>{option.label}</span></button>;
             })}
             {choice("missing_source_result", "Kampen mangler i oppføringene", "Avisen dokumenterer en selvstendig AaFK-kamp som ikke står der.")}
-            {choice("irrelevant", "Ikke relevant for AaFK-oppføringene", "Avisartikkelen skal ikke kobles til disse kildedokumenterte resultatene.")}
+            {choice("irrelevant", "Ikke relevant for AaFK-oppføringene", "Avisartikkelen skal ikke kobles til disse resultatene.")}
             {choice("inconclusive", "Kan ikke bestemmes", "Kildene er undersøkt, men koblingen er fortsatt uklar.")}
           </div>
         )}

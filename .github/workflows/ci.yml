@@ -184,3 +184,27 @@ jobs:
       # som ikke er spilt, eller en tittel som falt tilbake til prosjektnavnet.
       - name: Røyketest av de ferdige sidene
         run: pnpm smoke
+
+  # Den ekte siden, bygget av det ekte arkivet og lest side for side. Jobben over
+  # bygger med fixture-data og ser derfor ikke hvilke notater i `data/` som når
+  # en leser, eller om en historie lenker til en kamp som har byttet adresse.
+  # Egen jobb, så den går ved siden av testene og ikke gjør dem tregere.
+  innhold:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+
+      - uses: pnpm/action-setup@f40ffcd9367d9f12939873eb1018b921a783ffaa # v4
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Bygg nettstedet med hele arkivet
+        run: pnpm build
+
+      - name: Se etter døde lenker og interne ord på sidene
+        run: pnpm check:content

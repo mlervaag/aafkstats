@@ -78,7 +78,7 @@ export function seasonCard(input: SeasonCardInput): SeasonCard {
       strip: [],
       stripCaption: null,
       stats: [],
-      alt: `AaFK ${year}: ${plural(n, "kildedokumentert resultat", "kildedokumenterte resultater")}.`,
+      alt: `AaFK ${year}: ${plural(n, "resultat", "resultater")} fra historiske kilder.`,
     };
   }
 

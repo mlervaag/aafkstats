@@ -159,6 +159,7 @@ rettighetsvurdering.
 | `pnpm --filter @aafkstats/ingest nb-extract --write --apply` | Gjenopptakbart NB-uttrekk; lagrer kandidater og kobler bare entydige kampresultater |
 | `pnpm dev` | Starter nettstedet på port 3000 |
 | `pnpm test` | Kjører testene. Ingen tjeneste kreves — de bygger sitt eget arkiv |
+| `pnpm check:content` | Leser hver side i et ferdig bygg med det ekte arkivet, og stopper på døde lenker og interne ord |
 | `pnpm typecheck` | Typesjekker pakkene og nettstedet |
 | `pnpm lint` | ESLint over hele monorepoet |
 | `pnpm build` | Bygger arkivfilen og deretter nettstedet |

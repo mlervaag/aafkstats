@@ -72,7 +72,7 @@ describe("sesongkortet", () => {
   it("har ingen nøkkeltall for et år som bare finnes i kildene", () => {
     const card = seasonCard(season({ lead: null, sourceResults: 4 }));
     expect(card.stats).toEqual([]);
-    expect(card.alt).toContain("4 kildedokumenterte resultater");
+    expect(card.alt).toContain("4 resultater fra historiske kilder");
   });
 });
 

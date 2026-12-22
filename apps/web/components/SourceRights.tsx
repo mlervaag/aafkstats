@@ -1,4 +1,5 @@
 import { all, open } from "@aafkstats/db";
+import { publicSourceNote } from "@/lib/source-note";
 
 /**
  * Rettighetsstatus per kilde, hentet fra arkivet selv.
@@ -113,7 +114,7 @@ export function SourceRights() {
                     <span className="muted small"> · krever kreditering</span>
                   )}
                   {row.permission_note && (
-                    <span className="rights-note muted small">{row.permission_note}</span>
+                    <span className="rights-note muted small">{publicSourceNote(row.permission_note)}</span>
                   )}
                 </th>
                 <td>{ACCESS[row.automated_access] ?? row.automated_access}</td>

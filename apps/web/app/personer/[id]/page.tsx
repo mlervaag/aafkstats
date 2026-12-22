@@ -41,6 +41,7 @@ import { ShareButton } from "@/components/ShareButton";
 import { getPlayerIntro } from "@/lib/player-register";
 import { RecordMentions } from "@/components/RecordMentions";
 import { StoryMentions } from "@/components/StoryMentions";
+import { publicSourceNote } from "@/lib/source-note";
 import { SourceDisagreement } from "@/components/SourceDisagreement";
 import { getAgainstAafk } from "@aafkstats/query/services/against-aafk";
 import { AgainstAafk } from "@/components/people/AgainstAafk";
@@ -275,7 +276,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
               {unresolvedConflicts.length > 0 ? (
                 <Conflicts conflicts={unresolvedConflicts} titles={sourceTitles} personName={person.name} personId={id} />
               ) : null}
-              {resolvedConflicts.length > 0 ? <ResolvedConflictNotes conflicts={resolvedConflicts} /> : null}
+              {resolvedConflicts.length > 0 ? <ResolvedConflictNotes conflicts={resolvedConflicts} titles={sourceTitles} /> : null}
             </div>
           ) : null}
 
@@ -367,7 +368,7 @@ export default async function PersonPage({ params }: { params: Promise<{ id: str
             ) : null}
           </dl>
           {person.wikidata ? <p className="small"><a href={`https://www.wikidata.org/wiki/${person.wikidata}`}>Åpne Wikidata →</a></p> : null}
-          {person.note ? <p className="small muted">{person.note}</p> : null}
+          {person.note ? <p className="small muted">{publicSourceNote(person.note, sourceTitles)}</p> : null}
           <ContributionButton
             scope="person"
             targetId={id}
@@ -448,7 +449,7 @@ function Absence({ absence, titles }: { absence: PersonAbsence; titles: Map<stri
       ) : null}
       {absence.missed > 0 ? `. Borte i ${absence.missed} ${absence.missed === 1 ? "kamp" : "kamper"}` : null}
       {absence.expected_return ? `. Anslag da: ${absence.expected_return}` : null}.
-      {absence.note ? ` ${absence.note}` : null}
+      {absence.note ? ` ${publicSourceNote(absence.note, titles)}` : null}
       {absence.sources.length > 0 || absence.providers.length > 0 ? (
         <span className="muted">
           {" "}Kilde:{" "}
@@ -499,7 +500,7 @@ function Transfer({ transfer, titles }: { transfer: PersonTransfer; titles: Map<
           <details className={styles.transferDetails} {...trackDetails("transfer-source")}>
             <summary>Kilde</summary>
             <div>
-              {transfer.note ? <p>{transfer.note}</p> : null}
+              {transfer.note ? <p>{publicSourceNote(transfer.note, titles)}</p> : null}
               <SourceChips refs={transfer.sources} titles={titles} />
               {transfer.providers.length > 0 ? (
                 <p>
@@ -509,7 +510,7 @@ function Transfer({ transfer, titles }: { transfer: PersonTransfer; titles: Map<
                       {provider.url
                         ? <a href={provider.url} rel="nofollow">{PROVIDER_LABELS[provider.providerId] ?? provider.providerId}</a>
                         : (PROVIDER_LABELS[provider.providerId] ?? provider.providerId)}
-                      {provider.note ? <> · {provider.note}</> : null}
+                      {provider.note ? <> · {publicSourceNote(provider.note, titles)}</> : null}
                     </span>
                   ))}
                 </p>
@@ -544,7 +545,7 @@ function Role({ role, titles }: { role: PersonRole; titles: Map<string, string> 
       <div>
         <h3>{role.title}</h3>
         {where ? <p className={styles.roleBody}>{where}</p> : null}
-        {role.note ? <p className="small muted">{role.note}</p> : null}
+        {role.note ? <p className="small muted">{publicSourceNote(role.note, titles)}</p> : null}
         <SourceChips refs={role.sources} titles={titles} />
       </div>
     </li>
@@ -590,16 +591,6 @@ function Conflicts({ conflicts, titles, personName, personId }: {
   /** Brukes til å peke rettelsesskjemaet på nøyaktig denne personsida. */
   personId: string;
 }) {
-  /**
-   * Merknaden bærer kilde-ID-en fra innhøstingen, som er en intern nøkkel.
-   * Leseren skal se publikasjonen den peker på.
-   */
-  const readable = (note: string): string => {
-    const id = /^([a-z0-9-]+)/.exec(note)?.[1];
-    const title = id ? titles.get(id) : undefined;
-    return title ? note.replace(id!, title) : note;
-  };
-
   return (
     <SourceDisagreement summary={`Kildene er uenige om ${conflictWhat(conflicts)}`}>
       {conflicts.map((conflict) => {
@@ -612,7 +603,7 @@ function Conflicts({ conflicts, titles, personName, personId }: {
                 <li key={`${value.providerId}-${String(value.value)}`}>
                   <strong>{String(value.value)}</strong>
                   <span className="muted"> · {PROVIDER_LABELS[value.providerId] ?? value.providerId}</span>
-                  {value.note ? <span className="small muted conflict-note">{readable(value.note)}</span> : null}
+                  {value.note ? <span className="small muted conflict-note">{publicSourceNote(value.note, titles)}</span> : null}
                 </li>
               ))}
             </ul>
@@ -638,7 +629,7 @@ function Conflicts({ conflicts, titles, personName, personId }: {
 /**
  * Avgjorte uenigheter, som ren kildehistorikk: hvordan verdien ble fastslått.
  */
-function ResolvedConflictNotes({ conflicts }: { conflicts: PersonConflict[] }) {
+function ResolvedConflictNotes({ conflicts, titles }: { conflicts: PersonConflict[]; titles: Map<string, string> }) {
   return (
     <SourceDisagreement summary={`Kildene var uenige om ${conflictWhat(conflicts)}`}>
       {conflicts.map((conflict) => {
@@ -649,7 +640,7 @@ function ResolvedConflictNotes({ conflicts }: { conflicts: PersonConflict[] }) {
             <p className="small">
               Arkivet bruker <strong>{String(conflict.chosen)}</strong>.{" "}
               <span className="muted">
-                {decisionText(conflict.decision)}{conflict.decidedAt ? `, ${formatDate(conflict.decidedAt)}` : ""}. {conflict.reason}
+                {decisionText(conflict.decision)}{conflict.decidedAt ? `, ${formatDate(conflict.decidedAt)}` : ""}. {conflict.reason ? publicSourceNote(conflict.reason, titles) : null}
                 {conflict.locked ? " Verdien er låst mot ny innhøsting." : ""}
               </span>
             </p>
@@ -864,7 +855,7 @@ function ReportedTotals({ totals, titles }: { totals: PersonReportedTotal[]; tit
             {total.archive_value === total.value
               ? <span className="small muted"> · arkivet har det samme</span>
               : <span className="small muted"> · arkivet har {total.archive_value}</span>}
-            {total.note ? <p className="small muted">{total.note}</p> : null}
+            {total.note ? <p className="small muted">{publicSourceNote(total.note, titles)}</p> : null}
             {total.archive_value !== total.value ? (
               <SourceDisagreement summary="Hvorfor tallene er ulike">
                 <GapExplanation total={total} />
