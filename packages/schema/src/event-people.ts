@@ -37,7 +37,7 @@ export interface EventPerson {
   personId?: string;
 }
 
-const PLACEHOLDER = /^\s*<?\s*(tbd|tba|ukjent|unknown|n\.?\s?n\.?|\?+)\s*>?\s*$/i;
+const PLACEHOLDERS = new Set(["", "tbd", "tba", "ukjent", "unknown", "nn"]);
 
 /**
  * Sant når navnet ikke er et navn, men noe kilden eller innhøstingen har satt i
@@ -47,7 +47,7 @@ const PLACEHOLDER = /^\s*<?\s*(tbd|tba|ukjent|unknown|n\.?\s?n\.?|\?+)\s*>?\s*$/
  * i målscorerlista og på /spillere.
  */
 export function isPlaceholderName(name: string | undefined): boolean {
-  return name === undefined || name.trim() === "" || PLACEHOLDER.test(name);
+  return name === undefined || PLACEHOLDERS.has(name.replace(/[<>.?\s]/g, "").toLowerCase());
 }
 
 const linkKey = (matchId: string, eventIndex: number, field: EventPersonField) => `${matchId}|${eventIndex}|${field}`;
