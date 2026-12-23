@@ -84,3 +84,22 @@ transfers:
         note: Signerte lokal keeper
     note: "Kilden fotnoten peker på: Signerte lokal keeper (Aalesunds FK, 2022-02-07)
       https://www.aafk.no/nyheter/signerte-lokal-keeper"
+  - id: ut-egersund-2027
+    direction: out
+    kind: transfer
+    club: Egersund
+    clubId: egersund
+    date: 2026-12-23
+    season: 2027
+    sources: []
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/lykke-til-videre-tor-erik
+        retrievedAt: '2026-12-23'
+        fields:
+          - direction
+          - club
+          - kind
+          - date
+        note: 'Klubben 23.12.2026: Lykke til videre, Tor Erik! AaFK og Egersunds IK er enige om en overgang.'
+    note: Klubben oppgir 31 tellende A-lagskamper, det samme som arkivet har.
