@@ -24,6 +24,8 @@ export interface RegisterLeague {
   /** Serien er hel i arkivet, eller pågår. Ellers er tallene bare kampene arkivet har. */
   counted: boolean;
   inProgress: boolean;
+  /** Kamper på terminlista når ingen er spilt ennå, ellers 0. */
+  upcoming: number;
   promoted: boolean;
   relegated: boolean;
 }
@@ -142,6 +144,7 @@ function leagueOf(primary: SeasonSummary | null, extra: Map<string, ExtraRow>): 
     goalsAgainst: primary.goalsAgainst,
     counted: primary.coverage === "complete" || inProgress,
     inProgress,
+    upcoming: primary.coverage === "not_started" ? primary.scheduled : 0,
     promoted: row?.promoted === 1,
     relegated: row?.relegated === 1,
   };
@@ -172,6 +175,7 @@ function summaryOf(entry: SeasonYear): string | null {
 }
 
 function caveatOf(entry: SeasonYear, league: RegisterLeague | null): string | null {
+  if (league && league.upcoming > 0) return `Ikke startet, ${matches(league.upcoming)} på terminlista`;
   if (league && !league.counted) return `${league.played} ${league.played === 1 ? "seriekamp" : "seriekamper"} i arkivet`;
   const c = entry.coverage;
   if (c?.status === "partial" && c.blocker === "cup_unfinished") return "Cupen står åpen i arkivet";

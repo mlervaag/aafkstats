@@ -1,0 +1,49 @@
+id: 2027-03-07-hamarkameratene-aalesunds-fk
+date: 2027-03-07
+dateConfidence: exact
+kickoff: 18:00
+status: scheduled
+competition:
+  id: nm
+  season: 2026
+  stage: regular_season
+  round: 4
+home:
+  clubId: hamarkameratene
+  score: null
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: null
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports: []
+providers:
+  - providerId: fotmob
+    url: https://www.fotmob.com/matches/aalesund-vs-hamarkameratene/2cjt0y#6531207
+    retrievedAt: 2026-12-23
+    fields:
+      - date
+      - kickoff
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - competition.round
+  - providerId: fotball-no
+    url: https://www.fotball.no/turneringer/nm-menn/2027/nm-menn-slik-spilles-4.-runde
+    retrievedAt: 2026-12-23
+    fields:
+      - date
+      - competition.round
+      - home.clubId
+      - away.clubId
+    note: Trekningen av fjerde runde, publisert 28. oktober 2026.
+sources: []
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  fotmob: "6531207"
+manual: []

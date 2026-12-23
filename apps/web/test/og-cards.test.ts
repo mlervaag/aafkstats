@@ -69,6 +69,19 @@ describe("sesongkortet", () => {
     expect(card.stripCaption).toContain("1 kamp igjen");
   });
 
+  it("viser terminlista, ikke seks nuller, for en sesong som ikke har startet", () => {
+    const card = seasonCard(season({
+      year: 2027,
+      lead: summary({ season: 2027, competition: "1. divisjon", coverage: "not_started", played: 0, wins: 0, draws: 0, losses: 0, goalsFor: 0, goalsAgainst: 0, finalPosition: null, scheduled: 4 }),
+      leagueMatches: Array.from({ length: 4 }, () => ({ status: "scheduled", result: null })),
+    }));
+    expect(card.badge?.text).toBe("Terminliste");
+    expect(card.stats).toEqual([]);
+    expect(card.stripCaption).toBe("4 seriekamper på terminlista");
+    expect(card.alt).toContain("4 kamper på terminlista");
+    expect(card.alt).not.toContain("0 seire");
+  });
+
   it("har ingen nøkkeltall for et år som bare finnes i kildene", () => {
     const card = seasonCard(season({ lead: null, sourceResults: 4 }));
     expect(card.stats).toEqual([]);

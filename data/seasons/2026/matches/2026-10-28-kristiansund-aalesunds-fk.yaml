@@ -1,0 +1,190 @@
+id: 2026-10-28-kristiansund-aalesunds-fk
+date: 2026-10-28
+dateConfidence: exact
+kickoff: 18:00
+status: played
+competition:
+  id: nm
+  season: 2026
+  stage: regular_season
+  round: 3
+home:
+  clubId: kristiansund
+  score: 0
+  halfTimeScore: 0
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: 1
+venueId: nordmore-stadion
+neutralVenue: false
+events:
+  - minute: 33
+    type: yellow_card
+    team: away
+    player: Uba Charles
+  - minute: 38
+    type: goal
+    team: away
+    player: Stefano Holmquist Vecchia
+    assist: Uba Charles
+  - minute: 49
+    type: goal
+    team: away
+    player: Uba Charles
+  - minute: 59
+    type: substitution
+    team: away
+    player: Mathias Christensen
+    playerOff: Stefano Holmquist Vecchia
+  - minute: 59
+    type: substitution
+    team: away
+    player: Sander Erik Kartum
+    playerOff: Uba Charles
+  - minute: 61
+    type: substitution
+    team: home
+    player: Syver Skundberg Skeide
+    playerOff: Jesper Isaksen
+  - minute: 61
+    type: substitution
+    team: home
+    player: Heine Gikling Bruseth
+    playerOff: Marius Elvius
+  - minute: 61
+    type: substitution
+    team: home
+    player: Sander Svendsen
+    playerOff: Adrian Kurd Rønning
+  - minute: 61
+    type: substitution
+    team: home
+    player: David Tufekčić
+    playerOff: Gustav Christensen
+  - minute: 64
+    type: yellow_card
+    team: home
+    player: Leander Alvheim
+  - minute: 67
+    type: substitution
+    team: home
+    player: Anders Rønne Børset
+    playerOff: David Tufekčić
+  - minute: 76
+    type: substitution
+    team: away
+    player: Aleksander Hammer Kjelsen
+    playerOff: Philip Sandvik Aukland
+  - minute: 76
+    type: substitution
+    team: away
+    player: Cheikh Mbacke Diop
+    playerOff: Isak Gabriel Skotheim
+  - minute: 88
+    type: substitution
+    team: away
+    player: Ivan Djantou
+    playerOff: Endre Osenbroch
+  - minute: 89
+    type: yellow_card
+    team: away
+    player: Jakob Nyland Ørsahl
+  - minute: 90
+    type: yellow_card
+    team: away
+    player: Sander Erik Kartum
+  - minute: 90
+    stoppage: 2
+    type: yellow_card
+    team: home
+    player: Júlíus Júlíusson
+lineups:
+  home:
+    formation: 4-2-3-1
+    starters:
+      - Michael Lansing
+      - Marius Elvius
+      - Júlíus Júlíusson
+      - Dan Ulvestad
+      - Frederik Flex
+      - Haakon Haugen
+      - Jesper Isaksen
+      - Gustav Christensen
+      - Tobias Hammer Svendsen
+      - Adrian Kurd Rønning
+      - Leander Alvheim
+    subs:
+      - Heine Gikling Bruseth
+      - Sander Svendsen
+      - Syver Skundberg Skeide
+      - David Tufekčić
+      - Anders Rønne Børset
+      - Adrian Sæther
+      - John Kitolano
+      - Max Normann Williamsen
+      - Eron Isufi
+    coach: Amund Skiri
+  away:
+    formation: 3-5-2
+    starters:
+      - Tor Erik Valderhaug Larsen
+      - Philip Sandvik Aukland
+      - Emil Engqvist
+      - Ólafur Guðmundsson
+      - Jakob Nyland Ørsahl
+      - Endre Osenbroch
+      - Elias Hagen
+      - Elias Heggland Myrlid
+      - Uba Charles
+      - Isak Gabriel Skotheim
+      - Stefano Holmquist Vecchia
+    subs:
+      - Mathias Christensen
+      - Sander Erik Kartum
+      - Aleksander Hammer Kjelsen
+      - Cheikh Mbacke Diop
+      - Ivan Djantou
+      - Philip Storås
+      - Kristoffer Nessø
+      - Tobias Leikanger
+    coach: Kjetil Rekdal
+externalReports: []
+providers:
+  - providerId: fotmob
+    url: https://www.fotmob.com/matches/aalesund-vs-kristiansund/2e4s7a#6284091
+    retrievedAt: 2026-12-23
+    fields:
+      - date
+      - kickoff
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - competition.round
+      - venueId
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - lineups
+    note: "Kildestatus: FT"
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=9235496
+    retrievedAt: 2026-12-23
+    fields:
+      - date
+      - kickoff
+      - competition.round
+      - home.score
+      - away.score
+      - venueId
+    note: Kampnummer 99120901102 i NFFs kampoversikt for NM.
+sources: []
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  fotmob: "6284091"
+manual: []

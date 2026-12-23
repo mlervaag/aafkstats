@@ -1,0 +1,43 @@
+id: 2027-06-06-aalesunds-fk-start
+date: 2027-06-06
+dateConfidence: exact
+status: scheduled
+competition:
+  id: forstedivisjon
+  season: 2027
+  stage: regular_season
+  round: 12
+home:
+  clubId: aalesunds-fk
+  score: null
+  halfTimeScore: null
+away:
+  clubId: start
+  score: null
+  halfTimeScore: null
+venueId: sparebanken-more-arena
+neutralVenue: false
+events: []
+externalReports: []
+providers:
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=9263399
+    retrievedAt: 2026-12-23
+    fields:
+      - date
+      - status
+      - competition
+      - competition.round
+      - home.clubId
+      - away.clubId
+      - venueId
+    note: Kampnummer 99120101096 på terminlista NFF la ut 23. desember 2026.
+sources:
+  - sourceId: stabak-obos-ligaen-2027
+    fields: [competition.round, home.clubId, away.clubId]
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99120101096"
+manual: []

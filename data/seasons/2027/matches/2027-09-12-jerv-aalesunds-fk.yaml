@@ -1,0 +1,44 @@
+id: 2027-09-12-jerv-aalesunds-fk
+date: 2027-09-12
+dateConfidence: exact
+status: scheduled
+competition:
+  id: forstedivisjon
+  season: 2027
+  stage: regular_season
+  round: 23
+home:
+  clubId: jerv
+  score: null
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: null
+  halfTimeScore: null
+venueId: j-j-ugland-stadion
+neutralVenue: false
+events: []
+externalReports: []
+providers:
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=9263483
+    retrievedAt: 2026-12-23
+    fields:
+      - date
+      - status
+      - competition
+      - competition.round
+      - home.clubId
+      - away.clubId
+      - venueId
+    note: Kampnummer 99120101180 på terminlista NFF la ut 23. desember 2026.
+sources:
+  - sourceId: stabak-obos-ligaen-2027
+    fields: [competition.round, home.clubId, away.clubId]
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99120101180"
+manual: []
+internalNote: NFF skriver «Levermyr stadion». Arkivet fører banen i Grimstad som j-j-ugland-stadion.

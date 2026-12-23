@@ -119,7 +119,8 @@ export interface SeasonSummary {
    * 'unverified' er sesonger med sammenhengende runder der ingen vet hvor mange
    * det skulle vært. De så komplette ut før, og var det ikke nødvendigvis.
    */
-  coverage: "complete" | "in_progress" | "partial" | "unverified" | "isolated" | "not_applicable";
+  /** `not_started`: serien har terminliste, men ingen spilte kamper. Tallene er 0. */
+  coverage: "complete" | "in_progress" | "not_started" | "partial" | "unverified" | "isolated" | "not_applicable";
   /**
    * Hva merket hviler på.
    *
@@ -134,6 +135,7 @@ export interface SeasonSummary {
     | "rounds_only"
     | "isolated_matches_only"
     | "season_in_progress"
+    | "season_not_started"
     | "not_applicable";
   /** Hvor mange kamper sesongen skulle hatt, når noen vet det. */
   expectedMatches: number | null;
@@ -364,7 +366,9 @@ export function loadOverview(): { recent: ArchiveMatch[]; totals: ArchiveTotals 
     const recent = all<MatchRow>(db, `SELECT ${matchColumns} FROM matches WHERE ${SPILT} ORDER BY date DESC LIMIT 5`);
     const totals = one<ArchiveTotals>(
       db,
-      `SELECT count(*) AS matches, count(DISTINCT season) AS seasons,
+      `SELECT count(*) AS matches,
+              -- År med en spilt kamp. Terminlista for neste år gjør ikke arkivet et år lengre.
+              (SELECT count(DISTINCT season) FROM matches WHERE ${SPILT}) AS seasons,
               -- Bare motstandere med spilte kamper, som lista på /motstandere.
               (SELECT count(DISTINCT opponent_club_id) FROM matches WHERE ${SPILT}) AS opponents,
               (SELECT min(date) FROM matches WHERE ${SPILT}) AS first,
@@ -457,10 +461,11 @@ export function loadCoverage(): ArchiveCoverage {
  */
 export interface SeasonCoverage {
   season: number;
-  status: "complete" | "partial" | "in_progress" | "unknown";
+  status: "complete" | "partial" | "in_progress" | "not_started" | "unknown";
   blocker:
     | "none"
     | "season_in_progress"
+    | "season_not_started"
     | "no_league_season"
     | "league_incomplete"
     | "cup_unfinished"

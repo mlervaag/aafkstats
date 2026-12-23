@@ -240,6 +240,21 @@ describe("sesong- og motstandermetadata", () => {
     expect(text).toContain("15 kamper står igjen");
   });
 
+  it("beskriver terminlista når ingen kamp er spilt", () => {
+    const text = seasonDescription({
+      year: 2027,
+      competition: "1. divisjon",
+      played: 0,
+      wins: 0,
+      draws: 0,
+      losses: 0,
+      finalPosition: null,
+      scheduled: 30,
+    });
+    expect(text).toContain("1. divisjon 2027: terminlista med alle 30 kampene");
+    expect(text).not.toContain("0 seire");
+  });
+
   it("beskriver et oppgjør som ennå ikke er spilt", () => {
     const text = opponentDescription({
       opponent: "Kongsvinger",

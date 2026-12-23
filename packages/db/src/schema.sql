@@ -879,6 +879,55 @@ LEFT JOIN core_seasons s
 -- med her, blir en komplett sesong «delvis» fordi kampantallet overstiger
 -- siste runde.
 WHERE (c.type <> 'league' OR m.stage = 'regular_season')
+GROUP BY m.season, m.competition_id
+
+UNION ALL
+
+-- Serien som har fått terminliste, men der ingen kamp er spilt.
+--
+-- Spørringen over går fra de spilte kampene, så 2027-sesongen fantes ikke før
+-- første serierunde: kampene lå i arkivet, men sesongsida svarte 404 og årstallet
+-- manglet i oversikten hele vinteren. Raden har null i alle tall og et eget
+-- merke. «Pågår» ville vært feil, og hver bruker av viewet som regner på
+-- spilte sesonger må kunne skille de to.
+--
+-- Bare serien. En oppsatt cup- eller treningskamp er ikke en sesong.
+SELECT
+  m.season,
+  m.competition_id,
+  m.competition_name,
+  c.type,
+  c.tier,
+  s.final_position,
+  s.teams_in_league,
+  s.head_coach,
+  coalesce(s.promoted, 0),
+  coalesce(s.relegated, 0),
+  coalesce(s.sources, '[]'),
+  s.note,
+  0, 0, 0, 0,
+  0, 0, 0,
+  NULL,
+  s.reported_avg_home_attendance,
+  s.expected_matches,
+  'not_started',
+  'season_not_started',
+  NULL,
+  count(m.id),
+  '/sesong/' || m.season
+FROM core_matches m
+JOIN core_competitions c ON c.id = m.competition_id
+LEFT JOIN core_seasons s
+  ON s.year = m.season
+ AND s.competition_id = m.competition_id
+WHERE c.type = 'league'
+  AND m.stage = 'regular_season'
+  AND m.status = 'scheduled'
+  AND NOT EXISTS (
+    SELECT 1 FROM core_played p
+     WHERE p.season = m.season
+       AND p.competition_id = m.competition_id
+       AND p.stage = 'regular_season')
 GROUP BY m.season, m.competition_id;
 
 -- Er hele sesongen kanonisert?
@@ -914,7 +963,8 @@ CREATE VIEW season_coverage AS
 WITH league AS (
   SELECT season,
          count(*)                                                  AS competitions,
-         sum(CASE WHEN coverage = 'complete' THEN 1 ELSE 0 END)    AS complete
+         sum(CASE WHEN coverage = 'complete' THEN 1 ELSE 0 END)    AS complete,
+         sum(CASE WHEN coverage <> 'not_started' THEN 1 ELSE 0 END) AS started
     FROM seasons
    WHERE competition_type = 'league'
    GROUP BY season
@@ -958,6 +1008,9 @@ SELECT
 
   -- Året sett under ett.
   CASE
+    -- Terminlista er satt, men verken serien, cupen eller europacupen er i gang.
+    -- Treningskamper teller ikke her heller: en kamp i januar starter ikke sesongen.
+    WHEN l.started = 0 AND cup.season IS NULL AND eu.season IS NULL THEN 'not_started'
     WHEN coalesce(p.n, 0) > 0 THEN 'in_progress'
     -- Uten en seriesesong i arkivet vet vi ikke om det ble spilt en serie det
     -- året. Da er «komplett» en påstand om noe vi ikke har sett etter.
@@ -970,6 +1023,7 @@ SELECT
 
   -- Hva som står igjen, i den rekkefølgen det bør rettes.
   CASE
+    WHEN l.started = 0 AND cup.season IS NULL AND eu.season IS NULL THEN 'season_not_started'
     WHEN coalesce(p.n, 0) > 0 THEN 'season_in_progress'
     WHEN l.season IS NULL THEN 'no_league_season'
     WHEN l.complete < l.competitions THEN 'league_incomplete'

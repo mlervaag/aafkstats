@@ -1,0 +1,61 @@
+id: 2027-05-16-aalesunds-fk-hodd
+date: 2027-05-16
+dateConfidence: exact
+kickoff: 15:00
+status: scheduled
+competition:
+  id: forstedivisjon
+  season: 2027
+  stage: regular_season
+  round: 8
+home:
+  clubId: aalesunds-fk
+  score: null
+  halfTimeScore: null
+away:
+  clubId: hodd
+  score: null
+  halfTimeScore: null
+venueId: color-line-stadion
+neutralVenue: false
+events: []
+externalReports: []
+providers:
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=9263367
+    retrievedAt: 2026-12-23
+    fields:
+      - date
+      - status
+      - competition
+      - competition.round
+      - home.clubId
+      - away.clubId
+      - venueId
+    note: Kampnummer 99120101064 på terminlista NFF la ut 23. desember 2026.
+  - providerId: ntb
+    url: https://www.vg.no/sport/i/aGWBQM/kjetil-rekdals-aalesund-serieaapner-mot-stabaek-slik-spilles-1-divisjon-i-2027
+    retrievedAt: 2026-12-23
+    fields:
+      - kickoff
+    note: Terminlista fra NTB, slik VG trykte den.
+sources:
+  - sourceId: stabak-obos-ligaen-2027
+    fields: [date, kickoff, competition.round, home.clubId, away.clubId]
+confidence: probable
+conflicts:
+  - field: kickoff
+    values:
+      - value: "15:00"
+        providerId: ntb
+        note: Stabæk oppgir også 15:00.
+      - value: "16:30"
+        providerId: fotball-no
+        note: De fire andre kampene i runden denne søndagen står med 15:00 hos NFF.
+    resolved: false
+    decision: unresolved
+    locked: false
+tags: []
+aliases:
+  fotball-no: "99120101064"
+manual: []

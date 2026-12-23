@@ -436,6 +436,9 @@ const getSeasonSummary = defineTool({
       .filter((row) => row.coverage !== "complete" && row.coverage !== "not_applicable")
       .map((row) => row.competition_id);
     const stillScheduled = sum("scheduled");
+    // Terminlista kan ligge i arkivet før første kamp. Da er 0 seire og 0 mål
+    // ikke et minimumstall for sesongen, det finnes bare ikke noe tall ennå.
+    const notStarted = sum("played") === 0 && stillScheduled > 0;
 
     return {
       content: {
@@ -448,8 +451,9 @@ const getSeasonSummary = defineTool({
           scheduled: stillScheduled,
           coverage: incomplete.length === 0 && stillScheduled === 0 ? "complete" : "partial",
           incomplete_competitions: incomplete,
-          note:
-            incomplete.length === 0 && stillScheduled === 0
+          note: notStarted
+            ? "Sesongen har ikke startet. Arkivet har terminlista, og ingen av kampene er spilt."
+            : incomplete.length === 0 && stillScheduled === 0
               ? "Alle konkurransene i sesongen er dekket. Summen er over kanoniske kamper."
               : "Minst én konkurranse er ikke ferdig dekket eller ikke ferdigspilt. Summen er et minimumstall over kanoniske kamper, ikke sesongens fasit.",
         },

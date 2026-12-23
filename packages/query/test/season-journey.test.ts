@@ -67,4 +67,38 @@ describe("computeSeasonJourney", () => {
       db.close();
     }
   });
+
+  it("tar ikke med en sesong som bare har terminliste", async () => {
+    const archive = await loadArchive(resolve(import.meta.dirname, "../../../fixtures/data"));
+    const journeyOf = (name: string) => {
+      const dbPath = join(mkdtempSync(join(tmpdir(), "aafk-journey-")), name);
+      buildArchive(archive, dbPath);
+      const db = openForBuild(dbPath);
+      try {
+        return computeSeasonJourney(db);
+      } finally {
+        db.close();
+      }
+    };
+    const before = journeyOf("for.sqlite");
+    const last = before.seasons.at(-1)!.season;
+    // Terminlista for året etter legges inn. Den nyeste sesongen er der rekka
+    // begynner, så en rad uten spilte kamper ville tømt hele grafen.
+    const template = archive.matches.find((m) => m.competition.season === last && m.competition.stage === "regular_season")!;
+    archive.matches.push({
+      ...template,
+      id: `${last + 1}-04-04-${template.home.clubId}-${template.away.clubId}`,
+      date: `${last + 1}-04-04`,
+      status: "scheduled",
+      competition: { ...template.competition, season: last + 1, round: 1 },
+      home: { clubId: template.home.clubId, score: null, halfTimeScore: null },
+      away: { clubId: template.away.clubId, score: null, halfTimeScore: null },
+      events: [],
+      lineups: undefined,
+      report: undefined,
+      aliases: {},
+    });
+    expect(before.seasons.length).toBeGreaterThan(0);
+    expect(journeyOf("etter.sqlite").seasons).toEqual(before.seasons);
+  });
 });

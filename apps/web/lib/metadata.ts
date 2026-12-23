@@ -103,6 +103,11 @@ export function seasonTitle(s: SeasonMetaInput): string {
 }
 
 export function seasonDescription(s: SeasonMetaInput): string {
+  // «0 seire, 0 uavgjorte og 0 tap på 0 kamper» sier ingenting om en sesong som
+  // ikke har begynt. Terminlista er det sida har.
+  if (s.played === 0 && s.scheduled > 0) {
+    return `${s.competition} ${s.year}: terminlista med alle ${s.scheduled} kampene til AaFK, hjemme og borte.`;
+  }
   const record = `${s.wins} seire, ${s.draws} uavgjorte og ${s.losses} tap på ${s.played} kamper`;
   const place = s.finalPosition ? `, ${s.finalPosition}. plass` : "";
   const rest = s.scheduled > 0 ? ` ${s.scheduled} kamper står igjen på terminlista.` : "";
