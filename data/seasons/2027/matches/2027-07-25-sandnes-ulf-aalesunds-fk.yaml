@@ -1,0 +1,43 @@
+id: 2027-07-25-sandnes-ulf-aalesunds-fk
+date: 2027-07-25
+dateConfidence: exact
+status: scheduled
+competition:
+  id: forstedivisjon
+  season: 2027
+  stage: regular_season
+  round: 16
+home:
+  clubId: sandnes-ulf
+  score: null
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: null
+  halfTimeScore: null
+venueId: oster-hus-arena
+neutralVenue: false
+events: []
+externalReports: []
+providers:
+  - providerId: fotball-no
+    url: https://www.fotball.no/fotballdata/kamp/?fiksId=9263429
+    retrievedAt: 2026-12-23
+    fields:
+      - date
+      - status
+      - competition
+      - competition.round
+      - home.clubId
+      - away.clubId
+      - venueId
+    note: Kampnummer 99120101126 på terminlista NFF la ut 23. desember 2026.
+sources:
+  - sourceId: stabak-obos-ligaen-2027
+    fields: [competition.round, home.clubId, away.clubId]
+confidence: probable
+conflicts: []
+tags: []
+aliases:
+  fotball-no: "99120101126"
+manual: []

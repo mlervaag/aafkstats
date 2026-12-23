@@ -1,0 +1,56 @@
+providerId: fotmob
+externalId: "6284091"
+matchId: 2026-10-28-kristiansund-aalesunds-fk
+retrievedAt: 2026-12-23
+adapter: fotmob@5
+payloadHash: sha256:59e976393c0307c80895d0e4ad01d8105ef20e3f94dc7a82f38d8f6dcbd3ac2a
+raw:
+  externalId: "6284091"
+  date: 2026-10-28
+  kickoff: 18:00
+  status: FT
+  home: Kristiansund
+  homeId: "8605"
+  away: Aalesund
+  awayId: "8404"
+  homeScore: 0
+  awayScore: 2
+  homeHalfTime: 0
+  awayHalfTime: 1
+  competition: Norgesmesterskapet
+  competitionId: "206"
+  season: 2026
+  round: 3
+  venue: Nordmøre stadion
+  url: https://www.fotmob.com/matches/aalesund-vs-kristiansund/2e4s7a#6284091
+normalized:
+  date: 2026-10-28
+  kickoff: 18:00
+  status: played
+  home.clubId: kristiansund
+  away.clubId: aalesunds-fk
+  home.score: 0
+  away.score: 2
+  home.halfTimeScore: 0
+  away.halfTimeScore: 1
+  competition.id: nm
+  competition.season: 2026
+  competition.round: 3
+  competition.stage: regular_season
+  venueId: nordmore-stadion
+fields:
+  - date
+  - kickoff
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - home.score
+  - away.score
+  - competition.round
+  - venueId
+  - home.halfTimeScore
+  - away.halfTimeScore
+  - events
+  - lineups
+warnings: []

@@ -1,0 +1,39 @@
+providerId: fotmob
+externalId: "6531207"
+matchId: 2027-03-07-hamarkameratene-aalesunds-fk
+retrievedAt: 2026-12-23
+adapter: fotmob@5
+payloadHash: sha256:bea4de368c5e7479aa1ccfa1e0f296340eb9542c7af8e6cb68b421a68ac8a259
+raw:
+  externalId: "6531207"
+  date: 2027-03-07
+  kickoff: 18:00
+  status: scheduled
+  home: Hamarkameratene
+  homeId: "8448"
+  away: Aalesund
+  awayId: "8404"
+  competition: Norgesmesterskapet
+  competitionId: "206"
+  season: 2026
+  round: 4
+  url: https://www.fotmob.com/matches/aalesund-vs-hamarkameratene/2cjt0y#6531207
+normalized:
+  date: 2027-03-07
+  kickoff: 18:00
+  status: scheduled
+  home.clubId: hamarkameratene
+  away.clubId: aalesunds-fk
+  competition.id: nm
+  competition.season: 2026
+  competition.round: 4
+  competition.stage: regular_season
+fields:
+  - date
+  - kickoff
+  - status
+  - competition
+  - home.clubId
+  - away.clubId
+  - competition.round
+warnings: []

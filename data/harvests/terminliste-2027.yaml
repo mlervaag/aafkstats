@@ -1,0 +1,64 @@
+version: 1
+id: terminliste-2027
+title: Terminlista for 1. divisjon 2027
+profile: generic_publication
+mode: initial
+status: discovered
+scope:
+  years:
+    from: 2027
+    to: 2027
+  sourceIds:
+    - stabak-obos-ligaen-2027
+sourceInventory:
+  - sourceId: stabak-obos-ligaen-2027
+    title: Slik spilles OBOS-ligaen 2027
+    year: 2026
+    reviewStatus: unknown
+coverage:
+  mode: pages
+  expected: 0
+  reviewed: 0
+passes:
+  facsimile_review:
+    status: pending
+    findings: 0
+    note: Visuell gjennomgang av samtlige tilgjengelige sider mot faksimile/skann.
+  explicit_results:
+    status: pending
+    findings: 0
+    note: Vurdering og avstemming av kampresultater, motstandere, datoer og mål.
+  people_and_roles:
+    status: pending
+    findings: 0
+    note: Gjennomgang av spillere, trenere, tillitsvalgte, dommere og æresmedlemmer.
+  organization:
+    status: pending
+    findings: 0
+    note: Årsmøter, styresammensetning, utvalg og organisatoriske endringer.
+  retrospectives_and_claims:
+    status: pending
+    findings: 0
+    note: Historiske tilbakeblikk og memoarer (faktum-år skilles fra utgivelsesår).
+  observations:
+    status: pending
+    findings: 0
+    note: Milepæler, anlegg, baner, arrangementer og administrative vedtak.
+reviewMethod:
+  facsimile: required
+review:
+  file: docs/data/reviews/terminliste-2027.md
+findings:
+  # fixture_only og ingen targets med vilje: kamp-ID-en følger datoen, og rundene fra 11
+  # flyttes når de får tidspunkt. Et target ville da pekt på en fil som ikke finnes.
+  - id: terminliste-1-divisjon-2027
+    source: { sourceId: stabak-obos-ligaen-2027 }
+    type: fixture
+    claim: { text: "AaFKs 30 kamper i 1. divisjon 2027: runde, motstander og hjemme/borte, med dag og klokkeslett for runde 1–10." }
+    confidence: certain
+    disposition: fixture_only
+    status: normalized
+unresolved: []
+createdAt: 2026-12-23
+notes:
+  - Nettside, ikke skannet publikasjon. Avlesningen og kryssjekken står i review-dokumentet.
