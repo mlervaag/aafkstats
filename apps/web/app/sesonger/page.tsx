@@ -26,7 +26,11 @@ export default function SeasonsPage() {
   // samme som på /historie. Sesongreisen under begynner først i 1949.
   const top = getClubHistory().totals.topTierSeasons;
   const withMatches = years.filter((year) => year.totalMatches > 0).length;
-  const resultOnly = register.years - withMatches;
+  const resultOnly = years.filter((year) => year.totalMatches === 0 && year.documentedResults > 0).length;
+  // Neste sesong står i lista så snart terminlista er klar, men arkivet går ikke
+  // lenger enn til den siste spilte kampen.
+  const lastPlayed = years.find((year) => year.totalMatches > 0)?.year ?? register.last;
+  const upcoming = years.filter((year) => year.coverage?.status === "not_started");
   const firstRun = journey.seasons[0]?.season;
 
   return (
@@ -42,9 +46,12 @@ export default function SeasonsPage() {
       <header className="page-intro">
         <h1>Sesonger</h1>
         <p className="lede">
-          {withMatches} år med kamper, fra {register.first} til {register.last}
+          {withMatches} år med kamper, fra {register.first} til {lastPlayed}
           {resultOnly > 0 ? <>, og {resultOnly} år der arkivet bare har et resultat</> : null}.
           {firstRun ? <> Seriespill hvert år siden {firstRun}, og {top} sesonger på øverste nivå i alt.</> : null}
+          {upcoming.map((year) => (
+            <span key={year.year}> <a href={`/sesong/${year.year}`}>Terminlista for {year.year}</a> er klar.</span>
+          ))}
           {" "}Velg et år for kamper, tabell og kilder.
         </p>
       </header>

@@ -18,6 +18,13 @@ import { FIELD_NAMES } from "@/components/SeasonGaps";
 export function CoverageTag({ season }: { season: SeasonSummary }) {
   // En sesong som pågår er ikke ufullstendig, den er ikke ferdig. Merket sier det
   // rett ut, og gjelder også cupen — der er «vi er fortsatt med» hele poenget.
+  if (season.coverage === "not_started") {
+    return (
+      <span className="coverage-tag coverage-ongoing" title="Terminlista er satt. Ingen av kampene er spilt ennå.">
+        Ikke startet · {season.scheduled} kamper på terminlista
+      </span>
+    );
+  }
   if (season.scheduled > 0) {
     const total = season.played + season.scheduled;
     return (
@@ -60,6 +67,8 @@ function coverageText(season: SeasonSummary): string {
       return `${season.played} runder · omfang ukjent`;
     case "in_progress":
       return `Pågår · ${season.played} kamper spilt`;
+    case "not_started":
+      return `Ikke startet · ${season.scheduled} kamper på terminlista`;
     default:
       // Uten rundetall het dette «5 kjente kamper», også for 1955, der
       // sluttabellen i arkivet sier at AaFK spilte fjorten. Nevneren fantes; den
@@ -94,6 +103,8 @@ function coverageExplanation(season: SeasonSummary): string {
       return "Rundene henger sammen, men ingen kilde i arkivet sier hvor mange runder sesongen hadde. Da kan den ikke kalles komplett.";
     case "in_progress":
       return "Sesongen pågår. Resten står på terminlista.";
+    case "not_started":
+      return "Terminlista er satt. Ingen av kampene er spilt ennå.";
     default:
       return season.expectedMatches
         ? `Sluttabellen sier at AaFK spilte ${season.expectedMatches} kamper. Arkivet har ${season.played}, og de mangler rundenummer, så vi vet ikke hvilke av rundene de var.`

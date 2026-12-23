@@ -1,6 +1,7 @@
 import { all, open, type Db } from "@aafkstats/db";
 import { slugify } from "@aafkstats/schema";
 import { getDerivedPlayers } from "@aafkstats/query/services/derived-players";
+import { formatDayMonth, formatWeekdayDate } from "./date";
 
 /**
  * Det sesongsida sier om året som helhet: hvordan det endte, nøkkeltallene,
@@ -113,6 +114,8 @@ export interface SeasonOutcome {
 }
 
 export interface SeasonOverview {
+  /** Serien har terminliste, men ingen seriekamp er spilt. */
+  notStarted: boolean;
   matches: SeasonMatchRow[];
   groups: CompetitionGroup[];
   facts: KeyFacts;
@@ -253,9 +256,9 @@ function build(db: Db, year: number): SeasonOverview {
     year,
   );
 
-  const leagueRows = (y: number) => all<{ season: number; competition_id: string; competition: string; competition_tier: number | null; final_position: number | null; teams_in_league: number | null; promoted: number; relegated: number; scheduled: number; played: number }>(
+  const leagueRows = (y: number) => all<{ season: number; competition_id: string; competition: string; competition_tier: number | null; final_position: number | null; teams_in_league: number | null; promoted: number; relegated: number; scheduled: number; played: number; coverage: string }>(
     db,
-    `SELECT season, competition_id, competition, competition_tier, final_position, teams_in_league, promoted, relegated, scheduled, played
+    `SELECT season, competition_id, competition, competition_tier, final_position, teams_in_league, promoted, relegated, scheduled, played, coverage
        FROM seasons WHERE season = ? AND competition_type = 'league'
       ORDER BY competition_tier, played DESC`,
     y,
@@ -352,7 +355,9 @@ function build(db: Db, year: number): SeasonOverview {
       let ended: string | null = null;
       let tone: CompetitionGroup["tone"] = null;
       if (group.kind === "league" && lead && key === `league:${lead.competition_id}`) {
-        ended = lead.scheduled > 0
+        ended = lead.coverage === "not_started"
+          ? "Ikke startet"
+          : lead.scheduled > 0
           ? "Pågår"
           : lead.final_position ? `${lead.final_position}. plass` : null;
         if (moved && playoffRows.length === 0) {
@@ -409,6 +414,11 @@ function build(db: Db, year: number): SeasonOverview {
   const best = counting.reduce((m, r) => Math.max(m, margin(r)), 0);
   const biggest = best > 0 ? counting.filter((r) => margin(r) === best) : [];
   const topWin = biggest[0];
+
+  // Kampene står i datorekkefølge, så den første i serien er åpningskampen.
+  const opener = lead?.coverage === "not_started"
+    ? matches.find((m) => m.status === "scheduled" && m.group === `league:${lead.competition_id}`) ?? null
+    : null;
 
   const facts: KeyFacts = {
     finalPosition: lead?.final_position ?? null,
@@ -491,7 +501,8 @@ function build(db: Db, year: number): SeasonOverview {
     matches,
     groups,
     facts,
-    outcome: describeOutcome(lead, next, previous, moved, playoffRows.length > 0, groups),
+    notStarted: lead?.coverage === "not_started",
+    outcome: describeOutcome(lead, next, previous, moved, playoffRows.length > 0, groups, opener),
     form,
     cupPaths,
     topScorers,
@@ -537,7 +548,7 @@ function playoffEnding(played: Row[], moved: "up" | "down" | null, label: string
   return up ? `Ble i divisjonen, ${tie}` : `Berget plassen, ${tie}`;
 }
 
-type LeadRow = { competition: string; competition_tier: number | null; final_position: number | null; teams_in_league: number | null; scheduled: number } | null;
+type LeadRow = { competition: string; competition_tier: number | null; final_position: number | null; teams_in_league: number | null; scheduled: number; coverage: string } | null;
 
 function describeOutcome(
   lead: LeadRow,
@@ -546,6 +557,7 @@ function describeOutcome(
   moved: "up" | "down" | null,
   viaPlayoff: boolean,
   groups: CompetitionGroup[],
+  opener: SeasonMatchRow | null,
 ): SeasonOutcome {
   const nextLeague = next?.competition ?? null;
   const previousLeague = previous?.competition ?? null;
@@ -553,6 +565,12 @@ function describeOutcome(
     const cup = groups.find((g) => g.kind === "cup");
     return {
       sentence: cup?.ended ? `${cup.label}: ${lowerFirst(cup.ended)}.` : null,
+      move: null, short: null, nextLeague, previousLeague,
+    };
+  }
+  if (lead.coverage === "not_started") {
+    return {
+      sentence: opener ? `${lead.competition} starter ${openerText(opener)}.` : `${lead.competition} har ikke startet.`,
       move: null, short: null, nextLeague, previousLeague,
     };
   }
@@ -605,6 +623,12 @@ function describeOutcome(
       : `${won.charAt(0).toUpperCase()}${won.slice(1)}.`;
   }
   return { sentence: sentence || null, move: moved, short, nextLeague, previousLeague };
+}
+
+/** «søndag 4. april, borte mot Stabæk». Åpningskampen er det leseren vil vite om en sesong som kommer. */
+function openerText(match: SeasonMatchRow): string {
+  const where = match.neutralVenue ? "på nøytral bane" : match.isHome ? "hjemme" : "borte";
+  return `${match.exactDate ? formatWeekdayDate(match.date) : formatDayMonth(match.date)}, ${where} mot ${match.opponent}`;
 }
 
 function tieSuffix(playoff: CompetitionGroup | undefined): string {

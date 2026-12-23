@@ -581,6 +581,12 @@ alltid.
 for året, vet vi ikke om det ble spilt en serie. Da er «komplett» en påstand om noe ingen
 har sett etter, og «delvis» en påstand om et hull vi ikke kan belegge.
 
+**En sesong med bare terminliste er `not_started`, ikke `in_progress`.** Når kampene for neste
+år er ført, men ingen er spilt, får serien en rad i `seasons` med 0 i alle tall og
+`scheduled` lik antall kamper på terminlista. Sesongsida finnes da fra den dagen terminlista er
+klar. Rekker og rangeringer av sesonger holder disse radene utenfor. Året skifter til
+`in_progress` når første seriekamp eller cupkamp er spilt.
+
 `has_standings` skiller det sterkeste belegget fra det nest sterkeste. Sluttabellen er
 førstevalget for omfanget; uten den kan sesongfila oppgi `expectedMatches` med en note om
 hvor tallet kommer fra, og året kan fortsatt være komplett — merket sier da «uten tabell».

@@ -99,7 +99,7 @@ export function readCoverage(db: Db): DatasetCoverage {
     completeLeagueSeasons: n(
       `SELECT count(*) AS n FROM seasons WHERE competition_type = 'league' AND coverage = 'complete'`,
     ),
-    leagueSeasons: n(`SELECT count(*) AS n FROM seasons WHERE competition_type = 'league'`),
+    leagueSeasons: n(`SELECT count(*) AS n FROM seasons WHERE competition_type = 'league' AND coverage <> 'not_started'`),
     finishedLeagueSeasons: n(
       `SELECT count(*) AS n FROM seasons WHERE competition_type = 'league' AND scheduled = 0`,
     ),

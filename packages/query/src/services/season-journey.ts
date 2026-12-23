@@ -133,8 +133,10 @@ export function computeSeasonJourney(db: Db): SeasonJourney {
     db,
     `SELECT season, competition_tier, competition, final_position, teams_in_league,
             coalesce(promoted, 0) AS promoted, coalesce(relegated, 0) AS relegated, coverage, url
-       FROM seasons WHERE competition_type = 'league' ORDER BY season`,
+       FROM seasons WHERE competition_type = 'league' AND coverage <> 'not_started' ORDER BY season`,
   );
+  // Rekka leses bakover fra den nyeste sesongen. En sesong som bare har
+  // terminliste mangler plassering, og ville kuttet rekka før den begynte.
   // Én seriekonkurranse per sesong. Finnes det flere (1948), er sesongen uansett
   // utenfor den sammenhengende perioden.
   const perSeason = new Map<number, SeasonRow[]>();

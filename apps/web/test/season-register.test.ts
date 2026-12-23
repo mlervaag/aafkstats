@@ -50,7 +50,7 @@ describe("groupByDecade", () => {
 
 describe("decadeSummary", () => {
   it("teller hele seriesesonger, opp- og nedrykk og cupgull", () => {
-    const league = { competition: "1. divisjon", tier: 2, position: 1, teams: 12, played: 22, wins: 1, draws: 1, losses: 1, goalsFor: 1, goalsAgainst: 1, counted: true, inProgress: false, promoted: true, relegated: false };
+    const league = { competition: "1. divisjon", tier: 2, position: 1, teams: 12, played: 22, wins: 1, draws: 1, losses: 1, goalsFor: 1, goalsAgainst: 1, counted: true, inProgress: false, upcoming: 0, promoted: true, relegated: false };
     expect(decadeSummary([
       year(2011, { notes: [{ text: "Norgesmester", tone: "gold" }] }),
       year(2010, { league }),

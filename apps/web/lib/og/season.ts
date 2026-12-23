@@ -86,7 +86,8 @@ export function seasonCard(input: SeasonCardInput): SeasonCard {
     .filter(Boolean)
     .join(" · ");
 
-  const inProgress = lead.coverage === "in_progress" || lead.scheduled > 0;
+  const notStarted = lead.coverage === "not_started";
+  const inProgress = !notStarted && (lead.coverage === "in_progress" || lead.scheduled > 0);
   const complete = lead.coverage === "complete";
 
   let badge: SeasonCard["badge"] = null;
@@ -95,6 +96,8 @@ export function seasonCard(input: SeasonCardInput): SeasonCard {
       text: input.tableSize ? `${lead.finalPosition}. plass av ${input.tableSize}` : `${lead.finalPosition}. plass`,
       tone: "accent",
     };
+  } else if (notStarted) {
+    badge = { text: "Terminliste", tone: "accent" };
   } else if (inProgress) {
     badge = { text: "Pågår", tone: "accent" };
   } else if (!complete) {
@@ -118,12 +121,15 @@ export function seasonCard(input: SeasonCardInput): SeasonCard {
   });
   const remaining = strip.filter((m) => m === "upcoming").length;
   const stripCaption = strip.length >= 4
-    ? remaining > 0
+    ? notStarted
+      ? `${plural(remaining, "seriekamp", "seriekamper")} på terminlista`
+      : remaining > 0
       ? `Seriekampene så langt · ${plural(remaining, "kamp", "kamper")} igjen`
       : "Seriekampene i rekkefølge"
     : null;
 
-  const stats: OgStat[] = [
+  // Seks nuller på rad er ikke nøkkeltall. Før første kamp står bare ruterekka.
+  const stats: OgStat[] = notStarted ? [] : [
     { label: "Kamper", value: lead.played, note: complete || inProgress ? null : "registrert så langt" },
     { label: "Seire", value: lead.wins },
     { label: "Uavgjort", value: lead.draws },
@@ -134,8 +140,10 @@ export function seasonCard(input: SeasonCardInput): SeasonCard {
   const altParts = [
     `AaFK ${year} i ${lead.competition}`,
     badge && lead.finalPosition !== null && !inProgress ? badge.text : null,
-    `${lead.wins} seire, ${lead.draws} uavgjort og ${lead.losses} tap`,
-    `målforskjell ${lead.goalsFor}–${lead.goalsAgainst}`,
+    ...(notStarted ? [`${plural(lead.scheduled, "kamp", "kamper")} på terminlista`] : [
+      `${lead.wins} seire, ${lead.draws} uavgjort og ${lead.losses} tap`,
+      `målforskjell ${lead.goalsFor}–${lead.goalsAgainst}`,
+    ]),
     scorer,
   ].filter(Boolean);
 

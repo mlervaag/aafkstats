@@ -113,7 +113,7 @@ export default async function SeasonPage({ params }: Props) {
   const era = ERAS.find((e) => e.id === eraId) ?? null;
   const scorers = showScorers(overview) ? overview.topScorers.slice(0, 10) : [];
   const hasPlayers = scorers.length > 0 || squad.length > 0 || transfers.length > 0;
-  const hasSources = seasonSources.length > 0 || sourceResults.length > 0 || lead !== null || contributions.length > 0;
+  const hasSources = seasonSources.length > 0 || sourceResults.length > 0 || (lead !== null && gaps.played > 0) || contributions.length > 0;
   const ours = standings.table.find((row) => row.clubId === "aalesunds-fk")?.position ?? null;
   const farRows = ours === null ? 0 : standings.table.filter((row) => Math.abs(row.position - ours) > 2).length;
 
@@ -196,7 +196,10 @@ export default async function SeasonPage({ params }: Props) {
 
       <section className="content-section">
         <h2 className="sr-only">Sesongen i tall</h2>
-        <SeasonShape overview={overview} standings={standings} year={year} summaries={summaries} />
+        {/* Før første kamp er turneringstabellen en rad med nuller. */}
+        {overview.groups.some((group) => group.played > 0)
+          ? <SeasonShape overview={overview} standings={standings} year={year} summaries={summaries} />
+          : null}
 
         {summaries.map((summary) => (
           <SeasonMeasure
@@ -219,6 +222,11 @@ export default async function SeasonPage({ params }: Props) {
             <span className="section-heading-title">Kampene</span>
             <span className="muted section-count">{matchCount(overview)}</span>
           </h2>
+          {overview.matches.some(awaitsKickoff) ? (
+            <p className="small muted">
+              Kamper uten klokkeslett står på rundens hoveddato. Endelig dag og avspark settes senere.
+            </p>
+          ) : null}
           <SeasonMatches
             matches={matchLines(overview)}
             filters={matchFilters(overview)}
@@ -309,7 +317,8 @@ export default async function SeasonPage({ params }: Props) {
           </details>
         ) : null}
 
-        {lead ? (
+        {/* En sesong uten spilte kamper mangler ikke noe leseren kan ha liggende. */}
+        {lead && gaps.played > 0 ? (
           <section className="content-section season-help">
             <h2>Kan du hjelpe oss å dokumentere {year} bedre?</h2>
             {ask ? <div className={styles.seasonAsk}><WantedQuestion ask={ask} /></div> : null}
@@ -588,10 +597,10 @@ function Competitions({ groups, summaries }: { groups: CompetitionGroup[]; summa
 
 function matchLines(overview: SeasonOverview): MatchLine[] {
   const labels = new Map(overview.groups.map((group) => [group.key, group.label]));
-  return overview.matches.map((match) => matchLine(match, labels.get(match.group) ?? ""));
+  return overview.matches.map((match) => matchLine(match, labels.get(match.group) ?? "", overview.notStarted));
 }
 
-function matchLine(match: SeasonMatchRow, groupLabel: string): MatchLine {
+function matchLine(match: SeasonMatchRow, groupLabel: string, notStarted: boolean): MatchLine {
   const { score, qualifier, label } = readableScore(match);
   const upcoming = match.status === "scheduled";
   // Serierunden står ikke: «1. divisjon» er nok, og rundenummeret er tabellens.
@@ -615,7 +624,9 @@ function matchLine(match: SeasonMatchRow, groupLabel: string): MatchLine {
     isHome: match.isHome,
     opponent: match.opponent,
     scorers: match.scorers,
-    dateLabel: `${match.exactDate ? formatWeekdayShort(match.date) : formatDayMonth(match.date)}${upcoming ? " · ikke spilt" : ""}`,
+    // Når ingen av kampene er spilt, sier overskriften det for hele lista. Uten
+    // avspark er datoen rundens hoveddato, og da er ukedagen ikke bestemt.
+    dateLabel: `${match.exactDate && !awaitsKickoff(match) ? formatWeekdayShort(match.date) : formatDayMonth(match.date)}${upcoming && !notStarted ? " · ikke spilt" : ""}`,
     context,
     score,
     qualifier,
@@ -624,9 +635,15 @@ function matchLine(match: SeasonMatchRow, groupLabel: string): MatchLine {
   };
 }
 
+/** En kamp på terminlista som ikke har fått tidspunkt ennå. */
+function awaitsKickoff(match: SeasonMatchRow): boolean {
+  return match.status === "scheduled" && match.kickoff === null;
+}
+
 function matchCount(overview: SeasonOverview): string {
   const played = overview.matches.filter((m) => m.result !== null).length;
   const upcoming = overview.matches.filter((m) => m.status === "scheduled").length;
+  if (played === 0 && upcoming > 0) return `${upcoming} på terminlista`;
   const parts = [`${played} ${played === 1 ? "kamp" : "kamper"}`];
   if (upcoming > 0) parts.push(`${upcoming} igjen`);
   return parts.join(", ");

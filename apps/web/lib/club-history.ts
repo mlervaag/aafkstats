@@ -342,7 +342,7 @@ export function computeClubHistory(db: Db, lastYear = new Date().getFullYear()):
   const seasonRows = all<SeasonRow>(db,
     `SELECT season, competition, competition_tier, final_position, teams_in_league,
             coalesce(promoted, 0) AS promoted, coalesce(relegated, 0) AS relegated, coverage
-       FROM seasons WHERE competition_type = 'league' ORDER BY season`);
+       FROM seasons WHERE competition_type = 'league' AND coverage <> 'not_started' ORDER BY season`);
   const leagues = leagueByYear(seasonRows);
   const matchCounts = new Map(all<{ season: number; n: number }>(db,
     `SELECT season, count(*) AS n FROM matches WHERE ${PLAYED_SQL} GROUP BY season`).map((r) => [r.season, r.n]));
@@ -358,9 +358,10 @@ export function computeClubHistory(db: Db, lastYear = new Date().getFullYear()):
     if (!current || RANK[stage] > RANK[current]) cupBest.set(r.season, stage);
   }
   const end = Math.max(lastYear, ...leagues.keys(), ...matchCounts.keys());
-  // Samme utvalg som loadSeasonYears() bygger sesongsidene fra.
+  // Samme utvalg som loadSeasonYears() bygger sesongsidene fra, uten sesongen
+  // som bare har terminliste: den er ikke historie før det er spilt en kamp.
   const pages = new Set(all<{ season: number }>(db,
-    `SELECT season FROM seasons
+    `SELECT season FROM seasons WHERE coverage <> 'not_started'
       UNION
      SELECT season FROM source_results
       WHERE match_id IS NULL

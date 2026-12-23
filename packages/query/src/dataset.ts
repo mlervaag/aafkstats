@@ -246,7 +246,7 @@ export const views: ViewDoc[] = [
       "Serieradene teller bare seriekamper. Kvalifiseringskamper etter sesongen ligger i matches, men holdes utenfor her, slik at en komplett sesong ikke ser ufullstendig ut.",
       "En rad betyr at året er representert, ikke at sesongen er komplett. Se coverage, og coverage_evidence for hva merket hviler på. 'complete' krever både sammenhengende runder og et kjent forventet omfang som stemmer; sammenhengende runder alene gir 'unverified'.",
       "coverage her gjelder én konkurranse. 'complete' på serieraden betyr at serien er hel, ikke at året er det: cupen kan mangle en kamp. Spør season_coverage når spørsmålet gjelder hele sesongen.",
-      "Kamper som ikke er spilt teller ikke med i played eller i resultatene. Står scheduled over 0, pågår sesongen.",
+      "Kamper som ikke er spilt teller ikke med i played eller i resultatene. Står scheduled over 0, pågår sesongen, eller den har ikke startet. En serie med terminliste og ingen spilte kamper har coverage 'not_started' og 0 i alle tall. Hold den utenfor når du rangerer sesonger.",
       "played teller kamper med status 'played' eller 'awarded', den samme regelen som i matches og opponents. De tre kan derfor sammenlignes direkte.",
     ],
     columns: [
@@ -262,11 +262,11 @@ export const views: ViewDoc[] = [
       { name: "relegated", type: "integer (0/1)", description: "Rykket ned." },
       { name: "sources", type: "JSON", description: "Historiske publikasjoner som dokumenterer sesongen som helhet." },
       { name: "note", type: "text", description: "Forbehold om sesongen, f.eks. at arkivet bare har deler av den. NULL når det ikke er noe å ta forbehold om." },
-      { name: "coverage", type: "text", description: "Hvor godt sesongen er dekket: 'complete' (hver runde fra første til siste, og like mange kamper som det kjente omfanget), 'in_progress' (sesongen pågår, det står kamper igjen på terminlista), 'partial' (runder mangler, eller kampantallet stemmer ikke med omfanget), 'unverified' (rundene henger sammen, men ingen kilde sier hvor mange det skulle vært), 'isolated' (kamper uten rundenummer), 'not_applicable' (cup og treningskamper, som ikke har serierunder). Bruk denne når spørsmålet gjelder om et tall er hele sesongen eller bare det arkivet har." },
-      { name: "coverage_evidence", type: "text", description: "Hva merket hviler på: 'rounds_and_standings' (sluttabellen sier hvor mange kamper AaFK spilte, og arkivet har like mange), 'derived_rounds_and_standings' (som over, men rundene er nummerert etter kamprekkefølgen fordi kildene ikke oppgir dem), 'rounds_and_declared_count' (omfanget er oppgitt for hånd i sesongfila), 'rounds_only' (bare rundenumre, omfanget er ukjent), 'isolated_matches_only', 'season_in_progress', 'not_applicable'." },
+      { name: "coverage", type: "text", description: "Hvor godt sesongen er dekket: 'complete' (hver runde fra første til siste, og like mange kamper som det kjente omfanget), 'in_progress' (sesongen pågår, det står kamper igjen på terminlista), 'not_started' (serien har fått terminliste, men ingen kamp er spilt), 'partial' (runder mangler, eller kampantallet stemmer ikke med omfanget), 'unverified' (rundene henger sammen, men ingen kilde sier hvor mange det skulle vært), 'isolated' (kamper uten rundenummer), 'not_applicable' (cup og treningskamper, som ikke har serierunder). Bruk denne når spørsmålet gjelder om et tall er hele sesongen eller bare det arkivet har." },
+      { name: "coverage_evidence", type: "text", description: "Hva merket hviler på: 'rounds_and_standings' (sluttabellen sier hvor mange kamper AaFK spilte, og arkivet har like mange), 'derived_rounds_and_standings' (som over, men rundene er nummerert etter kamprekkefølgen fordi kildene ikke oppgir dem), 'rounds_and_declared_count' (omfanget er oppgitt for hånd i sesongfila), 'rounds_only' (bare rundenumre, omfanget er ukjent), 'isolated_matches_only', 'season_in_progress', 'season_not_started', 'not_applicable'." },
       { name: "expected_matches", type: "integer", description: "Hvor mange kamper AaFK skulle spilt i konkurransen det året. Hentet fra sluttabellen når vi har den, ellers fra sesongfila. NULL betyr at ingen vet, og da kan sesongen ikke være 'complete'." },
       { name: "last_round", type: "integer", description: "Høyeste serierunde i sesongen. For en komplett sesong er dette antall runder. NULL for cup og treningskamper." },
-      { name: "scheduled", type: "integer", description: "Kamper som står igjen på terminlista i denne konkurransen. Over 0 betyr at sesongen pågår, ikke at arkivet mangler noe. Disse kampene er ikke med i played, wins, draws, losses eller målene." },
+      { name: "scheduled", type: "integer", description: "Kamper som står igjen på terminlista i denne konkurransen. Over 0 betyr at sesongen pågår eller ikke har startet, ikke at arkivet mangler noe. Disse kampene er ikke med i played, wins, draws, losses eller målene." },
       { name: "played", type: "integer", description: "Antall spilte kamper." },
       { name: "wins", type: "integer", description: "Seire." },
       { name: "draws", type: "integer", description: "Uavgjorte." },
@@ -291,8 +291,8 @@ export const views: ViewDoc[] = [
     ],
     columns: [
       { name: "season", type: "integer", description: "Sesongår." },
-      { name: "status", type: "text", description: "Året sett under ett: 'complete' (serie, cup og europacup ferdig kanonisert), 'partial' (noe mangler, se blocker), 'in_progress' (det står kamper igjen på terminlista), 'unknown' (arkivet har ingen seriesesong dette året)." },
-      { name: "blocker", type: "text", description: "Hva som står igjen, i den rekkefølgen det bør rettes: 'none', 'season_in_progress', 'no_league_season', 'league_incomplete', 'cup_unfinished', 'european_unfinished'." },
+      { name: "status", type: "text", description: "Året sett under ett: 'complete' (serie, cup og europacup ferdig kanonisert), 'partial' (noe mangler, se blocker), 'in_progress' (det står kamper igjen på terminlista), 'not_started' (terminlista er satt, men verken serien, cupen eller europacupen har startet), 'unknown' (arkivet har ingen seriesesong dette året)." },
+      { name: "blocker", type: "text", description: "Hva som står igjen, i den rekkefølgen det bør rettes: 'none', 'season_in_progress', 'season_not_started', 'no_league_season', 'league_incomplete', 'cup_unfinished', 'european_unfinished'." },
       { name: "league_competitions", type: "integer", description: "Antall serierader året har i seasons. Som regel 1; 1967 har to." },
       { name: "league_complete", type: "integer", description: "Hvor mange av dem som er 'complete' i seasons." },
       { name: "cup_matches", type: "integer", description: "Spilte cupkamper året har i arkivet." },
@@ -1136,6 +1136,7 @@ WHERE season = 2024 AND status = 'played'`,
     question: "Hvilke sesonger har vi hatt best målforskjell?",
     sql: `SELECT season, competition, goal_difference, final_position
 FROM seasons
+WHERE played > 0
 ORDER BY goal_difference DESC
 LIMIT 5`,
   },

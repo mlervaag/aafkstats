@@ -11,6 +11,7 @@ interface Row {
   expected_matches: number | null;
   coverage: string;
   coverage_evidence: string;
+  scheduled: number;
 }
 
 /**
@@ -28,6 +29,7 @@ interface Row {
 describe("kompletthet krever kjent omfang", () => {
   let rows: Map<number, Row>;
   let ongoing: Row | undefined;
+  let years: Map<number, { status: string; blocker: string }>;
 
   beforeAll(async () => {
     const root = mkdtempSync(join(tmpdir(), "aafk-coverage-"));
@@ -55,17 +57,17 @@ describe("kompletthet krever kjent omfang", () => {
       ].join("\n"),
     ];
 
-    const season = (year: number, body: string[]): void => {
+    const season = (year: number, body: string[], played = [
+      match(year, 1, "molde-fk", "05-04"),
+      match(year, 2, "sk-brann", "05-11"),
+    ]): void => {
       const dir = join(data, "seasons", String(year));
       mkdirSync(join(dir, "matches"), { recursive: true });
       writeFileSync(
         join(dir, "season.yaml"),
         [`year: ${year}`, "competitionId: forstedivisjon", ...body, ""].join("\n"),
       );
-      for (const [name, yaml] of [
-        match(year, 1, "molde-fk", "05-04"),
-        match(year, 2, "sk-brann", "05-11"),
-      ]) {
+      for (const [name, yaml] of played) {
         writeFileSync(join(dir, "matches", name), yaml);
       }
     };
@@ -96,21 +98,46 @@ describe("kompletthet krever kjent omfang", () => {
       "note: Serien hadde 12 lag og 22 runder ifølge sesongoversikten hos RSSSF.",
     ]);
 
+    // 1978: bare terminlista. Ingen kamp er spilt, men året skal finnes.
+    season(1978, [], []);
+    for (const [round, day, opponent] of [[1, "05-04", "molde-fk"], [2, "05-11", "sk-brann"]] as const) {
+      const id = `1978-${day}-aalesunds-fk-${opponent}`;
+      writeFileSync(
+        join(data, "seasons", "1978", "matches", `${id}.yaml`),
+        [
+          `id: ${id}`,
+          `date: 1978-${day}`,
+          "status: scheduled",
+          `competition: { id: forstedivisjon, season: 1978, stage: regular_season, round: ${round} }`,
+          "home: { clubId: aalesunds-fk, score: null }",
+          `away: { clubId: ${opponent}, score: null }`,
+          "providers:",
+          "  - { providerId: rsssf, retrievedAt: 2026-08-02, fields: [date] }",
+          "confidence: probable",
+          "",
+        ].join("\n"),
+      );
+    }
+
     const dbPath = join(root, "arkiv.sqlite");
     await loadValidateAndBuild(data, dbPath);
     const db = open(dbPath);
     rows = new Map(
       all<Row>(
         db,
-        `SELECT season, played, expected_matches, coverage, coverage_evidence
+        `SELECT season, played, expected_matches, coverage, coverage_evidence, scheduled
          FROM seasons WHERE competition_id = 'forstedivisjon'`,
       ).map((row) => [row.season, row]),
     );
     ongoing = all<Row>(
       db,
-      `SELECT season, played, expected_matches, coverage, coverage_evidence
+      `SELECT season, played, expected_matches, coverage, coverage_evidence, scheduled
        FROM seasons WHERE season = 2024 AND competition_id = 'eliteserien'`,
     )[0];
+    years = new Map(
+      all<{ season: number; status: string; blocker: string }>(db, "SELECT season, status, blocker FROM season_coverage")
+        .map((row) => [row.season, row]),
+    );
     db.close();
   }, 60_000);
 
@@ -152,5 +179,17 @@ describe("kompletthet krever kjent omfang", () => {
     // den er ikke ferdig, og de to skal ikke få samme merke.
     expect(ongoing).toMatchObject({ coverage: "in_progress", coverage_evidence: "season_in_progress" });
     expect(rows.get(1977)!.coverage).toBe("partial");
+  });
+
+  it("har med en sesong som bare har terminliste, uten å si at den pågår", () => {
+    // Raden manglet helt før første serierunde, og sesongsida svarte 404.
+    expect(rows.get(1978)).toMatchObject({
+      played: 0,
+      scheduled: 2,
+      coverage: "not_started",
+      coverage_evidence: "season_not_started",
+    });
+    expect(years.get(1978)).toMatchObject({ status: "not_started", blocker: "season_not_started" });
+    expect(years.get(2024)).toMatchObject({ status: "in_progress", blocker: "season_in_progress" });
   });
 });
