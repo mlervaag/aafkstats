@@ -35,6 +35,7 @@ import { SourceDisagreement } from "@/components/SourceDisagreement";
 import { getMatchInsights } from "@aafkstats/query/services/match-insights";
 import { hasInsights, insightRows } from "@/lib/match-insights";
 import { MatchInsightRows } from "@/components/MatchInsights";
+import { PreMatch } from "@/components/PreMatch";
 import { scorerLines } from "@/lib/og/match";
 import {
   getMatch, loadCoach, loadCupRun, loadMeetings, loadNames, loadNeighbours, loadSameDayCount, loadShootoutKicks, parseJson,
@@ -412,6 +413,8 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
           ))}
         </SourceDisagreement>
       )}
+
+      {match.status === "scheduled" && <PreMatch match={match} />}
 
       {/* Hendelser, oppstilling og statistikk finnes ikke før kampen er spilt.
           «Ingen hendelser registrert» under en kamp som er tre uker unna er ikke

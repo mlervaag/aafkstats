@@ -1,5 +1,5 @@
 import { all, open, type Db } from "@aafkstats/db";
-import { collectPlayers, playerPageId, wasOnPitch, type CollectedPlayer } from "./player-index.js";
+import { collectPlayers, playerPageId, wasOnPitch, type CollectedPlayers, type MatchState } from "./player-index.js";
 
 /**
  * Det kampen betydde utover resultatet: milepæler, tabellen etter kampen og
@@ -157,9 +157,55 @@ function who(row: { person_id: string | null; person_key: string }): string {
   return row.person_id ? `id:${row.person_id}` : `key:${row.person_key}`;
 }
 
+interface Career {
+  person: InsightPlayer;
+  /** Tellende kamper spilleren var på banen, eldste først. */
+  played: { state: MatchState; match: CountingMatch }[];
+  /** Første kamp der en manglende oppstilling kan skjule en kamp av spilleren. */
+  lineupFrom: number;
+  /** Første kamp der en ukjent målscorer kan være spilleren. */
+  goalFrom: number;
+}
+
+/**
+ * Hver spillers tellende kamper, med vinduene som avgjør om tallet er sikkert.
+ *
+ * Grunnlaget for både milepælene som er passert og dem som nærmer seg, så
+ * «98 kamper» før kampen og «sin 100. kamp» to kamper senere telles likt.
+ */
+function careersOf(matches: CountingMatch[], collected: CollectedPlayers): Career[] {
+  const byId = new Map(matches.map((m) => [m.match_id, m]));
+  const { players, names, derivedNames } = collected;
+  const taken = new Set(names.keys());
+  const careers: Career[] = [];
+  for (const player of players.values()) {
+    const allSeasons = [...player.matches.values()].map((m) => m.season);
+    if (allSeasons.length === 0) continue;
+    const played = [...player.matches.values()]
+      .filter(wasOnPitch)
+      .map((state) => ({ state, match: byId.get(state.match_id) }))
+      .filter((row): row is { state: MatchState; match: CountingMatch } => row.match !== undefined)
+      .sort((a, b) => a.match.order - b.match.order);
+    if (played.length === 0) continue;
+    careers.push({
+      person: {
+        id: playerPageId(player, taken),
+        name: player.personId ? names.get(player.personId) ?? player.personKey : derivedNames.get(player.personKey) ?? player.personKey,
+      },
+      played,
+      // Vinduet starter sesongen før spilleren først dukker opp. Mangler en
+      // oppstilling der, kan spilleren ha vært med uten at vi vet det.
+      lineupFrom: firstFrom(matches, `${played[0]!.match.season - 1}-01-01`),
+      // For mål er vinduet lengre: før 1982 vet vi ofte bare om spilleren fra
+      // målene, så første kjente sesong kan ligge flere år etter den første.
+      goalFrom: firstFrom(matches, `${Math.min(...allSeasons) - GOAL_WINDOW_SEASONS}-01-01`),
+    });
+  }
+  return careers;
+}
+
 export function computeMatchInsights(db: Db): Map<string, MatchInsights> {
   const matches = loadMatches(db);
-  const byId = new Map(matches.map((m) => [m.match_id, m]));
   const lineupGaps = gaps(matches, (m) => m.lineupKnown);
   const scorerGaps = gaps(matches, (m) => m.scorersKnown);
   const currentSeason = matches.at(-1)?.season ?? 0;
@@ -174,32 +220,11 @@ export function computeMatchInsights(db: Db): Map<string, MatchInsights> {
     return entry;
   };
 
-  const { players, names, derivedNames } = collectPlayers(db);
+  const collected = collectPlayers(db);
+  const { names, derivedNames } = collected;
   const taken = new Set(names.keys());
-  const personOf = (player: Pick<CollectedPlayer, "personId" | "personKey">): InsightPlayer => ({
-    id: playerPageId(player, taken),
-    name: player.personId ? names.get(player.personId) ?? player.personKey : derivedNames.get(player.personKey) ?? player.personKey,
-  });
 
-  for (const player of players.values()) {
-    const allSeasons = [...player.matches.values()].map((m) => m.season);
-    if (allSeasons.length === 0) continue;
-    const played = [...player.matches.values()]
-      .filter(wasOnPitch)
-      .map((state) => ({ state, match: byId.get(state.match_id) }))
-      .filter((row): row is { state: typeof row.state; match: CountingMatch } => row.match !== undefined)
-      .sort((a, b) => a.match.order - b.match.order);
-    if (played.length === 0) continue;
-
-    const person = personOf(player);
-    // Vinduet starter sesongen før spilleren først dukker opp. Mangler en
-    // oppstilling der, kan spilleren ha vært med uten at vi vet det.
-    const firstSeason = played[0]!.match.season;
-    const lineupFrom = firstFrom(matches, `${firstSeason - 1}-01-01`);
-    // For mål er vinduet lengre: før 1982 vet vi ofte bare om spilleren fra
-    // målene, så første kjente sesong kan ligge flere år etter den første.
-    const goalFrom = firstFrom(matches, `${Math.min(...allSeasons) - GOAL_WINDOW_SEASONS}-01-01`);
-
+  for (const { person, played, lineupFrom, goalFrom } of careersOf(matches, collected)) {
     let goals = 0;
     played.forEach(({ state, match }, i) => {
       const n = i + 1;
@@ -244,6 +269,78 @@ export function computeMatchInsights(db: Db): Map<string, MatchInsights> {
     entry.milestones.sort((a, b) => KIND_ORDER[a.kind] - KIND_ORDER[b.kind] || b.count - a.count || a.player.name.localeCompare(b.player.name, "nb"));
   }
   return result;
+}
+
+export interface PendingMilestone {
+  kind: "matches" | "goals";
+  player: InsightPlayer;
+  /** Kamper eller mål så langt. */
+  count: number;
+  /** Det runde tallet som nærmer seg. */
+  target: number;
+  /** false: tallet er «registrerte», som ellers. */
+  exact: boolean;
+}
+
+export interface PendingMilestones {
+  /** Neste tellende kamp på terminlista. Bare der er tallene riktige. */
+  matchId: string;
+  milestones: PendingMilestone[];
+}
+
+/** Hvor nær spilleren må være før det er verdt å nevne før kampen. */
+export const PENDING_MATCHES = 3;
+export const PENDING_GOALS = 2;
+
+/**
+ * Spillere som nærmer seg et rundt tall før neste kamp.
+ *
+ * Gjelder bare neste tellende kamp: før kampen etter der igjen er tallene
+ * allerede gamle. Med er de som spilte sist sesong og ikke er ført ut av
+ * klubben. En spiller på utlån står som ute, og nevnes heller ikke: en milepæl
+ * som ikke kan nås, er verre enn en som mangler.
+ */
+export function computePendingMilestones(db: Db): PendingMilestones | null {
+  const types = [...COUNTING_TYPES].map((type) => `'${type}'`).join(", ");
+  const next = all<{ match_id: string }>(
+    db,
+    `SELECT match_id FROM matches WHERE status = 'scheduled' AND competition_type IN (${types})
+      ORDER BY date, coalesce(kickoff, ''), match_id LIMIT 1`,
+  )[0];
+  if (!next) return null;
+
+  const matches = loadMatches(db);
+  const latestSeason = matches.at(-1)?.season;
+  const end = matches.length - 1;
+  const lineupGaps = gaps(matches, (m) => m.lineupKnown);
+  const scorerGaps = gaps(matches, (m) => m.scorersKnown);
+
+  // Siste kjente overgang per spiller. Uten dato gjelder året den er ført på.
+  const gone = new Set<string>();
+  for (const row of all<{ person_id: string; direction: string }>(
+    db,
+    "SELECT person_id, direction FROM core_transfers ORDER BY coalesce(date, season), season",
+  )) {
+    if (row.direction === "out") gone.add(row.person_id);
+    else gone.delete(row.person_id);
+  }
+
+  const milestones: PendingMilestone[] = [];
+  for (const { person, played, lineupFrom, goalFrom } of careersOf(matches, collectPlayers(db))) {
+    if (played.at(-1)!.match.season !== latestSeason || (person.id && gone.has(person.id))) continue;
+    const count = played.length;
+    const target = Math.ceil((count + 1) / MATCH_MILESTONE_STEP) * MATCH_MILESTONE_STEP;
+    if (target - count <= PENDING_MATCHES) {
+      milestones.push({ kind: "matches", player: person, count, target, exact: allKnown(lineupGaps, lineupFrom, end) });
+    }
+    const goals = played.reduce((sum, { state }) => sum + state.goals, 0);
+    const goalTarget = Math.ceil((goals + 1) / GOAL_MILESTONE_STEP) * GOAL_MILESTONE_STEP;
+    if (goalTarget - goals <= PENDING_GOALS) {
+      milestones.push({ kind: "goals", player: person, count: goals, target: goalTarget, exact: allKnown(scorerGaps, goalFrom, end) });
+    }
+  }
+  milestones.sort((a, b) => a.target - a.count - (b.target - b.count) || b.target - a.target || a.player.name.localeCompare(b.player.name, "nb"));
+  return { matchId: next.match_id, milestones };
 }
 
 const KIND_ORDER: Record<MilestoneKind, number> = { matches: 0, goals: 1, last: 2, debut: 3, first_goal: 4 };
@@ -341,6 +438,20 @@ export function getMatchInsights(): Map<string, MatchInsights> {
   try {
     cached = computeMatchInsights(db);
     return cached;
+  } finally {
+    db.close();
+  }
+}
+
+let cachedPending: PendingMilestones | null | undefined;
+
+/** Milepælene foran neste kamp, regnet én gang per bygg. */
+export function getPendingMilestones(): PendingMilestones | null {
+  if (cachedPending !== undefined) return cachedPending;
+  const db = open();
+  try {
+    cachedPending = computePendingMilestones(db);
+    return cachedPending;
   } finally {
     db.close();
   }

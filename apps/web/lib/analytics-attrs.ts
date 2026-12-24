@@ -33,6 +33,7 @@ export const ONWARD_BLOCKS = [
   "clipping-nav",
   "opponent-history",
   "news",
+  "pre-match",
 ] as const;
 export type OnwardBlock = (typeof ONWARD_BLOCKS)[number];
 

@@ -190,7 +190,7 @@ const checks: Check[] = [
   },
   {
     page: "kamp/2024-11-24-sk-brann-aalesunds-fk",
-    must: ["Kampen er ikke spilt", "24. november 2024"],
+    must: ["Kampen er ikke spilt", "24. november 2024", "Før kampen", "Få kampene i kalenderen"],
     // En kamp som ikke er spilt skal ikke ha tomme historikkseksjoner.
     mustNot: ["Ingen hendelser registrert", "Lagoppstilling"],
   },

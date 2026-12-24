@@ -914,6 +914,8 @@ th { font-weight: 600; }
   .scoreboard-scorers { gap: 0 1.5rem; }
   .two-column { grid-template-columns: 1fr; }
   .facts { grid-template-columns: 6rem minmax(0, 1fr); }
+  /* «Mot Hamarkameratene» er bredere enn kolonnen og la seg over lenkene ved siden av. */
+  .facts dt { hyphens: auto; overflow-wrap: anywhere; }
   footer { margin-top: 2.5rem; }
 }
 
