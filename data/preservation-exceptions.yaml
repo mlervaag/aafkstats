@@ -874,3 +874,10 @@ exceptions:
     reason: >
       Sunnmørsposten 16.8.1965 s. 2 omtaler ikke kampen, for AaFK møtte Herd 15. august. Det interne notatet påsto at siden hadde referatet, og rettes.
     sources: []
+  - entity: match
+    id: 2013-05-29-ranheim-aalesunds-fk
+    path: events[5]
+    change: remove
+    reason: >
+      Målet i 117. minutt rettes fra Jo Sondre Aas til Bendik Bårdstu Bye, etter NTB i Varden 30.5.2013 og Sunnmørsposten. Mot main er det events[9], som #709 har unntak for. I revisjonen de eldre innhøstingsbatchene ble høstet fra, lå det samme målet på events[5], før byttene ble lagt inn. Unntaket dekker det spennet.
+    sources: []
