@@ -12,6 +12,7 @@ import { askForSeason } from "@/lib/wanted";
 import { notFound } from "next/navigation";
 import { CoverageTag, SeasonCoverageTag, SeasonMeasure } from "@/components/Coverage";
 import { Contributions } from "@/components/Contributions";
+import { CalendarLinks } from "@/components/CalendarLinks";
 import { SeasonGaps } from "@/components/SeasonGaps";
 import { SeasonCoaches, SquadList } from "@/components/Squad";
 import { StandingsTable } from "@/components/Standings";
@@ -227,6 +228,7 @@ export default async function SeasonPage({ params }: Props) {
               Kamper uten klokkeslett står på rundens hoveddato. Endelig dag og avspark settes senere.
             </p>
           ) : null}
+          {overview.matches.some((match) => match.status === "scheduled") ? <CalendarLinks /> : null}
           <SeasonMatches
             matches={matchLines(overview)}
             filters={matchFilters(overview)}

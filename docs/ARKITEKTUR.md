@@ -402,6 +402,13 @@ endrer arkivinnholdet uten å legge til en. Linja må ha nummeret på sin egen P
 lenker til og bruker til å ordne linjene innenfor en dag. Siden genereres ferdig ved
 bygging, så filene trenger ikke ligge i funksjonsbunten.
 
+**`/terminliste.ics`** er terminlista som kalenderfil, for abonnement i leserens egen
+kalender. Den skrives ferdig ved bygging av
+[`apps/web/lib/calendar.ts`](../apps/web/lib/calendar.ts) og dekker kalenderåret kampene er
+på vei i, også de spilte med resultat. Hver kamp har kamp-ID-en som `UID`. Flyttes en kamp
+til en ny dato og får ny ID, forsvinner den gamle hendelsen hos abonnenten og den nye kommer
+inn ved neste henting.
+
 Arkivfilen leses av serverkoden ved kjøring, og må derfor spores inn i funksjonsbunten. Det
 er `outputFileTracingIncludes` i [`next.config.mjs`](../apps/web/next.config.mjs) — sammen med
 to andre bundler-tilpasninger som er kommentert der de står, fordi `node:sqlite` fortsatt er

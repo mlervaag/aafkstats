@@ -77,6 +77,7 @@ export interface MatchDetail {
   opponent_club_id: string;
   opponent_name: string;
   is_home: number;
+  neutral_venue: number;
   match_date: string;
   kickoff: string | null;
   status: string;
@@ -114,7 +115,7 @@ function loadMatch(id: string): MatchDetail | undefined {
   try {
     return one<MatchDetail>(
       db,
-      `SELECT m.id, m.season, m.opponent_club_id, m.opponent_name, m.is_home,
+      `SELECT m.id, m.season, m.opponent_club_id, m.opponent_name, m.is_home, m.neutral_venue,
               m.match_date, m.kickoff, m.status, m.competition_name, m.round, m.round_derived, m.stage,
               h.name AS home_name, a.name AS away_name, m.home_score, m.away_score,
               m.home_ht_score, m.away_ht_score, m.home_et_score, m.away_et_score,

@@ -1,7 +1,8 @@
 import Link from "next/link";
 import type { InsightRows, Line } from "@/lib/match-insights";
 
-function LineView({ line }: { line: Line }) {
+/** Én setning av biter med og uten lenke. */
+export function LineView({ line }: { line: Line }) {
   return line.map((part, i) => {
     const content = part.href ? <Link href={part.href}>{part.text}</Link> : part.text;
     return part.muted ? <span key={i} className="muted">{content}</span> : <span key={i}>{content}</span>;

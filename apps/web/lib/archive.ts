@@ -1,4 +1,5 @@
 import { PLAYED_SQL, all, one, open, type Db } from "@aafkstats/db";
+import { RECORD_COMPETITION_TYPES } from "@aafkstats/query";
 import { slugify } from "@aafkstats/schema";
 import { NEWSPAPER_FACSIMILE } from "./newspaper-articles";
 import { getPlayerIndex } from "@aafkstats/query/services/player-index";
@@ -355,6 +356,28 @@ export function loadNextMatch(today = new Date().toISOString().slice(0, 10)): Ar
       today,
     );
     return row ? mapMatch(row) : undefined;
+  } finally {
+    db.close();
+  }
+}
+
+/**
+ * De siste tellende møtene med en motstander, nyeste først.
+ *
+ * Samme utvalg som `getOpponentInsights`, så lista under «Før kampen» består av
+ * kamper som er med i tallene over den.
+ */
+export function loadLatestMeetings(opponentClubId: string, limit: number): ArchiveMatch[] {
+  const db = open();
+  try {
+    return all<MatchRow>(
+      db,
+      `SELECT ${matchColumns} FROM matches
+        WHERE opponent_club_id = ? AND ${SPILT}
+          AND competition_type IN (${RECORD_COMPETITION_TYPES.map((type) => `'${type}'`).join(", ")})
+        ORDER BY date DESC LIMIT ?`,
+      opponentClubId, limit,
+    ).map(mapMatch);
   } finally {
     db.close();
   }
