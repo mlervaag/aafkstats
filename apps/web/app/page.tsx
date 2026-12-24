@@ -153,6 +153,9 @@ export default function Home() {
             {recent[0] ? <a href={`/sesong/${recent[0].date.slice(0, 4)}`}>Hele {recent[0].date.slice(0, 4)} →</a> : <a href="/sesonger">Alle sesonger →</a>}
           </div>
           <MatchList matches={recent} />
+          {/* Står i samme spalte som kampene. Menyen ved siden av er mye høyere enn
+              fem kamper, og på store skjermer lå det en halv skjerm tomrom under dem. */}
+          {onThisDay && <OnThisDay day={onThisDay} today={today} sharePath={dayPath(today.slice(5))} />}
         </div>
         {/* Gruppert etter hva man leter etter, ikke en lang liste. Historie og
             rekorder var ikke med, og /rekorder hadde 3 besøkende på en måned. */}
@@ -175,8 +178,6 @@ export default function Home() {
           <a href="/bidra"><strong>Bidra</strong><span>Svar på et spørsmål, rett en feil eller del et minne</span></a>
         </nav>
       </section>
-
-      {onThisDay && <OnThisDay day={onThisDay} today={today} sharePath={dayPath(today.slice(5))} />}
 
       <section className="content-section" aria-labelledby="stories-title">
         <div className="section-heading">

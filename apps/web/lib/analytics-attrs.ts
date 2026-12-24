@@ -34,6 +34,8 @@ export const ONWARD_BLOCKS = [
   "opponent-history",
   "news",
   "pre-match",
+  // Ut av arkivet, til avissiden hos Nasjonalbiblioteket.
+  "newspaper",
 ] as const;
 export type OnwardBlock = (typeof ONWARD_BLOCKS)[number];
 

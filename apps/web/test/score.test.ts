@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { aafkScoreText, resultMark, shootoutFrom, shootoutWords } from "../lib/score.js";
+import { aafkScoreText, keepScores, resultMark, shootoutFrom, shootoutWords } from "../lib/score.js";
 
 describe("resultMark", () => {
   it("viser hvem som gikk videre i en kamp avgjort på straffer, som eget merke", () => {
@@ -28,5 +28,13 @@ describe("aafkScoreText", () => {
     expect(aafkScoreText({ aafkScore: 2, opponentScore: 2, shootout: "won" })).toBe("2–2 (vant på straffer)");
     expect(aafkScoreText({ aafkScore: 2, opponentScore: 1, shootout: null })).toBe("2–1");
     expect(shootoutWords(null)).toBeNull();
+  });
+});
+
+describe("keepScores", () => {
+  it("holder resultatet på én linje, og lar resten av teksten brytes", () => {
+    expect(keepScores("Uka etter 1–6 mot Skarbøvik")).toBe("Uka etter 1\u2060–\u20606 mot Skarbøvik");
+    expect(keepScores("AaFK–Molde 2–1 i 1996–97")).toBe("AaFK–Molde 2\u2060–\u20601 i 1996\u2060–\u206097");
+    expect(keepScores("1–2–3")).toBe("1\u2060–\u20602\u2060–\u20603");
   });
 });

@@ -5,7 +5,7 @@ import { CalendarLinks } from "@/components/CalendarLinks";
 import { LineView } from "@/components/MatchInsights";
 import { MatchList } from "@/components/MatchList";
 import { trackOnward } from "@/lib/analytics-attrs";
-import { loadLatestMeetings } from "@/lib/archive";
+import { loadCountingMeetings } from "@/lib/archive";
 import type { MatchDetail } from "@/lib/match-detail";
 import { preMatchRows, preMatchScope } from "@/lib/pre-match";
 
@@ -23,12 +23,13 @@ export function PreMatch({ match }: { match: MatchDetail }) {
     insights,
     milestones: pending?.matchId === match.id ? pending.milestones : [],
   });
-  const latest = loadLatestMeetings(match.opponent_club_id, LATEST);
+  const meetings = loadCountingMeetings(match.opponent_club_id);
+  const latest = meetings.slice(0, LATEST);
 
   return (
     <section aria-labelledby="for-kampen" {...trackOnward("pre-match")}>
       <h2 id="for-kampen">Før kampen</h2>
-      <p className="small muted">{preMatchScope(match.opponent_name, insights.counted)}</p>
+      <p className="small muted">{preMatchScope(match.opponent_name, insights.counted, meetings.some((meeting) => meeting.decidedOnPenalties))}</p>
       {rows.length > 0 && (
         <dl className="facts">
           {rows.map((row) => (

@@ -362,12 +362,12 @@ export function loadNextMatch(today = new Date().toISOString().slice(0, 10)): Ar
 }
 
 /**
- * De siste tellende møtene med en motstander, nyeste først.
+ * De tellende møtene med en motstander, nyeste først.
  *
  * Samme utvalg som `getOpponentInsights`, så lista under «Før kampen» består av
  * kamper som er med i tallene over den.
  */
-export function loadLatestMeetings(opponentClubId: string, limit: number): ArchiveMatch[] {
+export function loadCountingMeetings(opponentClubId: string): ArchiveMatch[] {
   const db = open();
   try {
     return all<MatchRow>(
@@ -375,8 +375,8 @@ export function loadLatestMeetings(opponentClubId: string, limit: number): Archi
       `SELECT ${matchColumns} FROM matches
         WHERE opponent_club_id = ? AND ${SPILT}
           AND competition_type IN (${RECORD_COMPETITION_TYPES.map((type) => `'${type}'`).join(", ")})
-        ORDER BY date DESC LIMIT ?`,
-      opponentClubId, limit,
+        ORDER BY date DESC`,
+      opponentClubId,
     ).map(mapMatch);
   } finally {
     db.close();

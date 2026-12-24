@@ -1,5 +1,6 @@
 import { formatDate } from "@/lib/date";
 import type { NewspaperReport } from "@/lib/newspaper-articles";
+import { trackOnward } from "@/lib/analytics-attrs";
 import styles from "./MatchNewspaperArticles.module.css";
 
 /**
@@ -28,7 +29,7 @@ export function MatchNewspaperArticles({ articles }: { articles: NewspaperReport
           på dato og lagnavn.
         </span>
       </div>
-      <ol className={styles.list}>
+      <ol className={styles.list} {...trackOnward("newspaper")}>
         {articles.map((article, index) => (
           <li key={`${article.url ?? article.title ?? article.date ?? "artikkel"}-${index}`}>
             <div>

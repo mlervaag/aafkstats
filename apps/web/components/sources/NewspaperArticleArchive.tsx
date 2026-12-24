@@ -2,6 +2,7 @@
 
 import Link from "next/link";
 import { useDeferredValue, useMemo, useState } from "react";
+import { trackOnward } from "@/lib/analytics-attrs";
 import { formatDate } from "@/lib/date";
 import type { NewspaperArticle } from "@/lib/newspaper-articles";
 import styles from "./NewspaperArticleArchive.module.css";
@@ -208,7 +209,7 @@ export function NewspaperArticleArchive({ articles }: { articles: NewspaperArtic
                         {line ? <span>{line}</span> : null}
                       </div>
                       {article.url ? (
-                        <a className={styles.facsimile} href={article.url} target="_blank" rel="noreferrer">
+                        <a className={styles.facsimile} href={article.url} target="_blank" rel="noreferrer" {...trackOnward("newspaper")}>
                           Faksimile <span aria-hidden="true">↗</span>
                         </a>
                       ) : null}

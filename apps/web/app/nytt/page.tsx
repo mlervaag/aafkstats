@@ -2,18 +2,25 @@ import type { Metadata } from "next";
 import { trackOnward } from "@/lib/analytics-attrs";
 import { Fragment } from "react";
 import Link from "next/link";
+import { FEED_PATH } from "@/lib/feed";
 import { pageMetadata } from "@/lib/metadata";
 import { formatDayMonth } from "@/lib/date";
 import { groupByMonth, linkNames, loadNews, uniqueNames, type NewsEntry } from "@/lib/nytt";
 import { getPeople } from "@/lib/people";
 import styles from "./Nytt.module.css";
 
-export const metadata: Metadata = pageMetadata(
+const page = pageMetadata(
   "Nytt i arkivet",
   "Det som er lagt til, utvidet og rettet i AaFK-arkivet, med det nyeste først.",
   "/nytt",
   "website",
 );
+
+// Nyhetslesere finner strømmen selv når noen limer inn adressen til siden.
+export const metadata: Metadata = {
+  ...page,
+  alternates: { ...page.alternates, types: { "application/atom+xml": FEED_PATH } },
+};
 
 // Linjene leses fra disk mens nettstedet bygges. Siden må derfor lages ferdig
 // da: ved kjøring ligger ikke `content/nytt/` i funksjonsbunten.
@@ -46,6 +53,7 @@ export default function NewsPage() {
         <p className="lede">
           Det som er lagt til, utvidet og rettet i arkivet, med det nyeste først.
         </p>
+        <p className="small muted">Følg med i en <a href={FEED_PATH}>nyhetsleser (RSS)</a>.</p>
       </header>
       {months.map((month, index) => {
         const open = index === 0 ? month.entries.slice(0, OPEN) : [];

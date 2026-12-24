@@ -6,6 +6,7 @@ import { ContributionButton } from "@/components/ContributionButton";
 import { ShareButton } from "@/components/ShareButton";
 import { pageMetadata } from "@/lib/metadata";
 import { SourceChips, type CitedRef } from "@/components/SourceChips";
+import { keepScores } from "@/lib/score";
 import { getSourceTitles } from "@/lib/people";
 import { getStory, loadStories, storyReferences } from "@/lib/stories";
 import { Inline, StoryBlockView, citedRefs, resolveBlocks } from "../StoryBlocks";
@@ -59,7 +60,7 @@ export default async function StoryPage({ params }: { params: Promise<{ slug: st
         <p className="breadcrumb"><Link href="/historier">Historier fra arkivet</Link></p>
         <header className={`page-intro ${styles.intro}`}>
           <p className="eyebrow">{story.period}</p>
-          <h1>{story.title}</h1>
+          <h1>{keepScores(story.title)}</h1>
           <p className="lede"><Inline text={story.lede} /></p>
           <div className="share-row"><ShareButton path={`/historier/${story.slug}`} title={story.title} text={story.lede.trim()} /></div>
         </header>

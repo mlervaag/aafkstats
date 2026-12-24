@@ -402,6 +402,10 @@ endrer arkivinnholdet uten å legge til en. Linja må ha nummeret på sin egen P
 lenker til og bruker til å ordne linjene innenfor en dag. Siden genereres ferdig ved
 bygging, så filene trenger ikke ligge i funksjonsbunten.
 
+**`/nytt.xml`** er de 50 nyeste av de samme linjene som Atom-strøm for nyhetslesere, laget av
+[`apps/web/lib/feed.ts`](../apps/web/lib/feed.ts). PR-nummeret er nøkkelen leserne kjenner
+linja igjen på, så teksten kan rettes uten at den dukker opp som ny.
+
 **`/terminliste.ics`** er terminlista som kalenderfil, for abonnement i leserens egen
 kalender. Den skrives ferdig ved bygging av
 [`apps/web/lib/calendar.ts`](../apps/web/lib/calendar.ts) og dekker kalenderåret kampene er

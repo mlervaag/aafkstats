@@ -5,6 +5,7 @@ import { TYPE_LABELS } from "@/components/Coverage";
 import { MatchList } from "@/components/MatchList";
 import { contributionIssueUrl } from "@/lib/contribution-links";
 import { loadOpponent, loadOpponents, type ArchiveMatch, type OpponentRecordByType } from "@/lib/archive";
+import { otherSpellings } from "@/lib/club-names";
 import { shootoutFrom, shootoutWords } from "@/lib/score";
 import { JsonLd } from "@/components/JsonLd";
 import { breadcrumbJsonLd } from "@/lib/jsonld";
@@ -58,11 +59,7 @@ export default async function OpponentPage({ params }: Props) {
           {summary.firstMeeting.slice(0, 4)} til {summary.lastMeeting?.slice(0, 4) ?? "nå"}.
         </p>
         {data.club && (data.club.shortName || data.club.nameVariants.length > 0) && (() => {
-          const displayVariants = data.club.nameVariants.filter(
-            (v) =>
-              v.toLowerCase() !== data.club?.shortName?.toLowerCase()
-              && v.toLowerCase() !== summary.opponent.toLowerCase(),
-          );
+          const displayVariants = otherSpellings(data.club.nameVariants, [data.club.shortName, summary.opponent]);
           return (
             <p className="muted small" style={{ marginTop: "0.25rem" }}>
               {data.club.shortName && <span>Kortnavn: <strong>{data.club.shortName}</strong>. </span>}
