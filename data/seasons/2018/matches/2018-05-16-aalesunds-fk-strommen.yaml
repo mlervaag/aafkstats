@@ -19,7 +19,7 @@ away:
 venueId: color-line-stadion
 neutralVenue: false
 attendance: 5485
-referee: Sivert Amland
+referee: Jan Morten Tennøy
 events:
   - minute: 14
     type: goal
@@ -147,6 +147,12 @@ providers:
     retrievedAt: 2026-12-11
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/e8ad2668b09741d00da469bcb1b4fbd9?page=40
+    retrievedAt: 2026-12-24
+    fields:
+      - referee
+    note: Lest i faksimile av Rogalands Avis 2018-05-18, side 41, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om dommeren; se conflicts. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -156,10 +162,16 @@ conflicts:
         providerId: wikipedia
       - value: Jan Morten Tennøy
         providerId: fotball-no
-    resolved: false
-    decision: unresolved
+      - value: Jan Morten Tennøy
+        providerId: nasjonalbiblioteket
+        note: "Rogalands Avis 18.5.2018 s. 41: https://www.nb.no/items/e8ad2668b09741d00da469bcb1b4fbd9?page=40"
+    resolved: true
+    chosen: Jan Morten Tennøy
+    chosenProviderId: fotball-no
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Resultatboksen i Rogalands Avis to dager etter har Jan Morten Tennøy, som Norges Fotballforbund. Bare Wikipedia har Sivert Amland.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotmob: "2685075"

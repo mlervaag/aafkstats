@@ -20,7 +20,7 @@ neutralVenue: false
 attendance: 1565
 referee: Kim Rune Borgersen
 events:
-  - minute: 13
+  - minute: 14
     type: goal
     team: home
     player: Nikolai Hagen
@@ -120,6 +120,12 @@ providers:
     fields:
       - events
     note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/19be84716f90d3c955b9ab5b72ebcc10?page=24
+    retrievedAt: 2026-12-24
+    fields:
+      - events
+    note: Lest i faksimile av Haugesunds Avis 2006-05-30, side 25, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om målminuttet; se conflicts. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -134,10 +140,19 @@ conflicts:
       - value: 12
         providerId: nasjonalbiblioteket
         note: Faktaboksen i Nordstrands Blad 1. juni 2006, side 18.
-    resolved: false
-    decision: unresolved
+      - value: 14
+        providerId: nasjonalbiblioteket
+        note: "Haugesunds Avis 30.5.2006 s. 25: https://www.nb.no/items/19be84716f90d3c955b9ab5b72ebcc10?page=24"
+      - value: 14
+        providerId: nasjonalbiblioteket
+        note: "Drammens Tidende 30.5.2006 s. 35: https://www.nb.no/items/218d7308f8405df5843482792a5cf567?page=34"
+    resolved: true
+    chosen: 14
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: NTBs kampomtale og resultatboks, trykt i Haugesunds Avis, Drammens Tidende og Varden dagen etter, har 14. minutt, som Sunnmørsposten. Dagsavisen har 13. og Nordstrands Blad 12. minutt.
     locked: false
-    note: Tre aviser har tre ulike minutter for Hagens mål. Arkivet bruker verdien som sto der først. Sunnmørsposten og Nordstrands Blad er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2006-first-2006-05-29-manglerud-star-aalesunds-fk

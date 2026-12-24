@@ -165,6 +165,11 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/20c74dafa285e35d519517073160ad31?page=24
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Dagsavisen 2015-04-13, side 25, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om tilskuertallet; se conflicts. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -176,10 +181,16 @@ conflicts:
         providerId: rsssf
       - value: 7355
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: 7362
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 13.4.2015 s. 25: https://www.nb.no/items/20c74dafa285e35d519517073160ad31?page=24"
+    resolved: true
+    chosen: 7362
+    chosenProviderId: fotmob
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Resultatboksen i Dagsavisen dagen etter har 7362, som FotMob. RSSSF har 7365 og Wikipedia 7355.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotmob: "1879402"

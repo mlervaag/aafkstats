@@ -1,0 +1,61 @@
+id: 1947-09-28-kfk-aalesunds-fk
+date: 1947-09-28
+dateConfidence: exact
+status: played
+competition:
+  id: norgesserien
+  season: 1948
+  stage: regular_season
+home:
+  clubId: kfk
+  score: 2
+  halfTimeScore: 2
+away:
+  clubId: aalesunds-fk
+  score: 0
+  halfTimeScore: 0
+neutralVenue: false
+events:
+  - type: goal
+    team: home
+    player: Enge
+  - minute: 42
+    type: goal
+    team: home
+    player: Enge
+externalReports:
+  - publisher: Romsdalsposten
+    url: https://www.nb.no/items/9a1906c8bebf90033531dfc68aae0ac0?page=1
+    date: 1947-09-29
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9a1906c8bebf90033531dfc68aae0ac0?page=1
+    retrievedAt: 2026-12-24
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - events
+      - externalReports
+    note: Lest i faksimile av Romsdalsposten 1947-09-29, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Avisa omtaler kampen dagen før. Enge scoret begge målene, det siste tre minutter før pause. Kampen lå tidligere på 21. september, men da møtte KFK Molde. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "12"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1947 (s. 12) har kampen og resultatet uten dato.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+internalNote: "Tidligere notat fra innhøstingen, med feil dato: Sunnmørsposten 1947-09-22 s. 3: Kampreferat for KFK mot AaFK (2–0) 1. divisjon spilt 1947-09-21."

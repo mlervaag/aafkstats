@@ -147,6 +147,11 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4f364b7493a5395ebc23d4cd676e758b?page=28
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Dagsavisen 2013-04-29, side 29, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om tilskuertallet; se conflicts. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -156,10 +161,19 @@ conflicts:
         providerId: rsssf
       - value: 8837
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: 10037
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 29.4.2013 s. 29: https://www.nb.no/items/4f364b7493a5395ebc23d4cd676e758b?page=28"
+      - value: 10037
+        providerId: nasjonalbiblioteket
+        note: "Varden 29.4.2013 s. 38: https://www.nb.no/items/50aeb3bd59668d44866d3cef0bc8dd01?page=37"
+    resolved: true
+    chosen: 10037
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Resultatboksene i Dagsavisen og Varden mandagen etter har 10037, som RSSSF. Bare Wikipedia har 8837.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotmob: "1375301"

@@ -150,18 +150,24 @@ providers:
 sources: []
 confidence: probable
 conflicts:
-  - field: events
+  - field: events[5].type
     values:
-      - value: 31 str. Erling Ytterland (b), 66 Hans Jørgen Andersen (b), 85 Nils Ottar Sandø (b), 90 str. Stian Theting (h)
+      - value: penalty_goal
         providerId: nasjonalbiblioteket
-        note: https://www.nb.no/items/21bf9274afe851dd0e36d92edf182a24?page=25
-      - value: 31 str. Erling Ytterland (b), 68 Hans Jørgen Andersen (b), 85 Nils Ottar Sandø (b), 90 Stian Theting (h)
+        note: "Dagsavisen: https://www.nb.no/items/21bf9274afe851dd0e36d92edf182a24?page=25"
+      - value: goal
         providerId: nasjonalbiblioteket
         note: "Sunnmørsposten: https://www.nb.no/items/449ff7c2c4751511a6049232508a6f5c?page=17"
-    resolved: false
-    decision: unresolved
+      - value: penalty_goal
+        providerId: nasjonalbiblioteket
+        note: "Aftenposten 24.9.2001 s. 20: https://www.nb.no/items/a066643db4a5b3826f04f1baf9155eab?page=19"
+    resolved: true
+    chosen: penalty_goal
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Aftenposten, som dekket kampen i Oslo, har også straffe da Stian Theting reduserte. Sunnmørsposten merker det ikke som straffe.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2001-first-2001-09-23-kjelsas-aalesunds-fk

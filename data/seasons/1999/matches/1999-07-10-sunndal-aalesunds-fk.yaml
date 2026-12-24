@@ -17,8 +17,8 @@ away:
   halfTimeScore: 2
 venueId: sande-stadion
 neutralVenue: false
-attendance: 300
-referee: Svein Olav Aarskog
+attendance: 303
+referee: Svein Ivar Aarskog
 events:
   - minute: 10
     type: goal
@@ -153,10 +153,16 @@ conflicts:
       - value: 303
         providerId: nasjonalbiblioteket
         note: "Tidens Krav: https://www.nb.no/items/222510be9cb87aefb2b9d78472e932a0?page=15"
-    resolved: false
-    decision: unresolved
+      - value: 303
+        providerId: nasjonalbiblioteket
+        note: "Adresseavisen 12.7.1999 s. 32: https://www.nb.no/items/10ef4d7f1b7c4945babbb5ccc1365003?page=31"
+    resolved: true
+    chosen: 303
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Adresseavisen og Tidens Krav har begge 303 dagen etter helga. Sunnmørsposten har 300, som ser ut til å være det samme tallet avrundet.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
   - field: referee
     values:
       - value: Svein Olav Aarskog
@@ -165,10 +171,16 @@ conflicts:
       - value: Svein Ivar Aarskog
         providerId: nasjonalbiblioteket
         note: "Adresseavisen: https://www.nb.no/items/10ef4d7f1b7c4945babbb5ccc1365003?page=31"
-    resolved: false
-    decision: unresolved
+      - value: Svein Ivar Aarskog
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 12.7.1999 s. 19: https://www.nb.no/items/18904b4981867d1d1cb84f437d1a69d3?page=18"
+    resolved: true
+    chosen: Svein Ivar Aarskog
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Sunnmørsposten og Adresseavisen har begge Svein Ivar Aarskog fra Vartdal, og Sunnmørsposten hadde samme navn på dommeren mot Molde 2 i mai samme år. Bare Tidens Krav har Svein Olav.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "15120206078"

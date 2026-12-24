@@ -139,6 +139,11 @@ providers:
     fields:
       - events
     note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8d4a0ecca9a65c5c896a609b01c3821c?page=21
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Bergensavisen 2002-07-15, side 22, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om dommeren; se conflicts. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "92"
@@ -171,10 +176,19 @@ conflicts:
       - value: Bjørn Helge Sælen
         providerId: nasjonalbiblioteket
         note: "Sunnmørsposten: https://www.nb.no/items/29a6cf905b8d400447f5d622d1642196?page=14"
-    resolved: false
-    decision: unresolved
+      - value: Bjørn Gunnar Sælen
+        providerId: nasjonalbiblioteket
+        note: "Bergensavisen 15.7.2002 s. 22: https://www.nb.no/items/8d4a0ecca9a65c5c896a609b01c3821c?page=21"
+      - value: Bjørn Gunnar Sælen
+        providerId: nasjonalbiblioteket
+        note: "Glåmdalen 15.7.2002 s. 17: https://www.nb.no/items/930ec81fdd739bf287ca1d5abd9ea786?page=16"
+    resolved: true
+    chosen: Bjørn Gunnar Sælen
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Bergensavisen, som er lokalavis for dommerens klubb Bjørnar, har Bjørn Gunnar Sælen, som Dagsavisen og Glåmdalen. Bare Sunnmørsposten har Bjørn Helge.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2002-first-2002-07-14-aalesunds-fk-raufoss

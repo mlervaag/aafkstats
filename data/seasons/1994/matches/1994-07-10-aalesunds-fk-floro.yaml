@@ -35,7 +35,7 @@ events:
   - minute: 60
     type: goal
     team: away
-    player: Halvor Lidal
+    player: Steinar Hopen
   - minute: 63
     type: goal
     team: home
@@ -100,6 +100,12 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Firda 1994-07-11, side 14, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/8d9e317f60bea7b37e8de67455213f83?page=8
+    retrievedAt: 2026-12-24
+    fields:
+      - events
+    note: Lest i faksimile av Firdaposten 1994-07-11, side 9, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om målscorerne; se conflicts. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -115,18 +121,60 @@ conflicts:
     decision: unresolved
     locked: false
     note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
-  - field: events
+  - field: events[2].player
     values:
-      - value: 12 Erling Ytterland (h), 35 Erling Ytterland (h), 48 Brian Strømsholm (h), 60 Halvor Lidal (b), 63 Jan Ove Lange (h), 65 Erling Ytterland (h)
+      - value: Brian Strømsholm
         providerId: nasjonalbiblioteket
-        note: https://www.nb.no/items/2a12507dfe3bad54f20429c0f5c38e94?page=14
-      - value: 12 Erling Ytterland (h), 34 Erling Ytterland (h), 48 Jan Ove Lange (h), 61 Steinar Hopen (b), 62 Brian Strømsholm (h), 65 Erling Ytterland (h)
+        note: "Sunnmørsposten 11.7.1994 s. 15: https://www.nb.no/items/2a12507dfe3bad54f20429c0f5c38e94?page=14"
+      - value: Jan Ove Lange
         providerId: nasjonalbiblioteket
-        note: "Firda: https://www.nb.no/items/0aa443d950c735d8579016ccb436e7a7?page=13"
-    resolved: false
-    decision: unresolved
+        note: "Firda 11.7.1994 s. 14: https://www.nb.no/items/0aa443d950c735d8579016ccb436e7a7?page=13"
+      - value: Brian Strømsholm
+        providerId: nasjonalbiblioteket
+        note: "Firdaposten 11.7.1994 s. 9: https://www.nb.no/items/8d9e317f60bea7b37e8de67455213f83?page=8"
+    resolved: true
+    chosen: Brian Strømsholm
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Firdaposten, lokalavisa i Florø, gir 3–0 til Brian Strømsholm, som Sunnmørsposten. Firda har byttet om på Strømsholm og Lange.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+  - field: events[3].player
+    values:
+      - value: Halvor Lidal
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 11.7.1994 s. 15: https://www.nb.no/items/2a12507dfe3bad54f20429c0f5c38e94?page=14"
+      - value: Steinar Hopen
+        providerId: nasjonalbiblioteket
+        note: "Firda 11.7.1994 s. 14: https://www.nb.no/items/0aa443d950c735d8579016ccb436e7a7?page=13"
+      - value: Steinar Hopen
+        providerId: nasjonalbiblioteket
+        note: "Firdaposten 11.7.1994 s. 9: https://www.nb.no/items/8d9e317f60bea7b37e8de67455213f83?page=8"
+    resolved: true
+    chosen: Steinar Hopen
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Firdaposten, lokalavisa i Florø, og Firda har begge Steinar Hopen som målscorer for Florø. Bare Sunnmørsposten har Halvor Lidal.
+    locked: false
+  - field: events[4].player
+    values:
+      - value: Jan Ove Lange
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 11.7.1994 s. 15: https://www.nb.no/items/2a12507dfe3bad54f20429c0f5c38e94?page=14"
+      - value: Brian Strømsholm
+        providerId: nasjonalbiblioteket
+        note: "Firda 11.7.1994 s. 14: https://www.nb.no/items/0aa443d950c735d8579016ccb436e7a7?page=13"
+      - value: Jan Ove Lange
+        providerId: nasjonalbiblioteket
+        note: "Firdaposten 11.7.1994 s. 9: https://www.nb.no/items/8d9e317f60bea7b37e8de67455213f83?page=8"
+    resolved: true
+    chosen: Jan Ove Lange
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Firdaposten, lokalavisa i Florø, gir 4–1 til Jan Ove Lange, som Sunnmørsposten. Firda har byttet om på Strømsholm og Lange.
+    locked: false
 tags: []
 aliases:
   rsssf: 1994-second5-1994-07-10-aalesunds-fk-floro

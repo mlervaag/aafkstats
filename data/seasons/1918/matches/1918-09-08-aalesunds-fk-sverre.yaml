@@ -62,6 +62,11 @@ providers:
       - away.score
       - events
     note: "Søndmørsposten 1918-09-09, side 3: 5—1 til «Sverre», Flem scoret for Aalesund 12 minutter ut i 2. omgang. Avisa er valgt som beste kilde for resultatet."
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b0ae694bf3c3e6403c719411896a6335?page=5
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Morgenbladet 1918-09-09, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om runden; se conflicts. Ingen avistekst er lagret.
 sources:
   - sourceId: nff-arbok-1918
     page: 100–101
@@ -82,7 +87,7 @@ sources:
     fields:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-confidence: disputed
+confidence: confirmed
 conflicts:
   - field: home.score
     values:
@@ -132,8 +137,18 @@ conflicts:
       - value: 2
         providerId: nasjonalbiblioteket
         note: NFF-årboka 1918, side 100–101.
-    resolved: false
-    decision: unresolved
+      - value: 3
+        providerId: nasjonalbiblioteket
+        note: "Morgenbladet 9.9.1918 s. 6: https://www.nb.no/items/b0ae694bf3c3e6403c719411896a6335?page=5"
+      - value: 3
+        providerId: nasjonalbiblioteket
+        note: "Nordre Trondhjems Amtstidende 10.9.1918 s. 2: https://www.nb.no/items/03becfb74650ff2af109d7a68068e598?page=1"
+    resolved: true
+    chosen: 3
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Morgenbladet dagen etter har kampen blant resultatene fra 3. runde, og Nordre Trondhjems Amtstidende, som dekket Levanger, sier det samme. Sverre møtte så Lyn i 4. runde. Bare NFF-årboka har 2. runde.
     locked: false
 tags: []
 aliases:
@@ -141,6 +156,6 @@ aliases:
 manual:
   - home.score
   - away.score
-note: "Resultatet følger Søndmørsposten dagen etter, 1–5, i tråd med jubileumsskriftet fra 1939. Andre kilder oppgir 0–5 og 0–9. Det er uklart hvilken runde kampen hørte til."
+note: "Resultatet følger Søndmørsposten dagen etter, 1–5, i tråd med jubileumsskriftet fra 1939. Andre kilder oppgir 0–5 og 0–9."
 internalNote: |
-  Resultatet følger Søndmørsposten dagen etter, 1–5, i tråd med jubileumsskriftet fra 1939. RSSSF (0–5) og NFF-årboka (0–9) er bevart som avvikende kilder. Runden er fortsatt omstridt.
+  Resultatet følger Søndmørsposten dagen etter, 1–5, i tråd med jubileumsskriftet fra 1939. RSSSF (0–5) og NFF-årboka (0–9) er bevart som avvikende kilder. Runden ble avgjort 24. desember 2026 med Morgenbladet og Nordre Trondhjems Amtstidende.

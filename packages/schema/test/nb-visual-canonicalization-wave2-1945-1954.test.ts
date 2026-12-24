@@ -12,11 +12,12 @@ import {
 import { repoRoot } from "../src/load.js";
 
 /**
- * Bølgen skrev 36 kamper. Tre av dem har siden fått riktig dato etter Tidens Krav, og
- * planen kjenner dem derfor ikke igjen: Rollon 8. august, Molde 5. september og KFK
+ * Bølgen skrev 36 kamper. Sju av dem har siden fått riktig dato etter samtidige aviser, og
+ * planen kjenner dem derfor ikke igjen: Rollon 10. juni, Molde 14. september og KFK
+ * 28. september 1947, og Ørsta 13. juni, Rollon 8. august, Molde 5. september og KFK
  * 3. oktober 1948.
  */
-const STILL_MATCHING = 36 - 3;
+const STILL_MATCHING = 36 - 7;
 
 describe("NB Visual Review Canonicalization (Wave 2: 1945-1954) - Tests A to S & Guardrails", () => {
   let plan: CanonicalizationResult;
@@ -358,10 +359,15 @@ describe("NB Visual Review Canonicalization (Wave 2: 1945-1954) - Tests A to S &
       // 2. NB provider exists
       expect(matchData.providers.some((p: any) => p.providerId === "nasjonalbiblioteket")).toBe(true);
 
-      // 3. Sunnmørsposten externalReport exists with matching issue date
+      // 3. Sunnmørsposten externalReport exists with matching issue date. Er datoen siden
+      // merket som usikker, omtaler ikke avissiden kampen, og da skal lenken være borte.
       const extReport = matchData.externalReports.find((r: any) => r.publisher === "Sunnmørsposten");
-      expect(extReport).toBeDefined();
-      expect(extReport.date).toBe(item.actualVisualSource.issueDate);
+      if (matchData.dateConfidence === "exact") {
+        expect(extReport).toBeDefined();
+        expect(extReport.date).toBe(item.actualVisualSource.issueDate);
+      } else {
+        expect(extReport).toBeUndefined();
+      }
 
       // 4. Source-result links to this matchId
       const parts = item.hypothesisId.split("#");

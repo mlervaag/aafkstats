@@ -220,6 +220,23 @@ Nasjonalbiblioteket: `1948-08-22-kfk-aalesunds-fk` er nå `1948-10-03-aalesunds-
 `1948-09-12-aalesunds-fk-rollon` er ført som treningskamp med usikker dato. Terminlista for
 1. divisjon 1948–49 står i Tidens Krav 24.7.1948 s. 6.
 
+Fem kamper fikk ny dato 24. desember 2026, alle etter aviser som er åpne for alle, bortsett fra
+Rollon-kampen, der Sunnmørsposten avgjør:
+
+- `1947-06-15-aalesunds-fk-rollon` er nå `1947-06-10-aalesunds-fk-rollon` (SMP 11.6 og 17.6.1947).
+- `1947-08-24-aalesunds-fk-molde-fk` er nå `1947-09-14-aalesunds-fk-molde-fk` (Romsdalsposten
+  15.9.1947 s. 2).
+- `1947-09-21-kfk-aalesunds-fk` er nå `1947-09-28-kfk-aalesunds-fk` (Romsdalsposten 29.9.1947 s. 2).
+- `1948-10-17-orsta-aalesunds-fk` er nå `1948-06-13-orsta-aalesunds-fk` (Tidens Krav 14.6.1948 s. 4).
+- `1966-07-31-frigg-aalesunds-fk` er nå `1966-07-30-frigg-aalesunds-fk` (Arbeiderbladet s. 11,
+  Nationen s. 8 og Tidens Krav s. 6, alle 1.8.1966).
+
+Fire kamper står med usikker dato, fordi AaFK spilte en annen kamp den dagen og ingen åpen avis har
+den riktige datoen: `1945-09-22-aalesunds-fk-rollon` (spilt i august 1945, i kretsserien etter
+Romsdalsposten 31.8.1945 s. 2), `1948-06-13-traeff-aalesunds-fk`, `1965-06-20-aalesunds-fk-herd` og
+`1965-08-15-langevag-aalesunds-fk`. AaFK–Rollon 5–3 i august 1947, som medlemsbladet fra 1965 har,
+finnes ikke i arkivet og er ikke opprettet.
+
 Datoer der avisa sier noe annet enn kampfila. Datoene er ikke endret, og lesingene har det i notatet:
 
 - `1945-10-20-aalesunds-fk-kfk` og `1946-09-07-aksla-aalesunds-fk`: mandagsavisa sier «i går»,

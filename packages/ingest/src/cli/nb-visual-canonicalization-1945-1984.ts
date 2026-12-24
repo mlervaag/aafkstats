@@ -594,13 +594,17 @@ export async function buildCanonicalPlan(options?: CanonicalPlanOptions): Promis
       if (!targetMatch.externalReports) targetMatch.externalReports = [];
       const reportIdx = targetMatch.externalReports.findIndex((r: any) => r.url === pageUrl);
       if (reportIdx < 0) {
-        targetMatch.externalReports.push({
-          publisher: actualVisualSource.title,
-          title: reportTitle,
-          date: actualVisualSource.issueDate,
-          url: pageUrl,
-        });
-        modified = true;
+        // Er datoen siden merket som usikker, er avissiden funnet på feil dag og omtaler
+        // ikke kampen. Lenken er fjernet for hånd og skal ikke komme tilbake.
+        if (targetMatch.dateConfidence === "exact") {
+          targetMatch.externalReports.push({
+            publisher: actualVisualSource.title,
+            title: reportTitle,
+            date: actualVisualSource.issueDate,
+            url: pageUrl,
+          });
+          modified = true;
+        }
       } else {
         const rep = targetMatch.externalReports[reportIdx];
         if (rep.title !== reportTitle || rep.date !== actualVisualSource.issueDate) {

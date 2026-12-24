@@ -1,0 +1,51 @@
+id: 1948-06-13-orsta-aalesunds-fk
+date: 1948-06-13
+dateConfidence: exact
+status: played
+competition:
+  id: treningskamp
+  season: 1948
+  stage: friendly
+home:
+  clubId: orsta
+  score: 4
+  halfTimeScore: null
+away:
+  clubId: aalesunds-fk
+  score: 2
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Tidens Krav
+    url: https://www.nb.no/items/b0eab7b876664de38cdc73d31890711e?page=3
+    date: 1948-06-14
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/b0eab7b876664de38cdc73d31890711e?page=3
+    retrievedAt: 2026-12-24
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Tidens Krav 1948-06-14, side 4, hos Nasjonalbiblioteket, der avisa er åpen for alle. Avisa melder at Ørsta slo Ålesund 4–2 dagen før. Kampen lå tidligere på 17. oktober, men Sunnmørsposten har ingen kamp mellom lagene den helga. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "12"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1948 (s. 12) har kampen og resultatet uten dato.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+internalNote: "Tidligere notat fra innhøstingen, med feil dato: Sunnmørsposten 1948-10-19 s. 2: Kampreferat for Ørsta mot AaFK (4–2) privatkamp spilt 1948-10-17."

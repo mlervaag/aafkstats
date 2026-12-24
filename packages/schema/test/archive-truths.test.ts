@@ -158,7 +158,7 @@ describe("arkivet", () => {
       results: [
         expect.objectContaining({ opponentClubId: "andalsnes", score: [7, 1], matchId: null }),
         expect.objectContaining({ opponentClubId: "eid-il", score: [3, 2], matchId: null }),
-        expect.objectContaining({ opponentClubId: "frigg", score: [1, 2], matchId: "1966-07-31-frigg-aalesunds-fk" }),
+        expect.objectContaining({ opponentClubId: "frigg", score: [1, 2], matchId: "1966-07-30-frigg-aalesunds-fk" }),
       ],
     });
   });
@@ -210,8 +210,10 @@ describe("arkivet", () => {
       competition: { id: "sondmore-kreds-klasse-a" },
       referee: "Th. Høgberg",
     });
-    expect(rollonJune[0]?.conflicts.find((item) => item.field === "date")?.values.map((item) => item.value))
-      .toEqual(["1920-06-13", "1920-06-14"]);
+    // Søndmørsposten mandag 14. juni 1920 avgjorde datoen. Årbokas dato står fortsatt i konflikten.
+    const rollonDate = rollonJune[0]?.conflicts.find((item) => item.field === "date");
+    expect(rollonDate?.values.map((item) => item.value)).toEqual(["1920-06-13", "1920-06-14", "1920-06-13"]);
+    expect(rollonDate).toMatchObject({ resolved: true, chosen: "1920-06-13" });
 
     const result = (id: string) => archive.matches.find((item) => item.id === id);
     expect(result("1920-05-23-aalesunds-fk-frigg")).toMatchObject({ home: { score: 3 }, away: { score: 5 } });

@@ -91,8 +91,15 @@ conflicts:
       - value: 1920-06-14
         providerId: nasjonalbiblioteket
         note: NFF-årboka 1920, trykt side 100.
-    resolved: false
-    decision: unresolved
+      - value: 1920-06-13
+        providerId: nasjonalbiblioteket
+        note: "Søndmørsposten 14.6.1920 s. 2: https://www.nb.no/items/acabfed254813974f95b5ff21ccda19b?page=1"
+    resolved: true
+    chosen: 1920-06-13
+    chosenProviderId: aafk-no
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Søndmørsposten mandag 14. juni 1920 har referatet og skriver at kampen gikk «igaar», altså søndag 13. juni. NFF-årboka har dagen etter.
     locked: false
 tags: []
 aliases: {}
@@ -100,6 +107,6 @@ manual:
   - competition.id
   - competition.stage
   - referee
-note: "Kildene er uenige om datoen. Arkivet bruker 13. juni inntil videre."
+note: "Søndmørsposten viser at kampen gikk søndag 13. juni. NFF-årboka har dagen etter."
 internalNote: |
   Resultat, motstander og arena viser at kildene beskriver samme kamp. Datoen står som en uløst konflikt; filen beholder foreløpig 13. juni.

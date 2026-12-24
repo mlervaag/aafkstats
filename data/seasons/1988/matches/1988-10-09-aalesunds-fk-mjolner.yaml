@@ -87,6 +87,11 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1988-10-10, side 9, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/16e42e66d5fc9e067131778a730645db?page=18
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Haugesunds Avis 1988-10-10, side 19, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om dommeren; se conflicts. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts:
@@ -98,6 +103,22 @@ conflicts:
       - value: Kjetil Spanne
         providerId: nasjonalbiblioteket
         note: Jubileumsboka «Tango siden 1914» (2013), skann 138 (trykt s. 140), kapitlet om kvalikkampen. Boka sier at han var 27 år og fra Haugesund. Kontrollert mot bildet 13. desember 2026.
+      - value: Kjell Spanne
+        providerId: nasjonalbiblioteket
+        note: "Haugesunds Avis 10.10.1988 s. 19: https://www.nb.no/items/16e42e66d5fc9e067131778a730645db?page=18"
+      - value: Kjell Spanne
+        providerId: nasjonalbiblioteket
+        note: "Fremover 10.10.1988 s. 12: https://www.nb.no/items/34ef0c6b88845c25d4c770dc66e45855?page=11"
+      - value: Kjell Spanne
+        providerId: nasjonalbiblioteket
+        note: "Nordlys 10.10.1988 s. 13: https://www.nb.no/items/8209f7a620169387b0aad9ba081eee1b?page=12"
+    resolved: true
+    chosen: Kjell Spanne
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Haugesunds Avis, dommerens egen lokalavis, har Kjell Spanne dagen etter kampen. Det har også Sunnmørsposten, Fremover og Nordlys. Bare jubileumsboka fra 2013 har Kjetil.
+    locked: false
 tags: []
 aliases: {}
 manual: []

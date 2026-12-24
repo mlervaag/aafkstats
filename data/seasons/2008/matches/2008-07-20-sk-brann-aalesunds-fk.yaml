@@ -139,10 +139,16 @@ conflicts:
         providerId: rsssf
       - value: 17665
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: 17655
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 21.7.2008 s. 16: https://www.nb.no/items/fd95b5d7e3913bb140db1147512e1bb1?page=15"
+    resolved: true
+    chosen: 17655
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Faktaboksen i Sunnmørsposten dagen etter har 17655, som RSSSF. Wikipedia har 17665, trolig en skrivefeil.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2008-premier-2008-07-20-brann-aalesunds-fk

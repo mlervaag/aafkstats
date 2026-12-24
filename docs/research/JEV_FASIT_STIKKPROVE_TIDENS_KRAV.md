@@ -29,7 +29,7 @@ OCR-tekstens feillesing av navnet og skal stå.
 | `1947-05-11-aalesunds-fk-kfk` | [1947-05-12 s. 3](https://www.nb.no/items/9bab8bf9c95f6110d1a9a587460334f8?page=2) | 3–3 | ingen navngitt |
 | `1947-06-07-kfk-aalesunds-fk` | [1947-06-09 s. 5](https://www.nb.no/items/2df6e99c8cfb6d9b339cba66d92724a6?page=4) | 0–3 | ingen navngitt |
 | `1947-09-07-clausenengen-aalesunds-fk` | [1947-09-08 s. 2](https://www.nb.no/items/4aacdf687ad1fb46195d46fc92519d13?page=1) | 1–2 | ingen navngitt |
-| `1947-09-21-kfk-aalesunds-fk` | [1947-09-23 s. 4](https://www.nb.no/items/e0f8f27f643d9f4bf563b8261e3f7397?page=3) | – | ikke et referat |
+| `1947-09-28-kfk-aalesunds-fk` | [1947-09-23 s. 4](https://www.nb.no/items/e0f8f27f643d9f4bf563b8261e3f7397?page=3) | – | ikke et referat |
 | `1947-10-05-aalesunds-fk-clausenengen` | [1947-10-06 s. 4](https://www.nb.no/items/c296aeae2893100a0b51ca67b9ac6ce3?page=3) | 5–1 | ingen navngitt |
 | `1948-05-06-nordlandet-aalesunds-fk` | [1948-05-07 s. 2](https://www.nb.no/items/7c73d92829730866006bb86b8a833525?page=1) | 6–1 | ingen navngitt |
 | `1948-05-30-aalesunds-fk-kfk` | [1948-05-31 s. 2](https://www.nb.no/items/024e4ef5adcf18347f4924babc35b594?page=1) | 1–2 | ingen navngitt |

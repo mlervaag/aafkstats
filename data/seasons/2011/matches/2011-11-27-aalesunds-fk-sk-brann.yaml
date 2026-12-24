@@ -159,6 +159,11 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7349d7f86039b3395ce21342040caf24?page=28
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Dagsavisen 2011-11-28, side 29, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om tilskuertallet; se conflicts. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -168,10 +173,19 @@ conflicts:
         providerId: rsssf
       - value: 9793
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: 9783
+        providerId: nasjonalbiblioteket
+        note: "Bergensavisen 28.11.2011 s. 38: https://www.nb.no/items/7d8f5697c3a453f6b580a99cb4144784?page=37"
+      - value: 9783
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 28.11.2011 s. 29: https://www.nb.no/items/7349d7f86039b3395ce21342040caf24?page=28"
+    resolved: true
+    chosen: 9783
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Resultatboksene i Bergensavisen og Dagsavisen dagen etter har 9783, som RSSSF. Snittet i jubileumsboka Tango for 2011 stemmer også bare med det tallet. Bare Wikipedia har 9793.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotmob: "958860"

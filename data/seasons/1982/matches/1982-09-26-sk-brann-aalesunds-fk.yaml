@@ -85,6 +85,11 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmøre Arbeideravis 1982-09-27, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7c49ed90d412460afb46d5d95f1da587?page=15
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Bergens Arbeiderblad 1982-09-27, side 16, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om tilskuertallet; se conflicts. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19820927-5872306a0352d1667afcffb5bf335365
     page: "7"
@@ -100,10 +105,16 @@ conflicts:
       - value: 6500
         providerId: nasjonalbiblioteket
         note: "Sunnmøre Arbeideravis: https://www.nb.no/items/13aebc61d08259eb07c6a7cde8b99866?page=12"
-    resolved: false
-    decision: unresolved
+      - value: 6000
+        providerId: nasjonalbiblioteket
+        note: "Bergens Arbeiderblad 27.9.1982 s. 16: https://www.nb.no/items/7c49ed90d412460afb46d5d95f1da587?page=15"
+    resolved: true
+    chosen: 6000
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Bergens Arbeiderblad, som dekket kampen på Brann stadion, har 6000 som Sunnmørsposten. Det har også NTBs resultatboks i Romsdalsposten og Haugesunds Avis. Bare Sunnmøre Arbeideravis har 6500.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "99120"

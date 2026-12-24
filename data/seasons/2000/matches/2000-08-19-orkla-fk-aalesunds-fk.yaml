@@ -17,7 +17,7 @@ away:
   halfTimeScore: 4
 venueId: orkanger-idrettspark
 neutralVenue: false
-attendance: 93
+attendance: 80
 referee: Jan Arvid Kleven
 events:
   - minute: 7
@@ -172,10 +172,16 @@ conflicts:
       - value: 80
         providerId: nasjonalbiblioteket
         note: "Sør-Trøndelag: https://www.nb.no/items/f3bd32af4436ef1748e2197677d2b4de?page=9"
-    resolved: false
-    decision: unresolved
+      - value: 80
+        providerId: nasjonalbiblioteket
+        note: "Adresseavisen 21.8.2000 s. 39: https://www.nb.no/items/610a8a34f1143421c006bee366e42950?page=38"
+    resolved: true
+    chosen: 80
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Adresseavisen og lokalavisa Sør-Trøndelag har begge 80. Bare Sunnmørsposten har 93.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "23120206100"

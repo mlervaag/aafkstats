@@ -1,0 +1,51 @@
+id: 1947-09-14-aalesunds-fk-molde-fk
+date: 1947-09-14
+dateConfidence: exact
+status: played
+competition:
+  id: norgesserien
+  season: 1948
+  stage: regular_season
+home:
+  clubId: aalesunds-fk
+  score: 3
+  halfTimeScore: null
+away:
+  clubId: molde-fk
+  score: 0
+  halfTimeScore: null
+neutralVenue: false
+events: []
+externalReports:
+  - publisher: Romsdalsposten
+    url: https://www.nb.no/items/bf077ece147eb8cee1f5a581a7e067f2?page=1
+    date: 1947-09-15
+providers:
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/bf077ece147eb8cee1f5a581a7e067f2?page=1
+    retrievedAt: 2026-12-24
+    fields:
+      - date
+      - status
+      - competition
+      - home.clubId
+      - away.clubId
+      - home.score
+      - away.score
+      - externalReports
+    note: Lest i faksimile av Romsdalsposten 1947-09-15, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Avisa dekker serierunden som ble spilt dagen før, der Ålesund slo Molde 3–0, og tabellen på side 4 regner med kampen. Kampen lå tidligere på 24. august, men da spilte AaFK 1–1 mot Nordlandet. Ingen avistekst er lagret.
+sources:
+  - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    page: "12"
+    fields:
+      - status
+      - competition
+      - home.score
+      - away.score
+    note: Oversikten over 1947 (s. 12) har kampen og resultatet uten dato.
+confidence: confirmed
+conflicts: []
+tags: []
+aliases: {}
+manual: []
+internalNote: "Tidligere notat fra innhøstingen, med feil dato: Sunnmørsposten 1947-08-25 s. 2: Kampreferat for AaFK mot Molde (3–0) 1. divisjon spilt 1947-08-24."
