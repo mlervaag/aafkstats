@@ -1,0 +1,66 @@
+version: 1
+id: aafk-no-trenerteam-2027
+title: "aafk.no: keepertrener for herrelaget fra 2027"
+profile: generic_publication
+mode: initial
+status: discovered
+scope:
+  years:
+    from: 2026
+    to: 2027
+  sourceIds:
+    - aafk-mathiesen-keepertrener-2027
+sourceInventory:
+  - sourceId: aafk-mathiesen-keepertrener-2027
+    title: To klubblegender skal trene A-lagskeeperne
+    year: 2026
+    reviewStatus: unknown
+coverage:
+  mode: pages
+  expected: 0
+  reviewed: 0
+passes:
+  facsimile_review:
+    status: pending
+    findings: 0
+    note: Visuell gjennomgang av samtlige tilgjengelige sider mot faksimile/skann.
+  explicit_results:
+    status: pending
+    findings: 0
+    note: Vurdering og avstemming av kampresultater, motstandere, datoer og mål.
+  people_and_roles:
+    status: pending
+    findings: 0
+    note: Gjennomgang av spillere, trenere, tillitsvalgte, dommere og æresmedlemmer.
+  organization:
+    status: pending
+    findings: 0
+    note: Årsmøter, styresammensetning, utvalg og organisatoriske endringer.
+  retrospectives_and_claims:
+    status: pending
+    findings: 0
+    note: Historiske tilbakeblikk og memoarer (faktum-år skilles fra utgivelsesår).
+  observations:
+    status: pending
+    findings: 0
+    note: Milepæler, anlegg, baner, arrangementer og administrative vedtak.
+reviewMethod:
+  facsimile: required
+review:
+  file: docs/data/reviews/aafk-no-trenerteam-2027.md
+findings:
+  - id: mathiesen-keepertrener-2027
+    source: { sourceId: aafk-mathiesen-keepertrener-2027 }
+    type: person_role
+    subject: { text: Frank Mathiesen }
+    claim: { text: "Frank Mathiesen er keepertrener for herrelaget fra 2027." }
+    confidence: certain
+    disposition: role_created
+    targets:
+      - { entity: person, id: frank-mathiesen, path: roles/keepertrener-2027 }
+    status: normalized
+unresolved: []
+createdAt: 2026-12-24
+notes:
+  - Initialisert for profil «Generisk historisk publikasjon» med 1 kilder i
+    scope.
