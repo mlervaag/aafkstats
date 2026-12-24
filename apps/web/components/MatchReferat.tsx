@@ -1,7 +1,7 @@
 import { formatDate, formatWeekdayDate } from "@/lib/date";
 import type { Referat, ReferatConditions } from "@/lib/referat-format";
 import styles from "./MatchReferat.module.css";
-import { trackDetails } from "@/lib/analytics-attrs";
+import { trackDetails, trackOnward } from "@/lib/analytics-attrs";
 
 /** Så mange avsnitt vises før resten legges bak «Les resten». */
 const VISIBLE_PARAGRAPHS = 3;
@@ -129,7 +129,7 @@ export function MatchReferat({ items }: { items: Referat[] }) {
                     : <>Sammendraget er skrevet for arkivet.</>}
                   {others && <> Teksten omtaler også andre kamper.</>}
                   {" "}{referat.credit}.{" "}
-                  <a href={referat.nbUrl} target="_blank" rel="noreferrer">
+                  <a href={referat.nbUrl} target="_blank" rel="noreferrer" {...trackOnward("newspaper")}>
                     Se siden hos Nasjonalbiblioteket <span aria-hidden="true">↗</span>
                   </a>
                 </p>

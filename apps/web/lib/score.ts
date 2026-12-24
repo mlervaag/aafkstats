@@ -131,3 +131,14 @@ export function aafkScoreText(m: { aafkScore: number; opponentScore: number; sho
   const words = shootoutWords(m.shootout);
   return `${m.aafkScore}–${m.opponentScore}${words ? ` (${words})` : ""}`;
 }
+
+/**
+ * Holder resultatene i en løpende tekst på én linje.
+ *
+ * En tankestrek er et lovlig sted å dele, så «Uka etter 1–6 mot Skarbøvik» ble
+ * til «1–» og «6 mot Skarbøvik» på mobil. Tegnet på hver side av streken er
+ * usynlig og sier bare at linja ikke skal brytes der.
+ */
+export function keepScores(text: string): string {
+  return text.replace(/(\d)–(?=\d)/g, "$1\u2060–\u2060");
+}

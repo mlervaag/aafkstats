@@ -122,7 +122,7 @@ interface EventProperties {
   "view-switched": { view: "squad-matches" | "squad-numbers" };
   /** Noen åpnet en sammenfoldet blokk. Se `DetailsBlock` i `lib/analytics-attrs`. */
   "details-opened": { block: DetailsBlock; page: PageType };
-  /** Noen fulgte en videre-lenke til en annen side. Se `OnwardBlock`. */
+  /** Noen fulgte en videre-lenke til en annen side, eller til avisa bak. Se `OnwardBlock`. */
   "onward-clicked": { block: OnwardBlock; page: PageType };
   /** Et filter ble brukt. Sendes én gang per filter og sidevisning, ikke per klikk. */
   "filter-used": { list: FilterList; filter: FilterKey };

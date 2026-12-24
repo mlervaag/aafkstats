@@ -5,7 +5,7 @@ import { ResultBadge } from "@/components/ResultBadge";
 import { SourceChips, type CitedRef } from "@/components/SourceChips";
 import { formatDayMonth } from "@/lib/date";
 import { playedSeasonSpan, totals } from "@/lib/player-career";
-import { shootoutFrom } from "@/lib/score";
+import { keepScores, shootoutFrom } from "@/lib/score";
 import {
   loadHomeMatches, loadScorerGoals, loadSeasonAttendance, loadSeasonFlow, loadSeasonFlows, loadSeasonXg, loadStoryMatches,
   matchTotals, parseInline, PERIOD_LABELS,
@@ -18,13 +18,14 @@ const count = (n: number) => n.toLocaleString("nb-NO");
 /**
  * Løpende tekst med lenkene inn i arkivet.
  *
- * Mellomrommet i tusentall («2 300») blir hardt, så tallet ikke deles over to
- * linjer på mobil.
+ * Mellomrommet i tusentall («2 300») blir hardt, og resultatene holdes samlet, så
+ * ingen av dem deles over to linjer på mobil. Teksten endres etter at lenkene er
+ * lest ut, så adressene står urørt.
  */
 export function Inline({ text }: { text: string }) {
   return <>{parseInline(text.trim().replace(/(\d) (\d{3})(?!\d)/g, "$1\u00a0$2")).map((part, i) => part.href
-    ? <Link key={i} href={part.href}>{part.text}</Link>
-    : <span key={i}>{part.text}</span>)}</>;
+    ? <Link key={i} href={part.href}>{keepScores(part.text)}</Link>
+    : <span key={i}>{keepScores(part.text)}</span>)}</>;
 }
 
 /** Kildene bak et avsnitt: observasjonenes kilder og eventuelle direkte kilder. */

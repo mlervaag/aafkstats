@@ -1,5 +1,6 @@
 import Link from "next/link";
 import type { Story } from "@/lib/stories";
+import { keepScores } from "@/lib/score";
 import { trackOnward } from "@/lib/analytics-attrs";
 import styles from "./StoryCards.module.css";
 
@@ -16,8 +17,8 @@ export function StoryCards({ stories, heading: Heading = "h3" }: { stories: Stor
       {stories.map((story) => (
         <li key={story.slug}>
           <p className={styles.period}>{story.period}</p>
-          <Heading><Link href={`/historier/${story.slug}`} {...trackOnward("story-mentions")}>{story.title}</Link></Heading>
-          <p>{opening(story.lede)}</p>
+          <Heading><Link href={`/historier/${story.slug}`} {...trackOnward("story-mentions")}>{keepScores(story.title)}</Link></Heading>
+          <p>{keepScores(opening(story.lede))}</p>
         </li>
       ))}
     </ul>

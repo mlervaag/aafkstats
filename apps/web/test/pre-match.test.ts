@@ -62,6 +62,11 @@ describe("før kampen", () => {
     expect(preMatchScope("Eidsvold Turn", 0)).toContain("ingen tidligere kamp");
   });
 
+  it("sier at straffekampene er regnet som uavgjort, når det finnes noen", () => {
+    expect(preMatchScope("Hamarkameratene", 33, true)).toContain("avgjort på straffer står som uavgjort");
+    expect(preMatchScope("Hamarkameratene", 33)).not.toContain("straffer");
+  });
+
   it("skriver hvor langt unna milepælen er", () => {
     const pending: PendingMilestone = { kind: "matches", player: { id: "ola-nordmann", name: "Ola Nordmann" }, count: 98, target: 100, exact: true };
     expect(text({ milestones: [pending] })["Milepæler i sikte"]).toEqual(["Ola Nordmann har 98 kamper i serie og cup, 2 unna 100."]);

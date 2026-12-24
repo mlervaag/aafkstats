@@ -104,7 +104,7 @@ export function preMatchRows({ opponent, isHome, neutralVenue, insights, milesto
 }
 
 /** Hva tallene bygger på, eller at lagene aldri har møttes. */
-export function preMatchScope(opponent: string, counted: number): string {
+export function preMatchScope(opponent: string, counted: number, shootouts = false): string {
   if (counted === 0) return `Arkivet har ingen tidligere kamp mellom AaFK og ${opponent} i serie eller cup.`;
-  return `Regnet av ${counted === 1 ? "ett tidligere møte" : `${counted} tidligere møter`} i serie, cup, europacup og kvalifisering. Treningskamper er ikke med.`;
+  return `Regnet av ${counted === 1 ? "ett tidligere møte" : `${counted} tidligere møter`} i serie, cup, europacup og kvalifisering. Treningskamper er ikke med.${shootouts ? " Kamper avgjort på straffer står som uavgjort." : ""}`;
 }
