@@ -130,6 +130,11 @@ providers:
     fields:
       - events
     note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/0470a9ec23503c302ba377d3d84419dc?page=0
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Ringerikes Blad 2002-08-12, side 1, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om Dokkens mål; se conflicts. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "92"
@@ -139,18 +144,27 @@ sources:
     note: Entydig maskinelt treff på år, motstander og resultat; bør redaksjonelt etterkontrolleres.
 confidence: probable
 conflicts:
-  - field: events
+  - field: events[5].type
     values:
-      - value: 22 Frode Fagermo (h), 70 Tor Hogne Aarøy (h), 87 str. Kenneth Dokken (b)
+      - value: penalty_goal
         providerId: nasjonalbiblioteket
-        note: https://www.nb.no/items/ad64f77bc6cb362ea9693839052bdf2f?page=27
-      - value: 22 Frode Fagermo (h), 70 Tor Hogne Aarøy (h), 87 Kenneth Dokken (b)
+        note: "Resultatboksen i Dagsavisen 12.8.2002 s. 28: https://www.nb.no/items/ad64f77bc6cb362ea9693839052bdf2f?page=27"
+      - value: goal
         providerId: nasjonalbiblioteket
-        note: "Sunnmørsposten: https://www.nb.no/items/900c80a65bb28b3c6e9b53768316c613?page=14"
-    resolved: false
-    decision: unresolved
+        note: "Faktaboksen i Sunnmørsposten 12.8.2002 s. 15: https://www.nb.no/items/900c80a65bb28b3c6e9b53768316c613?page=14"
+      - value: penalty_goal
+        providerId: nasjonalbiblioteket
+        note: "Ringerikes Blad 12.8.2002 s. 1: https://www.nb.no/items/0470a9ec23503c302ba377d3d84419dc?page=0"
+      - value: penalty_goal
+        providerId: nasjonalbiblioteket
+        note: "Oppland Arbeiderblad 12.8.2002 s. 27: https://www.nb.no/items/ddc53fcb2c3003bbe160348ddbc5283a?page=26"
+    resolved: true
+    chosen: penalty_goal
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Ringerikes Blad, lokalavisa på Hønefoss, skriver at Kenneth Dokken reduserte på straffespark, og Dagsavisen og Oppland Arbeiderblad fører målet som straffe. Sunnmørsposten merker det ikke som straffe.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2002-first-2002-08-11-aalesunds-fk-honefoss

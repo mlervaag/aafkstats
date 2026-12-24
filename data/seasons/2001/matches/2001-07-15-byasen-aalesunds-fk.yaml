@@ -148,10 +148,16 @@ conflicts:
       - value: 120
         providerId: nasjonalbiblioteket
         note: "Sunnmørsposten: https://www.nb.no/items/6827765bb0ee80301be34843d6183fc7?page=6"
-    resolved: false
-    decision: unresolved
+      - value: 130
+        providerId: nasjonalbiblioteket
+        note: "Adresseavisen 16.7.2001 s. 24: https://www.nb.no/items/d9cceaefa31e9443bf7862b97e6144db?page=23"
+    resolved: true
+    chosen: 130
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Adresseavisen, som er lokalavis for Byåsen, har 130 som Dagsavisen. Bare Sunnmørsposten har 120.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2001-first-2001-07-15-byasen-aalesunds-fk

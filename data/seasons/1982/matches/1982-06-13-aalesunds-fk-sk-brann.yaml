@@ -97,6 +97,11 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Sunnmøre Arbeideravis 1982-06-14, side 13, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/334f01171741373ddc4e2afbc4052eee?page=9
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Romsdalsposten 1982-06-14, side 10, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om tilskuertallet; se conflicts. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19820614-8d3978ac24526910bb40b3d5c75b4b85
     page: "8"
@@ -117,10 +122,16 @@ conflicts:
       - value: 3500
         providerId: nasjonalbiblioteket
         note: "Sunnmøre Arbeideravis: https://www.nb.no/items/b6ee91f0cff7c42c9b312f20ef24555b?page=12"
-    resolved: false
-    decision: unresolved
+      - value: 3000
+        providerId: nasjonalbiblioteket
+        note: "Romsdalsposten 14.6.1982 s. 10: https://www.nb.no/items/334f01171741373ddc4e2afbc4052eee?page=9"
+    resolved: true
+    chosen: 3000
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: NTBs resultatboks, trykt i Romsdalsposten dagen etter, har 3000 som Sunnmørsposten. Bergens Arbeiderblad anslår 2800 med spørsmålstegn. Bare Sunnmøre Arbeideravis har 3500.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "99054"

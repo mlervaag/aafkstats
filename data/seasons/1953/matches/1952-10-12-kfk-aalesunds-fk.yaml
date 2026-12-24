@@ -63,6 +63,11 @@ providers:
       - venueId
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1952-10-13, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/31e348a829f9d497782e4832697de0be?page=1
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Tidens Krav 1953-10-12, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om dommeren; se conflicts. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
     page: "13"
@@ -82,10 +87,16 @@ conflicts:
       - value: Edvin Roven
         providerId: nasjonalbiblioteket
         note: "Sunnmørsposten: https://www.nb.no/items/7c7f535e8d3b97f8649560101871b438?page=1"
-    resolved: false
-    decision: unresolved
+      - value: Edvard Roven
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav 12.10.1953 s. 2: https://www.nb.no/items/31e348a829f9d497782e4832697de0be?page=1"
+    resolved: true
+    chosen: Edvard Roven
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Roven dømte for Clausenengen i Kristiansund. Tidens Krav, avisa der, kaller ham Edvard Roven både i 1952 og i referatet fra Halsa–AaFK året etter. Bare Sunnmørsposten har Edvin.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases: {}
 manual: []

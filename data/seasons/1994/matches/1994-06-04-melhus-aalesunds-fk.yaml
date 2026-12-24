@@ -131,18 +131,24 @@ conflicts:
     decision: unresolved
     locked: false
     note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
-  - field: events
+  - field: events[0].player
     values:
-      - value: 11 Bjarte Skuseth (b), 87 Odd Inge Olsen (h)
+      - value: Bjarte Skuseth
         providerId: nasjonalbiblioteket
-        note: https://www.nb.no/items/748730f3da6a7ecd962a9327f4ade611?page=13
-      - value: 13 Gaute Skuseth (b), 87 Odd Inge Olsen (h)
+        note: "Sunnmørsposten: https://www.nb.no/items/748730f3da6a7ecd962a9327f4ade611?page=13"
+      - value: Gaute Skuseth
         providerId: nasjonalbiblioteket
         note: "Trønderbladet: https://www.nb.no/items/26f25aaa7089d21d13f0171b7497fe85?page=21"
-    resolved: false
-    decision: unresolved
+      - value: Bjarte Skuseth
+        providerId: nasjonalbiblioteket
+        note: "Adresseavisen 6.6.1994 s. 17: https://www.nb.no/items/2c09cb870b2547f4378c44a4f9aef71e?page=16"
+    resolved: true
+    chosen: Bjarte Skuseth
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Adresseavisen har Bjarte Skuseth, som Sunnmørsposten. Bare Trønderbladet har Gaute.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 1994-second5-1994-06-04-melhus-aalesunds-fk

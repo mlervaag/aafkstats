@@ -22,10 +22,10 @@ events:
   - minute: 41
     type: goal
     team: away
-    player: O. Walderhaug
+    player: Grimstad
   - type: goal
     team: away
-    player: O. Walderhaug
+    player: Grimstad
 externalReports:
   - publisher: Tidens Krav
     url: https://www.nb.no/items/a13088a5fab9cd9b2f583ddef4903c6b?page=5
@@ -60,6 +60,12 @@ providers:
     fields:
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1950-09-18, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/095abd319f84c15812eae25fdc5d3e56?page=5
+    retrievedAt: 2026-12-24
+    fields:
+      - events
+    note: Lest i faksimile av Romsdalsposten 1950-09-18, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om målscoreren; se conflicts. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1950-37d9
     page: "6"
@@ -79,18 +85,36 @@ sources:
     note: Oversikten over 1950 (s. 13) fører ÅFK–Braatt 2–0 som bortekamp.
 confidence: confirmed
 conflicts:
-  - field: events
+  - field: events[0].player
     values:
-      - value: 41 O. Walderhaug (b), ? O. Walderhaug (b)
+      - value: O. Walderhaug
         providerId: nasjonalbiblioteket
-        note: https://www.nb.no/items/a13088a5fab9cd9b2f583ddef4903c6b?page=5
-      - value: "? Grimstad (b), ? Grimstad (b)"
+        note: "Tidens Krav 18.9.1950 s. 6: https://www.nb.no/items/a13088a5fab9cd9b2f583ddef4903c6b?page=5"
+      - value: Grimstad
         providerId: nasjonalbiblioteket
-        note: "Sunnmørsposten: https://www.nb.no/items/246c0cbbbc52f33751de6e2a62882e35?page=1"
-    resolved: false
-    decision: unresolved
+        note: "Sunnmørsposten 18.9.1950 s. 2: https://www.nb.no/items/246c0cbbbc52f33751de6e2a62882e35?page=1"
+    resolved: true
+    chosen: Grimstad
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Sunnmørsposten fører begge målene på senterløperen Grimstad. Romsdalsposten samme dag gir også begge målene til Ålesunds senterløper, uten å nevne navnet. Bare Tidens Krav har O. Walderhaug.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
+  - field: events[1].player
+    values:
+      - value: O. Walderhaug
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav 18.9.1950 s. 6: https://www.nb.no/items/a13088a5fab9cd9b2f583ddef4903c6b?page=5"
+      - value: Grimstad
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 18.9.1950 s. 2: https://www.nb.no/items/246c0cbbbc52f33751de6e2a62882e35?page=1"
+    resolved: true
+    chosen: Grimstad
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Sunnmørsposten fører begge målene på senterløperen Grimstad. Romsdalsposten samme dag gir også begge målene til Ålesunds senterløper, uten å nevne navnet. Bare Tidens Krav har O. Walderhaug.
+    locked: false
 tags: []
 aliases: {}
 manual: []

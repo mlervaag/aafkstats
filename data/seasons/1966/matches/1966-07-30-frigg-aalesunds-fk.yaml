@@ -1,5 +1,5 @@
-id: 1966-07-31-frigg-aalesunds-fk
-date: 1966-07-31
+id: 1966-07-30-frigg-aalesunds-fk
+date: 1966-07-30
 dateConfidence: exact
 status: played
 competition:
@@ -111,6 +111,12 @@ providers:
       - lineups.home
       - lineups.away
     note: Lest i faksimile av Sunnmørsposten 1966-08-01, side 2, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4a843138fbf013f391fe40a3c7daf3c3?page=10
+    retrievedAt: 2026-12-24
+    fields:
+      - date
+    note: Lest i faksimile av Arbeiderbladet 1966-08-01, side 11, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om datoen og målscoreren; se conflicts. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-1966
     page: "4"
@@ -128,18 +134,47 @@ sources:
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: probable
 conflicts:
-  - field: events
+  - field: date
     values:
-      - value: 24 Eivind Ballangrud (h), 29 Arnfinn Gjerde (b), 43 str. Tore Børrehaug (h)
+      - value: 1966-07-31
+        providerId: rsssf
+      - value: 1966-07-30
         providerId: nasjonalbiblioteket
-        note: https://www.nb.no/items/2c6d77c54fb332002211b6adc1bf7ab6?page=5
-      - value: 24 Ballangrud (h), 29 Leif Aarøe (b), ? str. Børrehaug (h)
+        note: "Arbeiderbladet 1.8.1966 s. 11: https://www.nb.no/items/4a843138fbf013f391fe40a3c7daf3c3?page=10"
+      - value: 1966-07-30
+        providerId: nasjonalbiblioteket
+        note: "Nationen 1.8.1966 s. 8: https://www.nb.no/items/def6b74cdaa7308a3e4c8179dedc1a55?page=7"
+      - value: 1966-07-30
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav 1.8.1966 s. 6: https://www.nb.no/items/2c6d77c54fb332002211b6adc1bf7ab6?page=5"
+    resolved: true
+    chosen: 1966-07-30
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Arbeiderbladet, Nationen og Tidens Krav mandag 1. august 1966 sier alle at kampen gikk lørdag, altså 30. juli. Bare RSSSF har søndag 31. juli.
+    locked: false
+  - field: events[1].player
+    values:
+      - value: Arnfinn Gjerde
+        providerId: nasjonalbiblioteket
+        note: "Tidens Krav: https://www.nb.no/items/2c6d77c54fb332002211b6adc1bf7ab6?page=5"
+      - value: Leif Aarøe
         providerId: nasjonalbiblioteket
         note: "Sunnmørsposten: https://www.nb.no/items/111e03a78b75d782bb8adbbbfdbcf1e5?page=1"
-    resolved: false
-    decision: unresolved
+      - value: Arnfinn Gjerde
+        providerId: nasjonalbiblioteket
+        note: "Arbeiderbladet 1.8.1966 s. 11: https://www.nb.no/items/4a843138fbf013f391fe40a3c7daf3c3?page=10"
+      - value: Arnfinn Gjerde
+        providerId: nasjonalbiblioteket
+        note: "Nationen 1.8.1966 s. 8: https://www.nb.no/items/def6b74cdaa7308a3e4c8179dedc1a55?page=7"
+    resolved: true
+    chosen: Arnfinn Gjerde
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Arbeiderbladet og Nationen gir utligningen til Arnfinn Gjerde, som Tidens Krav. Bare Sunnmørsposten har Leif Aarøe.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 1966-cup-1966-07-31-frigg-aalesunds-fk

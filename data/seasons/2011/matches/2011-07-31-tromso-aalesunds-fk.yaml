@@ -142,6 +142,11 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/85464f0c5817f3716abd0238365f7b0e?page=43
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Bergensavisen 2011-08-01, side 44, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om tilskuertallet; se conflicts. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -151,10 +156,19 @@ conflicts:
         providerId: rsssf
       - value: 4084
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: 4484
+        providerId: nasjonalbiblioteket
+        note: "Bergensavisen 1.8.2011 s. 44: https://www.nb.no/items/85464f0c5817f3716abd0238365f7b0e?page=43"
+      - value: 4484
+        providerId: nasjonalbiblioteket
+        note: "Hamar Arbeiderblad 1.8.2011 s. 24: https://www.nb.no/items/cde9a10a2287914d1988799690daa71d?page=23"
+    resolved: true
+    chosen: 4484
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Resultatboksene i Bergensavisen og Hamar Arbeiderblad dagen etter har 4484, som RSSSF. Bare Wikipedia har 4084.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotmob: "958764"

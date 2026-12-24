@@ -168,6 +168,11 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/23a26050cec1368f226fe615fe00ff2d?page=16
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Rogalands Avis 2012-11-19, side 17, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om dommeren; se conflicts. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -177,10 +182,16 @@ conflicts:
         providerId: rsssf
       - value: Kim André Johnsen
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: Ken Henry Johnsen
+        providerId: nasjonalbiblioteket
+        note: "Rogalands Avis 19.11.2012 s. 17: https://www.nb.no/items/23a26050cec1368f226fe615fe00ff2d?page=16"
+    resolved: true
+    chosen: Ken Henry Johnsen
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Rogalands Avis og Dagsavisen har begge Ken Henry Johnsen dagen etter kampen, som RSSSF. Bare Wikipedia har Kim André Johnsen.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotmob: "1141800"

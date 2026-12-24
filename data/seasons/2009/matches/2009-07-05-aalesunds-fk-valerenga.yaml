@@ -162,20 +162,32 @@ conflicts:
         providerId: rsssf
       - value: 10638
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: 10630
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 6.7.2009 s. 22: https://www.nb.no/items/912ba268e59a637487fe2fa874ee8af9?page=21"
+    resolved: true
+    chosen: 10630
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Faktaboksen i Sunnmørsposten dagen etter har 10630, som RSSSF. Bare Wikipedia har 10638.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
   - field: referee
     values:
       - value: Dag Vidar Hafsås
         providerId: rsssf
       - value: Kristoffer Helgerud
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: Dag Vidar Hafsås
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 6.7.2009 s. 22: https://www.nb.no/items/912ba268e59a637487fe2fa874ee8af9?page=21"
+    resolved: true
+    chosen: Dag Vidar Hafsås
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Faktaboksen i Sunnmørsposten dagen etter har Dag Vidar Hafsås, som RSSSF. Bare Wikipedia har Kristoffer Helgerud.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2009-premier-2009-07-05-aalesunds-fk-valerenga

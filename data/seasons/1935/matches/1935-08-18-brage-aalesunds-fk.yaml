@@ -7,7 +7,7 @@ competition:
   id: nm
   season: 1935
   stage: regular_season
-  round: 3
+  round: 2
 home:
   clubId: brage
   score: 3
@@ -95,6 +95,12 @@ providers:
       - kickoff
       - events
     note: "Avskrevet fra faksimile av Sunnmørsposten 1935-08-19, side 5. Avspark kl. 12.30 på Sorgenfri gressbane. Klakken (Ingebrigtsen) 9, Brages y.h. 24, y.v. 40; i 2. omgang Brage-straffe utenfor etter 10 min., reddet av Skarbøvik etter 12 og 40; E. Løvold 16, Olav Skarbøvig 25, Brages i.v. 38. Ekstraomganger: Klakken etter 4 min., Karl Løvold et halvt minutt før pause. Avisteksten ligger utenfor datasettet, se docs/REFERAT.md."
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9400fe0b7affe4861d56b200729e757d?page=5
+    retrievedAt: 2026-12-24
+    fields:
+      - competition.round
+    note: Lest i faksimile av Nidaros 1935-08-19, side 6, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om runden; se conflicts. Ingen avistekst er lagret.
 sources:
   - sourceId: aalesunds-fotballklub-gjennem-1939-ec28
     page: "115"
@@ -129,10 +135,19 @@ conflicts:
       - value: 2
         providerId: nasjonalbiblioteket
         note: NFF-årboka 1935, trykt side 111.
-    resolved: false
-    decision: unresolved
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: "Arbeider-Avisa 19.8.1935 s. 5: https://www.nb.no/items/8cb4d4db0e6b2be7d1a2d0e1f6280358?page=4"
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: "Nidaros 19.8.1935 s. 6: https://www.nb.no/items/9400fe0b7affe4861d56b200729e757d?page=5"
+    resolved: true
+    chosen: 2
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: To trondheimsaviser dagen etter avgjør. Arbeider-Avisa har kampen blant resultatene fra 2. runde, og Nidaros skriver at Ålesund gikk videre til tredje runde. NFF-årboka sier også 2. runde, og AaFK spilte i 3. runde mot Gjøvik-Lyn 1. september.
     locked: false
-    note: Kildene plasserer kampen i ulike runder.
   - field: home.clubId
     values:
       - value: aalesunds-fk

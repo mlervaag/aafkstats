@@ -106,6 +106,11 @@ providers:
     retrievedAt: 2026-12-07
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fb376452b1fef8e0630de11dbc88190a?page=29
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Arbeiderbladet 1989-10-09, side 30, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om tilskuertallet; se conflicts. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19891009-420cf51e14000236508f06283d1ea612
     page: "14"
@@ -127,10 +132,16 @@ conflicts:
       - value: 382
         providerId: nasjonalbiblioteket
         note: "Fredriksstad Blad: https://www.nb.no/items/7a2ef014bb1f920dfd499c27a44e4dc8?page=19"
-    resolved: false
-    decision: unresolved
+      - value: 392
+        providerId: nasjonalbiblioteket
+        note: "Arbeiderbladet 9.10.1989 s. 30: https://www.nb.no/items/fb376452b1fef8e0630de11dbc88190a?page=29"
+    resolved: true
+    chosen: 392
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Resultatboksen i Arbeiderbladet dagen etter har 392 som Sunnmørsposten. Bare Fredriksstad Blad har 382.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "99130"

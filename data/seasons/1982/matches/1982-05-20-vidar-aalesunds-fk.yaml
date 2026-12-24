@@ -95,6 +95,11 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmøre Arbeideravis 1982-05-21, side 8, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/d4de6fcf3ffe995a18eb01f1a58feafe?page=21
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Bergens Arbeiderblad 1983-06-07, side 22, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om dommernavnet; se conflicts. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19820521-52aebfc1462238ea836ffdd7e523ac5e
     page: "7"
@@ -111,10 +116,16 @@ conflicts:
       - value: Olav Instefjord
         providerId: nasjonalbiblioteket
         note: "Sunnmøre Arbeideravis: https://www.nb.no/items/942432be9c6881515d5172879b32d7ba?page=7"
-    resolved: false
-    decision: unresolved
+      - value: Hans Olav Instefjord
+        providerId: nasjonalbiblioteket
+        note: "Bergens Arbeiderblad 7.6.1983 s. 22: https://www.nb.no/items/d4de6fcf3ffe995a18eb01f1a58feafe?page=21"
+    resolved: true
+    chosen: Hans Olav Instefjord
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Navnene gjelder samme dommer. Bergens Arbeiderblad, avisa i hjembyen hans, skriver Hans Olav Instefjord fra Nordnes året etter. Flere aviser korter fornavnet til Olav i omtalen av denne kampen.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "99025"

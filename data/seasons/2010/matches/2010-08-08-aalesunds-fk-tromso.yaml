@@ -139,6 +139,11 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/5b2c300d4e183e46feebece678ae840c?page=13
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Nordlys 2010-08-09, side 14, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om dommeren; se conflicts. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -148,10 +153,16 @@ conflicts:
         providerId: rsssf
       - value: Kjetil Sælen
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: Tom Henning Øvrebø
+        providerId: nasjonalbiblioteket
+        note: "Nordlys 9.8.2010 s. 14: https://www.nb.no/items/5b2c300d4e183e46feebece678ae840c?page=13"
+    resolved: true
+    chosen: Tom Henning Øvrebø
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Nordlys i Tromsø har Tom Henning Øvrebø dagen etter kampen, som RSSSF. Wikipedia har Kjetil Sælen, som dømte Tromsø–AaFK en måned før.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotmob: "761892"

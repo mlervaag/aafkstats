@@ -11,14 +11,14 @@ competition:
 home:
   clubId: strindheim
   score: 2
-  halfTimeScore: 0
+  halfTimeScore: 1
 away:
   clubId: aalesunds-fk
   score: 5
-  halfTimeScore: 0
+  halfTimeScore: 2
 neutralVenue: false
 attendance: 276
-referee: Petter Kristiansen Toppe
+referee: Robert Eggen
 events:
   - minute: 13
     type: goal
@@ -162,6 +162,14 @@ providers:
       - attendance
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 2015-05-07, side 24, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Bare målene og tilskuertallet er ført. Målrekka i boksen har feil stilling ved flere mål, men pausestillingen 1–2 og sluttresultatet 2–5 stemmer med målene og lagene. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/4ce4c0aa6e668896132e3838ae9d4c67?page=33
+    retrievedAt: 2026-12-24
+    fields:
+      - home.halfTimeScore
+      - away.halfTimeScore
+      - referee
+    note: Lest i faksimile av Dagsavisen 2015-05-07, side 34, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om pausestillingen og dommeren; se conflicts. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2015
     page: "33"
@@ -180,10 +188,16 @@ conflicts:
       - value: 1
         providerId: nasjonalbiblioteket
         note: Sunnmørsposten 2015-05-07, side 24. Pausestillingen 1–2 stemmer med målminuttene 13, 17 og 44.
-    resolved: false
-    decision: unresolved
+      - value: 1
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 7.5.2015 s. 34: https://www.nb.no/items/4ce4c0aa6e668896132e3838ae9d4c67?page=33"
+    resolved: true
+    chosen: 1
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Resultatboksen i Dagsavisen dagen etter har 1–2 til pause, som Sunnmørsposten. Det stemmer med målene i 13., 17. og 44. minutt. FotMob mangler pausestillingen og viser 0–0.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
   - field: away.halfTimeScore
     values:
       - value: 0
@@ -191,10 +205,16 @@ conflicts:
       - value: 2
         providerId: nasjonalbiblioteket
         note: Sunnmørsposten 2015-05-07, side 24. Pausestillingen 1–2 stemmer med målminuttene 13, 17 og 44.
-    resolved: false
-    decision: unresolved
+      - value: 2
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 7.5.2015 s. 34: https://www.nb.no/items/4ce4c0aa6e668896132e3838ae9d4c67?page=33"
+    resolved: true
+    chosen: 2
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Resultatboksen i Dagsavisen dagen etter har 1–2 til pause, som Sunnmørsposten. Det stemmer med målene i 13., 17. og 44. minutt. FotMob mangler pausestillingen og viser 0–0.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
   - field: referee
     values:
       - value: Petter Kristiansen Toppe
@@ -202,10 +222,16 @@ conflicts:
       - value: Robert Eggen
         providerId: nasjonalbiblioteket
         note: Sunnmørsposten 2015-05-07, side 24 (Trønder-Lyn IL).
-    resolved: false
-    decision: unresolved
+      - value: Robert Eggen
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 7.5.2015 s. 34: https://www.nb.no/items/4ce4c0aa6e668896132e3838ae9d4c67?page=33"
+    resolved: true
+    chosen: Robert Eggen
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Resultatboksen i Dagsavisen dagen etter har Robert Eggen fra Trønder-Lyn, som Sunnmørsposten. Bare Wikipedia har Petter Kristiansen Toppe.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotmob: "1958970"

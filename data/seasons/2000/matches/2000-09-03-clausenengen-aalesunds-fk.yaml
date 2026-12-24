@@ -21,8 +21,9 @@ attendance: 500
 referee: Ole Bjørn Moen
 events:
   - minute: 9
-    type: own_goal
+    type: goal
     team: away
+    player: Nils Ottar Sandø
   - minute: 46
     type: goal
     team: away
@@ -116,21 +117,24 @@ providers:
 sources: []
 confidence: confirmed
 conflicts:
-  - field: events
+  - field: events[0].player
     values:
-      - value: 9 selvmål ukjent (b), 46 Arnt Vidar Fiskerstrand (b), 75 Leonard Totev (h)
+      - value: selvmål, ukjent spiller
         providerId: nasjonalbiblioteket
-        note: https://www.nb.no/items/35105aee753cfd6caf6a0d493fe2b16c?page=16
-      - value: 9 Nils Ottar Sandø (b), 46 Arnt Vidar Fiskerstrand (b), 76 Leonard Totev (h)
+        note: "Sunnmørsposten: https://www.nb.no/items/35105aee753cfd6caf6a0d493fe2b16c?page=16"
+      - value: Nils Ottar Sandø
         providerId: nasjonalbiblioteket
         note: "Tidens Krav: https://www.nb.no/items/7381c0b570b6957ebd44d24b41a2621a?page=14"
-      - value: 9 Nils Ottar Sandø (b), 46 Arnt Vidar Fiskerstrand (b), 77 Leonard Totev (h)
+      - value: Nils Ottar Sandø
         providerId: nasjonalbiblioteket
         note: "Adresseavisen: https://www.nb.no/items/22b18973cebd168e08e22949c0ea43ad?page=29"
-    resolved: false
-    decision: unresolved
+    resolved: true
+    chosen: Nils Ottar Sandø
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Tidens Krav og Adresseavisen fører begge 0–1 på Nils Ottar Sandø. Bare Sunnmørsposten har det som selvmål.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
   - field: attendance
     values:
       - value: 500

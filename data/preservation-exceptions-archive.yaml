@@ -8531,3 +8531,867 @@ exceptions:
     change: remove
     reason: >
       Selvmålet er ført på feil lag. Sunnmørsposten 21.6.1954 s. 2 sier at Aksla fikk trøstemålet ved en AaFK-back. Arkivet fører selvmål på laget som fikk målet, altså bortelaget Aksla, slik resultatet 5–1 krever. Hendelsen føres på nytt med riktig lag.
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1947/results/claimId=srcclaim-f742aae73c0280a0bb31a0d3d26cc070/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på kampen 1947-06-15-aalesunds-fk-rollon, som får ny ID 1947-06-10-aalesunds-fk-rollon når datoen rettes etter samtidige aviser.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "12"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1947/results/claimId=srcclaim-24e0108bd05dde341c81bc8bdb7aca30/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på kampen 1947-08-24-aalesunds-fk-molde-fk, som får ny ID 1947-09-14-aalesunds-fk-molde-fk når datoen rettes etter samtidige aviser.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "12"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1947/results/claimId=srcclaim-3810277a58c3fefb6b490cf8bc68570f/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på kampen 1947-09-21-kfk-aalesunds-fk, som får ny ID 1947-09-28-kfk-aalesunds-fk når datoen rettes etter samtidige aviser.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "12"
+  - entity: source_result
+    id: medlemsblad-for-aalesunds-fotb-1965-a2c9
+    path: seasons/year=1948/results/claimId=srcclaim-dc463e4cd6aae63f8f007f4d0a5d7904/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på kampen 1948-10-17-orsta-aalesunds-fk, som får ny ID 1948-06-13-orsta-aalesunds-fk når datoen rettes etter samtidige aviser.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+        page: "12"
+  - entity: source_result
+    id: sunnmore-fotballkrets-arsrapport-1966
+    path: seasons/year=1966/results/claimId=srcclaim-b4262fb35933cef09934beec4c2a626e/matchId
+    change: mutate
+    reason: >
+      Påstanden peker på kampen 1966-07-31-frigg-aalesunds-fk, som får ny ID 1966-07-30-frigg-aalesunds-fk når datoen rettes etter samtidige aviser.
+    sources:
+      - sourceId: sunnmore-fotballkrets-arsrapport-1966
+  - entity: match
+    id: 1918-09-08-aalesunds-fk-sverre
+    path: confidence
+    change: mutate
+    reason: >
+      Kampen sto som omstridt fordi resultatet og runden var uavklart. Resultatet ble avgjort 14. desember 2026. Morgenbladet 9.9.1918 s. 6 og Nordre Trondhjems Amtstidende 10.9.1918 s. 2 har begge kampen i 3. runde. De avvikende verdiene fra RSSSF og NFF-årboka blir stående i konfliktene.
+    sources: []
+  - entity: match
+    id: 1918-09-08-aalesunds-fk-sverre
+    path: conflicts[2]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om runden avgjøres. Morgenbladet dagen etter har kampen blant resultatene fra 3. runde, og Nordre Trondhjems Amtstidende, som dekket Levanger, sier det samme. Sverre møtte så Lyn i 4. runde. Bare NFF-årboka har 2. runde. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 1918-09-08-aalesunds-fk-sverre
+    path: note
+    change: mutate
+    reason: >
+      Notatet sa at runden var uklar. Morgenbladet 9.9.1918 s. 6 og Nordre Trondhjems Amtstidende 10.9.1918 s. 2 har begge kampen i 3. runde. De avvikende verdiene fra RSSSF og NFF-årboka blir stående i konfliktene.
+    sources: []
+  - entity: match
+    id: 1918-09-08-aalesunds-fk-sverre
+    path: internalNote
+    change: mutate
+    reason: >
+      Notatet sa at runden var uklar. Morgenbladet 9.9.1918 s. 6 og Nordre Trondhjems Amtstidende 10.9.1918 s. 2 har begge kampen i 3. runde. De avvikende verdiene fra RSSSF og NFF-årboka blir stående i konfliktene.
+    sources: []
+  - entity: match
+    id: 1920-06-13-aalesunds-fk-rollon
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om datoen avgjøres. Søndmørsposten mandag 14. juni 1920 har referatet og skriver at kampen gikk «igaar», altså søndag 13. juni. NFF-årboka har dagen etter. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 1920-06-13-aalesunds-fk-rollon
+    path: note
+    change: mutate
+    reason: >
+      Notatet sa at datoen var uavklart. Søndmørsposten 14.6.1920 s. 2 avgjør at kampen gikk søndag 13. juni, og notatet sier nå det. NFF-årbokas dato blir stående i konflikten.
+    sources: []
+  - entity: match
+    id: 1935-08-18-brage-aalesunds-fk
+    path: competition/round
+    change: mutate
+    reason: >
+      Runden rettes fra 3 til 2. To trondheimsaviser dagen etter avgjør. Arbeider-Avisa har kampen blant resultatene fra 2. runde, og Nidaros skriver at Ålesund gikk videre til tredje runde. NFF-årboka sier også 2. runde, og AaFK spilte i 3. runde mot Gjøvik-Lyn 1. september. Den gamle verdien blir stående i konflikten.
+    sources: []
+  - entity: match
+    id: 1935-08-18-brage-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om runden avgjøres. To trondheimsaviser dagen etter avgjør. Arbeider-Avisa har kampen blant resultatene fra 2. runde, og Nidaros skriver at Ålesund gikk videre til tredje runde. NFF-årboka sier også 2. runde, og AaFK spilte i 3. runde mot Gjøvik-Lyn 1. september. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 1945-09-22-aalesunds-fk-rollon
+    path: dateConfidence
+    change: mutate
+    reason: >
+      Sunnmørsposten 24.9.1945 har bare AaFK–Volda 3–1 fra 22. september. Romsdalsposten 31.8.1945 s. 2 skriver at AaFK alt hadde tapt for Rollon, så kampen gikk i august. Datoen er ikke funnet. Bare året står fast, så datoen merkes slik.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+  - entity: match
+    id: 1945-09-22-aalesunds-fk-rollon
+    path: competition/id
+    change: mutate
+    reason: >
+      Kampen hørte til kretsserien og var ikke en treningskamp. Medlemsbladet fra 1965 fører den blant kretskampene, som kampene mot Hødd og Volda, og Romsdalsposten 26.9.1945 s. 2 har Rollon som kretsmester i klasse A.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+  - entity: match
+    id: 1945-09-22-aalesunds-fk-rollon
+    path: competition/stage
+    change: mutate
+    reason: >
+      Kampen hørte til kretsserien og var ikke en treningskamp. Medlemsbladet fra 1965 fører den blant kretskampene, som kampene mot Hødd og Volda, og Romsdalsposten 26.9.1945 s. 2 har Rollon som kretsmester i klasse A.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+  - entity: match
+    id: 1945-09-22-aalesunds-fk-rollon
+    path: confidence
+    change: mutate
+    reason: >
+      Sunnmørsposten 24.9.1945 har bare AaFK–Volda 3–1 fra 22. september. Romsdalsposten 31.8.1945 s. 2 skriver at AaFK alt hadde tapt for Rollon, så kampen gikk i august. Datoen er ikke funnet. Kampen merkes derfor som sannsynlig, ikke bekreftet.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+  - entity: match
+    id: 1947-06-15-aalesunds-fk-rollon
+    path: file
+    change: delete_file
+    reason: >
+      Datoen er feil. Sunnmørsposten 11.6.1947 s. 3 sier at finalen gikk kvelden før, og ukeoversikten i samme avis 17.6.1947 s. 2 har tirsdag, altså 10. juni. Kampen føres på nytt som 1947-06-10-aalesunds-fk-rollon, med samme resultat og lag.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+  - entity: match
+    id: 1947-08-24-aalesunds-fk-molde-fk
+    path: file
+    change: delete_file
+    reason: >
+      Datoen er feil. Romsdalsposten 15.9.1947 s. 2 har kampen blant serierundens kamper dagen før, og tabellen på s. 4 regner den med. 24. august spilte AaFK 1–1 mot Nordlandet. Kampen føres på nytt som 1947-09-14-aalesunds-fk-molde-fk, med samme resultat og lag.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+  - entity: match
+    id: 1947-09-21-kfk-aalesunds-fk
+    path: file
+    change: delete_file
+    reason: >
+      Datoen er feil. Romsdalsposten 29.9.1947 s. 2 omtaler kampen dagen før, med 2–0 til pause. 21. september møtte KFK Molde. Kampen føres på nytt som 1947-09-28-kfk-aalesunds-fk, med samme resultat og lag.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+  - entity: match
+    id: 1948-06-13-traeff-aalesunds-fk
+    path: dateConfidence
+    change: mutate
+    reason: >
+      AaFK spilte i Ørsta 13. juni 1948 etter Tidens Krav 14.6.1948 s. 4, og Træff møtte Veblungsnes i Molde samme dag. Den riktige datoen er ikke funnet. Bare året står fast, så datoen merkes slik.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+  - entity: match
+    id: 1948-06-13-traeff-aalesunds-fk
+    path: confidence
+    change: mutate
+    reason: >
+      AaFK spilte i Ørsta 13. juni 1948 etter Tidens Krav 14.6.1948 s. 4, og Træff møtte Veblungsnes i Molde samme dag. Den riktige datoen er ikke funnet. Kampen merkes derfor som sannsynlig, ikke bekreftet.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+  - entity: match
+    id: 1948-09-12-aalesunds-fk-rollon
+    path: dateConfidence
+    change: mutate
+    reason: >
+      Notatet på kampen sier alt at datoen er usikker, fordi AaFK spilte seriekamp mot Clausenengen denne dagen. Bare året står fast, så datoen merkes slik.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+  - entity: match
+    id: 1948-10-17-orsta-aalesunds-fk
+    path: file
+    change: delete_file
+    reason: >
+      Datoen er feil. Tidens Krav 14.6.1948 s. 4 melder at Ørsta slo Ålesund 4–2 dagen før. Sunnmørsposten 18. og 19.10.1948 har ingen kamp mellom Ørsta og AaFK. Kampen føres på nytt som 1948-06-13-orsta-aalesunds-fk, med samme resultat og lag.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+  - entity: match
+    id: 1950-09-17-braatt-aalesunds-fk
+    path: events[0]
+    change: remove
+    reason: >
+      Hendelsen rettes fra 41. minutt, mål ved O. Walderhaug, til 41. minutt, mål ved Grimstad. Sunnmørsposten fører begge målene på senterløperen Grimstad. Romsdalsposten samme dag gir også begge målene til Ålesunds senterløper, uten å nevne navnet. Bare Tidens Krav har O. Walderhaug.
+    sources: []
+  - entity: match
+    id: 1950-09-17-braatt-aalesunds-fk
+    path: events[1]
+    change: remove
+    reason: >
+      Hendelsen rettes fra mål ved O. Walderhaug, til mål ved Grimstad. Sunnmørsposten fører begge målene på senterløperen Grimstad. Romsdalsposten samme dag gir også begge målene til Ålesunds senterløper, uten å nevne navnet. Bare Tidens Krav har O. Walderhaug.
+    sources: []
+  - entity: match
+    id: 1950-09-17-braatt-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om målene avgjøres. Sunnmørsposten fører begge målene på senterløperen Grimstad. Romsdalsposten samme dag gir også begge målene til Ålesunds senterløper, uten å nevne navnet. Bare Tidens Krav har O. Walderhaug. Den samlede konflikten deles opp i ett punkt per mål det var uenighet om, med alle kildene på hvert punkt.
+    sources: []
+  - entity: match
+    id: 1952-10-12-kfk-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommeren avgjøres. Roven dømte for Clausenengen i Kristiansund. Tidens Krav, avisa der, kaller ham Edvard Roven både i 1952 og i referatet fra Halsa–AaFK året etter. Bare Sunnmørsposten har Edvin. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 1965-06-20-aalesunds-fk-herd
+    path: dateConfidence
+    change: mutate
+    reason: >
+      AaFK møtte Åndalsnes 20. juni 1965, og Sunnmørsposten dagen etter har ingen kamp mot Herd. Medlemsbladet fra 1965 fører kampen som sesongens siste. Den riktige datoen er ikke funnet. Bare året står fast, så datoen merkes slik.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+  - entity: match
+    id: 1965-06-20-aalesunds-fk-herd
+    path: confidence
+    change: mutate
+    reason: >
+      AaFK møtte Åndalsnes 20. juni 1965, og Sunnmørsposten dagen etter har ingen kamp mot Herd. Medlemsbladet fra 1965 fører kampen som sesongens siste. Den riktige datoen er ikke funnet. Kampen merkes derfor som sannsynlig, ikke bekreftet.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+  - entity: match
+    id: 1965-08-15-langevag-aalesunds-fk
+    path: dateConfidence
+    change: mutate
+    reason: >
+      AaFK møtte Herd 15. august 1965, og Sunnmørsposten dagen etter har ingen kamp mellom Langevåg og AaFK. Den riktige datoen er ikke funnet. Bare året står fast, så datoen merkes slik.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+  - entity: match
+    id: 1965-08-15-langevag-aalesunds-fk
+    path: confidence
+    change: mutate
+    reason: >
+      AaFK møtte Herd 15. august 1965, og Sunnmørsposten dagen etter har ingen kamp mellom Langevåg og AaFK. Den riktige datoen er ikke funnet. Kampen merkes derfor som sannsynlig, ikke bekreftet.
+    sources:
+      - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
+  - entity: match
+    id: 1966-07-31-frigg-aalesunds-fk
+    path: file
+    change: delete_file
+    reason: >
+      Datoen er feil. Arbeiderbladet s. 11, Nationen s. 8 og Tidens Krav s. 6, alle fra mandag 1.8.1966, sier at kampen gikk lørdag, altså 30. juli. Kampen føres på nytt som 1966-07-30-frigg-aalesunds-fk, med samme resultat og lag. Mål, oppstillinger og kilder følger med, og RSSSFs dato blir stående i konflikten.
+    sources: []
+  - entity: match
+    id: 1982-04-25-hodd-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. NTBs resultatboks, trykt i Romsdalsposten, Tidens Krav og Bergens Arbeiderblad dagen etter, har 1500 som Sunnmørsposten. Bare Sunnmøre Arbeideravis har 2000. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 1982-05-20-vidar-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommeren avgjøres. Navnene gjelder samme dommer. Bergens Arbeiderblad, avisa i hjembyen hans, skriver Hans Olav Instefjord fra Nordnes året etter. Flere aviser korter fornavnet til Olav i omtalen av denne kampen. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 1982-06-13-aalesunds-fk-sk-brann
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. NTBs resultatboks, trykt i Romsdalsposten dagen etter, har 3000 som Sunnmørsposten. Bergens Arbeiderblad anslår 2800 med spørsmålstegn. Bare Sunnmøre Arbeideravis har 3500. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 1982-06-26-aalesunds-fk-kopervik-3
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. NTBs resultatboks, trykt i Rogalands Avis og Haugesunds Avis, har 500 som Sunnmørsposten. Bare Sunnmøre Arbeideravis har 600. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 1982-08-15-aalesunds-fk-mo-il
+    path: attendance
+    change: mutate
+    reason: >
+      Tilskuertallet rettes fra 1500 til 1200. Rana Blad, med egen utsendt til kampen, har 1200 som Sunnmøre Arbeideravis. Bare Sunnmørsposten har 1500. Den gamle verdien blir stående i konflikten.
+    sources: []
+  - entity: match
+    id: 1982-08-15-aalesunds-fk-mo-il
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Rana Blad, med egen utsendt til kampen, har 1200 som Sunnmøre Arbeideravis. Bare Sunnmørsposten har 1500. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 1982-09-26-sk-brann-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Bergens Arbeiderblad, som dekket kampen på Brann stadion, har 6000 som Sunnmørsposten. Det har også NTBs resultatboks i Romsdalsposten og Haugesunds Avis. Bare Sunnmøre Arbeideravis har 6500. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 1988-10-09-aalesunds-fk-mjolner
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommeren avgjøres. Haugesunds Avis, dommerens egen lokalavis, har Kjell Spanne dagen etter kampen. Det har også Sunnmørsposten, Fremover og Nordlys. Bare jubileumsboka fra 2013 har Kjetil. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 1989-07-09-aalesunds-fk-fredrikstad
+    path: attendance
+    change: mutate
+    reason: >
+      Tilskuertallet rettes fra 1200 til 971. Resultatboksen fra NTB i Sarpen dagen etter har 971. Sunnmørsposten skriver 1000, som er det samme tallet avrundet. Bare Fredriksstad Blad har 1200. Den gamle verdien blir stående i konflikten.
+    sources: []
+  - entity: match
+    id: 1989-07-09-aalesunds-fk-fredrikstad
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Resultatboksen fra NTB i Sarpen dagen etter har 971. Sunnmørsposten skriver 1000, som er det samme tallet avrundet. Bare Fredriksstad Blad har 1200. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 1989-10-08-fredrikstad-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Resultatboksen i Arbeiderbladet dagen etter har 392 som Sunnmørsposten. Bare Fredriksstad Blad har 382. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 1994-06-04-melhus-aalesunds-fk
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om målene avgjøres. Adresseavisen har Bjarte Skuseth, som Sunnmørsposten. Bare Trønderbladet har Gaute. Den samlede konflikten deles opp i ett punkt per mål det var uenighet om, med alle kildene på hvert punkt.
+    sources: []
+  - entity: match
+    id: 1994-07-10-aalesunds-fk-floro
+    path: events[3]
+    change: remove
+    reason: >
+      Hendelsen rettes fra 60. minutt, mål ved Halvor Lidal, til 60. minutt, mål ved Steinar Hopen. Firdaposten, lokalavisa i Florø, og Firda har begge Steinar Hopen som målscorer for Florø. Bare Sunnmørsposten har Halvor Lidal.
+    sources: []
+  - entity: match
+    id: 1994-07-10-aalesunds-fk-floro
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om målene avgjøres. Firdaposten, lokalavisa i Florø, gir 3–0 til Brian Strømsholm, som Sunnmørsposten. Firda har byttet om på Strømsholm og Lange. Firdaposten, lokalavisa i Florø, og Firda har begge Steinar Hopen som målscorer for Florø. Bare Sunnmørsposten har Halvor Lidal. Firdaposten, lokalavisa i Florø, gir 4–1 til Jan Ove Lange, som Sunnmørsposten. Firda har byttet om på Strømsholm og Lange. Den samlede konflikten deles opp i ett punkt per mål det var uenighet om, med alle kildene på hvert punkt.
+    sources: []
+  - entity: match
+    id: 1999-07-10-sunndal-aalesunds-fk
+    path: attendance
+    change: mutate
+    reason: >
+      Tilskuertallet rettes fra 300 til 303. Adresseavisen og Tidens Krav har begge 303 dagen etter helga. Sunnmørsposten har 300, som ser ut til å være det samme tallet avrundet. Den gamle verdien blir stående i konflikten.
+    sources: []
+  - entity: match
+    id: 1999-07-10-sunndal-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      Dommeren rettes fra Svein Olav Aarskog til Svein Ivar Aarskog. Sunnmørsposten og Adresseavisen har begge Svein Ivar Aarskog fra Vartdal, og Sunnmørsposten hadde samme navn på dommeren mot Molde 2 i mai samme år. Bare Tidens Krav har Svein Olav. Den gamle verdien blir stående i konflikten.
+    sources: []
+  - entity: match
+    id: 1999-07-10-sunndal-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Adresseavisen og Tidens Krav har begge 303 dagen etter helga. Sunnmørsposten har 300, som ser ut til å være det samme tallet avrundet. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 1999-07-10-sunndal-aalesunds-fk
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommeren avgjøres. Sunnmørsposten og Adresseavisen har begge Svein Ivar Aarskog fra Vartdal, og Sunnmørsposten hadde samme navn på dommeren mot Molde 2 i mai samme år. Bare Tidens Krav har Svein Olav. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2000-08-19-orkla-fk-aalesunds-fk
+    path: attendance
+    change: mutate
+    reason: >
+      Tilskuertallet rettes fra 93 til 80. Adresseavisen og lokalavisa Sør-Trøndelag har begge 80. Bare Sunnmørsposten har 93. Den gamle verdien blir stående i konflikten.
+    sources: []
+  - entity: match
+    id: 2000-08-19-orkla-fk-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Adresseavisen og lokalavisa Sør-Trøndelag har begge 80. Bare Sunnmørsposten har 93. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2000-09-03-clausenengen-aalesunds-fk
+    path: events[0]
+    change: remove
+    reason: >
+      Hendelsen rettes fra 9. minutt, selvmål uten navn, til 9. minutt, mål ved Nils Ottar Sandø. Tidens Krav og Adresseavisen fører begge 0–1 på Nils Ottar Sandø. Bare Sunnmørsposten har det som selvmål.
+    sources: []
+  - entity: match
+    id: 2000-09-03-clausenengen-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om målene avgjøres. Tidens Krav og Adresseavisen fører begge 0–1 på Nils Ottar Sandø. Bare Sunnmørsposten har det som selvmål. Den samlede konflikten deles opp i ett punkt per mål det var uenighet om, med alle kildene på hvert punkt.
+    sources: []
+  - entity: match
+    id: 2001-06-10-aalesunds-fk-kjelsas
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Konflikten om tilskuertallet blir stående åpen, men får en tredje avis og en forklaring. Aftenposten har 703, som Sunnmørsposten. Men jubileumsboka Tango oppgir 1107 i snitt på hjemmekampene i 2001, og det stemmer bare med 800. Arkivet beholder derfor 800 inntil videre.
+    sources: []
+  - entity: match
+    id: 2001-07-15-byasen-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Adresseavisen, som er lokalavis for Byåsen, har 130 som Dagsavisen. Bare Sunnmørsposten har 120. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2001-08-01-l-f-honefoss-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om målene avgjøres. Ringerikes Blad, lokalavisa på Hønefoss, gir 1–0 til Jon Kenneth Svendsen, som Dagsavisen. Bare Sunnmørsposten har Garret Kusch. Den samlede konflikten deles opp i ett punkt per mål det var uenighet om, med alle kildene på hvert punkt.
+    sources: []
+  - entity: match
+    id: 2001-08-12-mandalskameratene-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den samlede konflikten om målene deles opp i ett punkt per mål, med alle kildene på hvert punkt. Navnet på Tor Henning Hamre avgjøres: Lindesnes, lokalavisa i Mandal, skriver Tor Henning, som Dagsavisen, og bare Sunnmørsposten har Tom. Spørsmålet om målet til Atle Roar Håland var straffe, som bare Dagsavisen har, blir stående åpent.
+    sources: []
+  - entity: match
+    id: 2001-08-12-mandalskameratene-aalesunds-fk
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Sunnmørsposten og Dagsavisen har begge 1379 dagen etter. Bare Lindesnes har 1349. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2001-09-23-kjelsas-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om målene avgjøres. Aftenposten, som dekket kampen i Oslo, har også straffe da Stian Theting reduserte. Sunnmørsposten merker det ikke som straffe. Den samlede konflikten deles opp i ett punkt per mål det var uenighet om, med alle kildene på hvert punkt.
+    sources: []
+  - entity: match
+    id: 2002-06-12-nest-sotra-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      Dommeren rettes fra Ole P. Sognve til Ole Petter Songve. Bergensavisen skriver Ole Petter Songve, og avisa Hordaland har samme navn på dommeren fra Hordaland fotballkrets. Sognve er en skrivefeil. Den gamle verdien blir stående i konflikten.
+    sources: []
+  - entity: match
+    id: 2002-06-12-nest-sotra-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommeren avgjøres. Bergensavisen skriver Ole Petter Songve, og avisa Hordaland har samme navn på dommeren fra Hordaland fotballkrets. Sognve er en skrivefeil. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2002-07-14-aalesunds-fk-raufoss-il
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommeren avgjøres. Bergensavisen, som er lokalavis for dommerens klubb Bjørnar, har Bjørn Gunnar Sælen, som Dagsavisen og Glåmdalen. Bare Sunnmørsposten har Bjørn Helge. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2002-08-11-aalesunds-fk-honefoss
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om målene avgjøres. Ringerikes Blad, lokalavisa på Hønefoss, skriver at Kenneth Dokken reduserte på straffespark, og Dagsavisen og Oppland Arbeiderblad fører målet som straffe. Sunnmørsposten merker det ikke som straffe. Den samlede konflikten deles opp i ett punkt per mål det var uenighet om, med alle kildene på hvert punkt.
+    sources: []
+  - entity: match
+    id: 2004-04-12-aalesunds-fk-fk-haugesund
+    path: events[0]
+    change: remove
+    reason: >
+      Hendelsen rettes fra 23. minutt, mål ved Chris Pozniak, til 26. minutt, mål ved Chris Pozniak. Resultatboksen i Varden dagen etter har 26. minutt, som Sunnmørsposten. Dagsavisen har 23. og Haugesunds Avis 24. minutt.
+    sources: []
+  - entity: match
+    id: 2004-04-12-aalesunds-fk-fk-haugesund
+    path: conflicts[2]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om målene avgjøres. Sunnmørsposten og Haugesunds Avis gir 2–0-målet til Christian Grindheim. Dagsavisen er alene om Rune Wiken. Sunnmørsposten og Haugesunds Avis har 33. minutt, Dagsavisen 32. Resultatboksen i Varden dagen etter har 26. minutt, som Sunnmørsposten. Dagsavisen har 23. og Haugesunds Avis 24. minutt. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2004-04-25-aalesunds-fk-stromsgodset
+    path: events[0]
+    change: remove
+    reason: >
+      Hendelsen rettes fra 44. minutt, mål ved Amund Skiri, til 45. minutt, mål ved Amund Skiri. Resultatboksen fra NTB, trykt i Varden og Tønsbergs Blad dagen etter, har 45. minutt, som Sunnmørsposten. Dagsavisen har 44. og Drammens Tidende 41. minutt.
+    sources: []
+  - entity: match
+    id: 2004-04-25-aalesunds-fk-stromsgodset
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om målene avgjøres. Resultatboksen fra NTB, trykt i Varden og Tønsbergs Blad dagen etter, har 45. minutt, som Sunnmørsposten. Dagsavisen har 44. og Drammens Tidende 41. minutt. Sunnmørsposten og Drammens Tidende har 66. minutt, Dagsavisen 65. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2005-08-07-sk-brann-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Resultatboksen i Dagsavisen dagen etter har 13664, som RSSSF. Bare Wikipedia har 14115. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2005-09-18-aalesunds-fk-bodo-glimt
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Faktaboksen i Sunnmørsposten dagen etter har 10370, som RSSSF. Bare Wikipedia har 10651. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2006-05-29-manglerud-star-aalesunds-fk
+    path: events[0]
+    change: remove
+    reason: >
+      Hendelsen rettes fra 13. minutt, mål ved Nikolai Hagen, til 14. minutt, mål ved Nikolai Hagen. NTBs kampomtale og resultatboks, trykt i Haugesunds Avis, Drammens Tidende og Varden dagen etter, har 14. minutt, som Sunnmørsposten. Dagsavisen har 13. og Nordstrands Blad 12. minutt.
+    sources: []
+  - entity: match
+    id: 2006-05-29-manglerud-star-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om målene avgjøres. NTBs kampomtale og resultatboks, trykt i Haugesunds Avis, Drammens Tidende og Varden dagen etter, har 14. minutt, som Sunnmørsposten. Dagsavisen har 13. og Nordstrands Blad 12. minutt. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2007-05-13-lyn-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Faktaboksen i Sunnmørsposten dagen etter har 4805, som RSSSF. Bare Wikipedia har 5571. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2008-07-20-sk-brann-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Faktaboksen i Sunnmørsposten dagen etter har 17655, som RSSSF. Wikipedia har 17665, trolig en skrivefeil. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2008-10-26-lyn-aalesunds-fk
+    path: events[2]
+    change: remove
+    reason: >
+      Hendelsen rettes fra 62. minutt, mål ved Kim Holmen, til 62. minutt, mål ved Espen Hoff. Dagsavisen og Bergensavisen dagen etter fører 2–0 på Espen Hoff, som Sunnmørsposten. Kim Holmen, som RSSSF har, ble byttet ut i 59. minutt.
+    sources: []
+  - entity: match
+    id: 2008-10-26-lyn-aalesunds-fk
+    path: events[5]
+    change: remove
+    reason: >
+      Straffemålet til Diego Guastavino flyttes fra 83. til 82. minutt. Sunnmørsposten, Dagsavisen og Bergensavisen dagen etter har alle 82. Bare RSSSF har 83.
+    sources: []
+  - entity: match
+    id: 2008-10-26-lyn-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om målene avgjøres. Dagsavisen og Bergensavisen dagen etter fører 2–0 på Espen Hoff, som Sunnmørsposten. Kim Holmen, som RSSSF har, ble byttet ut i 59. minutt. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2008-11-08-sogndal-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      Dommeren rettes fra Roy Helge Olsen til Kristoffer Helgerud. Sogn Avis, lokalavisa i Sogndal, har Kristoffer Helgerud fra Lier, som Sunnmørsposten. Bare Wikipedia har Roy Helge Olsen. Den gamle verdien blir stående i konflikten.
+    sources: []
+  - entity: match
+    id: 2008-11-08-sogndal-aalesunds-fk
+    path: events[3]
+    change: remove
+    reason: >
+      Hendelsen rettes fra 61. minutt, selvmål ved Lubieniecki, til 60. minutt, selvmål ved Lukasz Nadolski. Sogn Avis, lokalavisa i Sogndal, fører selvmålet på Lukasz Nadolski i 60. minutt, som Sunnmørsposten. Bare Wikipedia har Lubieniecki.
+    sources: []
+  - entity: match
+    id: 2008-11-08-sogndal-aalesunds-fk
+    path: events[4]
+    change: remove
+    reason: >
+      Målet til Diego Pelicles da Silva føres som 90+4 i stedet for bare 90. minutt. Sunnmørsposten har tilleggstiden. Sogn Avis og Wikipedia oppgir bare 90. minutt, som er samme tidspunkt uten tillegg.
+    sources: []
+  - entity: match
+    id: 2008-11-08-sogndal-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommeren avgjøres. Sogn Avis, lokalavisa i Sogndal, har Kristoffer Helgerud fra Lier, som Sunnmørsposten. Bare Wikipedia har Roy Helge Olsen. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2008-11-08-sogndal-aalesunds-fk
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om målene avgjøres. Sogn Avis, lokalavisa i Sogndal, fører selvmålet på Lukasz Nadolski i 60. minutt, som Sunnmørsposten. Bare Wikipedia har Lubieniecki. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2009-07-05-aalesunds-fk-valerenga
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Faktaboksen i Sunnmørsposten dagen etter har 10630, som RSSSF. Bare Wikipedia har 10638. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2009-07-05-aalesunds-fk-valerenga
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommeren avgjøres. Faktaboksen i Sunnmørsposten dagen etter har Dag Vidar Hafsås, som RSSSF. Bare Wikipedia har Kristoffer Helgerud. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2010-07-10-aalesunds-fk-molde-fk
+    path: attendance
+    change: mutate
+    reason: >
+      Tilskuertallet rettes fra 10738 til 10778. Resultatboksene i Nordlys og Rogalands Avis mandagen etter har 10778, som Wikipedia. Snittet i jubileumsboka Tango for 2010 stemmer også bare med det tallet. Bare RSSSF har 10738. Den gamle verdien blir stående i konflikten.
+    sources: []
+  - entity: match
+    id: 2010-07-10-aalesunds-fk-molde-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Resultatboksene i Nordlys og Rogalands Avis mandagen etter har 10778, som Wikipedia. Snittet i jubileumsboka Tango for 2010 stemmer også bare med det tallet. Bare RSSSF har 10738. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2010-08-08-aalesunds-fk-tromso
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommeren avgjøres. Nordlys i Tromsø har Tom Henning Øvrebø dagen etter kampen, som RSSSF. Wikipedia har Kjetil Sælen, som dømte Tromsø–AaFK en måned før. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2011-07-31-tromso-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Resultatboksene i Bergensavisen og Hamar Arbeiderblad dagen etter har 4484, som RSSSF. Bare Wikipedia har 4084. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2011-11-27-aalesunds-fk-sk-brann
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Resultatboksene i Bergensavisen og Dagsavisen dagen etter har 9783, som RSSSF. Snittet i jubileumsboka Tango for 2011 stemmer også bare med det tallet. Bare Wikipedia har 9793. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2012-05-06-molde-fk-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Resultatboksen i Varden dagen etter har 10253, som RSSSF. Bare Wikipedia har 10352. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2012-11-18-aalesunds-fk-sandnes-ulf
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommeren avgjøres. Rogalands Avis og Dagsavisen har begge Ken Henry Johnsen dagen etter kampen, som RSSSF. Bare Wikipedia har Kim André Johnsen. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2013-04-27-valerenga-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Resultatboksene i Dagsavisen og Varden mandagen etter har 10037, som RSSSF. Bare Wikipedia har 8837. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2013-05-29-ranheim-aalesunds-fk
+    path: events[9]
+    change: remove
+    reason: >
+      Hendelsen rettes fra 117. minutt, mål ved Jo Sondre Aas, til 117. minutt, mål ved Bendik Bårdstu Bye. NTBs kampomtale i Varden dagen etter skriver at Jo Sondre Aas scoret det første målet i ekstraomgangene og Bendik Bye det siste, som Sunnmørsposten. Bare FotMob fører begge på Aas.
+    sources: []
+  - entity: match
+    id: 2013-05-29-ranheim-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Resultatboksen i Dagsavisen dagen etter har 1285, som FotMob. Sunnmørsposten har 1258, trolig med to sifre byttet om. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2013-05-29-ranheim-aalesunds-fk
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om målene avgjøres. NTBs kampomtale i Varden dagen etter skriver at Jo Sondre Aas scoret det første målet i ekstraomgangene og Bendik Bye det siste, som Sunnmørsposten. Bare FotMob fører begge på Aas. Feltet pekte på et bytte og flyttes til målet i 117. minutt. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2014-05-20-odds-ballklubb-aalesunds-fk
+    path: attendance
+    change: mutate
+    reason: >
+      Tilskuertallet rettes fra 5652 til 5632. Resultatboksen i Dagsavisen dagen etter har 5632, som Wikipedia. Bare FotMob har 5652. Den gamle verdien blir stående i konflikten.
+    sources: []
+  - entity: match
+    id: 2014-05-20-odds-ballklubb-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Resultatboksen i Dagsavisen dagen etter har 5632, som Wikipedia. Bare FotMob har 5652. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2015-04-12-aalesunds-fk-lillestrom
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om tilskuertallet avgjøres. Resultatboksen i Dagsavisen dagen etter har 7362, som FotMob. RSSSF har 7365 og Wikipedia 7355. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2015-05-06-strindheim-aalesunds-fk
+    path: home/halfTimeScore
+    change: mutate
+    reason: >
+      Hjemmelagets pausestilling rettes fra 0 til 1. Resultatboksen i Dagsavisen dagen etter har 1–2 til pause, som Sunnmørsposten. Det stemmer med målene i 13., 17. og 44. minutt. FotMob mangler pausestillingen og viser 0–0. Den gamle verdien blir stående i konflikten.
+    sources: []
+  - entity: match
+    id: 2015-05-06-strindheim-aalesunds-fk
+    path: away/halfTimeScore
+    change: mutate
+    reason: >
+      Bortelagets pausestilling rettes fra 0 til 2. Resultatboksen i Dagsavisen dagen etter har 1–2 til pause, som Sunnmørsposten. Det stemmer med målene i 13., 17. og 44. minutt. FotMob mangler pausestillingen og viser 0–0. Den gamle verdien blir stående i konflikten.
+    sources: []
+  - entity: match
+    id: 2015-05-06-strindheim-aalesunds-fk
+    path: referee
+    change: mutate
+    reason: >
+      Dommeren rettes fra Petter Kristiansen Toppe til Robert Eggen. Resultatboksen i Dagsavisen dagen etter har Robert Eggen fra Trønder-Lyn, som Sunnmørsposten. Bare Wikipedia har Petter Kristiansen Toppe. Den gamle verdien blir stående i konflikten.
+    sources: []
+  - entity: match
+    id: 2015-05-06-strindheim-aalesunds-fk
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om hjemmelagets pausestilling avgjøres. Resultatboksen i Dagsavisen dagen etter har 1–2 til pause, som Sunnmørsposten. Det stemmer med målene i 13., 17. og 44. minutt. FotMob mangler pausestillingen og viser 0–0. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2015-05-06-strindheim-aalesunds-fk
+    path: conflicts[1]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om bortelagets pausestilling avgjøres. Resultatboksen i Dagsavisen dagen etter har 1–2 til pause, som Sunnmørsposten. Det stemmer med målene i 13., 17. og 44. minutt. FotMob mangler pausestillingen og viser 0–0. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2015-05-06-strindheim-aalesunds-fk
+    path: conflicts[2]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommeren avgjøres. Resultatboksen i Dagsavisen dagen etter har Robert Eggen fra Trønder-Lyn, som Sunnmørsposten. Bare Wikipedia har Petter Kristiansen Toppe. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 2018-05-16-aalesunds-fk-strommen
+    path: referee
+    change: mutate
+    reason: >
+      Dommeren rettes fra Sivert Amland til Jan Morten Tennøy. Resultatboksen i Rogalands Avis to dager etter har Jan Morten Tennøy, som Norges Fotballforbund. Bare Wikipedia har Sivert Amland. Den gamle verdien blir stående i konflikten.
+    sources: []
+  - entity: match
+    id: 2018-05-16-aalesunds-fk-strommen
+    path: conflicts[0]
+    change: remove
+    reason: >
+      Den uavgjorte konflikten om dommeren avgjøres. Resultatboksen i Rogalands Avis to dager etter har Jan Morten Tennøy, som Norges Fotballforbund. Bare Wikipedia har Sivert Amland. Alle de opprinnelige verdiene blir stående, og avisas verdi legges til.
+    sources: []
+  - entity: match
+    id: 1945-09-22-aalesunds-fk-rollon
+    path: externalReports
+    change: remove
+    reason: >
+      Sunnmørsposten 24.9.1945 s. 2 har bare AaFK–Volda 3–1 fra 22. september, ikke denne kampen. Lenken «Les om kampen» fører derfor leseren til feil side og fjernes.
+    sources: []
+  - entity: match
+    id: 1945-09-22-aalesunds-fk-rollon
+    path: sources/sunnmorsposten-19450924-ac1930ce85ae61e7d60b0d3b61161fd0:2
+    change: remove
+    reason: >
+      Sunnmørsposten 24.9.1945 s. 2 har bare AaFK–Volda 3–1 fra 22. september, ikke denne kampen. Kildeoppføringen kom fra et søk på lagnavn og dato som aldri ble kontrollert, og fjernes.
+    sources: []
+  - entity: match
+    id: 1945-09-22-aalesunds-fk-rollon
+    path: internalNote
+    change: mutate
+    reason: >
+      Sunnmørsposten 24.9.1945 s. 2 har bare AaFK–Volda 3–1 fra 22. september, ikke denne kampen. Det interne notatet påsto at siden hadde referatet, og rettes.
+    sources: []
+  - entity: match
+    id: 1948-06-13-traeff-aalesunds-fk
+    path: externalReports
+    change: remove
+    reason: >
+      Et søk i Sunnmørsposten 14.6.1948 finner ikke Træff nevnt, og AaFK spilte i Ørsta 13. juni. Lenken «Les om kampen» fører derfor leseren til feil side og fjernes.
+    sources: []
+  - entity: match
+    id: 1948-06-13-traeff-aalesunds-fk
+    path: internalNote
+    change: mutate
+    reason: >
+      Et søk i Sunnmørsposten 14.6.1948 finner ikke Træff nevnt, og AaFK spilte i Ørsta 13. juni. Det interne notatet påsto at siden hadde referatet, og rettes.
+    sources: []
+  - entity: match
+    id: 1948-09-12-aalesunds-fk-rollon
+    path: externalReports
+    change: remove
+    reason: >
+      Sunnmørsposten 13.9.1948 s. 2 omtaler ikke kampen, for AaFK møtte Clausenengen 12. september. Lenken «Les om kampen» fører derfor leseren til feil side og fjernes.
+    sources: []
+  - entity: match
+    id: 1948-09-12-aalesunds-fk-rollon
+    path: internalNote
+    change: mutate
+    reason: >
+      Sunnmørsposten 13.9.1948 s. 2 omtaler ikke kampen, for AaFK møtte Clausenengen 12. september. Det interne notatet påsto at siden hadde referatet, og rettes.
+    sources: []
+  - entity: match
+    id: 1965-06-20-aalesunds-fk-herd
+    path: externalReports
+    change: remove
+    reason: >
+      Sunnmørsposten 21.6.1965 s. 2 omtaler ikke kampen, for AaFK møtte Åndalsnes 20. juni. Lenken «Les om kampen» fører derfor leseren til feil side og fjernes.
+    sources: []
+  - entity: match
+    id: 1965-06-20-aalesunds-fk-herd
+    path: sources/sunnmorsposten-19650621-d5f31de4f519d29bd5dbb64494622de4:2
+    change: remove
+    reason: >
+      Sunnmørsposten 21.6.1965 s. 2 omtaler ikke kampen, for AaFK møtte Åndalsnes 20. juni. Kildeoppføringen kom fra et søk på lagnavn og dato som aldri ble kontrollert, og fjernes.
+    sources: []
+  - entity: match
+    id: 1965-06-20-aalesunds-fk-herd
+    path: internalNote
+    change: mutate
+    reason: >
+      Sunnmørsposten 21.6.1965 s. 2 omtaler ikke kampen, for AaFK møtte Åndalsnes 20. juni. Det interne notatet påsto at siden hadde referatet, og rettes.
+    sources: []
+  - entity: match
+    id: 1965-08-15-langevag-aalesunds-fk
+    path: externalReports
+    change: remove
+    reason: >
+      Sunnmørsposten 16.8.1965 s. 2 omtaler ikke kampen, for AaFK møtte Herd 15. august. Lenken «Les om kampen» fører derfor leseren til feil side og fjernes.
+    sources: []
+  - entity: match
+    id: 1965-08-15-langevag-aalesunds-fk
+    path: internalNote
+    change: mutate
+    reason: >
+      Sunnmørsposten 16.8.1965 s. 2 omtaler ikke kampen, for AaFK møtte Herd 15. august. Det interne notatet påsto at siden hadde referatet, og rettes.
+    sources: []
+  - entity: match
+    id: 2013-05-29-ranheim-aalesunds-fk
+    path: events[5]
+    change: remove
+    reason: >
+      Målet i 117. minutt rettes fra Jo Sondre Aas til Bendik Bårdstu Bye, etter NTB i Varden 30.5.2013 og Sunnmørsposten. Mot main er det events[9], som #709 har unntak for. I revisjonen de eldre innhøstingsbatchene ble høstet fra, lå det samme målet på events[5], før byttene ble lagt inn. Unntaket dekker det spennet.
+    sources: []

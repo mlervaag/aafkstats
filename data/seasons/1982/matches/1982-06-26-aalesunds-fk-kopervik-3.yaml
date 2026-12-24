@@ -83,6 +83,11 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Sunnmøre Arbeideravis 1982-06-28, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/547f4a27197bfbd88d039f233eca8729?page=12
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Rogalands Avis 1982-06-28, side 13, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om tilskuertallet; se conflicts. Ingen avistekst er lagret.
 sources: []
 confidence: confirmed
 conflicts:
@@ -94,10 +99,16 @@ conflicts:
       - value: 600
         providerId: nasjonalbiblioteket
         note: "Sunnmøre Arbeideravis: https://www.nb.no/items/ed56e96f7b2f9690c80b85cbf22ffc98?page=10"
-    resolved: false
-    decision: unresolved
+      - value: 500
+        providerId: nasjonalbiblioteket
+        note: "Rogalands Avis 28.6.1982 s. 13: https://www.nb.no/items/547f4a27197bfbd88d039f233eca8729?page=12"
+    resolved: true
+    chosen: 500
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: NTBs resultatboks, trykt i Rogalands Avis og Haugesunds Avis, har 500 som Sunnmørsposten. Bare Sunnmøre Arbeideravis har 600.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "99063"

@@ -18,7 +18,7 @@ away:
 venueId: aagotnes-stadion
 neutralVenue: false
 attendance: 200
-referee: Ole P. Sognve
+referee: Ole Petter Songve
 events:
   - minute: 54
     type: substitution
@@ -124,6 +124,12 @@ providers:
       - lineups.home
       - externalReports
     note: Lest i faksimile av Bergensavisen 2002-06-13, side 18, hos Nasjonalbiblioteket, der avisa er åpen for alle. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/62ffb49046f7b50c34db3fd109a90f3b?page=19
+    retrievedAt: 2026-12-24
+    fields:
+      - referee
+    note: Lest i faksimile av Hordaland 2007-05-12, side 20, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om dommernavnet; se conflicts. Ingen avistekst er lagret.
 sources:
   - sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192
     page: "96"
@@ -141,10 +147,16 @@ conflicts:
       - value: Ole Petter Songve
         providerId: nasjonalbiblioteket
         note: "Bergensavisen: https://www.nb.no/items/ac4aa821ea2f18cf18b463eb39cc922f?page=17"
-    resolved: false
-    decision: unresolved
+      - value: Ole Petter Songve
+        providerId: nasjonalbiblioteket
+        note: "Hordaland 12.5.2007 s. 20: https://www.nb.no/items/62ffb49046f7b50c34db3fd109a90f3b?page=19"
+    resolved: true
+    chosen: Ole Petter Songve
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Bergensavisen skriver Ole Petter Songve, og avisa Hordaland har samme navn på dommeren fra Hordaland fotballkrets. Sognve er en skrivefeil.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2002-cup-2002-06-12-nest-sotra-aalesunds-fk

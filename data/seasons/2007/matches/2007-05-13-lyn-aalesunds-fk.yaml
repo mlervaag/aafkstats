@@ -128,10 +128,16 @@ conflicts:
         providerId: rsssf
       - value: 5571
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: 4805
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 14.5.2007 s. 18: https://www.nb.no/items/e20bf34519ee70bab7361d885def4917?page=17"
+    resolved: true
+    chosen: 4805
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Faktaboksen i Sunnmørsposten dagen etter har 4805, som RSSSF. Bare Wikipedia har 5571.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 note: Pausen 0–0 er utledet fordi kampen endte 0–0.
 tags: []
 aliases:

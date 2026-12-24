@@ -20,7 +20,7 @@ neutralVenue: false
 attendance: 6098
 referee: Stig Rune Krokdal
 events:
-  - minute: 23
+  - minute: 26
     type: goal
     team: away
     player: Chris Pozniak
@@ -137,6 +137,12 @@ providers:
     fields:
       - events
     note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/a5d7b63392d07ab39b3efaa86a6559df?page=56
+    retrievedAt: 2026-12-24
+    fields:
+      - events
+    note: Lest i faksimile av Varden 2004-04-13, side 57, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om målminuttet; se conflicts. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -189,10 +195,16 @@ conflicts:
       - value: 24
         providerId: nasjonalbiblioteket
         note: Kampfakta i Haugesunds Avis 13. april 2004, side 29.
-    resolved: false
-    decision: unresolved
+      - value: 26
+        providerId: nasjonalbiblioteket
+        note: "Varden 13.4.2004 s. 57: https://www.nb.no/items/a5d7b63392d07ab39b3efaa86a6559df?page=56"
+    resolved: true
+    chosen: 26
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Resultatboksen i Varden dagen etter har 26. minutt, som Sunnmørsposten. Dagsavisen har 23. og Haugesunds Avis 24. minutt.
     locked: false
-    note: Tre aviser har tre ulike minutter for Pozniaks mål. Arkivet bruker verdien som sto der først. Sunnmørsposten og Haugesunds Avis er lest i faksimile av en assistent og ikke kontrollert av et menneske.
 tags: []
 aliases:
   rsssf: 2004-first-2004-04-12-aalesunds-fk-haugesund

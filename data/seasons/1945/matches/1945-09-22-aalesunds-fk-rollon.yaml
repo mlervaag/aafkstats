@@ -1,11 +1,11 @@
 id: 1945-09-22-aalesunds-fk-rollon
 date: 1945-09-22
-dateConfidence: exact
+dateConfidence: year
 status: played
 competition:
-  id: treningskamp
+  id: sondmore-kreds-klasse-a
   season: 1945
-  stage: friendly
+  stage: regular_season
 home:
   clubId: aalesunds-fk
   score: 1
@@ -16,11 +16,7 @@ away:
   halfTimeScore: null
 neutralVenue: false
 events: []
-externalReports:
-  - publisher: Sunnmørsposten
-    title: Sunnmørsposten 1945-09-24 s. 2
-    date: 1945-09-24
-    url: https://www.nb.no/items/ac1930ce85ae61e7d60b0d3b61161fd0?page=2
+externalReports: []
 providers:
   - providerId: nasjonalbiblioteket
     url: https://www.nb.no/items/ac1930ce85ae61e7d60b0d3b61161fd0?page=2
@@ -37,20 +33,22 @@ providers:
     url: https://www.nb.no/items/07c78784d6a99f667ae461b8201d3299?page=2
     retrievedAt: 2026-08-23
     fields: []
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/fa152a79d0afc341df5595ec31911740?page=1
+    retrievedAt: 2026-12-24
+    fields:
+      - competition
+    note: Lest i faksimile av Romsdalsposten 1945-08-31, side 2, hos Nasjonalbiblioteket, der avisa er åpen for alle. Avisa skriver at AaFK alt hadde tapt for Rollon og Hødd og slått Sykkylven søndagen før, og Romsdalsposten 26. september 1945 har Rollon som kretsmester i klasse A. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-1965-a2c9
   - sourceId: sunnmorsposten-19450921-07c78784d6a99f667ae461b8201d3299
     page: "2"
     fields: []
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-  - sourceId: sunnmorsposten-19450924-ac1930ce85ae61e7d60b0d3b61161fd0
-    page: "2"
-    fields:
-      - externalReports
-    note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
-confidence: confirmed
+confidence: probable
 conflicts: []
 tags: []
 aliases: {}
 manual: []
-internalNote: "Sunnmørsposten 1945-09-24 s. 2: Kampreferat for AaFK mot Rollon (1–3) spilt 1945-09-22."
+internalNote: "Sunnmørsposten 1945-09-24 s. 2: Kampreferat for AaFK mot Rollon (1–3) spilt 1945-09-22. Rettet 24. desember 2026: Sunnmørsposten 1945-09-24 s. 2 har bare AaFK–Volda 3–1 fra 22. september. Lenken dit er fjernet, for siden omtaler ikke denne kampen."
+note: Datoen er usikker. Kampen gikk i august 1945, mellom kampene mot Hødd 29. juli og Sykkylven 26. august. 22. september møtte AaFK Volda.

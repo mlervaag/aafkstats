@@ -18,7 +18,7 @@ away:
   halfTimeScore: 0
 venueId: color-line-stadion
 neutralVenue: false
-attendance: 10738
+attendance: 10778
 referee: Terje Hauge
 events:
   - minute: 15
@@ -138,6 +138,12 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/7ad86b2a504790b36b79dfb68525c0f6?page=23
+    retrievedAt: 2026-12-24
+    fields:
+      - attendance
+    note: Lest i faksimile av Nordlys 2010-07-12, side 24, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om tilskuertallet; se conflicts. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -147,10 +153,19 @@ conflicts:
         providerId: rsssf
       - value: 10778
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: 10778
+        providerId: nasjonalbiblioteket
+        note: "Nordlys 12.7.2010 s. 24: https://www.nb.no/items/7ad86b2a504790b36b79dfb68525c0f6?page=23"
+      - value: 10778
+        providerId: nasjonalbiblioteket
+        note: "Rogalands Avis 12.7.2010 s. 23: https://www.nb.no/items/59e8efa068f3902fe272cf4b1227fdca?page=22"
+    resolved: true
+    chosen: 10778
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Resultatboksene i Nordlys og Rogalands Avis mandagen etter har 10778, som Wikipedia. Snittet i jubileumsboka Tango for 2010 stemmer også bare med det tallet. Bare RSSSF har 10738.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotmob: "761821"

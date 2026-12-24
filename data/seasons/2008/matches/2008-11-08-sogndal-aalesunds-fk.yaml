@@ -17,7 +17,7 @@ away:
 venueId: fosshaugane-stadion
 neutralVenue: false
 attendance: 3553
-referee: Roy Helge Olsen
+referee: Kristoffer Helgerud
 events:
   - minute: 22
     type: goal
@@ -31,11 +31,12 @@ events:
     type: goal
     team: away
     player: Tor Hogne Aarøy
-  - minute: 61
+  - minute: 60
     type: own_goal
     team: away
-    player: Lubieniecki
+    player: Lukasz Nadolski
   - minute: 90
+    stoppage: 4
     type: goal
     team: away
     player: Diego Pelicles da Silva
@@ -115,6 +116,13 @@ providers:
     retrievedAt: 2026-12-07
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/18310823978e9a7a4a0e4240e49fb094?page=11
+    retrievedAt: 2026-12-24
+    fields:
+      - referee
+      - events
+    note: Lest i faksimile av Sogn Avis 2008-11-10, side 12, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om dommeren og selvmålet; se conflicts. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -124,20 +132,32 @@ conflicts:
         providerId: wikipedia
       - value: Kristoffer Helgerud
         providerId: nasjonalbiblioteket
-    resolved: false
-    decision: unresolved
+      - value: Kristoffer Helgerud
+        providerId: nasjonalbiblioteket
+        note: "Sogn Avis 10.11.2008 s. 12: https://www.nb.no/items/18310823978e9a7a4a0e4240e49fb094?page=11"
+    resolved: true
+    chosen: Kristoffer Helgerud
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Sogn Avis, lokalavisa i Sogndal, har Kristoffer Helgerud fra Lier, som Sunnmørsposten. Bare Wikipedia har Roy Helge Olsen.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
   - field: events
     values:
       - value: 22 Daniel Arnefjord (b), 50 Rune Bolseth (h), 53 Tor Hogne Aarøy (b), 61 selvmål Lubieniecki (b), 90 Diego Pelicles da Silva (b)
         providerId: wikipedia
       - value: 22 Daniel Arnefjord (b), 50 Rune Bolseth (h), 53 Tor Hogne Aarøy (b), 60 selvmål Lukasz Nadolski (b), 90+4 Diego Silva (b)
         providerId: nasjonalbiblioteket
-    resolved: false
-    decision: unresolved
+      - value: 22 Daniel Arnefjord (b), 50 Rune Bolseth (h), 53 Tor Hogne Aarøy (b), 60 selvmål Lukasz Nadolski (b), 90 Diego Silva (b)
+        providerId: nasjonalbiblioteket
+        note: "Sogn Avis 10.11.2008 s. 12: https://www.nb.no/items/18310823978e9a7a4a0e4240e49fb094?page=11"
+    resolved: true
+    chosen: 22 Daniel Arnefjord (b), 50 Rune Bolseth (h), 53 Tor Hogne Aarøy (b), 60 selvmål Lukasz Nadolski (b), 90+4 Diego Silva (b)
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Sogn Avis, lokalavisa i Sogndal, fører selvmålet på Lukasz Nadolski i 60. minutt, som Sunnmørsposten. Bare Wikipedia har Lubieniecki.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2008-premier-2008-11-08-sogndal-aalesunds-fk

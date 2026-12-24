@@ -135,10 +135,16 @@ conflicts:
         providerId: rsssf
       - value: 10651
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: 10370
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten 19.9.2005 s. 17: https://www.nb.no/items/709762569e591280eda1e4aaac0c86a9?page=16"
+    resolved: true
+    chosen: 10370
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Faktaboksen i Sunnmørsposten dagen etter har 10370, som RSSSF. Bare Wikipedia har 10651.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2005-premier-2005-09-18-aalesunds-fk-bodo-glimt

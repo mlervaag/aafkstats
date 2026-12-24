@@ -17,7 +17,7 @@ away:
   halfTimeScore: 0
 venueId: kramyra-stadion
 neutralVenue: false
-attendance: 1200
+attendance: 971
 referee: Arild Haugstad
 events:
   - minute: 23
@@ -102,6 +102,12 @@ providers:
     fields:
       - externalReports
     note: Lest i faksimile av Sunnmørsposten 1989-07-10, side 11, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/32753df8b724c535e48a342c0311e660?page=14
+    retrievedAt: 2026-12-24
+    fields:
+      - attendance
+    note: Lest i faksimile av Sarpen 1989-07-10, side 15, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om tilskuertallet; se conflicts. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19890708-ec3886cddcbf61521fe6647c1eaf2c88
     page: "18"
@@ -117,10 +123,16 @@ conflicts:
       - value: 1000
         providerId: nasjonalbiblioteket
         note: "Sunnmørsposten: https://www.nb.no/items/354d118cd2bfd087385e0c49a651fe3b?page=10"
-    resolved: false
-    decision: unresolved
+      - value: 971
+        providerId: nasjonalbiblioteket
+        note: "Sarpen 10.7.1989 s. 15: https://www.nb.no/items/32753df8b724c535e48a342c0311e660?page=14"
+    resolved: true
+    chosen: 971
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Resultatboksen fra NTB i Sarpen dagen etter har 971. Sunnmørsposten skriver 1000, som er det samme tallet avrundet. Bare Fredriksstad Blad har 1200.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "99064"

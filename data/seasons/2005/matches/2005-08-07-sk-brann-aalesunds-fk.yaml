@@ -135,6 +135,11 @@ providers:
     note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
       er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
       skrevet slik arkivet skriver dem.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/81f1688674381c6b6dafc170c6bf887d?page=31
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Dagsavisen 2005-08-08, side 32, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om tilskuertallet; se conflicts. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -144,10 +149,16 @@ conflicts:
         providerId: rsssf
       - value: 14115
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: 13664
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 8.8.2005 s. 32: https://www.nb.no/items/81f1688674381c6b6dafc170c6bf887d?page=31"
+    resolved: true
+    chosen: 13664
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Resultatboksen i Dagsavisen dagen etter har 13664, som RSSSF. Bare Wikipedia har 14115.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 note: Pausen 0–0 er utledet fordi kampen endte 0–0.
 tags: []
 aliases:

@@ -80,7 +80,7 @@ og det som ble gjort etterpå står i
   [NB_CANONICAL_NEWSPAPER_ENRICHMENT.md](NB_CANONICAL_NEWSPAPER_ENRICHMENT.md). I stedet
   leses avisa i faksimile med innlogget tilgang: 2000–2009 er ført. Åpne riksaviser kan
   fortsatt leses maskinelt.
-- 93 uavgjorte kildekonflikter står på kampene per 22. desember 2026. 173 er avgjort, og hver
+- 40 uavgjorte kildekonflikter står på kampene per 24. desember 2026. 233 er avgjort, og hver
   avgjørelse sier hvilken kilde som avgjorde og om den er maskinell.
 - Norgesserien 1937–1948 er egen konkurranse på nivå 1. Når serien gikk over årsskiftet, står
   både kampene og tabellen på sluttåret: høsten 1948 hører til sesongen 1949.

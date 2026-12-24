@@ -67,7 +67,7 @@ events:
   - minute: 117
     type: goal
     team: home
-    player: Jo Sondre Aas
+    player: Bendik Bårdstu Bye
   - minute: 120
     type: substitution
     team: home
@@ -161,6 +161,17 @@ providers:
     note: Lest fra NFFs kampside på fotball.no i nettleser. Bare felt som sto tomme er fylt. Laguttak
       er startoppstilling og innbyttere slik kampsiden viser dem; navn som arkivet allerede kjenner, er
       skrevet slik arkivet skriver dem.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/9e5729a3e0273a60e336d3169bd59a47?page=38
+    retrievedAt: 2026-12-24
+    fields:
+      - events
+    note: Lest i faksimile av Varden 2013-05-30, side 39, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om målscoreren; se conflicts. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/f8f65becb6d98f273db3845de0659dcb?page=38
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Dagsavisen 2013-05-30, side 39, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om tilskuertallet; se conflicts. Ingen avistekst er lagret.
 confidence: probable
 conflicts:
   - field: attendance
@@ -170,21 +181,33 @@ conflicts:
       - value: 1258
         providerId: nasjonalbiblioteket
         note: Sunnmørsposten 2013-05-30, side 37.
-    resolved: false
-    decision: unresolved
+      - value: 1285
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 30.5.2013 s. 39: https://www.nb.no/items/f8f65becb6d98f273db3845de0659dcb?page=38"
+    resolved: true
+    chosen: 1285
+    chosenProviderId: fotmob
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Resultatboksen i Dagsavisen dagen etter har 1285, som FotMob. Sunnmørsposten har 1258, trolig med to sifre byttet om.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
-  - field: events[7].player
+  - field: events[9].player
     values:
       - value: Jo Sondre Aas
         providerId: fotmob
       - value: Bendik Bye
         providerId: nasjonalbiblioteket
-        note: Sunnmørsposten 2013-05-30, side 37. Målrekka der er 1–0 Daniel Skjølberg Krogstad (17), 1–1 Leke James (21), 2–1 Jo Sondre Aas (28), 2–2 Thomas Martinussen (77), 3–2 Aas (113), 4–2 Bendik Bye (117).
-    resolved: false
-    decision: unresolved
+        note: Sunnmørsposten 30.5.2013 s. 37. Målrekka der er 1–0 Daniel Skjølberg Krogstad (17), 1–1 Leke James (21), 2–1 Jo Sondre Aas (28), 2–2 Thomas Martinussen (77), 3–2 Aas (113), 4–2 Bendik Bye (117).
+      - value: Bendik Bye
+        providerId: nasjonalbiblioteket
+        note: "Varden 30.5.2013 s. 39: https://www.nb.no/items/9e5729a3e0273a60e336d3169bd59a47?page=38"
+    resolved: true
+    chosen: Bendik Bye
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: NTBs kampomtale i Varden dagen etter skriver at Jo Sondre Aas scoret det første målet i ekstraomgangene og Bendik Bye det siste, som Sunnmørsposten. Bare FotMob fører begge på Aas.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotmob: "1450263"

@@ -18,7 +18,7 @@ away:
   halfTimeScore: 0
 venueId: skagerak-arena
 neutralVenue: false
-attendance: 5652
+attendance: 5632
 referee: Tore Hansen
 events:
   - minute: 18
@@ -147,6 +147,12 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/253e284d5d0298a4678f147245d80f8a?page=33
+    retrievedAt: 2026-12-24
+    fields:
+      - attendance
+    note: Lest i faksimile av Dagsavisen 2014-05-21, side 34, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om tilskuertallet; se conflicts. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -156,10 +162,16 @@ conflicts:
         providerId: fotmob
       - value: 5632
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: 5632
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 21.5.2014 s. 34: https://www.nb.no/items/253e284d5d0298a4678f147245d80f8a?page=33"
+    resolved: true
+    chosen: 5632
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Resultatboksen i Dagsavisen dagen etter har 5632, som Wikipedia. Bare FotMob har 5652.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotmob: "1622799"

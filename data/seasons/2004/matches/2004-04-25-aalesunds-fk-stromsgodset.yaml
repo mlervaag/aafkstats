@@ -20,7 +20,7 @@ neutralVenue: false
 attendance: 4494
 referee: Svein-Erik Edvartsen
 events:
-  - minute: 44
+  - minute: 45
     type: goal
     team: home
     player: Amund Skiri
@@ -131,6 +131,12 @@ providers:
     fields:
       - events
     note: Innbyttene for AaFK lest fra kamphendelsene på NFFs kampside i nettleser. Navnene er koblet til AaFKs benk i kampfila; bytter der kampsiden ikke viser hvem som gikk ut, står uten den.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/ff7646c6b6a4c8c9b459173246099bfb?page=54
+    retrievedAt: 2026-12-24
+    fields:
+      - events
+    note: Lest i faksimile av Varden 2004-04-26, side 55, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om målminuttet; se conflicts. Ingen avistekst er lagret.
 sources:
   - sourceId: medlemsblad-for-aalesunds-fotb-2004-153a
     page: "4"
@@ -151,10 +157,16 @@ conflicts:
       - value: 41
         providerId: nasjonalbiblioteket
         note: Faktaboksen i Drammens Tidende 26. april 2004, side 31.
-    resolved: false
-    decision: unresolved
+      - value: 45
+        providerId: nasjonalbiblioteket
+        note: "Varden 26.4.2004 s. 55: https://www.nb.no/items/ff7646c6b6a4c8c9b459173246099bfb?page=54"
+    resolved: true
+    chosen: 45
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Resultatboksen fra NTB, trykt i Varden og Tønsbergs Blad dagen etter, har 45. minutt, som Sunnmørsposten. Dagsavisen har 44. og Drammens Tidende 41. minutt.
     locked: false
-    note: Tre aviser har tre ulike minutter for Skiris mål. Arkivet bruker verdien som sto der først. Sunnmørsposten og Drammens Tidende er lest i faksimile av en assistent og ikke kontrollert av et menneske.
   - field: events[1].minute
     values:
       - value: 65

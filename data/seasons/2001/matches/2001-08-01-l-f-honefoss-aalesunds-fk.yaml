@@ -140,18 +140,24 @@ providers:
 sources: []
 confidence: probable
 conflicts:
-  - field: events
+  - field: events[0].player
     values:
-      - value: 9 Jon Kenneth Svendsen (h), 87 Espen Horsrud (h), 90 Erling Ytterland (b)
+      - value: Jon Kenneth Svendsen
         providerId: nasjonalbiblioteket
-        note: https://www.nb.no/items/b2ca1953a85cc87135796347e063eb23?page=24
-      - value: 10 Garret Kusch (h), 89 Espen Horsrud (h), 90+4 Erling Ytterland (b)
+        note: "Dagsavisen: https://www.nb.no/items/b2ca1953a85cc87135796347e063eb23?page=24"
+      - value: Garret Kusch
         providerId: nasjonalbiblioteket
         note: "Sunnmørsposten: https://www.nb.no/items/ae3db30aa31f35f75cd231326627d567?page=20"
-    resolved: false
-    decision: unresolved
+      - value: Jon Kenneth Svendsen
+        providerId: nasjonalbiblioteket
+        note: "Ringerikes Blad 2.8.2001 s. 6: https://www.nb.no/items/694905d52ab17ba31a16b564fe3fea22?page=5"
+    resolved: true
+    chosen: Jon Kenneth Svendsen
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Ringerikes Blad, lokalavisa på Hønefoss, gir 1–0 til Jon Kenneth Svendsen, som Dagsavisen. Bare Sunnmørsposten har Garret Kusch.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 2001-first-2001-08-01-l-f-honefoss-aalesunds-fk

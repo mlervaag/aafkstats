@@ -162,6 +162,11 @@ providers:
     retrievedAt: 2026-12-06
     fields: []
     note: Ingen felt fylt. Kilden er uenig med arkivet; se conflicts.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/694218929c23b37ee6dd3076bf02a8c5?page=42
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Varden 2012-05-07, side 43, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om tilskuertallet; se conflicts. Ingen avistekst er lagret.
 sources: []
 confidence: probable
 conflicts:
@@ -171,10 +176,16 @@ conflicts:
         providerId: rsssf
       - value: 10352
         providerId: wikipedia
-    resolved: false
-    decision: unresolved
+      - value: 10253
+        providerId: nasjonalbiblioteket
+        note: "Varden 7.5.2012 s. 43: https://www.nb.no/items/694218929c23b37ee6dd3076bf02a8c5?page=42"
+    resolved: true
+    chosen: 10253
+    chosenProviderId: rsssf
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: Resultatboksen i Varden dagen etter har 10253, som RSSSF. Bare Wikipedia har 10352.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotmob: "1141618"

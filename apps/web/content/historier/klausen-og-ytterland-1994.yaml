@@ -112,8 +112,8 @@ blocks:
   - type: question
     text: Var det spissene eller nivået som ga 94 mål?
     body: >
-      Begge deler kan stemme. Det var tredje nivå, og AaFK scoret sju eller flere i seks av seriekampene. Men ingen AaFK-spiller har scoret flere enn 21 seriemål i noen annen sesong fra 1985, heller ikke de
-      to selv.
+      Begge deler kan stemme. Det var tredje nivå, og AaFK scoret sju eller flere i seks av seriekampene. Men ingen AaFK-spiller har scoret flere enn 22 seriemål i noen annen sesong fra 1985, heller ikke de
+      to selv. [Nils Ottar Sandø](/personer/nils-ottar-sando) kom nærmest med 22 i [2000](/sesong/2000).
 
 checks:
   - { kind: standing, claim: "endte sist i 1. divisjon med 16 poeng", season: 1993, club: aalesunds-fk, position: 12, points: 16 }
@@ -155,7 +155,8 @@ checks:
   - { kind: match, claim: "12–1 over Volda", match: 1994-09-24-volda-aalesunds-fk, score: "12-1" }
   - { kind: seasonAttendance, claim: "772 i 1993", season: 1993, average: 772 }
   - { kind: seasonAttendance, claim: "666 i 1994", season: 1994, average: 666 }
-  - { kind: bestSeasonGoals, claim: "ingen har scoret flere enn 21 seriemål i noen annen sesong fra 1985", from: 1985, except: 1994, max: 21 }
+  - { kind: bestSeasonGoals, claim: "ingen har scoret flere enn 22 seriemål i noen annen sesong fra 1985", from: 1985, except: 1994, max: 22 }
+  - { kind: seasonGoals, claim: "Nils Ottar Sandø kom nærmest med 22 i 2000", personId: nils-ottar-sando, season: 2000, goals: 22 }
 
 limits:
   - >

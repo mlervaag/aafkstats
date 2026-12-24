@@ -114,6 +114,16 @@ providers:
       - lineups.away
       - externalReports
     note: Lest i faksimile av Sunnmøre Arbeideravis 1982-04-26, side 12, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/6d96ade411c48d0496a04b47b30e1b6d?page=19
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Bergens Arbeiderblad 1982-04-26, side 20, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om tilskuertallet; se conflicts. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/93cd7381c29df963355eea826e2de79a?page=10
+    retrievedAt: 2026-12-24
+    fields: []
+    note: Lest i faksimile av Romsdalsposten 1982-04-26, side 11, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å avgjøre uenigheten om tilskuertallet; se conflicts. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmorsposten-19820426-e59945b6ba0cb34aa13e406605d16767
     page: "7"
@@ -139,10 +149,19 @@ conflicts:
       - value: 2000
         providerId: nasjonalbiblioteket
         note: "Sunnmøre Arbeideravis: https://www.nb.no/items/5044369df4558163e90031514ebf69a3?page=11"
-    resolved: false
-    decision: unresolved
+      - value: 1500
+        providerId: nasjonalbiblioteket
+        note: "Bergens Arbeiderblad 26.4.1982 s. 20: https://www.nb.no/items/6d96ade411c48d0496a04b47b30e1b6d?page=19"
+      - value: 1500
+        providerId: nasjonalbiblioteket
+        note: "Romsdalsposten 26.4.1982 s. 11: https://www.nb.no/items/93cd7381c29df963355eea826e2de79a?page=10"
+    resolved: true
+    chosen: 1500
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-24
+    reason: NTBs resultatboks, trykt i Romsdalsposten, Tidens Krav og Bergens Arbeiderblad dagen etter, har 1500 som Sunnmørsposten. Bare Sunnmøre Arbeideravis har 2000.
     locked: false
-    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   fotball-no: "99002"
