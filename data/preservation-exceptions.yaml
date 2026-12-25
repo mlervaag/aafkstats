@@ -16,4 +16,11 @@
 # `pnpm data:historical-preservation -- --base origin/main --consume`.
 # Fila skal derfor være tom når ingen endring venter. Står et unntak her, er det
 # en dør som står åpen.
-exceptions: []
+exceptions:
+  - entity: match
+    id: 2011-11-06-sk-brann-aalesunds-fk
+    path: attendance
+    change: mutate
+    reason: >
+      Tilskuertallet på cupfinalen 2011 rettes fra 10814 til 25032. Dagsavisen og Nordlys dagen etter har begge 25032. Tallet 10814 hører til seriekampen mellom de samme lagene på Brann stadion i juni. Den gamle verdien blir stående i konflikten.
+    sources: []
