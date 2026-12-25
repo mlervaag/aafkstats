@@ -160,7 +160,8 @@ export default {
     // på kamp-, sesong- og personsidene, som kan tegnes ved kjøring.
     "/**": [".data/aafkstats.sqlite", "assets/og-fonts/*.woff", "content/historier/*.yaml"],
     // Avisreferatene (scripts/referat.mts) skal bare følge med kampsidene.
-    "/kamp/*": [".data/referat.json"],
+    // Det samme gjelder kampomtalene (lib/match-accounts.ts).
+    "/kamp/*": [".data/referat.json", "content/kampomtaler/*.yaml"],
   },
 
   turbopack: {

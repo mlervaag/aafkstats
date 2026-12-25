@@ -1,0 +1,44 @@
+match: 2009-11-08-aalesunds-fk-molde-fk
+title: Med ti mann fra det 51. minutt
+paragraphs:
+  - >-
+    AaFKs første cupfinale var mot et lag de hadde tapt for to ganger samme sesong,
+    [0–2 hjemme](/kamp/2009-05-02-aalesunds-fk-molde-fk) og
+    [1–3 borte](/kamp/2009-08-22-molde-fk-aalesunds-fk). Molde var blitt nummer to i
+    [serien](/sesong/2009), AaFK nummer 13. 25 109 så kampen på Ullevaal.
+  - >-
+    Mame Biram Diouf ga Molde ledelsen i det 27. minutt. Seks minutter ut i andre omgang fikk
+    [Fredrik Carlsen](/personer/fredrik-carlsen) sitt andre gule kort, og AaFK måtte spille
+    resten med ti mann. Tre minutter senere utlignet [Glenn Roberts](/personer/glenn-roberts).
+  - >-
+    Diouf scoret igjen seks minutter ut i ekstraomgangene.
+    [Tor Hogne Aarøy](/personer/tor-hogne-aaroy) kom innpå i det 102. minutt og gjorde 2–2 i
+    det 115.
+  - >-
+    José Mota tok det første straffesparket for Molde, og
+    [Anders Lindegaard](/personer/anders-lindegaard) reddet. Alle de andre gikk i mål, og
+    [Amund Skiri](/personer/amund-skiri) avgjorde med AaFKs femte.
+sources:
+  - { name: RSSSF, url: "http://www.rsssf.no/2009/fcup" }
+  - { name: Sunnmørsposten 9. november 2009, url: "https://www.nb.no/items/ab22d006f1661c0dc0a0bbbb2c1653e9?page=28" }
+checks:
+  - { kind: firstAtStage, claim: AaFKs første cupfinale, stage: final }
+  - { kind: matches, claim: tapt for to ganger samme sesong, matchIds: [2009-05-02-aalesunds-fk-molde-fk, 2009-08-22-molde-fk-aalesunds-fk], record: 0-0-2 }
+  - { kind: match, claim: 0–2 hjemme, match: 2009-05-02-aalesunds-fk-molde-fk, score: 0-2 }
+  - { kind: match, claim: 1–3 borte, match: 2009-08-22-molde-fk-aalesunds-fk, score: 1-3 }
+  - { kind: table, claim: Molde var blitt nummer to i serien, season: 2009, team: molde-fk, position: 2 }
+  - { kind: table, claim: AaFK nummer 13, season: 2009, team: aalesunds-fk, position: 13 }
+  - { kind: facts, claim: 25 109 så kampen på Ullevaal, attendance: 25109, venue: Ullevaal }
+  - { kind: moment, claim: Mame Biram Diouf ga Molde ledelsen i det 27. minutt, minute: 27, event: goal, team: opponent, player: Mame Biram Diouf, score: 0-1 }
+  - { kind: moment, claim: Med ti mann fra det 51. minutt, minute: 51, event: red_card, personId: fredrik-carlsen }
+  - { kind: moment, claim: Seks minutter ut i andre omgang fikk Fredrik Carlsen sitt andre gule kort, minute: 51, event: red_card, personId: fredrik-carlsen }
+  - { kind: moment, claim: sitt andre gule kort, minute: 27, event: yellow_card, personId: fredrik-carlsen }
+  - { kind: moment, claim: AaFK måtte spille resten med ti mann, minute: 51, event: red_card, personId: fredrik-carlsen }
+  - { kind: moment, claim: Tre minutter senere utlignet Glenn Roberts, minute: 54, event: goal, personId: glenn-roberts, score: 1-1 }
+  - { kind: moment, claim: Diouf scoret igjen seks minutter ut i ekstraomgangene, minute: 96, event: goal, team: opponent, player: Mame Biram Diouf, score: 1-2 }
+  - { kind: moment, claim: Tor Hogne Aarøy kom innpå i det 102. minutt, minute: 102, event: substitution, personId: tor-hogne-aaroy }
+  - { kind: moment, claim: gjorde 2–2 i det 115., minute: 115, event: goal, personId: tor-hogne-aaroy, score: 2-2 }
+  - { kind: kick, claim: José Mota tok det første straffesparket for Molde, number: 1, team: opponent, player: José Mota, outcome: saved }
+  - { kind: appearance, claim: Anders Lindegaard reddet, personId: anders-lindegaard, match: 2009-11-08-aalesunds-fk-molde-fk, role: start }
+  - { kind: kicksNotScored, claim: Alle de andre gikk i mål, count: 1 }
+  - { kind: kick, claim: Amund Skiri avgjorde med AaFKs femte, number: 10, team: aafk, player: Amund Skiri, outcome: scored, last: true }

@@ -132,6 +132,13 @@ private repoet `aafkstats-referat` og skriver dem til `apps/web/.data/referat.js
 filen går aldri inn i databasen, og bare kampsiden leser den. Uten token blir lista tom, og
 bygget går som før. Se [REFERAT.md](REFERAT.md).
 
+Kampomtalene er noe annet: kampen fortalt med arkivets egne ord, skrevet for hånd ut fra
+dataene. De ligger åpent i [`apps/web/content/kampomtaler/`](../apps/web/content/kampomtaler/README.md),
+én YAML-fil per kamp, og vises på kampsiden foran hendelsene. Hver påstand har en kontroll som
+`apps/web/test/match-accounts.test.ts` kjører mot hele arkivet, og et tall eller en superlativ
+uten kontroll stopper testen. Rettes dataene så en setning ikke lenger stemmer, feiler CI.
+Omtalene er visning, ikke fakta: de er ikke med i arkivfilen, datasettet eller API-et.
+
 Avledningen ligger i `packages/schema`, ikke i SQL, fordi den samme funksjonen brukes av
 testene og av visningslaget. Én implementasjon kan ikke bli uenig med seg selv.
 

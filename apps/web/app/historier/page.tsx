@@ -1,8 +1,13 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { open } from "@aafkstats/db";
 import { ContributionButton } from "@/components/ContributionButton";
+import { trackOnward } from "@/lib/analytics-attrs";
+import { formatDate } from "@/lib/date";
+import { loadMatchAccounts } from "@/lib/match-accounts";
 import { pageMetadata } from "@/lib/metadata";
-import { loadStories } from "@/lib/stories";
+import { keepScores } from "@/lib/score";
+import { loadStories, loadStoryMatches, type StoryMatch } from "@/lib/stories";
 import styles from "./Stories.module.css";
 
 export const metadata: Metadata = pageMetadata(
@@ -12,8 +17,27 @@ export const metadata: Metadata = pageMetadata(
   "website",
 );
 
+/** Kampene med omtale, nyeste først. En kamp som ikke er i arkivfilen, faller ut, så lenken aldri er død. */
+function accountedMatches(): { title: string; match: StoryMatch }[] {
+  const accounts = new Map(loadMatchAccounts().map((account) => [account.match, account.title]));
+  const db = open();
+  try {
+    return loadStoryMatches(db, [...accounts.keys()]).map((match) => ({ title: accounts.get(match.id)!, match }));
+  } finally {
+    db.close();
+  }
+}
+
+/** «AaFK–Molde 2–2», med hjemmelaget først. */
+function result(match: StoryMatch): string {
+  return match.isHome
+    ? `AaFK–${match.opponent} ${match.aafkScore}–${match.opponentScore}`
+    : `${match.opponent}–AaFK ${match.opponentScore}–${match.aafkScore}`;
+}
+
 export default function StoriesPage() {
   const stories = loadStories();
+  const accounts = accountedMatches();
   return (
     <article className={styles.index}>
       <header className={`page-intro ${styles.intro}`}>
@@ -34,6 +58,21 @@ export default function StoriesPage() {
           </li>
         ))}
       </ol>
+
+      {accounts.length > 0 && (
+        <section className={styles.accounts} aria-labelledby="kampomtaler">
+          <h2 id="kampomtaler">Kamper fortalt av arkivet</h2>
+          <p>Korte omtaler, skrevet ut fra målene, kortene, byttene og tabellen arkivet har for kampen.</p>
+          <ul {...trackOnward("story-mentions")}>
+            {accounts.map(({ title, match }) => (
+              <li key={match.id}>
+                <Link href={`/kamp/${match.id}#omtale`}>{keepScores(title)}</Link>
+                <span className="small muted">{keepScores(result(match))} · {formatDate(match.date)}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <section className={styles.endSection} aria-labelledby="foresla">
         <h2 id="foresla">Foreslå en historie</h2>

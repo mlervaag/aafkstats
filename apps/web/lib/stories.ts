@@ -88,7 +88,7 @@ const blockSchema = z.discriminatedUnion("type", [
  * `claim` er påstanden slik den står på siden, så den som leser en feilet test
  * vet hvilken setning som må endres.
  */
-const checkSchema = z.discriminatedUnion("kind", [
+export const checkSchema = z.discriminatedUnion("kind", [
   z.object({
     kind: z.literal("match"), claim: z.string(), match: z.string(),
     score: z.string().optional(), attendance: z.number().int().nullable().optional(),
@@ -569,8 +569,11 @@ export type PlayerTotalsFor = (personId: string) => { played: number; goals: num
 
 const dash = (s: string) => s.replace(/[–-]/g, "-");
 
-/** Kjører kontrollene og returnerer påstandene som ikke holder, med hva arkivet sier. */
-export function runChecks(db: DatabaseSync, story: Story, playerTotals: PlayerTotalsFor): string[] {
+/**
+ * Kjører kontrollene og returnerer påstandene som ikke holder, med hva arkivet sier.
+ * Kampomtalene (`lib/match-accounts.ts`) bruker de samme, så bare navnet og kontrollene trengs.
+ */
+export function runChecks(db: DatabaseSync, story: Pick<Story, "slug" | "checks">, playerTotals: PlayerTotalsFor): string[] {
   const failures: string[] = [];
   const fail = (check: StoryCheck, actual: string) => failures.push(`${story.slug}: «${check.claim}» – arkivet sier ${actual}`);
   for (const check of story.checks) {

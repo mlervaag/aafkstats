@@ -1,0 +1,34 @@
+match: 2011-08-18-aalesunds-fk-az-alkmaar
+title: To mål av Barrantes mot AZ Alkmaar
+paragraphs:
+  - >-
+    Neath, Ferencvaros og [Elfsborg](/kamp/2011-07-28-aalesunds-fk-elfsborg) var slått ut da AZ
+    Alkmaar kom til Color Line i playoff til Europa League. 5 646 så den første av de to kampene.
+  - >-
+    [Michael Barrantes](/personer/michael-barrantes) satte inn en straffe i det 14. minutt. Maarten
+    Martens utlignet for nederlenderne i det 31., og slik sto det til det 74. minutt, da Barrantes
+    scoret igjen. Det var hans femte mål i Europa den sommeren.
+  - >-
+    En uke senere endte [returen i Alkmaar](/kamp/2011-08-25-az-alkmaar-aalesunds-fk) 0–6, og AaFK
+    var ute.
+gap: Arkivet mangler lagoppstillingen til AZ og byttene i kampen.
+sources:
+  - { name: FotMob, url: "https://www.fotmob.com/matches/aalesund-vs-az-alkmaar/2vd3xd#1090108" }
+  - { name: ESPN, url: "https://www.espn.co.cr/futbol/partido/_/juegoId/327634" }
+checks:
+  - { kind: matches, claim: "Neath, Ferencvaros og Elfsborg var slått ut", matchIds: [2011-06-30-aalesunds-fk-neath-athletic, 2011-07-07-neath-athletic-aalesunds-fk], goals: 6-1 }
+  - { kind: matches, claim: "Neath, Ferencvaros og Elfsborg var slått ut", matchIds: [2011-07-14-ferencvaros-aalesunds-fk, 2011-07-21-aalesunds-fk-ferencvaros], goals: 4-3 }
+  - { kind: matches, claim: "Neath, Ferencvaros og Elfsborg var slått ut", matchIds: [2011-07-28-aalesunds-fk-elfsborg, 2011-08-04-elfsborg-aalesunds-fk], goals: 5-1 }
+  - { kind: facts, claim: kom til Color Line, venue: Color Line Stadion }
+  - { kind: facts, claim: 5 646 så den første av de to kampene, attendance: 5646 }
+  - { kind: firstLeg, claim: den første av de to kampene, second: 2011-08-25-az-alkmaar-aalesunds-fk }
+  - { kind: moment, claim: Michael Barrantes satte inn en straffe i det 14. minutt, minute: 14, event: penalty_goal, personId: michael-barrantes, score: 1-0 }
+  - { kind: moment, claim: Maarten Martens utlignet for nederlenderne i det 31., minute: 31, event: goal, team: opponent, player: Maarten Martens, score: 1-1 }
+  - { kind: moment, claim: "slik sto det til det 74. minutt, da Barrantes scoret igjen", minute: 74, event: goal, personId: michael-barrantes, score: 2-1 }
+  - { kind: facts, claim: To mål av Barrantes, final: 2-1 }
+  - kind: scorer
+    claim: hans femte mål i Europa den sommeren
+    personId: michael-barrantes
+    matchIds: [2011-06-30-aalesunds-fk-neath-athletic, 2011-07-07-neath-athletic-aalesunds-fk, 2011-07-14-ferencvaros-aalesunds-fk, 2011-07-21-aalesunds-fk-ferencvaros, 2011-07-28-aalesunds-fk-elfsborg, 2011-08-04-elfsborg-aalesunds-fk, 2011-08-18-aalesunds-fk-az-alkmaar]
+    goals: 5
+  - { kind: match, claim: endte returen i Alkmaar 0–6, match: 2011-08-25-az-alkmaar-aalesunds-fk, score: 0-6 }
