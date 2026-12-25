@@ -1,0 +1,49 @@
+match: 2013-05-13-aalesunds-fk-lillestrom
+title: Sju mål mot Lillestrøm
+paragraphs:
+  - >-
+    AaFK hadde fire seriekamper på rad uten seier, og fire dager før hadde laget tapt
+    [1–4 borte mot Molde](/kamp/2013-05-09-molde-fk-aalesunds-fk). 7 270 så kampen mot Lillestrøm på
+    Color Line.
+  - >-
+    Etter to minutter satte Isak Scheel ballen i eget mål. Ohi Anthony Omoijuanfo utlignet fire
+    minutter senere, men før pause scoret både [Leke James](/personer/leke-james) og
+    [Fredrik Ulvestad](/personer/fredrik-ulvestad), og AaFK ledet 3–1.
+  - >-
+    [Fredrik Carlsen](/personer/fredrik-carlsen) økte til 4–1 i det 59. minutt. Resten sto
+    [Abderrazak Hamdallah](/personer/abderrazak-hamdallah) for, med tre mål på tretten minutter,
+    det første på straffe. Før kampen hadde han ett seriemål. Da
+    [sesongen](/sesong/2013) var over, hadde han 15.
+  - >-
+    Arkivet har ingen kamp i øverste divisjon der AaFK har scoret flere mål. Seieren ga 2. plass på
+    tabellen etter ni runder, og sesongen endte med 4. plass.
+sources:
+  - { name: FotMob, url: "https://www.fotmob.com/matches/aalesund-vs-lillestrom/2ctxg4#1375343" }
+  - { name: RSSSF, url: "http://www.rsssf.no/2013/9s" }
+checks:
+  - { kind: mostGoalsAtTier, claim: Sju mål mot Lillestrøm, tier: 1, goals: 7 }
+  - kind: matches
+    claim: AaFK hadde fire seriekamper på rad uten seier
+    matchIds: [2013-04-21-aalesunds-fk-tromso, 2013-04-27-valerenga-aalesunds-fk, 2013-05-04-aalesunds-fk-rosenborg-bk, 2013-05-09-molde-fk-aalesunds-fk]
+    record: 0-2-2
+  - { kind: daysSince, claim: fire dager før hadde laget tapt 1–4 borte mot Molde, match: 2013-05-09-molde-fk-aalesunds-fk, days: 4 }
+  - { kind: match, claim: 1–4 borte mot Molde, match: 2013-05-09-molde-fk-aalesunds-fk, score: 1-4 }
+  - { kind: facts, claim: 7 270 så kampen mot Lillestrøm på Color Line, attendance: 7270, venue: Color Line Stadion }
+  - { kind: moment, claim: Etter to minutter satte Isak Scheel ballen i eget mål, minute: 2, event: own_goal, player: Isak Scheel, score: 1-0 }
+  - { kind: moment, claim: Ohi Anthony Omoijuanfo utlignet fire minutter senere, minute: 6, event: goal, team: opponent, player: Ohi Anthony Omoijuanfo, score: 1-1 }
+  - { kind: moment, claim: før pause scoret både Leke James og Fredrik Ulvestad, minute: 41, event: goal, personId: leke-james, score: 2-1 }
+  - { kind: moment, claim: før pause scoret både Leke James og Fredrik Ulvestad, minute: 45, event: goal, personId: fredrik-ulvestad, score: 3-1 }
+  - { kind: facts, claim: AaFK ledet 3–1, halfTime: 3-1 }
+  - { kind: moment, claim: Fredrik Carlsen økte til 4–1 i det 59. minutt, minute: 59, event: goal, personId: fredrik-carlsen, score: 4-1 }
+  - { kind: moment, claim: "med tre mål på tretten minutter, det første på straffe", minute: 69, event: penalty_goal, personId: abderrazak-hamdallah, score: 5-1 }
+  - { kind: moment, claim: "med tre mål på tretten minutter, det første på straffe", minute: 82, event: goal, personId: abderrazak-hamdallah, score: 7-1 }
+  - { kind: scorer, claim: med tre mål på tretten minutter, personId: abderrazak-hamdallah, matchIds: [2013-05-13-aalesunds-fk-lillestrom], goals: 3 }
+  - kind: scorer
+    claim: Før kampen hadde han ett seriemål
+    personId: abderrazak-hamdallah
+    matchIds: [2013-03-16-aalesunds-fk-fk-haugesund, 2013-04-01-sandnes-ulf-aalesunds-fk, 2013-04-07-aalesunds-fk-honefoss, 2013-04-14-sarpsborg-08-aalesunds-fk, 2013-04-21-aalesunds-fk-tromso, 2013-04-27-valerenga-aalesunds-fk, 2013-05-04-aalesunds-fk-rosenborg-bk, 2013-05-09-molde-fk-aalesunds-fk]
+    goals: 1
+  - { kind: seasonGoals, claim: hadde han 15, personId: abderrazak-hamdallah, season: 2013, goals: 15 }
+  - { kind: mostGoalsAtTier, claim: Arkivet har ingen kamp i øverste divisjon der AaFK har scoret flere mål, tier: 1, goals: 7 }
+  - { kind: tableAfterRound, claim: Seieren ga 2. plass på tabellen etter ni runder, round: 9, position: 2 }
+  - { kind: table, claim: sesongen endte med 4. plass, season: 2013, team: aalesunds-fk, position: 4 }

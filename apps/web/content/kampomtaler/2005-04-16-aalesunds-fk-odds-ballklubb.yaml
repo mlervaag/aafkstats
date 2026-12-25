@@ -1,0 +1,38 @@
+match: 2005-04-16-aalesunds-fk-odds-ballklubb
+title: Snudde den første kampen på Color Line
+paragraphs:
+  - >-
+    AaFK var tilbake i øverste divisjon og hadde åpnet
+    [sesongen](/sesong/2005) med [2–2 mot Rosenborg](/kamp/2005-04-10-rosenborg-bk-aalesunds-fk)
+    borte. [Høsten før](/kamp/2004-10-24-aalesunds-fk-kongsvinger) hadde laget spilt sin siste kamp
+    på Kråmyra, og 10 615 kom til den første på Color Line Stadion.
+  - >-
+    Det første målet på stadion var det Odd som scoret, ved Olivier Occean fem minutter før pause.
+    AaFK lå fortsatt under da [Lasse Olsen](/personer/lasse-olsen) og
+    [Abdoulaye M'Baye](/personer/abdoulaye-m-baye) kom innpå i det 74. minutt.
+  - >-
+    Olsen utlignet i det 89. Minuttet etter endte et skudd fra M'Baye hos
+    [Eirik Hoseth](/personer/eirik-hoseth), og han gjorde 2–1.
+  - >-
+    Med det hadde AaFK fire poeng etter to runder. Sesongen endte likevel med 13. plass og nedrykk.
+sources:
+  - { name: RSSSF, url: "http://www.rsssf.no/2005/Premier.html" }
+  - { name: Fotball.no, url: "https://www.fotball.no/fotballdata/kamp/?fiksId=3484737" }
+  - { name: Varden 18. april 2005, url: "https://www.nb.no/items/5451cbd3d5936f90905071774d1f8d77?page=54" }
+  - { name: "Aalesund: fra blåbær til betong", sourceId: aalesund-fra-blabaer-til-beton-2013-91b5, pages: "33" }
+checks:
+  - { kind: firstAtVenue, claim: Snudde den første kampen på Color Line, venue: Color Line Stadion }
+  - { kind: facts, claim: Snudde den første kampen på Color Line, halfTime: 0-1, final: 2-1 }
+  - { kind: tierSeasons, claim: AaFK var tilbake i øverste divisjon, tier: 1, from: 2003, to: 2005, seasons: [2003, 2005] }
+  - { kind: match, claim: 2–2 mot Rosenborg, match: 2005-04-10-rosenborg-bk-aalesunds-fk, score: 2-2 }
+  - { kind: lastAtVenue, claim: Høsten før hadde laget spilt sin siste kamp på Kråmyra, venue: Kråmyra stadion, match: 2004-10-24-aalesunds-fk-kongsvinger }
+  - { kind: firstAtVenue, claim: 10 615 kom til den første på Color Line Stadion, venue: Color Line Stadion }
+  - { kind: facts, claim: 10 615 kom til den første på Color Line Stadion, attendance: 10615 }
+  - { kind: moment, claim: "Det første målet på stadion var det Odd som scoret, ved Olivier Occean fem minutter før pause", minute: 40, event: goal, team: opponent, player: Olivier Occean, score: 0-1 }
+  - { kind: moment, claim: Lasse Olsen og Abdoulaye M'Baye kom innpå i det 74. minutt, minute: 74, event: substitution, personId: lasse-olsen }
+  - { kind: moment, claim: Lasse Olsen og Abdoulaye M'Baye kom innpå i det 74. minutt, minute: 74, event: substitution, personId: abdoulaye-m-baye }
+  - { kind: moment, claim: Olsen utlignet i det 89., minute: 89, event: goal, personId: lasse-olsen, score: 1-1 }
+  - { kind: moment, claim: han gjorde 2–1, minute: 90, event: goal, personId: eirik-hoseth, score: 2-1 }
+  - { kind: observation, claim: et skudd fra M'Baye, id: blabaer-2005-mbaye, contains: [et skudd fra ham gled perfekt til Eirik Hoseth] }
+  - { kind: tableAfterRound, claim: AaFK fire poeng etter to runder, round: 2, points: 4 }
+  - { kind: table, claim: Sesongen endte likevel med 13. plass og nedrykk, season: 2005, team: aalesunds-fk, position: 13, outcome: relegated }

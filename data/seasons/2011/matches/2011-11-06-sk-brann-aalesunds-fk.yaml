@@ -17,7 +17,7 @@ away:
   halfTimeScore: 2
 venueId: ullevaal
 neutralVenue: true
-attendance: 10814
+attendance: 25032
 referee: Svein-Erik Edvartsen
 events:
   - minute: 19
@@ -32,6 +32,26 @@ events:
     type: goal
     team: away
     player: Michael Barrantes
+  - minute: 40
+    type: yellow_card
+    team: home
+    player: Bjørnar Holmvik
+  - minute: 45
+    type: yellow_card
+    team: home
+    player: Maximiliano Bajter
+  - minute: 45
+    type: yellow_card
+    team: away
+    player: Jason Morrison
+  - minute: 61
+    type: yellow_card
+    team: home
+    player: Birkir Sævarsson
+  - minute: 73
+    type: yellow_card
+    team: home
+    player: Fredrik Haugen
 lineups:
   home:
     formation: 4-2-3-1
@@ -107,6 +127,21 @@ providers:
       - attendance
       - referee
     note: Lest med wikipedia-season@1 fra kampmalene i sesongartikkelen. Bare felt som sto tomme er fylt.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/80dbce2f2509c17ea6c962b039f88984?page=26
+    retrievedAt: 2026-12-25
+    fields:
+      - attendance
+      - events
+    note: Lest i faksimile av Dagsavisen 2011-11-07, side 27, hos Nasjonalbiblioteket, der avisa er åpen for alle. Brukt til å rette tilskuertallet og til å avgjøre hvem som skal ha det første målet; se conflicts. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/38c8f31989ca9f63a53ed73a3206ba2d?page=25
+    retrievedAt: 2026-12-25
+    fields:
+      - attendance
+      - referee
+      - events
+    note: Lest i faksimile av Nordlys 2011-11-07, side 26, hos Nasjonalbiblioteket, der avisa er åpen for alle. De gule kortene er hentet herfra, og boksen er brukt til å rette tilskuertallet; se conflicts. Ingen avistekst er lagret.
 sources:
   - sourceId: sunnmore-fotballkrets-arsrapport-2011
     page: "36"
@@ -117,7 +152,41 @@ sources:
       - home.score
       - away.score
 confidence: probable
-conflicts: []
+conflicts:
+  - field: attendance
+    values:
+      - value: 10814
+        providerId: wikipedia
+      - value: 25032
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 7.11.2011 s. 27: https://www.nb.no/items/80dbce2f2509c17ea6c962b039f88984?page=26"
+      - value: 25032
+        providerId: nasjonalbiblioteket
+        note: "Nordlys 7.11.2011 s. 26: https://www.nb.no/items/38c8f31989ca9f63a53ed73a3206ba2d?page=25"
+    resolved: true
+    chosen: 25032
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-25
+    reason: Dagsavisen og Nordlys dagen etter har begge 25032. Tallet 10814 hører til seriekampen mellom de samme lagene på Brann stadion i juni.
+    locked: false
+  - field: events[0].player
+    values:
+      - value: Michael Barrantes
+        providerId: fotmob
+      - value: Michael Barrantes
+        providerId: nasjonalbiblioteket
+        note: "Dagsavisen 7.11.2011 s. 27: https://www.nb.no/items/80dbce2f2509c17ea6c962b039f88984?page=26"
+      - value: selvmål, Lars Grorud
+        providerId: nasjonalbiblioteket
+        note: "Nordlys 7.11.2011 s. 26: https://www.nb.no/items/38c8f31989ca9f63a53ed73a3206ba2d?page=25"
+    resolved: true
+    chosen: Michael Barrantes
+    chosenProviderId: nasjonalbiblioteket
+    decision: independent_source
+    decidedAt: 2026-12-25
+    reason: Dagsavisens faktaboks fra finalen fører 0–1 på Barrantes, som FotMob. Bare resultatboksen i Nordlys har det som selvmål av Lars Grorud.
+    locked: false
 tags: []
 aliases:
   fotmob: "1115206"

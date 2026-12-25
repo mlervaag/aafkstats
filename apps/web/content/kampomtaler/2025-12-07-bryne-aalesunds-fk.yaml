@@ -1,0 +1,36 @@
+match: 2025-12-07-bryne-aalesunds-fk
+title: Fire mål før pause på Bryne
+paragraphs:
+  - >-
+    AaFK ble nummer 4 i [1. divisjon](/sesong/2025) og måtte gjennom kvalifiseringen for å rykke
+    opp. [Egersund](/kamp/2025-11-26-aalesunds-fk-egersund) og
+    [Kongsvinger](/kamp/2025-11-30-kongsvinger-aalesunds-fk) ble slått ut etter ekstraomganger. Så
+    ventet Bryne over to kamper i AaFKs tredje playoff-finale.
+  - >-
+    [Mathias Christensen](/personer/mathias-christensen) scoret i det 12. minutt og igjen i det 26.,
+    på pasning fra [Henrik Melland](/personer/henrik-melland).
+    [Paul Ngongo](/personer/paul-ngongo) satte inn en straffe i det 38., og fire minutter senere
+    gjorde Melland 4–0. Bryne hadde ballen 61 prosent av kampen, men ikke ett skudd på mål.
+  - >-
+    Fire dager senere vant Bryne [returen på Color Line](/kamp/2025-12-11-aalesunds-fk-bryne) 1–0
+    foran 8 067 tilskuere. Det endte 4–1 sammenlagt, og AaFK rykket opp.
+sources:
+  - { name: FotMob, url: "https://www.fotmob.com/matches/aalesund-vs-bryne/2ddv1b#5078173" }
+  - { name: AaFKs forhåndsomtale av playoff-finalene, sourceId: aafk-for-kampen-playoff-bryne }
+checks:
+  - { kind: facts, claim: Fire mål før pause på Bryne, halfTime: 4-0, final: 4-0, venue: Bryne Stadion }
+  - { kind: table, claim: AaFK ble nummer 4 i 1. divisjon, season: 2025, team: aalesunds-fk, position: 4 }
+  - { kind: afterExtraTime, claim: Egersund og Kongsvinger ble slått ut etter ekstraomganger, match: 2025-11-26-aalesunds-fk-egersund }
+  - { kind: afterExtraTime, claim: Egersund og Kongsvinger ble slått ut etter ekstraomganger, match: 2025-11-30-kongsvinger-aalesunds-fk }
+  - { kind: matches, claim: Egersund og Kongsvinger ble slått ut, matchIds: [2025-11-26-aalesunds-fk-egersund, 2025-11-30-kongsvinger-aalesunds-fk], record: 2-0-0 }
+  - { kind: firstLeg, claim: Bryne over to kamper, second: 2025-12-11-aalesunds-fk-bryne }
+  - { kind: observation, claim: AaFKs tredje playoff-finale, id: aafk-ha-2025-tredje-playoff, contains: [Playoff-finalen mot Bryne i desember 2025 var AaFKs tredje] }
+  - { kind: moment, claim: Mathias Christensen scoret i det 12. minutt, minute: 12, event: goal, personId: mathias-christensen, score: 1-0 }
+  - { kind: moment, claim: "igjen i det 26., på pasning fra Henrik Melland", minute: 26, event: goal, personId: mathias-christensen, assist: henrik-melland, score: 2-0 }
+  - { kind: moment, claim: Paul Ngongo satte inn en straffe i det 38., minute: 38, event: penalty_goal, personId: paul-ngongo, score: 3-0 }
+  - { kind: moment, claim: fire minutter senere gjorde Melland 4–0, minute: 42, event: goal, personId: henrik-melland, score: 4-0 }
+  - { kind: facts, claim: "Bryne hadde ballen 61 prosent av kampen, men ikke ett skudd på mål", possession: 39-61, shotsOnTarget: 7-0 }
+  - { kind: daysSince, claim: Fire dager senere vant Bryne returen på Color Line, match: 2025-12-11-aalesunds-fk-bryne, days: -4 }
+  - { kind: match, claim: returen på Color Line 1–0 foran 8 067 tilskuere, match: 2025-12-11-aalesunds-fk-bryne, score: 0-1, attendance: 8067 }
+  - { kind: matches, claim: Det endte 4–1 sammenlagt, matchIds: [2025-12-07-bryne-aalesunds-fk, 2025-12-11-aalesunds-fk-bryne], goals: 4-1 }
+  - { kind: tierSeasons, claim: AaFK rykket opp, tier: 1, from: 2024, to: 2026, seasons: [2026] }

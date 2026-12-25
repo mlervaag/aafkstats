@@ -107,6 +107,31 @@ describe("kontrollene finner feil", () => {
     expect(failures({ kind: "pointsBeforeLastRound", claim: "x", aafk: 36, opponent: 56, team: "molde-fk" })).toHaveLength(1);
   });
 
+  it("prøver rekkefølge: første, siste, flest og antall dager", () => {
+    expect(failures({ kind: "winsAtStage", claim: "x", stage: "final", count: 1 })).toEqual([]);
+    expect(failures({ kind: "winsAtStage", claim: "x", stage: "final", count: 2 })).toHaveLength(1);
+    expect(failures({ kind: "firstOfType", claim: "x", type: "national_cup" })).toHaveLength(1);
+    expect(failures({ kind: "firstAtVenue", claim: "x", venue: "Color Line Stadion" }).length).toBeGreaterThan(0);
+    expect(failures({ kind: "lastAtVenue", claim: "x", venue: "Kråmyra stadion", match: "2004-10-20-aalesunds-fk-start" }))
+      .toEqual([`${final}: «x» – arkivet sier 2004-10-24-aalesunds-fk-kongsvinger etter den`]);
+    expect(failures({ kind: "mostGoalsAtTier", claim: "x", tier: 1, goals: 2 }).length).toBeGreaterThan(0);
+    expect(failures({ kind: "daysSince", claim: "x", match: "2009-08-22-molde-fk-aalesunds-fk", days: 78 })).toEqual([]);
+    expect(failures({ kind: "daysSince", claim: "x", match: "2009-08-22-molde-fk-aalesunds-fk", days: 77 })).toHaveLength(1);
+  });
+
+  it("prøver hvem som startet i to kamper, og hendelser i en annen kamp", () => {
+    const second = "2011-11-06-sk-brann-aalesunds-fk";
+    expect(failures({ kind: "startedBoth", claim: "x", match: second, personIds: ["jonatan-tollas-nation"] })).toEqual([]);
+    // Phillips begynte på benken i 2009, så han skal ikke telle med.
+    expect(failures({ kind: "startedBoth", claim: "x", match: second, personIds: ["demar-phillips", "jonatan-tollas-nation"] })).toHaveLength(1);
+    expect(failures({ kind: "moment", claim: "x", match: second, minute: 38, event: "goal", team: "aafk", score: "2-1" })).toEqual([]);
+    expect(failures({ kind: "moment", claim: "x", minute: 38, event: "goal", team: "aafk" })).toHaveLength(1);
+  });
+
+  it("krever at en uenighet teksten nevner, er ført på kampen", () => {
+    expect(failures({ kind: "disagreement", claim: "x", field: "attendance", value: "1" })).toHaveLength(1);
+  });
+
   it("krever at boka bak en observasjon står under teksten", () => {
     expect(failures({ kind: "observation", claim: "x", id: "rekdal-2009-cupfinalen", contains: ["4-4-2"] }))
       .toEqual([`${final}: «x» – arkivet sier at kilden bak observasjonen ikke står under teksten`]);

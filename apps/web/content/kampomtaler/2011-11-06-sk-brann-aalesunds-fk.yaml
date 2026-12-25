@@ -1,0 +1,44 @@
+match: 2011-11-06-sk-brann-aalesunds-fk
+title: Barrantes avgjorde cupfinalen mot Brann
+paragraphs:
+  - >-
+    To år etter [seieren over Molde](/kamp/2009-11-08-aalesunds-fk-molde-fk) var AaFK tilbake i
+    cupfinalen på Ullevaal. [Jonatan Tollås Nation](/personer/jonatan-tollas-nation) var den eneste
+    som startet i begge finalene. Denne gangen kom laget dit ved å slå
+    [Rosenborg 3–1](/kamp/2011-08-13-aalesunds-fk-rosenborg-bk) i kvartfinalen og
+    [Start 1–0](/kamp/2011-09-22-aalesunds-fk-start) i semifinalen.
+  - >-
+    Alle målene kom før pause. [Michael Barrantes](/personer/michael-barrantes) ga AaFK ledelsen i
+    det 19. minutt, og Zsolt Korcsmár utlignet for Brann to minutter senere. I det 38. scoret
+    Barrantes igjen. 25 032 så AaFK holde på 2–1 gjennom hele andre omgang.
+  - >-
+    Det var AaFKs andre cupgull, og Barrantes sto med sju mål i årets cup. Tre uker senere møttes
+    lagene igjen i [serien](/sesong/2011). Da vant AaFK
+    [3–1 på Color Line](/kamp/2011-11-27-aalesunds-fk-sk-brann).
+gap: >-
+  Arkivet mangler byttene i finalen. Nordlys førte det første målet som selvmål av Lars Grorud.
+  Dagsavisen og FotMob har Barrantes, og arkivet følger dem.
+sources:
+  - { name: FotMob, url: "https://www.fotmob.com/matches/aalesund-vs-brann/2cr19k#1115206" }
+  - { name: Dagsavisen 7. november 2011, url: "https://www.nb.no/items/80dbce2f2509c17ea6c962b039f88984?page=26" }
+  - { name: Nordlys 7. november 2011, url: "https://www.nb.no/items/38c8f31989ca9f63a53ed73a3206ba2d?page=25" }
+checks:
+  - { kind: daysSince, claim: To år etter seieren over Molde, match: 2009-11-08-aalesunds-fk-molde-fk, days: 728 }
+  - { kind: winsAtStage, claim: Det var AaFKs andre cupgull, stage: final, count: 2 }
+  - { kind: facts, claim: cupfinalen på Ullevaal, stage: final, venue: Ullevaal }
+  - { kind: startedBoth, claim: Jonatan Tollås Nation var den eneste som startet i begge finalene, match: 2009-11-08-aalesunds-fk-molde-fk, personIds: [jonatan-tollas-nation] }
+  - { kind: match, claim: Rosenborg 3–1, match: 2011-08-13-aalesunds-fk-rosenborg-bk, score: 3-1 }
+  - { kind: match, claim: Start 1–0, match: 2011-09-22-aalesunds-fk-start, score: 1-0 }
+  - { kind: facts, claim: Alle målene kom før pause, halfTime: 2-1, final: 2-1 }
+  - { kind: moment, claim: Michael Barrantes ga AaFK ledelsen i det 19. minutt, minute: 19, event: goal, personId: michael-barrantes, score: 1-0 }
+  - { kind: moment, claim: Zsolt Korcsmár utlignet for Brann to minutter senere, minute: 21, event: goal, team: opponent, player: Zsolt Korcsmár, score: 1-1 }
+  - { kind: moment, claim: I det 38. scoret Barrantes igjen, minute: 38, event: goal, personId: michael-barrantes, score: 2-1 }
+  - { kind: facts, claim: 25 032 så AaFK holde på 2–1, attendance: 25032, final: 2-1 }
+  - kind: scorer
+    claim: Barrantes sto med sju mål i årets cup
+    personId: michael-barrantes
+    matchIds: [2011-05-01-stranda-aalesunds-fk, 2011-05-11-tornado-maloy-aalesunds-fk, 2011-05-25-hodd-aalesunds-fk, 2011-06-22-aalesunds-fk-sarpsborg-08, 2011-08-13-aalesunds-fk-rosenborg-bk, 2011-09-22-aalesunds-fk-start, 2011-11-06-sk-brann-aalesunds-fk]
+    goals: 7
+  - { kind: daysSince, claim: Tre uker senere møttes lagene igjen, match: 2011-11-27-aalesunds-fk-sk-brann, days: -21 }
+  - { kind: match, claim: 3–1 på Color Line, match: 2011-11-27-aalesunds-fk-sk-brann, score: 3-1 }
+  - { kind: disagreement, claim: Nordlys førte det første målet som selvmål av Lars Grorud, field: "events[0].player", value: "selvmål, Lars Grorud" }
