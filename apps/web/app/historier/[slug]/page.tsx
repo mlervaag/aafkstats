@@ -5,11 +5,12 @@ import { open } from "@aafkstats/db";
 import { ContributionButton } from "@/components/ContributionButton";
 import { ShareButton } from "@/components/ShareButton";
 import { pageMetadata } from "@/lib/metadata";
+import { Inline } from "@/components/Inline";
 import { SourceChips, type CitedRef } from "@/components/SourceChips";
 import { keepScores } from "@/lib/score";
 import { getSourceTitles } from "@/lib/people";
 import { getStory, loadStories, storyReferences } from "@/lib/stories";
-import { Inline, StoryBlockView, citedRefs, resolveBlocks } from "../StoryBlocks";
+import { StoryBlockView, citedRefs, resolveBlocks } from "../StoryBlocks";
 import styles from "../Stories.module.css";
 
 export function generateStaticParams() {

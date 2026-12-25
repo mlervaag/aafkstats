@@ -13,7 +13,7 @@ regnes ut av databasen ved bygging. Kjør `pnpm validate` for dagens tall.
 | Fakta | Kamper, sesonger, tabeller, hendelser, lagoppstillinger og kampstatistikk. Ryggraden, og den er på plass |
 | Kilde | Dataleverandører og historiske publikasjoner som hvert sitt objekt, med sidehenvisning per opplysning, kildekonflikter som bevares, og faktakandidater fra Nasjonalbiblioteket |
 | Klubb | Personer, roller og verv, organisasjon, stiftere, heder og hjemmebaner |
-| Fortelling | Så vidt i gang. Sju historier står på `/historier`. Ingen egne kampreferat ennå |
+| Fortelling | Så vidt i gang. Historiene står på `/historier`, og de første kampene har fått en egen omtale på kampsiden |
 | Maskinlesing | Offentlig REST API v1 og stateless MCP står. MCP kan sende avgrensede researchfunn til samme redaksjonelle innboks som nettsiden |
 
 Skillet mellom kanoniske kamper og kildedokumenterte resultater er det som gjør at eldre

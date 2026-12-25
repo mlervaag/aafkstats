@@ -371,6 +371,7 @@ kjenne til:
 | [**REST API**](docs/API.md) | Endepunkter, filtre, svarformat og evidensnivå |
 | [**MCP**](docs/MCP.md) | Klientoppsett, verktøy, researchflyt og sikkerhetsgrenser |
 | [Avisreferat](docs/REFERAT.md) | Hvordan avskrevne referat hentes, kontrolleres og vises uten å havne i datasettet |
+| [Kampomtaler](apps/web/content/kampomtaler/README.md) | Hvordan arkivets egne kampomtaler skrives og kontrolleres |
 | [**Bidra**](CONTRIBUTING.md) | Hvordan du retter en kamp eller sender kode |
 | [Merkevarepakke](docs/brand/README.md) | Logoer, appikoner, farger og bruk |
 | [Kildekart](docs/research/KILDEKART_OG_INNHENTINGSSTRATEGI.md) | Hvilke kilder som finnes, og hvilke som er røde |

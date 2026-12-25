@@ -1,0 +1,38 @@
+match: 2011-07-28-aalesunds-fk-elfsborg
+title: Tre mål på atten minutter mot Elfsborg
+paragraphs:
+  - >-
+    Neath og Ferencvaros var slått ut, det siste laget
+    [etter ekstraomganger](/kamp/2011-07-21-aalesunds-fk-ferencvaros). I tredje runde av
+    kvalifiseringen til Europa League fikk AaFK svenske Elfsborg, og den første av de to kampene
+    gikk på Color Line.
+  - >-
+    [Solomon Okoronkwo](/personer/solomon-okoronkwo) scoret etter fem minutter, og 1–0 sto seg til
+    pause. Så kom resten på atten minutter. [Michael Barrantes](/personer/michael-barrantes)
+    gjorde 2–0 i det 56. minutt og [Peter Orry Larsen](/personer/peter-orry-larsen) 3–0 i det 72.
+    To minutter senere scoret Andreas Augustsson i eget mål. 5 769 så kampen.
+  - >-
+    Så stort hadde AaFK aldri vunnet en europakamp. Returen i Sverige endte
+    [1–1](/kamp/2011-08-04-elfsborg-aalesunds-fk), og med 5–1 sammenlagt gikk AaFK videre til
+    playoff mot [AZ Alkmaar](/kamp/2011-08-18-aalesunds-fk-az-alkmaar).
+sources:
+  - { name: FotMob, url: "https://www.fotmob.com/matches/elfsborg-vs-aalesund/28925j#1064489" }
+  - { name: Sunnmørsposten 29. juli 2011, url: "https://www.nb.no/items/516bccb655336be8d28d22b310ee454c?page=25" }
+checks:
+  - { kind: matches, claim: Neath og Ferencvaros var slått ut, matchIds: [2011-06-30-aalesunds-fk-neath-athletic, 2011-07-07-neath-athletic-aalesunds-fk], goals: 6-1 }
+  - { kind: matches, claim: Neath og Ferencvaros var slått ut, matchIds: [2011-07-14-ferencvaros-aalesunds-fk, 2011-07-21-aalesunds-fk-ferencvaros], goals: 4-3 }
+  - { kind: afterExtraTime, claim: det siste laget etter ekstraomganger, match: 2011-07-21-aalesunds-fk-ferencvaros }
+  - { kind: facts, claim: I tredje runde av kvalifiseringen, stage: qualifying, round: 3 }
+  - { kind: firstLeg, claim: den første av de to kampene, second: 2011-08-04-elfsborg-aalesunds-fk }
+  - { kind: facts, claim: gikk på Color Line, venue: Color Line Stadion }
+  - { kind: moment, claim: Solomon Okoronkwo scoret etter fem minutter, minute: 5, event: goal, personId: solomon-okoronkwo, score: 1-0 }
+  - { kind: facts, claim: 1–0 sto seg til pause, halfTime: 1-0 }
+  - { kind: moment, claim: Så kom resten på atten minutter, minute: 74, event: own_goal, score: 4-0 }
+  - { kind: moment, claim: Tre mål på atten minutter, minute: 56, event: goal, score: 2-0 }
+  - { kind: moment, claim: Michael Barrantes gjorde 2–0 i det 56. minutt, minute: 56, event: goal, personId: michael-barrantes, score: 2-0 }
+  - { kind: moment, claim: Peter Orry Larsen 3–0 i det 72., minute: 72, event: goal, personId: peter-orry-larsen, score: 3-0 }
+  - { kind: moment, claim: To minutter senere scoret Andreas Augustsson i eget mål, minute: 74, event: own_goal, player: Andreas Augustsson, score: 4-0 }
+  - { kind: facts, claim: 5 769 så kampen, attendance: 5769 }
+  - { kind: largestWinSoFar, claim: Så stort hadde AaFK aldri vunnet en europakamp, margin: 4 }
+  - { kind: match, claim: Returen i Sverige endte 1–1, match: 2011-08-04-elfsborg-aalesunds-fk, score: 1-1 }
+  - { kind: matches, claim: med 5–1 sammenlagt gikk AaFK videre, matchIds: [2011-07-28-aalesunds-fk-elfsborg, 2011-08-04-elfsborg-aalesunds-fk], goals: 5-1 }

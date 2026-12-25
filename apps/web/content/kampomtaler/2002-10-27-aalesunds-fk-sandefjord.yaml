@@ -1,0 +1,45 @@
+match: 2002-10-27-aalesunds-fk-sandefjord
+title: Opprykket avgjort i siste serierunde
+paragraphs:
+  - >-
+    Før siste runde hadde AaFK 61 poeng og Sandefjord 60. Uavgjort holdt for AaFK, mens laget på
+    tredjeplass måtte ut i kvalifisering. 8 700 møtte opp på Kråmyra. Arkivet har ikke registrert
+    flere på noen tidligere hjemmekamp etter 1962.
+  - >-
+    Boka «Opp fra myra» forteller at keeper [Frank Mathiesen](/personer/frank-mathiesen) stoppet en
+    avslutning fra Jørgen Jalland på fem meters hold før [Frode Fagermo](/personer/frode-fagermo)
+    skrudde inn 1–0 fra 23 meter i det 32. minutt. [Tor Hogne Aarøy](/personer/tor-hogne-aaroy)
+    gjorde 2–0 tre minutter før pause.
+  - >-
+    Fagermo økte til 3–0 i det 66. minutt, og fem minutter senere sto det 4–0 ved
+    [Eirik Hoseth](/personer/eirik-hoseth). Frode Fredriksen fikk inn ett for Sandefjord, før
+    [Herman Ekeberg](/personer/herman-ekeberg) satte 5–1 i det 79. Det var høyrebackens eneste
+    seriemål den sesongen.
+  - >-
+    AaFK endte som nummer to i [1. divisjon](/sesong/2002), tre poeng bak Tromsø, og rykket opp
+    til Tippeligaen for første gang.
+sources:
+  - { name: RSSSF, url: "http://www.rsssf.no/2002/First.html" }
+  - { name: Dagsavisen 28. oktober 2002, url: "https://www.nb.no/items/4b9c167ace950b717b21acde58488813?page=26" }
+  - { name: Sunnmørsposten 28. oktober 2002, url: "https://www.nb.no/items/d41b9fcf7868a2a7818a5f9113d16d1a?page=18" }
+  - { name: Opp fra myra, sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192, pages: 61–68 }
+  - { name: Sunnmøre Fotballkrets' årsrapport 2002, sourceId: sunnmore-fotballkrets-arsrapport-2002, pages: "14" }
+checks:
+  - { kind: pointsBeforeLastRound, claim: Før siste runde hadde AaFK 61 poeng og Sandefjord 60, aafk: 61, opponent: 60, team: Sandefjord Fot. }
+  - { kind: table, claim: laget på tredjeplass måtte ut i kvalifisering, season: 2002, team: Sandefjord Fot., position: 3, outcome: playoff }
+  - { kind: observation, claim: Uavgjort holdt for AaFK, id: oppframyra-2002-sandefjord-kampforlopet, contains: [Ett poeng holdt] }
+  - { kind: facts, claim: 8 700 møtte opp på Kråmyra, attendance: 8700, venue: Kråmyra stadion }
+  - { kind: homeAttendanceRank, claim: Arkivet har ikke registrert flere på noen tidligere hjemmekamp etter 1962, match: 2002-10-27-aalesunds-fk-sandefjord, from: 1963, before: 2003, rank: 1 }
+  - { kind: observation, claim: stoppet en avslutning fra Jørgen Jalland på fem meters hold, id: oppframyra-2002-sandefjord-kampforlopet, contains: [Frank Mathiesen, Jørgen Jallands avslutning fra fem meter] }
+  - { kind: observation, claim: skrudde inn 1–0 fra 23 meter, id: oppframyra-2002-sandefjord-kampforlopet, contains: [23 meter og skrudde den] }
+  - { kind: moment, claim: 1–0 fra 23 meter i det 32. minutt, minute: 32, event: goal, personId: frode-fagermo, score: 1-0 }
+  - { kind: moment, claim: Tor Hogne Aarøy gjorde 2–0 tre minutter før pause, minute: 42, event: goal, personId: tor-hogne-aaroy, score: 2-0 }
+  - { kind: moment, claim: Fagermo økte til 3–0 i det 66. minutt, minute: 66, event: goal, personId: frode-fagermo, score: 3-0 }
+  - { kind: moment, claim: fem minutter senere sto det 4–0 ved Eirik Hoseth, minute: 71, event: goal, personId: eirik-hoseth, score: 4-0 }
+  - { kind: moment, claim: Frode Fredriksen fikk inn ett for Sandefjord, minute: 75, event: goal, team: opponent, player: Frode Fredriksen, score: 4-1 }
+  - { kind: moment, claim: Herman Ekeberg satte 5–1 i det 79., minute: 79, event: goal, personId: herman-ekeberg, score: 5-1 }
+  - { kind: observation, claim: høyrebackens eneste seriemål den sesongen, id: oppframyra-2002-sandefjord-kampforlopet, contains: [høyreback Herman Ekeberg] }
+  - { kind: seasonGoals, claim: eneste seriemål den sesongen, personId: herman-ekeberg, season: 2002, goals: 1 }
+  - { kind: table, claim: AaFK endte som nummer to i 1. divisjon, season: 2002, team: aalesunds-fk, position: 2, points: 64, outcome: promoted }
+  - { kind: table, claim: tre poeng bak Tromsø, season: 2002, team: tromso, position: 1, points: 67 }
+  - { kind: observation, claim: rykket opp til Tippeligaen for første gang, id: sfk-2002-aafk-forste-tippeligaopprykk, contains: [første opprykk til Tippeligaen] }

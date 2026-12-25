@@ -13,6 +13,8 @@ import { matchDescription, matchTitle, pageMetadata } from "@/lib/metadata";
 import type { MatchMetaInput } from "@/lib/metadata";
 import { hasBeenPlayed, statusNote } from "@/lib/status";
 import { HistoricalObservations } from "@/components/HistoricalObservations";
+import { MatchAccount } from "@/components/MatchAccount";
+import { getMatchAccount } from "@/lib/match-accounts";
 import { MatchNewspaperArticles } from "@/components/MatchNewspaperArticles";
 import { MatchReferat } from "@/components/MatchReferat";
 import { getMatchReferat } from "@/lib/referat";
@@ -415,6 +417,10 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
       )}
 
       {match.status === "scheduled" && <PreMatch match={match} />}
+
+      {/* Omtalen forteller kampen i sammenheng, så den står foran hendelseslista
+          den er skrevet ut fra. De fleste kampene har ingen. */}
+      <MatchAccount account={getMatchAccount(match.id)} />
 
       {/* Hendelser, oppstilling og statistikk finnes ikke før kampen er spilt.
           «Ingen hendelser registrert» under en kamp som er tre uker unna er ikke

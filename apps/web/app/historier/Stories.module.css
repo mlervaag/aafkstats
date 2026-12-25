@@ -176,6 +176,13 @@
 .list p { margin: 0; line-height: 1.6; }
 .listPeriod { font-family: var(--font-mono); font-size: 0.8rem; color: var(--accent-ink); }
 
+/* Kampomtalene under historiene: kortere tekster, så de får en tettere liste. */
+.accounts { margin-top: 3rem; }
+.accounts h2 { margin: 0 0 0.4rem; font-family: var(--font-display); font-size: clamp(1.3rem, 2.4vw, 1.55rem); }
+.accounts p { margin: 0 0 1rem; line-height: 1.6; }
+.accounts ul { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--border); }
+.accounts li { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0.15rem 1.5rem; padding: 0.7rem 0; border-bottom: 1px solid var(--border); }
+
 .narrow { display: none; }
 .where abbr { text-decoration: none; }
 

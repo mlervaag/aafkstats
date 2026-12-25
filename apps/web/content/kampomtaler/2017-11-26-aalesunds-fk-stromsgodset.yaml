@@ -1,0 +1,41 @@
+match: 2017-11-26-aalesunds-fk-stromsgodset
+title: Vant 4–3 og rykket ned
+paragraphs:
+  - >-
+    Før siste runde lå AaFK på 14. plass med 29 poeng. Den plassen ga kvalifisering, de to under
+    rykket direkte ned. 6 421 så kampen mot Strømsgodset på Color Line.
+  - >-
+    [Mustafa Abdellaoue](/personer/mustafa-abdellaoue) scoret i det 12. minutt, og Bassel Jradi
+    utlignet før pause. [Edwin Gyasi](/personer/edwin-gyasi) gjorde 2–1 i det 54. på pasning fra
+    [Aron Elís Þrándarson](/personer/aron-elis-randarson). Så snudde Strømsgodset kampen på sju
+    minutter: Tokmac Chol Nguen utlignet i det 81., og Marcus Pedersen satte 2–3 i det 88.
+  - >-
+    På tampen scoret Abdellaoue to ganger, begge på pasning fra
+    [Athanassios Papazoglou](/personer/athanassios-papazoglou). Med det hadde han tre mål i kampen
+    og 16 i serien.
+  - >-
+    Det holdt ikke. AaFK og Sogndal endte begge med 32 poeng i [tabellen](/sesong/2017), men
+    Sogndal hadde to mål bedre målforskjell og fikk kvalifiseringsplassen. AaFK rykket ned etter
+    elleve sesonger på rad i øverste divisjon.
+gap: Kilden fører begge de siste målene i det 90. minutt og oppgir ikke tilleggstiden.
+sources:
+  - { name: FotMob, url: "https://www.fotmob.com/matches/stromsgodset-vs-aalesund/29vrrs#2427246" }
+checks:
+  - { kind: facts, claim: Vant 4–3 og rykket ned, final: 4-3 }
+  - { kind: tableAfterRound, claim: Før siste runde lå AaFK på 14. plass med 29 poeng, round: 29, position: 14, points: 29 }
+  - { kind: table, claim: de to under rykket direkte ned, season: 2017, team: aalesunds-fk, position: 15, outcome: relegated }
+  - { kind: table, claim: de to under rykket direkte ned, season: 2017, team: viking, position: 16, outcome: relegated }
+  - { kind: facts, claim: 6 421 så kampen mot Strømsgodset på Color Line, attendance: 6421, venue: Color Line Stadion }
+  - { kind: moment, claim: Mustafa Abdellaoue scoret i det 12. minutt, minute: 12, event: goal, personId: mustafa-abdellaoue, score: 1-0 }
+  - { kind: moment, claim: Bassel Jradi utlignet før pause, minute: 39, event: goal, team: opponent, player: Bassel Jradi, score: 1-1 }
+  - { kind: moment, claim: Edwin Gyasi gjorde 2–1 i det 54. på pasning fra Aron Elís Þrándarson, minute: 54, event: goal, personId: edwin-gyasi, assist: aron-elis-randarson, score: 2-1 }
+  - { kind: moment, claim: Så snudde Strømsgodset kampen på sju minutter, minute: 88, event: goal, team: opponent, score: 2-3 }
+  - { kind: moment, claim: Tokmac Chol Nguen utlignet i det 81., minute: 81, event: goal, team: opponent, player: Tokmac Chol Nguen, score: 2-2 }
+  - { kind: moment, claim: Marcus Pedersen satte 2–3 i det 88., minute: 88, event: goal, team: opponent, player: Marcus Pedersen, score: 2-3 }
+  - { kind: moment, claim: "På tampen scoret Abdellaoue to ganger, begge på pasning fra Athanassios Papazoglou", minute: 90, event: goal, personId: mustafa-abdellaoue, assist: athanassios-papazoglou, score: 3-3 }
+  - { kind: moment, claim: Kilden fører begge de siste målene i det 90. minutt, minute: 90, event: goal, personId: mustafa-abdellaoue, assist: athanassios-papazoglou, score: 4-3 }
+  - { kind: scorer, claim: tre mål i kampen, personId: mustafa-abdellaoue, matchIds: [2017-11-26-aalesunds-fk-stromsgodset], goals: 3 }
+  - { kind: seasonGoals, claim: 16 i serien, personId: mustafa-abdellaoue, season: 2017, goals: 16 }
+  - { kind: table, claim: AaFK og Sogndal endte begge med 32 poeng, season: 2017, team: aalesunds-fk, position: 15, points: 32, goalDifference: -12, outcome: relegated }
+  - { kind: table, claim: Sogndal hadde to mål bedre målforskjell og fikk kvalifiseringsplassen, season: 2017, team: sogndal, position: 14, points: 32, goalDifference: -10, outcome: playoff }
+  - { kind: tierSeasons, claim: elleve sesonger på rad i øverste divisjon, tier: 1, from: 2006, to: 2018, seasons: [2007, 2008, 2009, 2010, 2011, 2012, 2013, 2014, 2015, 2016, 2017] }
