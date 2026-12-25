@@ -85,7 +85,8 @@ describe("kontrollene finner feil", () => {
   const account = (checks: MatchAccount["checks"], paragraphs = ["Tekst."]): MatchAccount => ({
     match: final, title: "Tittel", paragraphs, sources: [{ name: "RSSSF", url: "http://www.rsssf.no/2009/fcup" }], checks,
   });
-  const failures = (check: MatchAccount["checks"][number]) => runAccountChecks(db, account([check]), playerTotals);
+  const failures = (check: MatchAccount["checks"][number], match = final) =>
+    runAccountChecks(db, { ...account([check]), match }, playerTotals);
 
   it("sier hva arkivet har når minuttet eller stillingen er feil", () => {
     expect(failures({ kind: "moment", claim: "x", minute: 114, event: "goal", team: "aafk", personId: "tor-hogne-aaroy" }))
@@ -126,6 +127,50 @@ describe("kontrollene finner feil", () => {
     expect(failures({ kind: "startedBoth", claim: "x", match: second, personIds: ["demar-phillips", "jonatan-tollas-nation"] })).toHaveLength(1);
     expect(failures({ kind: "moment", claim: "x", match: second, minute: 38, event: "goal", team: "aafk", score: "2-1" })).toEqual([]);
     expect(failures({ kind: "moment", claim: "x", minute: 38, event: "goal", team: "aafk" })).toHaveLength(1);
+  });
+
+  it("prøver hvilke kamper laget har spilt på et stadium", () => {
+    const [first, semi] = ["2002-09-21-valerenga-aalesunds-fk", "2009-09-24-aalesunds-fk-odds-ballklubb"];
+    expect(failures({ kind: "stageMatches", claim: "x", stage: "semi_final", matchIds: [first, semi] }, semi)).toEqual([]);
+    expect(failures({ kind: "stageMatches", claim: "x", stage: "semi_final", matchIds: [semi] }, semi))
+      .toEqual([`${semi}: «x» – arkivet sier ${first}, ${semi}`]);
+    expect(failures({ kind: "firstAtStage", claim: "x", stage: "final", match: final }, semi)).toEqual([]);
+    expect(failures({ kind: "firstAtStage", claim: "x", stage: "final", match: "2011-11-06-sk-brann-aalesunds-fk" }, semi)).toHaveLength(1);
+    expect(failures({ kind: "winsAtStage", claim: "x", stage: "final", count: 1, match: final }, semi)).toEqual([]);
+    expect(failures({ kind: "nextAtStage", claim: "x", stage: "final", match: "2011-11-06-sk-brann-aalesunds-fk" })).toEqual([]);
+    expect(failures({ kind: "nextAtStage", claim: "x", stage: "final", match: semi })).toHaveLength(1);
+  });
+
+  it("prøver rekorder mot hele arkivet, også kampene som kom etterpå", () => {
+    const tirana = "2012-07-26-aalesunds-fk-kf-tirana";
+    expect(failures({ kind: "largestWinOfType", claim: "x", margin: 5 }, tirana)).toEqual([]);
+    // 4–0 over Elfsborg var størst da den ble spilt, men ikke etter kampen mot Tirana.
+    expect(failures({ kind: "largestWinOfType", claim: "x", margin: 4 }, "2011-07-28-aalesunds-fk-elfsborg"))
+      .toEqual([`2011-07-28-aalesunds-fk-elfsborg: «x» – arkivet sier en like stor seier i ${tirana}`]);
+    const bislett = "1940-09-22-skeid-aalesunds-fk";
+    expect(failures({ kind: "attendanceRecordUntil", claim: "x", until: "2005-04-10-rosenborg-bk-aalesunds-fk" }, bislett)).toEqual([]);
+    expect(failures({ kind: "attendanceRecordUntil", claim: "x", until: "2009-11-08-aalesunds-fk-molde-fk" }, bislett)).toHaveLength(1);
+    expect(failures({ kind: "attendanceRecordUntil", claim: "x", until: "2011-11-06-sk-brann-aalesunds-fk" }, tirana)).toHaveLength(1);
+    expect(failures({ kind: "onlyResult", claim: "x", score: "5-5" }, "2026-08-16-aalesunds-fk-valerenga")).toEqual([]);
+    expect(failures({ kind: "onlyResult", claim: "x", score: "2-2" }).length).toBeGreaterThan(0);
+  });
+
+  it("prøver den første seieren og sesongene i en turnering", () => {
+    const molde = "2003-06-22-molde-fk-aalesunds-fk";
+    expect(failures({ kind: "firstWinInCompetition", claim: "x", competition: "eliteserien", winless: 10 }, molde)).toEqual([]);
+    expect(failures({ kind: "firstWinInCompetition", claim: "x", competition: "eliteserien", winless: 9 }, molde)).toHaveLength(1);
+    expect(failures({ kind: "firstWinInCompetition", claim: "x", competition: "eliteserien", winless: 11 }, "2003-06-29-aalesunds-fk-stabaek").length)
+      .toBeGreaterThan(0);
+    const tirana = "2012-07-26-aalesunds-fk-kf-tirana";
+    expect(failures({ kind: "typeSeasons", claim: "x", type: "european", seasons: [2010, 2011, 2012] }, tirana)).toEqual([]);
+    expect(failures({ kind: "typeSeasons", claim: "x", type: "european", seasons: [2011, 2012] }, tirana)).toHaveLength(1);
+  });
+
+  it("finner et mål uten minutt bare når kontrollen sier at minuttet mangler", () => {
+    const bislett = "1940-09-22-skeid-aalesunds-fk";
+    const goal = { kind: "moment", claim: "x", event: "goal", team: "aafk", personId: "thor-refsnes" } as const;
+    expect(failures({ ...goal, minute: null }, bislett)).toEqual([]);
+    expect(failures({ ...goal, minute: 35 }, bislett)).toHaveLength(1);
   });
 
   it("krever at en uenighet teksten nevner, er ført på kampen", () => {

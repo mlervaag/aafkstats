@@ -1,0 +1,41 @@
+match: 2008-11-12-aalesunds-fk-sogndal
+title: Tre mål av Aarøy før pause mot Sogndal
+paragraphs:
+  - >-
+    [Kjetil Rekdal](/personer/kjetil-rekdal) begynte som AaFK-trener med tap
+    [borte mot HamKam](/kamp/2008-09-14-hamarkameratene-aalesunds-fk) i september. Da lå laget sist
+    med 15 poeng etter 20 runder. Det endte på 13. plass i [serien](/sesong/2008), og måtte
+    kvalifisere seg mot Sogndal for å bli i øverste divisjon.
+  - >-
+    Den første av de to kampene vant AaFK
+    [4–1 borte](/kamp/2008-11-08-sogndal-aalesunds-fk). Fire dager senere kom 8 646 til Color Line.
+    [Tor Hogne Aarøy](/personer/tor-hogne-aaroy) scoret i det 14., det 31. og det 43. minutt, og det
+    sto 3–0 til pause. Håvard Flo satte inn Sogndals mål i det 67.
+  - >-
+    AaFK vant 7–2 sammenlagt og beholdt plassen. Ett år senere ble laget
+    [cupmester](/kamp/2009-11-08-aalesunds-fk-molde-fk).
+gap: Arkivet mangler byttene og kortene i kampen.
+sources:
+  - { name: RSSSF, url: "http://www.rsssf.no/2008/Premier.html" }
+  - { name: Sunnmørsposten 13. november 2008, url: "https://www.nb.no/items/2113d051e7f37cb618de68dcc8c3a1e6?page=24" }
+  - { name: Mitt liv som I, sourceId: rekdal-mitt-liv-som-i-2012, pages: 333–336 }
+checks:
+  - { kind: facts, claim: Tre mål av Aarøy før pause mot Sogndal, halfTime: 3-0 }
+  - { kind: scorer, claim: Tre mål av Aarøy før pause mot Sogndal, personId: tor-hogne-aaroy, matchIds: [2008-11-12-aalesunds-fk-sogndal], goals: 3 }
+  - { kind: observation, claim: Kjetil Rekdal begynte som AaFK-trener med tap borte mot HamKam i september, id: rekdal-2008-overtar-aafk, contains: [Første kamp var 2–1-tapet borte mot HamKam 14. september] }
+  - { kind: match, claim: tap borte mot HamKam i september, match: 2008-09-14-hamarkameratene-aalesunds-fk, score: 1-2 }
+  - { kind: tableAfterRound, claim: Da lå laget sist med 15 poeng etter 20 runder, round: 20, position: 14, points: 15 }
+  - { kind: table, claim: Da lå laget sist, season: 2008, team: hamarkameratene, position: 14 }
+  - { kind: table, claim: Det endte på 13. plass i serien, season: 2008, team: aalesunds-fk, position: 13, outcome: playoff }
+  - { kind: match, claim: Den første av de to kampene vant AaFK 4–1 borte, match: 2008-11-08-sogndal-aalesunds-fk, score: 4-1 }
+  - { kind: daysSince, claim: Fire dager senere kom 8 646 til Color Line, match: 2008-11-08-sogndal-aalesunds-fk, days: 4 }
+  - { kind: facts, claim: Fire dager senere kom 8 646 til Color Line, attendance: 8646, venue: Color Line Stadion }
+  - { kind: moment, claim: "Tor Hogne Aarøy scoret i det 14., det 31. og det 43. minutt", minute: 14, event: goal, personId: tor-hogne-aaroy, score: 1-0 }
+  - { kind: moment, claim: "Tor Hogne Aarøy scoret i det 14., det 31. og det 43. minutt", minute: 31, event: goal, personId: tor-hogne-aaroy, score: 2-0 }
+  - { kind: moment, claim: "Tor Hogne Aarøy scoret i det 14., det 31. og det 43. minutt", minute: 43, event: goal, personId: tor-hogne-aaroy, score: 3-0 }
+  - { kind: facts, claim: det sto 3–0 til pause, halfTime: 3-0 }
+  - { kind: moment, claim: Håvard Flo satte inn Sogndals mål i det 67., minute: 67, event: goal, team: opponent, player: Håvard Flo, score: 3-1 }
+  - { kind: matches, claim: AaFK vant 7–2 sammenlagt, matchIds: [2008-11-08-sogndal-aalesunds-fk, 2008-11-12-aalesunds-fk-sogndal], goals: 7-2 }
+  - { kind: tierSeasons, claim: beholdt plassen, tier: 1, from: 2008, to: 2009, seasons: [2008, 2009] }
+  - { kind: winsAtStage, claim: Ett år senere ble laget cupmester, stage: final, count: 1, match: 2009-11-08-aalesunds-fk-molde-fk }
+  - { kind: daysSince, claim: Ett år senere ble laget cupmester, match: 2009-11-08-aalesunds-fk-molde-fk, days: -361 }

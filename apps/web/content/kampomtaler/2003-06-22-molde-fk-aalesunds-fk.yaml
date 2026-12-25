@@ -1,0 +1,38 @@
+match: 2003-06-22-molde-fk-aalesunds-fk
+title: Den første seieren i Eliteserien
+paragraphs:
+  - >-
+    AaFK var nykommer i [Eliteserien i 2003](/sesong/2003), og hadde fem poeng og ingen seire etter ti
+    kamper. I den 11. runden ventet Molde borte. 11 167 så kampen på Molde stadion. Boka Tango siden
+    1914 forteller at over 5 000 av dem var i oransje.
+  - >-
+    [Morten Moldskred](/personer/morten-moldskred) scoret i det 14. minutt, og
+    [Tor Hogne Aarøy](/personer/tor-hogne-aaroy) gjorde 2–0 minuttet etter. David Ljung reduserte i
+    det 27., og slik sto det til Daniel Berg Hestad utlignet på overtid.
+  - >-
+    Men AaFK rakk ett angrep til. [Øyvind Gjerde](/personer/oyvind-gjerde), som hadde kommet inn for
+    Aarøy, satte inn 3–2. Seieren løftet laget fra 13. til 12. plass. Da sesongen var over, lå AaFK
+    på 13. plass igjen og rykket ned.
+sources:
+  - { name: RSSSF, url: "http://www.rsssf.no/2003/11s" }
+  - { name: Fotball.no, url: "https://www.fotball.no/fotballdata/kamp/?fiksId=3481067" }
+  - { name: Sunnmørsposten 23. juni 2003, url: "https://www.nb.no/items/df5118dfba79b332cb0e9875fa027ee6?page=16" }
+  - { name: Tango siden 1914, sourceId: tango-siden-1914-2013-806b, pages: "322" }
+  - { name: "Aalesund: fra blåbær til betong", sourceId: aalesund-fra-blabaer-til-beton-2013-91b5, pages: "39" }
+checks:
+  - { kind: firstWinInCompetition, claim: Den første seieren i Eliteserien, competition: eliteserien, winless: 10 }
+  - { kind: firstWinInCompetition, claim: "AaFK var nykommer i Eliteserien i 2003, og hadde fem poeng og ingen seire etter ti kamper", competition: eliteserien, winless: 10 }
+  - { kind: tableAfterRound, claim: hadde fem poeng og ingen seire etter ti kamper, round: 10, position: 13, points: 5 }
+  - { kind: facts, claim: I den 11. runden ventet Molde borte, round: 11 }
+  - { kind: facts, claim: 11 167 så kampen på Molde stadion, attendance: 11167, venue: Molde stadion }
+  - { kind: observation, claim: Boka Tango siden 1914 forteller at over 5 000 av dem var i oransje, id: tango-1999-2013-bortesupporterne, contains: [Molde borte i 2003 hadde over 5 000 i oransje] }
+  - { kind: moment, claim: Morten Moldskred scoret i det 14. minutt, minute: 14, event: goal, personId: morten-moldskred, score: 1-0 }
+  - { kind: moment, claim: Tor Hogne Aarøy gjorde 2–0 minuttet etter, minute: 15, event: goal, personId: tor-hogne-aaroy, score: 2-0 }
+  - { kind: moment, claim: David Ljung reduserte i det 27., minute: 27, event: goal, team: opponent, player: David Ljung, score: 2-1 }
+  - { kind: moment, claim: Daniel Berg Hestad utlignet på overtid, minute: 90, event: goal, team: opponent, player: Daniel Berg Hestad, score: 2-2 }
+  - { kind: observation, claim: Daniel Berg Hestad utlignet på overtid, id: blabaer-2003-gjerde-vinnermalet-i-molde, contains: [Molde utlignet til 2–2 på overtid, Enda dypere inn i overtiden satte Øyvind Gjerde inn vinnermålet] }
+  - { kind: moment, claim: "Øyvind Gjerde, som hadde kommet inn for Aarøy", minute: 90, event: substitution, personId: oyvind-gjerde, off: tor-hogne-aaroy }
+  - { kind: moment, claim: satte inn 3–2, minute: 90, event: goal, personId: oyvind-gjerde, score: 3-2 }
+  - { kind: tableAfterRound, claim: Seieren løftet laget fra 13. til 12. plass, round: 10, position: 13, points: 5 }
+  - { kind: tableAfterRound, claim: Seieren løftet laget fra 13. til 12. plass, round: 11, position: 12, points: 8 }
+  - { kind: table, claim: "Da sesongen var over, lå AaFK på 13. plass igjen og rykket ned", season: 2003, team: aalesunds-fk, position: 13, outcome: relegated }

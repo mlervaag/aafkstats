@@ -1,0 +1,32 @@
+match: 2011-07-21-aalesunds-fk-ferencvaros
+title: Sander Post avgjorde i det 119. minutt
+paragraphs:
+  - >-
+    AaFK hadde tapt [1–2 borte](/kamp/2011-07-14-ferencvaros-aalesunds-fk) mot Ferencváros uka før.
+    Da ungarerne tok ledelsen ved Lorant Olah i det 42. minutt på Color Line, trengte AaFK to mål
+    bare for å komme til ekstraomganger. 5 122 så kampen.
+  - >-
+    [Michael Barrantes](/personer/michael-barrantes) utlignet på straffe i det 72. minutt, og i det
+    87. gjorde [Lars Fuhre](/personer/lars-fuhre) 2–1. Dermed sto det likt sammenlagt.
+  - >-
+    Ett minutt før ekstraomgangene var over, scoret [Sander Post](/personer/sander-post). Både han
+    og Fuhre hadde begynt på benken. AaFK vant 4–3 sammenlagt, og en uke senere kom
+    [Elfsborg](/kamp/2011-07-28-aalesunds-fk-elfsborg) til Color Line.
+gap: Arkivet mangler byttene og oppstillingen til Ferencváros.
+sources:
+  - { name: FotMob, url: "https://www.fotmob.com/matches/ferencvaros-vs-aalesund/2aapwv#1030101" }
+  - { name: Sunnmørsposten 22. juli 2011, url: "https://www.nb.no/items/f8584bca78a0f1253f81bbdde731db1f?page=29" }
+checks:
+  - { kind: moment, claim: Sander Post avgjorde i det 119. minutt, minute: 119, event: goal, personId: sander-post, score: 3-1 }
+  - { kind: match, claim: tapt 1–2 borte, match: 2011-07-14-ferencvaros-aalesunds-fk, score: 1-2 }
+  - { kind: daysSince, claim: uka før, match: 2011-07-14-ferencvaros-aalesunds-fk, days: 7 }
+  - { kind: moment, claim: Da ungarerne tok ledelsen ved Lorant Olah i det 42. minutt på Color Line, minute: 42, event: goal, team: opponent, player: Lorant Olah, score: 0-1 }
+  - { kind: facts, claim: trengte AaFK to mål bare for å komme til ekstraomganger, halfTime: 0-1, fullTime: 2-1 }
+  - { kind: facts, claim: 5 122 så kampen, attendance: 5122, venue: Color Line Stadion }
+  - { kind: moment, claim: Michael Barrantes utlignet på straffe i det 72. minutt, minute: 72, event: penalty_goal, personId: michael-barrantes, score: 1-1 }
+  - { kind: moment, claim: i det 87. gjorde Lars Fuhre 2–1, minute: 87, event: goal, personId: lars-fuhre, score: 2-1 }
+  - { kind: moment, claim: "Ett minutt før ekstraomgangene var over, scoret Sander Post", minute: 119, event: goal, personId: sander-post }
+  - { kind: appearance, claim: Både han og Fuhre hadde begynt på benken, personId: sander-post, match: 2011-07-21-aalesunds-fk-ferencvaros, role: bench }
+  - { kind: appearance, claim: Både han og Fuhre hadde begynt på benken, personId: lars-fuhre, match: 2011-07-21-aalesunds-fk-ferencvaros, role: bench }
+  - { kind: matches, claim: AaFK vant 4–3 sammenlagt, matchIds: [2011-07-14-ferencvaros-aalesunds-fk, 2011-07-21-aalesunds-fk-ferencvaros], goals: 4-3 }
+  - { kind: daysSince, claim: en uke senere kom Elfsborg til Color Line, match: 2011-07-28-aalesunds-fk-elfsborg, days: -7 }

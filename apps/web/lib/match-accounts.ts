@@ -32,8 +32,10 @@ const ownCheckSchema = z.discriminatedUnion("kind", [
    * AaFKs spiller står med ID, motstanderens med navn.
    */
   z.object({
-    kind: z.literal("moment"), claim: z.string(), match: z.string().optional(), minute: z.number().int(),
-    event: z.enum(["goal", "penalty_goal", "own_goal", "yellow_card", "red_card", "substitution"]),
+    kind: z.literal("moment"), claim: z.string(), match: z.string().optional(),
+    /** `null` når kilden ikke oppgir minuttet. */
+    minute: z.number().int().nullable(),
+    event: z.enum(["goal", "penalty_goal", "own_goal", "missed_penalty", "yellow_card", "red_card", "substitution"]),
     /** Laget hendelsen står på. Et selvmål står på laget som fikk målet. */
     team: z.enum(["aafk", "opponent"]).default("aafk"),
     personId: z.string().optional(), player: z.string().optional(),
@@ -75,17 +77,31 @@ const ownCheckSchema = z.discriminatedUnion("kind", [
   }).strict(),
   /** AaFKs seiersmargin er større enn i alle tidligere kamper av samme slag. */
   z.object({ kind: z.literal("largestWinSoFar"), claim: z.string(), margin: z.number().int() }).strict(),
-  /** Kampen er AaFKs første på dette stadiet i denne typen turnering. */
-  z.object({ kind: z.literal("firstAtStage"), claim: z.string(), stage: z.string() }).strict(),
-  /** AaFKs seier nummer `count` på dette stadiet i denne typen turnering, også seire på straffer. */
-  z.object({ kind: z.literal("winsAtStage"), claim: z.string(), stage: z.string(), count: z.number().int() }).strict(),
+  /** Ingen AaFK-kamp av samme slag har større seiersmargin, heller ikke senere. */
+  z.object({ kind: z.literal("largestWinOfType"), claim: z.string(), margin: z.number().int() }).strict(),
+  /** Kampen, eller `match`, er AaFKs første på dette stadiet i denne typen turnering. */
+  z.object({ kind: z.literal("firstAtStage"), claim: z.string(), stage: z.string(), match: z.string().optional() }).strict(),
+  /** Alle AaFKs kamper på dette stadiet, fra den første til den siste i `matchIds`. */
+  z.object({ kind: z.literal("stageMatches"), claim: z.string(), stage: z.string(), matchIds: z.array(z.string()).min(1) }).strict(),
+  /** Neste AaFK-kamp på dette stadiet i samme type turnering, etter denne. */
+  z.object({ kind: z.literal("nextAtStage"), claim: z.string(), stage: z.string(), match: z.string() }).strict(),
+  /** AaFKs seier nummer `count` på dette stadiet, i denne kampen eller i `match`. Seire på straffer teller. */
+  z.object({ kind: z.literal("winsAtStage"), claim: z.string(), stage: z.string(), count: z.number().int(), match: z.string().optional() }).strict(),
   /** Kampen er AaFKs første i denne typen turnering, for eksempel i Europa. */
   z.object({ kind: z.literal("firstOfType"), claim: z.string(), type: z.string() }).strict(),
+  /** Alle sesongene AaFK har spilt i denne typen turnering, til og med kampens egen. */
+  z.object({ kind: z.literal("typeSeasons"), claim: z.string(), type: z.string(), seasons: z.array(z.number().int()).min(1) }).strict(),
+  /** AaFK vant kampen, og hadde aldri vunnet i denne turneringen før. `winless` er antall kamper uten seier. */
+  z.object({ kind: z.literal("firstWinInCompetition"), claim: z.string(), competition: z.string(), winless: z.number().int() }).strict(),
   /** Kampen er den første arkivet har på et stadion, og `match` er den siste på et annet. */
   z.object({ kind: z.literal("firstAtVenue"), claim: z.string(), venue: z.string() }).strict(),
   z.object({ kind: z.literal("lastAtVenue"), claim: z.string(), venue: z.string(), match: z.string() }).strict(),
   /** Ingen annen seriekamp på nivået har så mange AaFK-mål, verken før eller etter. */
   z.object({ kind: z.literal("mostGoalsAtTier"), claim: z.string(), tier: z.number().int(), goals: z.number().int() }).strict(),
+  /** Ingen tidligere kamp hadde så mange tilskuere, og `until` er den første med flere. `venue` gjelder ett stadion. */
+  z.object({ kind: z.literal("attendanceRecordUntil"), claim: z.string(), until: z.string(), venue: z.string().optional() }).strict(),
+  /** Ingen annen AaFK-kamp i arkivet har endt med dette resultatet. */
+  z.object({ kind: z.literal("onlyResult"), claim: z.string(), score: ownScore }).strict(),
   /** Dager fra en annen kamp til denne. Negativt når den andre kom etterpå. */
   z.object({ kind: z.literal("daysSince"), claim: z.string(), match: z.string(), days: z.number().int() }).strict(),
   /** Alle AaFK-spillerne som startet både her og i `match`, og ingen andre. */
@@ -332,21 +348,46 @@ export function runAccountChecks(db: DatabaseSync, account: MatchAccount, player
         if (row.best !== null && row.best >= check.margin) fail(`en tidligere seier med ${row.best}`);
         break;
       }
+      case "largestWinOfType": {
+        expect(check.margin, match.aafk_score - match.opponent_score, "margin");
+        const row = db.prepare("SELECT match_id FROM matches WHERE competition_type = ? AND aafk_score - opponent_score >= ? AND match_id <> ? LIMIT 1")
+          .get(match.competition_type, check.margin, match.match_id) as { match_id: string } | undefined;
+        if (row) fail(`en like stor seier i ${row.match_id}`);
+        break;
+      }
       case "firstAtStage": {
-        expect(check.stage, match.stage, "stadium");
+        const played = check.match === undefined ? match : findMatch(check.match);
+        if (!played) { fail(`at ${check.match} ikke finnes`); break; }
+        expect(check.stage, played.stage, "stadium");
         const row = db.prepare("SELECT match_id FROM matches WHERE competition_type = ? AND stage = ? AND date < ? LIMIT 1")
-          .get(match.competition_type, check.stage, match.date) as { match_id: string } | undefined;
+          .get(played.competition_type, check.stage, played.date) as { match_id: string } | undefined;
         if (row) fail(`${row.match_id} før den`);
         break;
       }
+      case "stageMatches": {
+        const last = findMatch(check.matchIds.at(-1)!);
+        const rows = db.prepare("SELECT match_id FROM matches WHERE competition_type = ? AND stage = ? AND date <= ? ORDER BY date")
+          .all(match.competition_type, check.stage, last?.date ?? "") as { match_id: string }[];
+        const actual = rows.map((row) => row.match_id).join(", ");
+        if (actual !== check.matchIds.join(", ")) fail(actual || "ingen");
+        break;
+      }
+      case "nextAtStage": {
+        const row = db.prepare("SELECT match_id FROM matches WHERE competition_type = ? AND stage = ? AND date > ? ORDER BY date LIMIT 1")
+          .get(match.competition_type, check.stage, match.date) as { match_id: string } | undefined;
+        expect(check.match, row?.match_id ?? null, "neste kamp");
+        break;
+      }
       case "winsAtStage": {
-        expect(check.stage, match.stage, "stadium");
+        const played = check.match === undefined ? match : findMatch(check.match);
+        if (!played) { fail(`at ${check.match} ikke finnes`); break; }
+        expect(check.stage, played.stage, "stadium");
         const row = db.prepare(
           `SELECT count(*) AS n FROM matches WHERE competition_type = ? AND stage = ? AND date <= ?
             AND (aafk_score > opponent_score OR won_on_penalties = 1)`,
-        ).get(match.competition_type, check.stage, match.date) as { n: number };
+        ).get(played.competition_type, check.stage, played.date) as { n: number };
         expect(check.count, row.n, "seire");
-        if (match.aafk_score <= match.opponent_score && !match.won_on_penalties) fail("at kampen ikke ble vunnet");
+        if (played.aafk_score <= played.opponent_score && !played.won_on_penalties) fail("at kampen ikke ble vunnet");
         break;
       }
       case "firstOfType": {
@@ -354,6 +395,23 @@ export function runAccountChecks(db: DatabaseSync, account: MatchAccount, player
         const row = db.prepare("SELECT match_id FROM matches WHERE competition_type = ? AND date < ? LIMIT 1")
           .get(check.type, match.date) as { match_id: string } | undefined;
         if (row) fail(`${row.match_id} før den`);
+        break;
+      }
+      case "typeSeasons": {
+        const rows = db.prepare("SELECT DISTINCT season FROM matches WHERE competition_type = ? AND season <= ? ORDER BY season")
+          .all(check.type, match.season) as { season: number }[];
+        const actual = rows.map((row) => row.season).join(", ");
+        if (match.competition_type !== check.type || actual !== check.seasons.join(", ")) fail(actual || "ingen");
+        break;
+      }
+      case "firstWinInCompetition": {
+        expect(check.competition, match.competition_id, "turnering");
+        const row = db.prepare(
+          "SELECT COUNT(*) AS n, COALESCE(SUM(aafk_score > opponent_score), 0) AS wins FROM matches WHERE competition_id = ? AND date < ? AND aafk_score IS NOT NULL",
+        ).get(check.competition, match.date) as { n: number; wins: number };
+        if (row.wins > 0) fail(`${row.wins} seire før den`);
+        expect(check.winless, row.n, "kamper uten seier");
+        if (match.aafk_score <= match.opponent_score) fail("at kampen ikke ble vunnet");
         break;
       }
       case "firstAtVenue": {
@@ -376,6 +434,23 @@ export function runAccountChecks(db: DatabaseSync, account: MatchAccount, player
           "SELECT match_id FROM matches WHERE competition_type = 'league' AND competition_tier = ? AND aafk_score >= ? AND match_id <> ? LIMIT 1",
         ).get(check.tier, check.goals, match.match_id) as { match_id: string } | undefined;
         if (row) fail(`minst like mange mål i ${row.match_id}`);
+        break;
+      }
+      case "attendanceRecordUntil": {
+        if (check.venue !== undefined) expect(check.venue, match.venue, "stadion");
+        const row = db.prepare(
+          `SELECT match_id, attendance FROM matches WHERE match_id <> ? AND (venue = ? OR ? IS NULL)
+            AND ((date < ? AND attendance >= ?) OR (date > ? AND attendance > ?)) ORDER BY date LIMIT 1`,
+        ).get(match.match_id, check.venue ?? null, check.venue ?? null, match.date, match.attendance, match.date, match.attendance) as
+          { match_id: string; attendance: number } | undefined;
+        if (match.attendance === null || row?.match_id !== check.until) fail(row ? `${row.attendance} i ${row.match_id}` : "ingen kamp med flere");
+        break;
+      }
+      case "onlyResult": {
+        expect(check.score, `${match.aafk_score}-${match.opponent_score}`, "sluttresultat");
+        const row = db.prepare("SELECT match_id FROM matches WHERE aafk_score = ? AND opponent_score = ? AND match_id <> ? LIMIT 1")
+          .get(match.aafk_score, match.opponent_score, match.match_id) as { match_id: string } | undefined;
+        if (row) fail(`det samme i ${row.match_id}`);
         break;
       }
       case "daysSince": {

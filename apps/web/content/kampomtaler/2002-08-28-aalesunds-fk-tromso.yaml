@@ -1,0 +1,44 @@
+match: 2002-08-28-aalesunds-fk-tromso
+title: Innbytter Hoseth avgjorde kvartfinalen
+paragraphs:
+  - >-
+    AaFK hadde spilt fire kvartfinaler i cupen før denne, og tapt alle. Denne gangen hadde laget slått
+    ut [Sogndal 5–0](/kamp/2002-06-26-aalesunds-fk-sogndal) og
+    [Brann på straffer](/kamp/2002-08-08-sk-brann-aalesunds-fk), der
+    [Frank Mathiesen](/personer/frank-mathiesen) reddet til slutt. 6 000 kom til Kråmyra, og det var
+    publikumsrekord.
+  - >-
+    Ordinær tid endte 0–0. [Eirik Hoseth](/personer/eirik-hoseth) hadde kommet innpå i det 66.
+    minutt, og i ekstraomgangene scoret han begge målene, i det 97. og det 108.
+  - >-
+    AaFK var i semifinalen for første gang. Den tapte laget
+    [0–2 for Vålerenga](/kamp/2002-09-21-valerenga-aalesunds-fk) på Ullevaal. Publikumsrekorden sto
+    i to måneder, til 8 700 så [opprykkskampen mot
+    Sandefjord](/kamp/2002-10-27-aalesunds-fk-sandefjord).
+sources:
+  - { name: RSSSF, url: "http://www.rsssf.no/2002/qcup" }
+  - { name: Fotball.no, url: "https://www.fotball.no/fotballdata/kamp/?fiksId=3462643" }
+  - { name: Sunnmørsposten 29. august 2002, url: "https://www.nb.no/items/f3a89af5a99938cfe326e6adb16853f5?page=19" }
+  - { name: Opp fra myra, sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192, pages: 51–56 }
+checks:
+  - kind: stageMatches
+    claim: AaFK hadde spilt fire kvartfinaler i cupen før denne
+    stage: quarter_final
+    matchIds: [1924-09-07-gjovik-lyn-aalesunds-fk, 1940-09-22-skeid-aalesunds-fk, 1985-08-21-faaberg-aalesunds-fk, 1987-08-19-bryne-aalesunds-fk, 2002-08-28-aalesunds-fk-tromso]
+  - kind: matches
+    claim: AaFK hadde spilt fire kvartfinaler i cupen før denne, og tapt alle
+    matchIds: [1924-09-07-gjovik-lyn-aalesunds-fk, 1940-09-22-skeid-aalesunds-fk, 1985-08-21-faaberg-aalesunds-fk, 1987-08-19-bryne-aalesunds-fk]
+    record: 0-0-4
+  - { kind: match, claim: Sogndal 5–0, match: 2002-06-26-aalesunds-fk-sogndal, score: 5-0 }
+  - { kind: observation, claim: "Brann på straffer, der Frank Mathiesen reddet til slutt", id: oppframyra-2002-cupeventyret, contains: [kampen gikk til straffer, Frank Mathiesen reddet fra Branns kaptein] }
+  - { kind: facts, claim: 6 000 kom til Kråmyra, attendance: 6000, venue: Kråmyra stadion, stage: quarter_final }
+  - { kind: observation, claim: det var publikumsrekord, id: oppframyra-2002-cupeventyret, contains: [satte 6 000 tilskuere publikumsrekord på Kråmyra] }
+  - { kind: facts, claim: Ordinær tid endte 0–0, fullTime: 0-0, final: 2-0 }
+  - { kind: moment, claim: Eirik Hoseth hadde kommet innpå i det 66. minutt, minute: 66, event: substitution, personId: eirik-hoseth }
+  - { kind: moment, claim: "i ekstraomgangene scoret han begge målene, i det 97. og det 108.", minute: 97, event: goal, personId: eirik-hoseth, score: 1-0 }
+  - { kind: moment, claim: "i ekstraomgangene scoret han begge målene, i det 97. og det 108.", minute: 108, event: goal, personId: eirik-hoseth, score: 2-0 }
+  - { kind: firstAtStage, claim: AaFK var i semifinalen for første gang, stage: semi_final, match: 2002-09-21-valerenga-aalesunds-fk }
+  - { kind: match, claim: 0–2 for Vålerenga på Ullevaal, match: 2002-09-21-valerenga-aalesunds-fk, score: 0-2 }
+  - { kind: attendanceRecordUntil, claim: "Publikumsrekorden sto i to måneder, til 8 700 så opprykkskampen mot Sandefjord", until: 2002-10-27-aalesunds-fk-sandefjord, venue: Kråmyra stadion }
+  - { kind: daysSince, claim: Publikumsrekorden sto i to måneder, match: 2002-10-27-aalesunds-fk-sandefjord, days: -60 }
+  - { kind: match, claim: 8 700 så opprykkskampen mot Sandefjord, match: 2002-10-27-aalesunds-fk-sandefjord, attendance: 8700 }
