@@ -1,0 +1,42 @@
+match: 2000-10-07-skjetten-aalesunds-fk
+title: Uavgjort mot Skjetten ga opprykk
+paragraphs:
+  - >-
+    AaFK rykket ned fra [1. divisjon i 1998](/sesong/1998). Året etter tapte laget kvalifiseringen
+    mot [Tromsdalen](/kamp/1999-10-10-tromsdalen-aalesunds-fk) 4–5 sammenlagt.
+    [I 2000](/sesong/2000) vant AaFK avdelingen sin i 2. divisjon igjen, to poeng foran Skarbøvik,
+    og måtte gjennom to nye kvalifiseringskamper.
+  - >-
+    Den første ble vunnet [1–0 på Kråmyra](/kamp/2000-10-01-aalesunds-fk-skjetten), der
+    [Nils Ottar Sandø](/personer/nils-ottar-sando) scoret. Seks dager senere fylte supportere to
+    busser til returkampen, en av de aller første organiserte turene de hadde. 800 så kampen.
+  - >-
+    Det var målløst til pause. [Trond Fredriksen](/personer/trond-fredriksen) satte inn et frispark i
+    det 50. minutt, og Harald Martin Solberg utlignet i det 59. AaFK vant 2–1 sammenlagt og rykket
+    opp. To år senere rykket laget opp igjen, til [Eliteserien](/sesong/2003).
+gap: Arkivet vet ikke hvilken bane kampen ble spilt på.
+sources:
+  - { name: RSSSF, url: "http://www.rsssf.no/2000/Second1.html" }
+  - { name: Sunnmørsposten 9. oktober 2000, url: "https://www.nb.no/items/083a2731eaeac2593e6b44a5da3b89f2?page=20" }
+  - { name: Opp fra myra, sourceId: opp-fra-myra-fotballtriumfen-i-2002-6192, pages: 42–43 }
+  - { name: Tango siden 1914, sourceId: tango-siden-1914-2013-806b, pages: "321" }
+checks:
+  - { kind: facts, claim: Uavgjort mot Skjetten ga opprykk, final: 1-1 }
+  - { kind: table, claim: AaFK rykket ned fra 1. divisjon i 1998, season: 1998, team: aalesunds-fk, outcome: relegated }
+  - { kind: matches, claim: Året etter tapte laget kvalifiseringen mot Tromsdalen 4–5 sammenlagt, matchIds: [1999-10-03-aalesunds-fk-tromsdalen, 1999-10-10-tromsdalen-aalesunds-fk], goals: 4-5 }
+  - { kind: table, claim: "I 2000 vant AaFK avdelingen sin i 2. divisjon igjen, to poeng foran Skarbøvik", season: 2000, team: aalesunds-fk, position: 1, points: 56 }
+  - { kind: table, claim: "I 2000 vant AaFK avdelingen sin i 2. divisjon igjen, to poeng foran Skarbøvik", season: 2000, team: skarbovik, position: 2, points: 54 }
+  - { kind: table, claim: vant AaFK avdelingen sin i 2. divisjon igjen, season: 1999, team: aalesunds-fk, position: 1 }
+  - { kind: matches, claim: måtte gjennom to nye kvalifiseringskamper, matchIds: [2000-10-01-aalesunds-fk-skjetten, 2000-10-07-skjetten-aalesunds-fk], record: 1-1-0 }
+  - { kind: match, claim: Den første ble vunnet 1–0 på Kråmyra, match: 2000-10-01-aalesunds-fk-skjetten, score: 1-0 }
+  - { kind: observation, claim: "Den første ble vunnet 1–0 på Kråmyra, der Nils Ottar Sandø scoret", id: oppframyra-2000-seriemester-og-skjetten, contains: [slått 1–0 på Kråmyra etter mål av Nils Ottar Sandø] }
+  - { kind: daysSince, claim: Seks dager senere, match: 2000-10-01-aalesunds-fk-skjetten, days: 6 }
+  - { kind: observation, claim: "fylte supportere to busser til returkampen, en av de aller første organiserte turene de hadde", id: tango-2000-forste-supportertur, contains: [to busser til returkampen, en av de aller første organiserte supporterturene] }
+  - { kind: facts, claim: 800 så kampen, attendance: 800 }
+  - { kind: facts, claim: Det var målløst til pause, halfTime: 0-0 }
+  - { kind: moment, claim: Trond Fredriksen satte inn et frispark i det 50. minutt, minute: 50, event: goal, personId: trond-fredriksen, score: 1-0 }
+  - { kind: observation, claim: Trond Fredriksen satte inn et frispark, id: oppframyra-2000-seriemester-og-skjetten, contains: [satte Trond Fredriksen inn et frispark til 1–1] }
+  - { kind: moment, claim: Harald Martin Solberg utlignet i det 59., minute: 59, event: goal, team: opponent, player: Harald Martin Solberg, score: 1-1 }
+  - { kind: matches, claim: AaFK vant 2–1 sammenlagt og rykket opp, matchIds: [2000-10-01-aalesunds-fk-skjetten, 2000-10-07-skjetten-aalesunds-fk], goals: 2-1 }
+  - { kind: table, claim: "To år senere rykket laget opp igjen, til Eliteserien", season: 2002, team: aalesunds-fk, outcome: promoted }
+  - { kind: tierSeasons, claim: "To år senere rykket laget opp igjen, til Eliteserien", tier: 1, from: 2000, to: 2003, seasons: [2003] }

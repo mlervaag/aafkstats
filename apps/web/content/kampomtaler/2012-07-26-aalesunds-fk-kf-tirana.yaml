@@ -1,0 +1,32 @@
+match: 2012-07-26-aalesunds-fk-kf-tirana
+title: Den største seieren i Europa
+paragraphs:
+  - >-
+    For tredje sommer på rad spilte AaFK kvalifisering til Europa League. Den første kampen mot KF
+    Tirana hadde endt [1–1 i Albania](/kamp/2012-07-19-kf-tirana-aalesunds-fk) uka før.
+  - >-
+    [Michael Barrantes](/personer/michael-barrantes) scoret i det 45. minutt, og tre minutter ut i
+    andre omgang gjorde [Jonatan Tollås Nation](/personer/jonatan-tollas-nation) 2–0.
+    [Leke James](/personer/leke-james), som kom innpå i pausen, scoret i det 64. og det 77., og
+    [Tremaine Stewart](/personer/tremaine-stewart) satte inn 5–0 i det 83.
+  - >-
+    Arkivet har ingen større AaFK-seier i Europa, verken før eller senere. I neste runde tapte laget
+    både [1–2 borte](/kamp/2012-08-02-apoel-nicosia-aalesunds-fk) og
+    [0–1 hjemme](/kamp/2012-08-09-aalesunds-fk-apoel-nicosia) mot APOEL Nicosia.
+gap: Arkivet mangler tilskuertallet.
+sources:
+  - { name: FotMob, url: "https://www.fotmob.com/matches/aalesund-vs-kf-tirana/2t5nth#1240706" }
+checks:
+  - { kind: largestWinOfType, claim: Den største seieren i Europa, margin: 5 }
+  - { kind: typeSeasons, claim: For tredje sommer på rad spilte AaFK kvalifisering til Europa League, type: european, seasons: [2010, 2011, 2012] }
+  - { kind: match, claim: Den første kampen mot KF Tirana hadde endt 1–1 i Albania, match: 2012-07-19-kf-tirana-aalesunds-fk, score: 1-1 }
+  - { kind: daysSince, claim: uka før, match: 2012-07-19-kf-tirana-aalesunds-fk, days: 7 }
+  - { kind: moment, claim: Michael Barrantes scoret i det 45. minutt, minute: 45, event: goal, personId: michael-barrantes, score: 1-0 }
+  - { kind: moment, claim: tre minutter ut i andre omgang gjorde Jonatan Tollås Nation 2–0, minute: 48, event: goal, personId: jonatan-tollas-nation, score: 2-0 }
+  - { kind: moment, claim: "Leke James, som kom innpå i pausen", minute: 46, event: substitution, personId: leke-james }
+  - { kind: moment, claim: scoret i det 64. og det 77., minute: 64, event: goal, personId: leke-james, score: 3-0 }
+  - { kind: moment, claim: scoret i det 64. og det 77., minute: 77, event: goal, personId: leke-james, score: 4-0 }
+  - { kind: moment, claim: Tremaine Stewart satte inn 5–0 i det 83., minute: 83, event: goal, personId: tremaine-stewart, score: 5-0 }
+  - { kind: largestWinOfType, claim: "Arkivet har ingen større AaFK-seier i Europa, verken før eller senere", margin: 5 }
+  - { kind: match, claim: 1–2 borte, match: 2012-08-02-apoel-nicosia-aalesunds-fk, score: 1-2 }
+  - { kind: match, claim: 0–1 hjemme, match: 2012-08-09-aalesunds-fk-apoel-nicosia, score: 0-1 }

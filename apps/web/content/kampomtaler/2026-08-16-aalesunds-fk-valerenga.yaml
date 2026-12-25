@@ -1,0 +1,40 @@
+match: 2026-08-16-aalesunds-fk-valerenga
+title: Ti mål på Color Line
+paragraphs:
+  - >-
+    En måned etter [1–6 borte](/kamp/2026-07-16-valerenga-aalesunds-fk) mot Vålerenga møttes lagene
+    igjen. [Mathias Christensen](/personer/mathias-christensen) ga AaFK ledelsen på straffe i det 3.
+    minutt. Ti minutter senere bommet Lucas Ravn-Haren på straffe for Vålerenga, men Mathias
+    Grundetjern utlignet like etter.
+  - >-
+    [Marcus Haagensen Reed](/personer/marcus-haagensen-reed) scoret 2–1 i det 16. minutt og la opp da
+    [Elias Hagen](/personer/elias-hagen) gjorde 3–1 i det 29. Ravn-Haren reduserte, og
+    [Jakob Ørsahl](/personer/jakob-orsahl) økte igjen. Det sto 4–2 til pause.
+  - >-
+    Da Christensen scoret sitt andre i det 56., ledet AaFK 5–2. Så kom Petter Strand, Grundetjern og
+    Carl Lange med hvert sitt mål for Vålerenga, det siste i det 85. minutt. 5 197 så det ende 5–5.
+  - >-
+    Ingen annen AaFK-kamp i arkivet har endt slik. Laget lå på 15. plass etter runden, og rykket ned
+    fra samme plass da [sesongen](/sesong/2026) var over.
+sources:
+  - { name: FotMob, url: "https://www.fotmob.com/matches/valerenga-vs-aalesund/286lhq#5104980" }
+checks:
+  - { kind: facts, claim: Ti mål på Color Line, final: 5-5, venue: Color Line Stadion }
+  - { kind: match, claim: En måned etter 1–6 borte mot Vålerenga, match: 2026-07-16-valerenga-aalesunds-fk, score: 1-6 }
+  - { kind: daysSince, claim: En måned etter, match: 2026-07-16-valerenga-aalesunds-fk, days: 31 }
+  - { kind: moment, claim: Mathias Christensen ga AaFK ledelsen på straffe i det 3. minutt, minute: 3, event: penalty_goal, personId: mathias-christensen, score: 1-0 }
+  - { kind: moment, claim: Ti minutter senere bommet Lucas Ravn-Haren på straffe for Vålerenga, minute: 13, event: missed_penalty, team: opponent, player: Lucas Ravn-Haren }
+  - { kind: moment, claim: Mathias Grundetjern utlignet like etter, minute: 14, event: goal, team: opponent, player: Mathias Grundetjern, score: 1-1 }
+  - { kind: moment, claim: Marcus Haagensen Reed scoret 2–1 i det 16. minutt, minute: 16, event: goal, personId: marcus-haagensen-reed, score: 2-1 }
+  - { kind: moment, claim: la opp da Elias Hagen gjorde 3–1 i det 29., minute: 29, event: goal, personId: elias-hagen, assist: marcus-haagensen-reed, score: 3-1 }
+  - { kind: moment, claim: Ravn-Haren reduserte, minute: 33, event: goal, team: opponent, player: Lucas Ravn-Haren, score: 3-2 }
+  - { kind: moment, claim: Jakob Ørsahl økte igjen, minute: 35, event: goal, personId: jakob-orsahl, score: 4-2 }
+  - { kind: facts, claim: Det sto 4–2 til pause, halfTime: 4-2 }
+  - { kind: moment, claim: "Da Christensen scoret sitt andre i det 56., ledet AaFK 5–2", minute: 56, event: goal, personId: mathias-christensen, score: 5-2 }
+  - { kind: moment, claim: "Så kom Petter Strand, Grundetjern og Carl Lange med hvert sitt mål for Vålerenga", minute: 63, event: goal, team: opponent, player: Petter Strand, score: 5-3 }
+  - { kind: moment, claim: "Så kom Petter Strand, Grundetjern og Carl Lange med hvert sitt mål for Vålerenga", minute: 71, event: goal, team: opponent, player: Mathias Grundetjern, score: 5-4 }
+  - { kind: moment, claim: det siste i det 85. minutt, minute: 85, event: goal, team: opponent, player: Carl Lange, score: 5-5 }
+  - { kind: facts, claim: 5 197 så det ende 5–5, attendance: 5197, final: 5-5 }
+  - { kind: onlyResult, claim: Ingen annen AaFK-kamp i arkivet har endt slik, score: 5-5 }
+  - { kind: tableAfterRound, claim: Laget lå på 15. plass etter runden, round: 18, position: 15, points: 15 }
+  - { kind: table, claim: rykket ned fra samme plass da sesongen var over, season: 2026, team: aalesunds-fk, position: 15, outcome: relegated }

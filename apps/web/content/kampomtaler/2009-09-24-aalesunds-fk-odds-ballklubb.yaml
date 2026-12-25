@@ -1,0 +1,34 @@
+match: 2009-09-24-aalesunds-fk-odds-ballklubb
+title: Aarøy sendte AaFK til cupfinalen
+paragraphs:
+  - >-
+    AaFK hadde spilt én semifinale i cupen før, og tapte den
+    [0–2 for Vålerenga](/kamp/2002-09-21-valerenga-aalesunds-fk) i 2002. Denne gangen var
+    motstanderen Odd, som hadde vunnet
+    [seriekampen på Color Line](/kamp/2009-08-16-aalesunds-fk-odds-ballklubb) 2–1 måneden før.
+    10 236 kom til semifinalen på samme bane.
+  - >-
+    Det var målløst til pause. I det 60. minutt scoret
+    [Tor Hogne Aarøy](/personer/tor-hogne-aaroy), og flere mål ble det ikke.
+  - >-
+    Dermed var AaFK i cupfinalen for første gang, [mot Molde](/kamp/2009-11-08-aalesunds-fk-molde-fk).
+    Boka Cupminner forteller at Aarøy måtte begynne på benken der, etter sykdom og en leggskade. Han
+    kom innpå i ekstraomgangene og utlignet til 2–2.
+gap: Arkivet mangler byttene og kortene i semifinalen.
+sources:
+  - { name: RSSSF, url: "http://www.rsssf.no/2009/scup" }
+  - { name: Sunnmørsposten 25. september 2009, url: "https://www.nb.no/items/e781d201dcff6981f347fb9ac6827fb4?page=34" }
+  - { name: Cupminner, sourceId: cupminner-2009-30c4, pages: 8–16 }
+checks:
+  - { kind: stageMatches, claim: AaFK hadde spilt én semifinale i cupen før, stage: semi_final, matchIds: [2002-09-21-valerenga-aalesunds-fk, 2009-09-24-aalesunds-fk-odds-ballklubb] }
+  - { kind: match, claim: 0–2 for Vålerenga i 2002, match: 2002-09-21-valerenga-aalesunds-fk, score: 0-2 }
+  - { kind: match, claim: seriekampen på Color Line 2–1 måneden før, match: 2009-08-16-aalesunds-fk-odds-ballklubb, score: 1-2 }
+  - { kind: daysSince, claim: måneden før, match: 2009-08-16-aalesunds-fk-odds-ballklubb, days: 39 }
+  - { kind: facts, claim: 10 236 kom til semifinalen på samme bane, attendance: 10236, venue: Color Line Stadion, stage: semi_final }
+  - { kind: facts, claim: Det var målløst til pause, halfTime: 0-0 }
+  - { kind: moment, claim: I det 60. minutt scoret Tor Hogne Aarøy, minute: 60, event: goal, personId: tor-hogne-aaroy, score: 1-0 }
+  - { kind: facts, claim: flere mål ble det ikke, final: 1-0 }
+  - { kind: firstAtStage, claim: Dermed var AaFK i cupfinalen for første gang, stage: final, match: 2009-11-08-aalesunds-fk-molde-fk }
+  - { kind: observation, claim: "Aarøy måtte begynne på benken der, etter sykdom og en leggskade", id: cupminner-2009-finalen-lagvalg-og-straffer, contains: [satt på benken etter sykdom og en leggskade] }
+  - { kind: moment, claim: Han kom innpå i ekstraomgangene, match: 2009-11-08-aalesunds-fk-molde-fk, minute: 102, event: substitution, personId: tor-hogne-aaroy }
+  - { kind: moment, claim: utlignet til 2–2, match: 2009-11-08-aalesunds-fk-molde-fk, minute: 115, event: goal, personId: tor-hogne-aaroy, score: 2-2 }

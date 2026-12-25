@@ -1,0 +1,48 @@
+match: 2005-10-15-start-aalesunds-fk
+title: Ni mål i Kristiansand
+paragraphs:
+  - >-
+    Med tre runder igjen lå AaFK sist i [Eliteserien](/sesong/2005) med 23 poeng. Boka
+    Aalesund: fra blåbær til betong forteller at laget måtte vinne borte mot Start, og at Start på
+    sin side kunne sikre seg seriegullet. 8 792 så kampen.
+  - >-
+    Alex Valencia ga Start ledelsen i det 17. minutt.
+    [Erlend Holm](/personer/erlend-holm) utlignet i det 33., og
+    [Bechara Oliveira](/personer/bechara-oliveira) scoret på straffe rett før og rett etter pause.
+    Bård Borgersen reduserte, men i det 74. minutt gjorde
+    [Tor Hogne Aarøy](/personer/tor-hogne-aaroy) det 4–2.
+  - >-
+    Fredrik Strømstad og Valencia fikk Start tilbake til 4–4 to minutter før full tid. På overtid
+    løp høyrebacken [Gustave Bahoken](/personer/gustave-bahoken) hele banen med ballen og la ut til
+    [Trond Fredriksen](/personer/trond-fredriksen), som scoret.
+  - >-
+    AaFK klatret til 13. plass, men berget seg ikke. Laget ble nummer 13 og rykket ned. Start tok
+    sølv, ett poeng bak Vålerenga.
+sources:
+  - { name: RSSSF, url: "http://www.rsssf.no/2005/24s" }
+  - { name: Fotball.no, url: "https://www.fotball.no/fotballdata/kamp/?fiksId=3484891" }
+  - { name: Sunnmørsposten 17. oktober 2005, url: "https://www.nb.no/items/6fd1cc6ccf1a82bfff0cfb778c94d4c5?page=16" }
+  - { name: Dagsavisen 16. oktober 2005, url: "https://www.nb.no/items/81ff894b3f7e26d2c5fae6918c524632?page=32" }
+  - { name: "Aalesund: fra blåbær til betong", sourceId: aalesund-fra-blabaer-til-beton-2013-91b5, pages: 74–77 }
+checks:
+  - { kind: facts, claim: Ni mål i Kristiansand, final: 5-4, venue: Kristiansand stadion }
+  - { kind: tableAfterRound, claim: Med tre runder igjen lå AaFK sist i Eliteserien med 23 poeng, round: 23, position: 14, points: 23 }
+  - { kind: table, claim: Med tre runder igjen lå AaFK sist, season: 2005, team: bodo-glimt, position: 14 }
+  - { kind: facts, claim: Med tre runder igjen, round: 24 }
+  - { kind: observation, claim: "laget måtte vinne borte mot Start, og at Start på sin side kunne sikre seg seriegullet", id: blabaer-2005-start-5-4, contains: [AaFK måtte vinne borte mot Start 15. oktober 2005, Start kunne sikre seriegullet] }
+  - { kind: facts, claim: 8 792 så kampen, attendance: 8792 }
+  - { kind: moment, claim: Alex Valencia ga Start ledelsen i det 17. minutt, minute: 17, event: goal, team: opponent, player: Alex Valencia, score: 0-1 }
+  - { kind: moment, claim: Erlend Holm utlignet i det 33., minute: 33, event: goal, personId: erlend-holm, score: 1-1 }
+  - { kind: moment, claim: Bechara Oliveira scoret på straffe rett før og rett etter pause, minute: 45, event: penalty_goal, personId: bechara-oliveira, score: 2-1 }
+  - { kind: moment, claim: Bechara Oliveira scoret på straffe rett før og rett etter pause, minute: 47, event: penalty_goal, personId: bechara-oliveira, score: 3-1 }
+  - { kind: facts, claim: rett før og rett etter pause, halfTime: 2-1 }
+  - { kind: moment, claim: Bård Borgersen reduserte, minute: 59, event: goal, team: opponent, player: Bård Borgersen, score: 3-2 }
+  - { kind: moment, claim: i det 74. minutt gjorde Tor Hogne Aarøy det 4–2, minute: 74, event: goal, personId: tor-hogne-aaroy, score: 4-2 }
+  - { kind: moment, claim: Fredrik Strømstad og Valencia fikk Start tilbake til 4–4 to minutter før full tid, minute: 79, event: goal, team: opponent, player: Fredrik Strømstad, score: 4-3 }
+  - { kind: moment, claim: Fredrik Strømstad og Valencia fikk Start tilbake til 4–4 to minutter før full tid, minute: 88, event: goal, team: opponent, player: Alex Valencia, score: 4-4 }
+  - { kind: observation, claim: "På overtid løp høyrebacken Gustave Bahoken hele banen med ballen og la ut til Trond Fredriksen, som scoret", id: blabaer-2005-start-5-4, contains: [På overtid stormet høyreback Gustave Bahoken hele banen, la ut til Trond Fredriksen] }
+  - { kind: moment, claim: "Trond Fredriksen, som scoret", minute: 90, event: goal, personId: trond-fredriksen, score: 5-4 }
+  - { kind: tableAfterRound, claim: AaFK klatret til 13. plass, round: 24, position: 13, points: 26 }
+  - { kind: table, claim: Laget ble nummer 13 og rykket ned, season: 2005, team: aalesunds-fk, position: 13, outcome: relegated }
+  - { kind: table, claim: "Start tok sølv, ett poeng bak Vålerenga", season: 2005, team: start, position: 2, points: 45 }
+  - { kind: table, claim: "Start tok sølv, ett poeng bak Vålerenga", season: 2005, team: valerenga, position: 1, points: 46 }

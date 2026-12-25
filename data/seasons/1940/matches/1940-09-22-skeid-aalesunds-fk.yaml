@@ -70,6 +70,12 @@ providers:
       - referee
       - events
     note: Lest i faksimile av Sunnmørsposten 1940-09-23, side 1, med innlogget forsknings- og dokumentasjonstilgang hos Nasjonalbiblioteket. Resultat, pause og målrekke er kontrollert mot hverandre. Ingen avistekst er lagret.
+  - providerId: nasjonalbiblioteket
+    url: https://www.nb.no/items/54af7aa92f6055d224cfad107e6ef453?page=3
+    retrievedAt: 2026-12-25
+    fields:
+      - events
+    note: NTBs melding fra kampen, lest i Nidaros 1940-09-23, side 4, hos Nasjonalbiblioteket, der avisa er åpen for alle. Meldinga er uenig med Sunnmørsposten om Skeids tredje mål; se conflicts. Ingen avistekst er lagret.
 sources:
   - sourceId: aalesunds-fotballklubb-35-ar-e-1950-2e6c
     page: "10"
@@ -84,7 +90,19 @@ sources:
       - externalReports
     note: Begge klubber er lokalt bundet i NB OCR-API innen datoankret søkevindu. Faksimilen er ikke kontrollert.
 confidence: probable
-conflicts: []
+conflicts:
+  - field: events
+    values:
+      - value: "1 Sætrang (h), ? Sætrang (h), ? Refsnes (b), 73 Laurendz (h), 84 Trygve Olsen (b)"
+        providerId: nasjonalbiblioteket
+        note: "Sunnmørsposten: https://www.nb.no/items/f1fe0fd578a85cf5478e6378376ceb35?page=0"
+      - value: "Sætrang to mål de første fem minuttene (h), 35 Refsnes (b), 65 Brede Borgen (h), 81 Trygve Olsen (b)"
+        providerId: nasjonalbiblioteket
+        note: "NTB i Nidaros: https://www.nb.no/items/54af7aa92f6055d224cfad107e6ef453?page=3"
+    resolved: false
+    decision: unresolved
+    locked: false
+    note: Arkivet bruker verdien som sto der først. Ingen har tatt stilling til hvilken som er riktig.
 tags: []
 aliases:
   rsssf: 1940-cup-1940-09-22-skeid-aalesunds-fk

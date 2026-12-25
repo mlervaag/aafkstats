@@ -1,0 +1,42 @@
+match: 1940-09-22-skeid-aalesunds-fk
+title: 16 636 så kvartfinalen på Bislett
+paragraphs:
+  - >-
+    Høsten 1940 var AaFK i kvartfinalen i cupen for andre gang. Den første hadde endt med tap for
+    [Gjøvik/Lyn](/kamp/1924-09-07-gjovik-lyn-aalesunds-fk) i 1924. I rundene før hadde laget slått
+    [Rollon 2–0](/kamp/1940-09-03-rollon-aalesunds-fk) og
+    [Drafn 2–1](/kamp/1940-09-08-drafn-aalesunds-fk), og nå ventet Skeid på Bislett.
+  - >-
+    Sætrang scoret for Skeid i det første minuttet og gjorde snart 2–0. Refsnes reduserte for AaFK
+    før pause. Skeid økte til 3–1 i andre omgang, og [Trygve Olsen](/personer/trygve-olsen) satte inn
+    2–3 mot slutten. Lenger kom ikke AaFK.
+  - >-
+    De 16 636 på Bislett var flere enn på noen annen AaFK-kamp i arkivet helt til laget møtte
+    [Rosenborg på Lerkendal](/kamp/2005-04-10-rosenborg-bk-aalesunds-fk) i 2005. Neste kvartfinale
+    kom først i [1985](/kamp/1985-08-21-faaberg-aalesunds-fk).
+gap: >-
+  Arkivet mangler oppstillingene. Avisene er uenige om det tredje målet til Skeid: Sunnmørsposten har
+  Laurendz, mens NTB har Brede Borgen.
+sources:
+  - { name: Sunnmørsposten 23. september 1940, url: "https://www.nb.no/items/f1fe0fd578a85cf5478e6378376ceb35?page=0" }
+  - { name: NTB i Nidaros 23. september 1940, url: "https://www.nb.no/items/54af7aa92f6055d224cfad107e6ef453?page=3" }
+  - { name: RSSSF, url: "http://www.rsssf.no/1940/Cup.html" }
+checks:
+  - { kind: facts, claim: 16 636 så kvartfinalen på Bislett, attendance: 16636, venue: Bislett Stadion, stage: quarter_final }
+  - { kind: stageMatches, claim: Høsten 1940 var AaFK i kvartfinalen i cupen for andre gang, stage: quarter_final, matchIds: [1924-09-07-gjovik-lyn-aalesunds-fk, 1940-09-22-skeid-aalesunds-fk] }
+  - { kind: firstAtStage, claim: Den første hadde endt med tap for Gjøvik/Lyn i 1924, stage: quarter_final, match: 1924-09-07-gjovik-lyn-aalesunds-fk }
+  - { kind: match, claim: Den første hadde endt med tap for Gjøvik/Lyn i 1924, match: 1924-09-07-gjovik-lyn-aalesunds-fk, score: 2-3 }
+  - { kind: match, claim: Rollon 2–0, match: 1940-09-03-rollon-aalesunds-fk, score: 2-0 }
+  - { kind: match, claim: Drafn 2–1, match: 1940-09-08-drafn-aalesunds-fk, score: 2-1 }
+  - { kind: moment, claim: Sætrang scoret for Skeid i det første minuttet, minute: 1, event: goal, team: opponent, player: Sætrang }
+  - { kind: moment, claim: gjorde snart 2–0, minute: null, event: goal, team: opponent, player: Sætrang }
+  - { kind: disagreement, claim: Sætrang scoret for Skeid i det første minuttet og gjorde snart 2–0, field: events, value: "Sætrang to mål de første fem minuttene (h), 35 Refsnes (b), 65 Brede Borgen (h), 81 Trygve Olsen (b)" }
+  - { kind: moment, claim: Refsnes reduserte for AaFK før pause, minute: null, event: goal, player: Refsnes }
+  - { kind: facts, claim: Refsnes reduserte for AaFK før pause, halfTime: 1-2, final: 2-3 }
+  - { kind: moment, claim: Skeid økte til 3–1 i andre omgang, minute: 73, event: goal, team: opponent }
+  - { kind: moment, claim: Trygve Olsen satte inn 2–3 mot slutten, minute: 84, event: goal, personId: trygve-olsen }
+  - { kind: facts, claim: Trygve Olsen satte inn 2–3 mot slutten, final: 2-3 }
+  - { kind: attendanceRecordUntil, claim: De 16 636 på Bislett var flere enn på noen annen AaFK-kamp i arkivet helt til laget møtte Rosenborg på Lerkendal i 2005, until: 2005-04-10-rosenborg-bk-aalesunds-fk }
+  - { kind: facts, claim: De 16 636 på Bislett, attendance: 16636 }
+  - { kind: nextAtStage, claim: Neste kvartfinale kom først i 1985, stage: quarter_final, match: 1985-08-21-faaberg-aalesunds-fk }
+  - { kind: disagreement, claim: "Avisene er uenige om det tredje målet til Skeid: Sunnmørsposten har Laurendz, mens NTB har Brede Borgen", field: events, value: "Sætrang to mål de første fem minuttene (h), 35 Refsnes (b), 65 Brede Borgen (h), 81 Trygve Olsen (b)" }
