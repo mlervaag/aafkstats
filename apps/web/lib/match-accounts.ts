@@ -27,9 +27,12 @@ const ownScore = z.string().regex(/^\d+-\d+$/);
  * for motstanderen, hva det sto til pause, og hvem som bommet på straffe.
  */
 const ownCheckSchema = z.discriminatedUnion("kind", [
-  /** Noe som skjedde i kampen. AaFKs spiller står med ID, motstanderens med navn. */
+  /**
+   * Noe som skjedde i kampen, eller i en annen kamp teksten nevner (`match`).
+   * AaFKs spiller står med ID, motstanderens med navn.
+   */
   z.object({
-    kind: z.literal("moment"), claim: z.string(), minute: z.number().int(),
+    kind: z.literal("moment"), claim: z.string(), match: z.string().optional(), minute: z.number().int(),
     event: z.enum(["goal", "penalty_goal", "own_goal", "yellow_card", "red_card", "substitution"]),
     /** Laget hendelsen står på. Et selvmål står på laget som fikk målet. */
     team: z.enum(["aafk", "opponent"]).default("aafk"),
@@ -43,6 +46,7 @@ const ownCheckSchema = z.discriminatedUnion("kind", [
     halfTime: ownScore.optional(), fullTime: ownScore.optional(), final: ownScore.optional(), shootout: ownScore.optional(),
     attendance: z.number().int().optional(), venue: z.string().optional(),
     stage: z.string().optional(), round: z.number().int().optional(),
+    shotsOnTarget: ownScore.optional(), possession: ownScore.optional(),
   }).strict(),
   /** Ett spark i straffesparkkonkurransen, nummerert fra 1 slik de ble tatt. */
   z.object({
@@ -57,9 +61,9 @@ const ownCheckSchema = z.discriminatedUnion("kind", [
     points: z.number().int().optional(), goalDifference: z.number().int().optional(),
     outcome: z.enum(["promoted", "relegated", "playoff", "none"]).optional(),
   }).strict(),
-  /** Tabellen etter en runde, slik kilden har ført den. */
+  /** Tabellen etter en runde, slik kilden har ført den. `competition` trengs når kampen selv ikke var i serien. */
   z.object({
-    kind: z.literal("tableAfterRound"), claim: z.string(), round: z.number().int(),
+    kind: z.literal("tableAfterRound"), claim: z.string(), competition: z.string().optional(), round: z.number().int(),
     position: z.number().int().optional(), points: z.number().int().optional(),
   }).strict(),
   /**
@@ -73,6 +77,21 @@ const ownCheckSchema = z.discriminatedUnion("kind", [
   z.object({ kind: z.literal("largestWinSoFar"), claim: z.string(), margin: z.number().int() }).strict(),
   /** Kampen er AaFKs første på dette stadiet i denne typen turnering. */
   z.object({ kind: z.literal("firstAtStage"), claim: z.string(), stage: z.string() }).strict(),
+  /** AaFKs seier nummer `count` på dette stadiet i denne typen turnering, også seire på straffer. */
+  z.object({ kind: z.literal("winsAtStage"), claim: z.string(), stage: z.string(), count: z.number().int() }).strict(),
+  /** Kampen er AaFKs første i denne typen turnering, for eksempel i Europa. */
+  z.object({ kind: z.literal("firstOfType"), claim: z.string(), type: z.string() }).strict(),
+  /** Kampen er den første arkivet har på et stadion, og `match` er den siste på et annet. */
+  z.object({ kind: z.literal("firstAtVenue"), claim: z.string(), venue: z.string() }).strict(),
+  z.object({ kind: z.literal("lastAtVenue"), claim: z.string(), venue: z.string(), match: z.string() }).strict(),
+  /** Ingen annen seriekamp på nivået har så mange AaFK-mål, verken før eller etter. */
+  z.object({ kind: z.literal("mostGoalsAtTier"), claim: z.string(), tier: z.number().int(), goals: z.number().int() }).strict(),
+  /** Dager fra en annen kamp til denne. Negativt når den andre kom etterpå. */
+  z.object({ kind: z.literal("daysSince"), claim: z.string(), match: z.string(), days: z.number().int() }).strict(),
+  /** Alle AaFK-spillerne som startet både her og i `match`, og ingen andre. */
+  z.object({ kind: z.literal("startedBoth"), claim: z.string(), match: z.string(), personIds: z.array(z.string()) }).strict(),
+  /** En kilde sier noe annet enn arkivet, og kampen har det som konflikt. */
+  z.object({ kind: z.literal("disagreement"), claim: z.string(), field: z.string(), value: z.string() }).strict(),
   /** Kampen er den første av to mot samme lag, og `second` er returen. */
   z.object({ kind: z.literal("firstLeg"), claim: z.string(), second: z.string() }).strict(),
   /** En kamp teksten nevner, gikk til ekstraomganger. */
@@ -182,12 +201,14 @@ const isOwn = (check: MatchAccount["checks"][number]): check is OwnCheck => OWN_
 
 interface MatchRow {
   match_id: string; opponent_club_id: string; after_extra_time: number;
-  season: number; date: string; competition_id: string; competition_type: string; round: number | null; is_home: number;
+  season: number; date: string; competition_id: string; competition_type: string; competition_tier: number | null; round: number | null; is_home: number;
   aafk_score: number; opponent_score: number;
   aafk_half_time_score: number | null; opponent_half_time_score: number | null;
   aafk_full_time_score: number | null; opponent_full_time_score: number | null;
-  aafk_penalties: number | null; opponent_penalties: number | null;
+  aafk_penalties: number | null; opponent_penalties: number | null; won_on_penalties: number | null;
   attendance: number | null; venue: string | null; stage: string | null;
+  aafk_shots_on_target: number | null; opponent_shots_on_target: number | null;
+  aafk_possession: number | null; opponent_possession: number | null;
 }
 interface EventRow {
   event_index: number; minute: number | null; event_type: string; team: "aafk" | "opponent"; player: string | null;
@@ -212,8 +233,10 @@ export function runAccountChecks(db: DatabaseSync, account: MatchAccount, player
   const match = findMatch(account.match);
   if (!match) return [`${account.match}: kampen finnes ikke`];
 
-  const events = db.prepare("SELECT * FROM match_events WHERE match_id = ? ORDER BY event_index").all(account.match) as unknown as EventRow[];
-  const after = scoresAfter(events, match);
+  const eventsOf = (row: MatchRow) => {
+    const events = db.prepare("SELECT * FROM match_events WHERE match_id = ? ORDER BY event_index").all(row.match_id) as unknown as EventRow[];
+    return { events, after: scoresAfter(events, row) };
+  };
   const tableRow = (season: number, team: string) =>
     db.prepare("SELECT * FROM standings WHERE season = ? AND (club_id = ? OR team = ?)").get(season, team, team) as unknown as TableRow | undefined;
 
@@ -227,6 +250,9 @@ export function runAccountChecks(db: DatabaseSync, account: MatchAccount, player
     };
     switch (check.kind) {
       case "moment": {
+        const played = check.match === undefined ? match : findMatch(check.match);
+        if (!played) { fail(`at ${check.match} ikke finnes`); break; }
+        const { events, after } = eventsOf(played);
         const index = events.findIndex((event, i) =>
           event.minute === check.minute && event.event_type === check.event && event.team === check.team
           && (check.personId === undefined || event.person_id === check.personId)
@@ -250,6 +276,8 @@ export function runAccountChecks(db: DatabaseSync, account: MatchAccount, player
         expect(check.venue, match.venue, "stadion");
         expect(check.stage, match.stage, "stadium");
         expect(check.round, match.round, "runde");
+        expect(check.shotsOnTarget, pair(match.aafk_shots_on_target, match.opponent_shots_on_target), "skudd på mål");
+        expect(check.possession, pair(match.aafk_possession, match.opponent_possession), "ballbesittelse");
         break;
       }
       case "kick": {
@@ -279,7 +307,7 @@ export function runAccountChecks(db: DatabaseSync, account: MatchAccount, player
       }
       case "tableAfterRound": {
         const row = db.prepare("SELECT position, points FROM standings_progression WHERE competition_id = ? AND season = ? AND round = ?")
-          .get(match.competition_id, match.season, check.round) as { position: number; points: number } | undefined;
+          .get(check.competition ?? match.competition_id, match.season, check.round) as { position: number; points: number } | undefined;
         if (!row) { fail("ingen tabell etter runden"); break; }
         expect(check.position, row.position, "plass");
         expect(check.points, row.points, "poeng");
@@ -309,6 +337,66 @@ export function runAccountChecks(db: DatabaseSync, account: MatchAccount, player
         const row = db.prepare("SELECT match_id FROM matches WHERE competition_type = ? AND stage = ? AND date < ? LIMIT 1")
           .get(match.competition_type, check.stage, match.date) as { match_id: string } | undefined;
         if (row) fail(`${row.match_id} før den`);
+        break;
+      }
+      case "winsAtStage": {
+        expect(check.stage, match.stage, "stadium");
+        const row = db.prepare(
+          `SELECT count(*) AS n FROM matches WHERE competition_type = ? AND stage = ? AND date <= ?
+            AND (aafk_score > opponent_score OR won_on_penalties = 1)`,
+        ).get(match.competition_type, check.stage, match.date) as { n: number };
+        expect(check.count, row.n, "seire");
+        if (match.aafk_score <= match.opponent_score && !match.won_on_penalties) fail("at kampen ikke ble vunnet");
+        break;
+      }
+      case "firstOfType": {
+        expect(check.type, match.competition_type, "turneringstype");
+        const row = db.prepare("SELECT match_id FROM matches WHERE competition_type = ? AND date < ? LIMIT 1")
+          .get(check.type, match.date) as { match_id: string } | undefined;
+        if (row) fail(`${row.match_id} før den`);
+        break;
+      }
+      case "firstAtVenue": {
+        expect(check.venue, match.venue, "stadion");
+        const row = db.prepare("SELECT match_id FROM matches WHERE venue = ? AND date < ? LIMIT 1").get(check.venue, match.date) as { match_id: string } | undefined;
+        if (row) fail(`${row.match_id} før den`);
+        break;
+      }
+      case "lastAtVenue": {
+        const other = findMatch(check.match);
+        expect(check.venue, other?.venue ?? null, "stadion");
+        const row = db.prepare("SELECT match_id FROM matches WHERE venue = ? AND date > ? LIMIT 1").get(check.venue, other?.date ?? "") as { match_id: string } | undefined;
+        if (row) fail(`${row.match_id} etter den`);
+        break;
+      }
+      case "mostGoalsAtTier": {
+        expect(check.goals, match.aafk_score, "mål");
+        expect(check.tier, match.competition_tier, "nivå");
+        const row = db.prepare(
+          "SELECT match_id FROM matches WHERE competition_type = 'league' AND competition_tier = ? AND aafk_score >= ? AND match_id <> ? LIMIT 1",
+        ).get(check.tier, check.goals, match.match_id) as { match_id: string } | undefined;
+        if (row) fail(`minst like mange mål i ${row.match_id}`);
+        break;
+      }
+      case "daysSince": {
+        const other = findMatch(check.match);
+        expect(check.days, other ? Math.round((Date.parse(match.date) - Date.parse(other.date)) / 86_400_000) : null, "dager");
+        break;
+      }
+      case "startedBoth": {
+        const starters = (id: string) => db.prepare("SELECT person_id FROM core_appearances WHERE match_id = ? AND role = 'start' ORDER BY person_id")
+          .all(id).map((row) => (row as { person_id: string | null }).person_id);
+        const [here, there] = [starters(account.match), starters(check.match)];
+        // Uten elleve kjente spillere på begge lagene kan det mangle en.
+        if ([here, there].some((ids) => ids.filter(Boolean).length !== 11)) { fail("at en av oppstillingene ikke er hel"); break; }
+        const both = here.filter((id) => there.includes(id));
+        if (both.join() !== [...check.personIds].sort().join()) fail(both.join(", ") || "ingen");
+        break;
+      }
+      case "disagreement": {
+        const row = db.prepare("SELECT 1 FROM match_conflicts WHERE match_id = ? AND field = ? AND value = ? AND is_chosen = 0")
+          .get(account.match, check.field, check.value);
+        if (!row) fail("at ingen kilde er ført med det");
         break;
       }
       case "firstLeg": {

@@ -1,0 +1,41 @@
+match: 2010-07-29-aalesunds-fk-motherwell
+title: Den første kampen i Europa endte 1–1
+paragraphs:
+  - >-
+    [Cupgullet i 2009](/kamp/2009-11-08-aalesunds-fk-molde-fk) ga AaFK plass i kvalifiseringen til
+    Europa League, og klubbens første motstander i Europa ble Motherwell fra Skottland. Fem dager
+    før hadde AaFK slått [Vålerenga 1–0](/kamp/2010-07-24-aalesunds-fk-valerenga) og lå på 4. plass
+    i serien. 8 450 kom til Color Line.
+  - >-
+    Det var målløst til pause. Jamie Murphy ga Motherwell ledelsen tre minutter ut i andre omgang,
+    og skottene ledet helt til det 90. minutt. Da utlignet
+    [Alexander Mathisen](/personer/alexander-mathisen) på straffe. Han hadde begynt kampen på
+    benken.
+  - >-
+    En uke senere var det [retur på Fir Park](/kamp/2010-08-05-motherwell-aalesunds-fk). Murphy
+    scoret igjen, denne gangen etter fire minutter, og AaFK tapte 0–3. Boka Tango siden 1914
+    forteller at 300–400 tilhengere reiste til Skottland for å se klubbens første bortekamp i
+    Europa.
+gap: Arkivet mangler byttene, så det sier ikke når Mathisen kom innpå.
+sources:
+  - { name: FotMob, url: "https://www.fotmob.com/matches/aalesund-vs-motherwell/2s1i81#870503" }
+  - { name: ESPN, url: "https://www.espn.co.cr/futbol/partido/_/juegoId/304505" }
+  - { name: Tango siden 1914, sourceId: tango-siden-1914-2013-806b, pages: 157–158 }
+checks:
+  - { kind: observation, claim: Cupgullet i 2009 ga AaFK plass i kvalifiseringen til Europa League, id: tango-2010-forste-europacupkamp, contains: [Cupseieren i 2009 ga plass i Europaliga-kvalifiseringen] }
+  - { kind: firstOfType, claim: klubbens første motstander i Europa, type: european }
+  - { kind: firstOfType, claim: Den første kampen i Europa endte 1–1, type: european }
+  - { kind: facts, claim: Den første kampen i Europa endte 1–1, final: 1-1 }
+  - { kind: daysSince, claim: Fem dager før hadde AaFK slått Vålerenga 1–0, match: 2010-07-24-aalesunds-fk-valerenga, days: 5 }
+  - { kind: match, claim: slått Vålerenga 1–0, match: 2010-07-24-aalesunds-fk-valerenga, score: 1-0 }
+  - { kind: tableAfterRound, claim: lå på 4. plass i serien, competition: eliteserien, round: 18, position: 4 }
+  - { kind: facts, claim: 8 450 kom til Color Line, attendance: 8450, venue: Color Line Stadion }
+  - { kind: facts, claim: Det var målløst til pause, halfTime: 0-0 }
+  - { kind: moment, claim: Jamie Murphy ga Motherwell ledelsen tre minutter ut i andre omgang, minute: 48, event: goal, team: opponent, player: Jamie Murphy, score: 0-1 }
+  - { kind: moment, claim: til det 90. minutt. Da utlignet Alexander Mathisen på straffe, minute: 90, event: penalty_goal, personId: alexander-mathisen, score: 1-1 }
+  - { kind: appearance, claim: Han hadde begynt kampen på benken, personId: alexander-mathisen, match: 2010-07-29-aalesunds-fk-motherwell, role: bench }
+  - { kind: firstLeg, claim: En uke senere var det retur på Fir Park, second: 2010-08-05-motherwell-aalesunds-fk }
+  - { kind: daysSince, claim: En uke senere var det retur på Fir Park, match: 2010-08-05-motherwell-aalesunds-fk, days: -7 }
+  - { kind: moment, claim: "Murphy scoret igjen, denne gangen etter fire minutter", match: 2010-08-05-motherwell-aalesunds-fk, minute: 4, event: goal, team: opponent, player: Jamie Murphy, score: 0-1 }
+  - { kind: match, claim: AaFK tapte 0–3, match: 2010-08-05-motherwell-aalesunds-fk, score: 0-3 }
+  - { kind: observation, claim: Boka Tango siden 1914 forteller at 300–400 tilhengere reiste til Skottland for å se klubbens første bortekamp i Europa, id: tango-2010-forste-europacupkamp, contains: [300–400, klubbens første europeiske bortekamp] }

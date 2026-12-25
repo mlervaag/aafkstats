@@ -48,13 +48,20 @@ Resultater står alltid med AaFKs mål først.
 
 | Type | Hva den prøver |
 |---|---|
-| `moment` | En hendelse i kampen: minutt, type, lag, spiller (`personId` for AaFK, `player` for motstanderen), målgivende (`assist`), hvem som gikk ut (`off`) og stillingen etter målet (`score`). |
-| `facts` | Pause, stilling etter ordinær tid, sluttresultat, straffer, tilskuere, stadion, stadium og runde. |
+| `moment` | En hendelse i kampen: minutt, type, lag, spiller (`personId` for AaFK, `player` for motstanderen), målgivende (`assist`), hvem som gikk ut (`off`) og stillingen etter målet (`score`). Med `match` gjelder den en annen kamp teksten nevner. |
+| `facts` | Pause, stilling etter ordinær tid, sluttresultat, straffer, tilskuere, stadion, stadium, runde, skudd på mål og ballbesittelse. |
 | `kick`, `kicksNotScored` | Ett spark i straffesparkkonkurransen, og hvor mange som ikke gikk inn. |
-| `table`, `tableAfterRound` | En rad i sluttabellen, og AaFKs plass etter en runde. |
+| `table`, `tableAfterRound` | En rad i sluttabellen, og AaFKs plass etter en runde. Er kampen ikke i serien, sier `competition` hvilken tabell. |
 | `pointsBeforeLastRound` | Poengene til begge lagene før siste serierunde, regnet ut av sluttabellen. |
 | `largestWinSoFar` | Ingen tidligere seier i samme type turnering var like stor. |
 | `firstAtStage` | Kampen er AaFKs første på dette stadiet, for eksempel en finale. |
+| `winsAtStage` | AaFKs seier nummer `count` på dette stadiet, også seire på straffer. |
+| `firstOfType` | Kampen er AaFKs første i denne typen turnering, for eksempel i Europa. |
+| `firstAtVenue`, `lastAtVenue` | Kampen er den første på et stadion, og en annen kamp er den siste på et annet. |
+| `mostGoalsAtTier` | Ingen annen seriekamp på nivået har så mange AaFK-mål. |
+| `daysSince` | Dager fra en annen kamp til denne, negativt når den kom etterpå. |
+| `startedBoth` | Alle som startet både i denne og en annen kamp. Krever to hele oppstillinger. |
+| `disagreement` | En kilde sier noe annet enn arkivet, og uenigheten er ført på kampen. |
 | `firstLeg`, `afterExtraTime` | Kampen er den første av to, og en annen kamp gikk til ekstraomganger. |
 | `observation` | Observasjonen finnes, har ordene i `contains`, og kilden står under teksten. |
 
