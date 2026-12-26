@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
+import { useEffect, useId, useMemo, useRef, useState, useSyncExternalStore, type ReactNode } from "react";
 import { ResultBadge } from "@/components/ResultBadge";
 import { ShareButton } from "@/components/ShareButton";
 import { trackEvent } from "@/lib/analytics";
@@ -10,6 +10,7 @@ import {
   exportMyMatches, matchUp, parseMyMatches, summarise, unpackMatches,
   type MyMatch, type MyMatchesData, type Tally,
 } from "@/lib/my-matches";
+import { encodeMatches, findLinked, LINK_KEY, listFromHash } from "@/lib/my-matches-link";
 import { useMyMatches } from "@/lib/my-matches-store";
 import { keepScores, readableScore, shootoutFrom } from "@/lib/score";
 import styles from "./MyMatches.module.css";
@@ -61,6 +62,73 @@ function useRegister(): { loaded: Loaded | null; failed: boolean; retry: () => v
   return { loaded, failed, retry: () => { setFailed(false); setAttempt((n) => n + 1); } };
 }
 
+function subscribeToHash(listener: () => void): () => void {
+  window.addEventListener("hashchange", listener);
+  return () => window.removeEventListener("hashchange", listener);
+}
+
+/** Tar lista ut av adressen, så den ikke blir med når siden lagres som bokmerke eller deles videre. */
+function dropHash() {
+  window.history.replaceState(null, "", window.location.pathname);
+  window.dispatchEvent(new Event("hashchange"));
+}
+
+/**
+ * Lista i en lenke fra en annen enhet.
+ *
+ * Den legges ikke inn uten at leseren sier ja: lenken kan komme fra noen andre,
+ * og kamper som først er blandet inn, er ikke lette å skille ut igjen.
+ */
+function LinkedList({ stored, register, onAdd }: {
+  stored: readonly string[];
+  register: MyMatch[];
+  onAdd: (ids: string[]) => boolean;
+}) {
+  const fragment = useSyncExternalStore(subscribeToHash, () => window.location.hash, () => "");
+  const linked = useMemo(() => listFromHash(fragment), [fragment]);
+  const [message, setMessage] = useState("");
+  const found = useMemo(() => (Array.isArray(linked) ? findLinked(linked, register) : null), [linked, register]);
+
+  if (linked === "broken") {
+    return (
+      <div className={styles.linked}>
+        <p>Lenken er kuttet eller ødelagt, så lista lot seg ikke lese. Lag en ny på den andre enheten.</p>
+        <div className={styles.actions}><button type="button" className="button-link secondary" onClick={dropHash}>Lukk</button></div>
+      </div>
+    );
+  }
+  if (!found) return message ? <p className={styles.linked} role="status">{message}</p> : null;
+
+  const added = found.ids.filter((id) => !stored.includes(id));
+  const before = found.ids.length - added.length;
+  const add = () => {
+    if (!onAdd(added)) {
+      setMessage("Nettleseren lot oss ikke lagre kampene.");
+      return;
+    }
+    trackEvent("my-matches", { action: "link-used" });
+    setMessage(`${kamper(added.length)} lagt til i lista di.`);
+    dropHash();
+  };
+
+  return (
+    <div className={styles.linked} role="status">
+      <p>
+        <strong>Lenken har {kamper(found.ids.length)}.</strong>{" "}
+        {added.length === 0
+          ? "Alle ligger i lista di fra før."
+          : `${before > 0 ? `${before} ligger i lista di fra før. ` : ""}Vil du legge ${added.length === 1 ? "den" : "dem"} til på denne enheten?`}
+        {found.missing > 0 && ` ${kamper(found.missing)} finnes ikke i arkivet lenger.`}
+        {message && ` ${message}`}
+      </p>
+      <div className={styles.actions}>
+        {added.length > 0 && <button type="button" className="button-link" onClick={add}>Legg til {kamper(added.length)}</button>}
+        <button type="button" className="button-link secondary" onClick={dropHash}>{added.length > 0 ? "Nei takk" : "Lukk"}</button>
+      </div>
+    </div>
+  );
+}
+
 export function MyMatches() {
   const { ids, ready, set, replace, clear } = useMyMatches();
   const { loaded, failed, retry } = useRegister();
@@ -103,6 +171,7 @@ export function MyMatches() {
           Nettleseren lot oss ikke lagre. Det skjer gjerne i privat modus eller når lagring er slått av.
         </p>
       )}
+      <LinkedList stored={ids} register={loaded.matches} onAdd={(added) => set(added, true)} />
       {summary.matches > 0 && (
         <>
           <Figures summary={summary} />
@@ -381,6 +450,25 @@ function Keep({ seen, unknown, stored, register, onAdd, onClear }: {
     setMessage(`${kamper(total)} lagret i fila mine-aafk-kamper.json.`);
   }
 
+  /** Telefonens delingsmeny der den finnes, ellers kopieres lenken. */
+  async function move() {
+    const url = `${window.location.origin}/mine-kamper#${LINK_KEY}=${encodeMatches(stored)}`;
+    try {
+      if (typeof navigator.share === "function") {
+        await navigator.share({ title: "Mine AaFK-kamper", url });
+        setMessage("Åpne lenken på den andre enheten. Da får du spørsmål om å legge kampene til.");
+      } else {
+        await navigator.clipboard.writeText(url);
+        setMessage("Lenken er kopiert. Åpne den på den andre enheten, så får du spørsmål om å legge kampene til.");
+      }
+      trackEvent("my-matches", { action: "link-made" });
+    } catch (error) {
+      // Leseren lukket delingsmenyen. Det er ikke en feil.
+      if (error instanceof DOMException && error.name === "AbortError") return;
+      setMessage("Kunne ikke lage lenken. Last ned lista i stedet.");
+    }
+  }
+
   async function upload(file: File) {
     const found = parseMyMatches(await file.text().catch(() => ""));
     if (!found || found.length === 0) {
@@ -406,10 +494,15 @@ function Keep({ seen, unknown, stored, register, onAdd, onClear }: {
       <p className={styles.keep}>
         Lista ligger bare i denne nettleseren. Arkivet får den aldri, så vi kan heller ikke hente den fram igjen.
         Den forsvinner når du sletter nettleserdata, og Safari kan slette den når det går mer enn en uke mellom
-        besøkene. Last den ned når du har krysset av, og hent den inn igjen her eller på en annen enhet.
+        besøkene. Last den ned når du har krysset av, og hent den inn igjen hvis den blir borte.
+      </p>
+      <p className={styles.keep}>
+        Skal du bruke lista på en annen enhet, kan du sende deg selv en lenke. Hele lista står i lenken, så den som
+        får den, ser hvilke kamper du har vært på. Endrer du lista etterpå, må du lage en ny.
       </p>
       <div className={styles.actions}>
         <button type="button" className="button-link" disabled={total === 0} onClick={download}>Last ned lista</button>
+        <button type="button" className="button-link secondary" disabled={total === 0} onClick={() => void move()}>Send til en annen enhet</button>
         <button type="button" className="button-link secondary" onClick={() => fileRef.current?.click()}>Hent inn en liste</button>
         <input
           ref={fileRef}

@@ -125,12 +125,12 @@ interface EventProperties {
   /** Noen fulgte en videre-lenke til en annen side, eller til avisa bak. Se `OnwardBlock`. */
   "onward-clicked": { block: OnwardBlock; page: PageType };
   /**
-   * «Mine kamper» ble brukt: et kryss (én gang per sidevisning), en nedlastet
-   * liste eller en hentet liste. Sendes bare fra selve siden. Hendelser har
+   * «Mine kamper» ble brukt: et kryss (én gang per sidevisning), en liste lastet
+   * ned eller hentet inn, eller en lenke laget eller brukt. Sendes bare fra selve siden. Hendelser har
    * adressen de skjedde på med seg, så et kryss på en kampside ville fortalt
    * hvilken kamp noen har vært på, og det lover siden at vi ikke får vite.
    */
-  "my-matches": { action: "ticked" | "downloaded" | "uploaded" };
+  "my-matches": { action: "ticked" | "downloaded" | "uploaded" | "link-made" | "link-used" };
   /** Noen kopierte ett faktum, eller alle foran en kamp, på siden for redaksjoner. */
   "press-copied": { what: "fact" | "all" | "credit"; status: "ok" | "error" };
   /** Alle fem spørsmålene i dagens quiz er besvart. Hvilke svar som ble gitt, sendes ikke. */
@@ -189,12 +189,17 @@ function trackingAllowed(): boolean {
  * Nettstedet legger ikke søketekst i URL-en i dag, men det er én rute unna å
  * gjøre det. Spørrestrengen strippes derfor her, slik at et framtidig
  * `?q=…` ikke stille begynner å havne i statistikken.
+ *
+ * Det etter # fjernes også. Nettleseren sender det ikke til tjeneren, men
+ * målingen leser adressen på siden og ville sendt det. Der ligger lista når noen
+ * flytter «Mine kamper» til en annen enhet.
  */
 export function redactEvent<T extends { url: string }>(event: T): T | null {
   if (!trackingAllowed()) return null;
   try {
     const url = new URL(event.url);
     url.search = "";
+    url.hash = "";
     return { ...event, url: url.toString() };
   } catch {
     return event;
