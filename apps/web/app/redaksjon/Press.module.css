@@ -1,0 +1,11 @@
+.when { margin: 0.2rem 0 0; color: var(--muted); }
+.facts { max-width: 52rem; margin: 1.1rem 0 1.2rem; padding: 0; list-style: none; border-top: 1px solid var(--border); }
+.facts li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 0.3rem 1.25rem; align-items: center; padding: 0.8rem 0; border-bottom: 1px solid var(--border); }
+.facts p { margin: 0; }
+.facts a { font-size: 0.85rem; }
+/* Etiketten bytter til «Kopiert» og skal ikke skyve setningen. */
+.facts button { min-width: 6.2rem; min-height: 2.75rem; }
+.note { max-width: 70ch; color: var(--muted); font-size: 0.85rem; }
+.credit { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 1.25rem; margin: 1rem 0; padding: 1rem 1.2rem; background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); width: fit-content; max-width: 100%; }
+.credit strong { font-size: 1.05rem; }
+.credit button { min-height: 2.75rem; }

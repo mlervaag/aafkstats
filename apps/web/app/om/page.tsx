@@ -57,7 +57,7 @@ export default function AboutPage() {
             </p>
           </section>
         </div>
-        <aside className="facts-panel"><h2>Videre</h2><nav className="project-links" aria-label="Les mer om prosjektet"><a href="/kilder">Se kildene</a><a href="/data">Se datasettet</a><a href="#personvern">Les om personvern og måling</a><a href="https://github.com/mlervaag/aafkstats">Se prosjektet på GitHub</a></nav><dl><dt>Status</dt><dd>Aktivt, åpent supporterarkiv</dd><dt>Tilknytning</dt><dd>Ingen offisiell tilknytning til AaFK</dd><dt>Kode</dt><dd>MIT</dd><dt>Egne tekster</dt><dd>CC BY 4.0</dd></dl></aside>
+        <aside className="facts-panel"><h2>Videre</h2><nav className="project-links" aria-label="Les mer om prosjektet"><a href="/kilder">Se kildene</a><a href="/data">Se datasettet</a><a href="/redaksjon">Fakta for redaksjoner</a><a href="#personvern">Les om personvern og måling</a><a href="https://github.com/mlervaag/aafkstats">Se prosjektet på GitHub</a></nav><dl><dt>Status</dt><dd>Aktivt, åpent supporterarkiv</dd><dt>Tilknytning</dt><dd>Ingen offisiell tilknytning til AaFK</dd><dt>Kode</dt><dd>MIT</dd><dt>Egne tekster</dt><dd>CC BY 4.0</dd></dl></aside>
       </div>
     </article>
   );

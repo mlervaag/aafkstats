@@ -131,6 +131,8 @@ interface EventProperties {
    * hvilken kamp noen har vært på, og det lover siden at vi ikke får vite.
    */
   "my-matches": { action: "ticked" | "downloaded" | "uploaded" };
+  /** Noen kopierte ett faktum, eller alle foran en kamp, på siden for redaksjoner. */
+  "press-copied": { what: "fact" | "all" | "credit"; status: "ok" | "error" };
   /** Et filter ble brukt. Sendes én gang per filter og sidevisning, ikke per klikk. */
   "filter-used": { list: FilterList; filter: FilterKey };
   /** Et søk ga null treff og ble stående. Søketeksten sendes aldri. */

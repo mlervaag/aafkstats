@@ -434,6 +434,11 @@ og sendes aldri til oss. Siden henter derfor hele kampregisteret som én ferdigb
 En kamp som får ny ID, følges med samme regel som gamle lenker
 ([`retired-match.ts`](../apps/web/lib/retired-match.ts)).
 
+**`/redaksjon`** har fakta foran de to neste kampene som ferdige setninger til å kopiere, og
+hvordan arkivet krediteres. Setningene lages av
+[`apps/web/lib/press.ts`](../apps/web/lib/press.ts) fra de samme tallene som «Før kampen».
+Siden bygges på nytt hver time, som forsiden, så den ikke står med gårsdagens kamp.
+
 Arkivfilen leses av serverkoden ved kjøring, og må derfor spores inn i funksjonsbunten. Det
 er `outputFileTracingIncludes` i [`next.config.mjs`](../apps/web/next.config.mjs) — sammen med
 to andre bundler-tilpasninger som er kommentert der de står, fordi `node:sqlite` fortsatt er
