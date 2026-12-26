@@ -4,6 +4,7 @@ import Link from "next/link";
 import { notFound, permanentRedirect } from "next/navigation";
 import { formatDate, formatDateShort, formatDayMonth } from "@/lib/date";
 import { ContributionButton } from "@/components/ContributionButton";
+import { AttendedButton } from "@/components/my-matches/AttendedButton";
 import { isPlaceholderName, joinNorwegian, missingFacts, missingScorersPrompt, scorerGap, scorerPrompt, unknownAafkGoals } from "@/lib/match-asks";
 import { Contributions } from "@/components/Contributions";
 import { loadContributions, loadMatchIndex, loadMatchPlayerLinks } from "@/lib/archive";
@@ -335,7 +336,8 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
             />
           </div>
         ) : null}
-        <div style={{ marginTop: "1.5rem" }}>
+        <div className="match-actions">
+          {played && <AttendedButton matchId={match.id} />}
           <ContributionButton 
             scope="match" 
             targetId={match.id} 

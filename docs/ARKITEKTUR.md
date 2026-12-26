@@ -420,6 +420,20 @@ på vei i, også de spilte med resultat. Hver kamp har kamp-ID-en som `UID`. Fly
 til en ny dato og får ny ID, forsvinner den gamle hendelsen hos abonnenten og den nye kommer
 inn ved neste henting.
 
+**`/mine-kamper`** er leserens egen side: kampene hen har krysset av, og tallene fra dem.
+Lista ligger i `localStorage` ([`my-matches-store.ts`](../apps/web/lib/my-matches-store.ts))
+og sendes aldri til oss. Siden henter derfor hele kampregisteret som én ferdigbygd fil,
+`/mine-kamper/kamper.json`, og regner i nettleseren
+([`my-matches.ts`](../apps/web/lib/my-matches.ts)). Tre ting følger av løftet:
+
+- Krysset på kampsiden telles ikke i statistikken. Hendelser har adressen med seg, og den
+  ville røpet kampen. En test holder på dette.
+- Fila må være den samme for alle. Et oppslag på «disse kampene» ville sendt lista til oss.
+- Leseren må kunne laste lista ned og hente den inn igjen, for nettleseren kan slette den.
+
+En kamp som får ny ID, følges med samme regel som gamle lenker
+([`retired-match.ts`](../apps/web/lib/retired-match.ts)).
+
 Arkivfilen leses av serverkoden ved kjøring, og må derfor spores inn i funksjonsbunten. Det
 er `outputFileTracingIncludes` i [`next.config.mjs`](../apps/web/next.config.mjs) — sammen med
 to andre bundler-tilpasninger som er kommentert der de står, fordi `node:sqlite` fortsatt er

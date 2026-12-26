@@ -124,6 +124,13 @@ interface EventProperties {
   "details-opened": { block: DetailsBlock; page: PageType };
   /** Noen fulgte en videre-lenke til en annen side, eller til avisa bak. Se `OnwardBlock`. */
   "onward-clicked": { block: OnwardBlock; page: PageType };
+  /**
+   * «Mine kamper» ble brukt: et kryss (én gang per sidevisning), en nedlastet
+   * liste eller en hentet liste. Sendes bare fra selve siden. Hendelser har
+   * adressen de skjedde på med seg, så et kryss på en kampside ville fortalt
+   * hvilken kamp noen har vært på, og det lover siden at vi ikke får vite.
+   */
+  "my-matches": { action: "ticked" | "downloaded" | "uploaded" };
   /** Et filter ble brukt. Sendes én gang per filter og sidevisning, ikke per klikk. */
   "filter-used": { list: FilterList; filter: FilterKey };
   /** Et søk ga null treff og ble stående. Søketeksten sendes aldri. */

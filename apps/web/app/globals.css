@@ -2247,6 +2247,8 @@ footer { margin-top: 0; padding: 0 0 3rem; color: var(--muted); background: none
 .share-row {
   margin-top: 0.75rem;
 }
+/* Knappene i kamphodet: «Jeg var på kampen» og «Bidra om kampen». */
+.match-actions { display: flex; flex-wrap: wrap; align-items: center; justify-content: center; gap: 0.6rem; margin-top: 1.5rem; }
 .match-gap { margin: 0.6rem 0 0; }
 
 /* Takken til den som meldte inn noe om kampen. Står først under «Kilder». */
