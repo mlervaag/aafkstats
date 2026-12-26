@@ -50,6 +50,26 @@ interface NewspaperArticleRow {
 export const NEWSPAPER_FACSIMILE = "json_extract(report.value, '$.url') LIKE 'https://www.nb.no/%'";
 
 /**
+ * Avisenes egne nettsider, for saker om nyere kamper.
+ *
+ * Nasjonalbiblioteket har ikke de siste årgangene åpne, og da er avisas egen sak
+ * den eneste veien videre. Lista er lukket: TV-kanaler og databaser står også i
+ * `externalReports`, men er ikke avisartikler.
+ */
+const ONLINE_NEWSPAPER = "https://www.smp.no/";
+
+export function isFacsimile(url: string | undefined): boolean {
+  return url?.startsWith("https://www.nb.no/") ?? false;
+}
+
+export function isOnlineArticle(url: string | undefined): boolean {
+  return url?.startsWith(ONLINE_NEWSPAPER) ?? false;
+}
+
+/** Alt leseren kan åpne som en avisartikkel om kampen: faksimile eller sak på nett. */
+export const NEWSPAPER_ARTICLE = `(${NEWSPAPER_FACSIMILE} OR json_extract(report.value, '$.url') LIKE '${ONLINE_NEWSPAPER}%')`;
+
+/**
  * Faksimilelenkene er knyttet direkte til kampene, ikke registrert som egne
  * publikasjoner i `core_sources`. Denne spørringen gir dem en samlet inngang i
  * kildearkivet uten å late som hver avisartikkel er en bok eller en utgave.

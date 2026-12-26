@@ -20,7 +20,7 @@ import { MatchReferat } from "@/components/MatchReferat";
 import { getMatchReferat } from "@/lib/referat";
 import { NewspaperArticleBadge } from "@/components/NewspaperArticleBadge";
 import { getMatchObservations } from "@/lib/historical-observations";
-import type { NewspaperReport } from "@/lib/newspaper-articles";
+import { isFacsimile, isOnlineArticle, type NewspaperReport } from "@/lib/newspaper-articles";
 import { getMatchAbsences, getSourceTitles } from "@/lib/people";
 import type { MatchAbsentee, MatchInjured } from "@/lib/people";
 import { resolveRetiredMatchId } from "@/lib/retired-match";
@@ -190,7 +190,8 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
   const lineups = parseJson<{ home?: Lineup; away?: Lineup }>(match.lineups, {});
   const stats = parseJson<{ home?: TeamStats; away?: TeamStats }>(match.stats, {});
   const providers = parseJson<ProviderRef[]>(match.providers, []);
-  // Avisfaksimilene skilles på lenken til Nasjonalbiblioteket, ikke på avisnavnet.
+  // Avisartiklene skilles på lenken, til Nasjonalbiblioteket eller avisas egen
+  // nettside, ikke på avisnavnet.
   // Sidene fra før 1927 står under det gamle navnet Søndmørsposten og forsvant da
   // filteret var avisnavnet; databaseoppslag som NIFS hører ikke hjemme her.
   // Avisteksten fra det private referatrepoet, når den finnes og er publisert.
@@ -198,7 +199,7 @@ export default async function MatchPage({ params }: { params: Promise<{ id: stri
   const referat = getMatchReferat(match.id);
   const transcribedPages = new Set(referat.map((item) => item.nbUrl));
   const allNewspaperArticles = parseJson<NewspaperReport[]>(match.external_reports, [])
-    .filter((report) => report.url?.startsWith("https://www.nb.no/"));
+    .filter((report) => isFacsimile(report.url) || isOnlineArticle(report.url));
   const newspaperArticles = allNewspaperArticles.filter((report) => !transcribedPages.has(report.url!));
   const newspaperPublishers = [...new Set(allNewspaperArticles.map((report) => report.publisher))];
   const sources = parseJson<SourceRef[]>(match.sources, []);

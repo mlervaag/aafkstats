@@ -5,14 +5,15 @@ import { afterAll, beforeAll, describe, expect, it } from "vitest";
 import { parseArchiveYaml } from "@aafkstats/schema/yaml";
 import { loadValidateAndBuild } from "@aafkstats/db/build";
 import { loadSeason } from "../lib/archive.js";
-import { getNewspaperArticles } from "../lib/newspaper-articles.js";
+import { getNewspaperArticles, isFacsimile, isOnlineArticle } from "../lib/newspaper-articles.js";
 
 const dataDir = resolve(import.meta.dirname, "../../../data");
 
-/** Teller avissidene (lenker til Nasjonalbiblioteket) slik de står i kampfilene. */
-function countNewspaperFacsimilesInYaml(): { articles: number; matches: number } {
-  let articles = 0;
-  let matches = 0;
+interface ReportInYaml { matchId: string; publisher: string; title?: string; url?: string; date?: string }
+
+/** Alle eksterne rapporter slik de står i kampfilene. */
+function externalReportsInYaml(): ReportInYaml[] {
+  const reports: ReportInYaml[] = [];
   const seasonsDir = join(dataDir, "seasons");
   for (const season of readdirSync(seasonsDir)) {
     const matchesDir = join(seasonsDir, season, "matches");
@@ -24,16 +25,18 @@ function countNewspaperFacsimilesInYaml(): { articles: number; matches: number }
     }
     for (const file of files) {
       const match = parseArchiveYaml(readFileSync(join(matchesDir, file), "utf8")) as {
-        externalReports?: Array<{ url?: string }>;
+        externalReports?: Array<Omit<ReportInYaml, "matchId">>;
       };
-      const count = (match.externalReports ?? []).filter((report) =>
-        report.url?.startsWith("https://www.nb.no/"),
-      ).length;
-      articles += count;
-      if (count > 0) matches += 1;
+      for (const report of match.externalReports ?? []) reports.push({ ...report, matchId: file.replace(/\.yaml$/, "") });
     }
   }
-  return { articles, matches };
+  return reports;
+}
+
+/** Teller avissidene (lenker til Nasjonalbiblioteket) slik de står i kampfilene. */
+function countNewspaperFacsimilesInYaml(): { articles: number; matches: number } {
+  const facsimiles = externalReportsInYaml().filter((report) => isFacsimile(report.url));
+  return { articles: facsimiles.length, matches: new Set(facsimiles.map((report) => report.matchId)).size };
 }
 
 const previousDbPath = process.env.AAFK_DB_PATH;
@@ -143,5 +146,26 @@ describe("Avisartikler i webarkivet", () => {
     // Etter lesingen av Sunnmørsposten 1948–1954 har hver kamp i 1951 en artikkel. Kampene
     // uten artikkel hentes fra en sesong etter 2009, der avisene ikke er lest.
     expect(loadSeason(2015)!.matches.some((match) => match.newspaperArticleCount === 0)).toBe(true);
+  });
+
+  it("teller avisas egne nettsaker på kampen, men ikke i faksimilearkivet", () => {
+    const glimt = loadSeason(2026)!.matches.find((match) => match.matchId === "2026-12-05-aalesunds-fk-bodo-glimt");
+    expect(glimt?.newspaperArticleCount).toBe(1);
+    expect(getNewspaperArticles().some((article) => isOnlineArticle(article.url ?? undefined))).toBe(false);
+  });
+
+  /**
+   * Lenkene limes inn for hånd, og kvinnelaget og eldre sesonger har sider med
+   * nesten samme adresse. En sak om en annen kamp er verre enn ingen lenke.
+   */
+  it("har lenker til smp.no som hører til én kamp og er datert ved kampen", () => {
+    const online = externalReportsInYaml().filter((report) => report.url?.includes("smp.no"));
+    expect(online.length).toBeGreaterThan(30);
+    expect(online.filter((report) => !isOnlineArticle(report.url) || report.publisher !== "Sunnmørsposten")).toEqual([]);
+    expect(new Set(online.map((report) => report.url)).size).toBe(online.length);
+    const days = (report: ReportInYaml) =>
+      (Date.parse(report.date!) - Date.parse(report.matchId.slice(0, 10))) / 86_400_000;
+    expect(online.filter((report) => report.date !== undefined && (days(report) < -1 || days(report) > 3))).toEqual([]);
+    expect(online.filter((report) => /fortuna|kvinner/i.test(report.url!))).toEqual([]);
   });
 });

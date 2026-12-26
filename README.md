@@ -416,7 +416,7 @@ ingen IP-adresse, så det trengs ikke samtykkebanner — men de må skrus på i 
 | `share` | Blir «Del» brukt, på hvilke sidetyper, og via delingsmenyen eller kopiert lenke? |
 | `view-switched` | Bytter noen til «Kamp for kamp» i stallen? |
 | `details-opened` | Åpner noen de sammenfoldede blokkene (kildeuenighet, fravær, referat, observasjoner, overgangskilde)? |
-| `onward-clicked` | Hvilke videre-lenker mellom sidetypene blir fulgt (rekordomtale, historier, cupvei, møter, samme dato …)? |
+| `onward-clicked` | Hvilke videre-lenker mellom sidetypene blir fulgt (rekordomtale, historier, cupvei, møter, samme dato …)? Klikk ut til Nasjonalbiblioteket (`newspaper`) og til avisas nettside (`newspaper-online`) telles hver for seg. |
 | `filter-used` | Hvilke filtre brukes i kamplistene, spillerregisteret og kildelista? Én gang per filter og sidevisning. |
 | `search-empty` | Hvor ofte står et søk uten treff (nettstedssøket, kildelista, spillersøket)? Teksten sendes aldri. |
 

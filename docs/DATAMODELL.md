@@ -360,6 +360,13 @@ ikke omskrevet setning for setning. Originalen lenkes fra `externalReports`. `qu
 teknisk grense på 300 tegn, men grensen er ikke i seg selv en juridisk tillatelse — se
 [DATA_LICENSE.md](../DATA_LICENSE.md).
 
+**Lenker til avisas nettside.** Kampsiden viser saker fra `https://www.smp.no/` på linje med
+faksimilene hos Nasjonalbiblioteket, og sier at de kan kreve abonnement. Bare adressen,
+overskriften og datoen lagres. Lenkene limes inn for hånd: `smp.no/robots.txt` ber KI-verktøy
+holde seg unna, så sidene skal ikke hentes med skript eller av en agent. Er lenken funnet i et
+vanlig nettsøk, må motstander, resultat og årstall passe med kampen. Er overskriften i søket
+kuttet, utelates `title`. Samme adresse kan ikke stå på to kamper.
+
 Avskrevne avisreferat med dokumentert rett til visning er ikke en del av datamodellen. De
 ligger i det private repoet `aafkstats-referat`, peker til kamper med `matches`, og leses
 bare av kampsiden. Formatet er beskrevet i [REFERAT.md](REFERAT.md).
