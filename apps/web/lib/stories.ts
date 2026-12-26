@@ -118,6 +118,10 @@ export const checkSchema = z.discriminatedUnion("kind", [
     kind: z.literal("standing"), claim: z.string(), season: z.number().int(), club: z.string(),
     position: z.number().int().optional(), points: z.number().int().optional(),
   }).strict(),
+  /** AaFKs plass i serietabellen etter en runde, før sesongen er ferdig. */
+  z.object({
+    kind: z.literal("roundPosition"), claim: z.string(), season: z.number().int(), round: z.number().int(), position: z.number().int(),
+  }).strict(),
   z.object({
     kind: z.literal("seasonAttendance"), claim: z.string(), season: z.number().int(), average: z.number().int(),
   }).strict(),
@@ -632,6 +636,12 @@ export function runChecks(db: DatabaseSync, story: Pick<Story, "slug" | "checks"
         if (!row) { fail(check, "ingen tabellplass"); break; }
         if (check.position !== undefined && row.position !== check.position) fail(check, `${row.position}. plass`);
         if (check.points !== undefined && row.points !== check.points) fail(check, `${row.points} poeng`);
+        break;
+      }
+      case "roundPosition": {
+        const row = db.prepare("SELECT position FROM standings_progression WHERE season = ? AND round = ?")
+          .get(check.season, check.round) as { position: number } | undefined;
+        if (row?.position !== check.position) fail(check, row ? `${row.position}. plass` : "ingen plass etter den runden");
         break;
       }
       case "seasonAttendance": {

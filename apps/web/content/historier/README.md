@@ -3,8 +3,7 @@
 Én fil per historie, `<slug>.yaml`, vist på `/historier/<slug>`. En historie er en sammensatt
 fortelling der kampdata, spillerhistorikk og kildene peker på noe mer enn hver opplysning for seg.
 
-Sidene er skjult inntil videre: de kan åpnes med lenke, men står ikke i menyen, i sitemapet eller
-i søkemotorene (`robots: noindex`). Lenk ikke til dem fra andre sider før det er bestemt.
+Sidene er åpne: de står i menyen, i sitemapet og på forsiden, og søkemotorene får vise dem.
 
 ## Reglene
 
@@ -49,7 +48,7 @@ som står i en kamptabell eller et spillerkort, og sesongen i `date` (`lib/story
 `match` (resultat, tilskuere), `matches` (S-U-T og mål for en rekke kamper), `event` (mål, rødt
 kort i et gitt minutt), `scorer` (antall mål i en rekke kamper), `appearance` (start, innbytter,
 benk eller ikke med), `player` (kamper, mål, sesonger som på spillersiden), `standing` (plass og
-poeng), `seasonAttendance` (snitt per sesong), `averageAttendance` (snitt for en rekke kamper) og
+poeng), `roundPosition` (plassen etter en runde), `seasonAttendance` (snitt per sesong), `averageAttendance` (snitt for en rekke kamper) og
 `noLossAfter` (ingen tap etter en dato i en sesong), `seasonGoals` (seriemål for én spiller i én
 sesong), `scoredTogether` (seriekamper der flere spillere scoret), `bestSeasonGoals` (ingen annen
 spiller har flere seriemål i én sesong i et tidsrom) `seasonLeagueGoals` (lagets seriemål, og

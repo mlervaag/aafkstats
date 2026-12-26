@@ -48,6 +48,7 @@ describe("historiene mot hele arkivet", () => {
     const db = open(dbPath);
     try {
       const missing: string[] = [];
+      const slugs = new Set(stories.map((story) => story.slug));
       const has = (sql: string, id: string) => db.prepare(sql).get(id) !== undefined;
       for (const story of stories) {
         const refs = storyReferences(story);
@@ -55,7 +56,11 @@ describe("historiene mot hele arkivet", () => {
         for (const id of refs.people) if (!has("SELECT 1 FROM core_people WHERE id = ?", id)) missing.push(`${story.slug}: person ${id}`);
         for (const id of refs.observations) if (!has("SELECT 1 FROM core_historical_observations WHERE id = ?", id)) missing.push(`${story.slug}: observasjon ${id}`);
         for (const id of refs.sources) if (!has("SELECT 1 FROM core_sources WHERE id = ?", id)) missing.push(`${story.slug}: kilde ${id}`);
-        for (const path of storyLinks(story)) if (!archivePathExists(db, path, appDir)) missing.push(`${story.slug}: lenke ${path}`);
+        for (const path of storyLinks(story)) {
+          // Historiene ligger i filer, ikke i arkivet, så lenker mellom dem slås opp her.
+          const known = path.startsWith("/historier/") ? slugs.has(path.slice("/historier/".length)) : archivePathExists(db, path, appDir);
+          if (!known) missing.push(`${story.slug}: lenke ${path}`);
+        }
       }
       expect(missing).toEqual([]);
     } finally { db.close(); }
