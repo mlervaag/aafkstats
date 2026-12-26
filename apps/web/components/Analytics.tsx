@@ -5,6 +5,7 @@ import Script from "next/script";
 import { Analytics as VercelAnalytics } from "@vercel/analytics/next";
 import { SpeedInsights } from "@vercel/speed-insights/next";
 import { externalAnalytics, pageTypeOf, redactEvent, trackEvent } from "@/lib/analytics";
+import { LINK_KEY } from "@/lib/my-matches-link";
 import { DETAILS_ATTR, ONWARD_ATTR, isDetailsBlock, isOnwardBlock } from "@/lib/analytics-attrs";
 
 /**
@@ -24,7 +25,7 @@ export function Analytics() {
   return (
     <>
       <VercelAnalytics beforeSend={redactEvent} />
-      <SpeedInsights />
+      <SpeedInsights beforeSend={redactEvent} />
       <ExternalAnalytics />
       <MarkedElements />
     </>
@@ -70,7 +71,9 @@ function MarkedElements() {
  * Plausible-kompatibel måling ved siden av Vercel, hvis den er konfigurert.
  *
  * Skriptet lastes først etter at siden er interaktiv, og aldri når nettleseren
- * har bedt om å slippe sporing. Sjekken må skje etter montering — serveren vet
+ * har bedt om å slippe sporing, eller når adressen har en liste fra «Mine
+ * kamper» etter #. Skriptet leser hele adressen og har ikke noe filter vi kan
+ * sette. Sjekken må skje etter montering — serveren vet
  * ikke hva nettleseren mener, og et skript i HTML-en fra serveren ville gitt
  * ulik utgang på de to sidene.
  */
@@ -79,7 +82,10 @@ function ExternalAnalytics() {
 
   useEffect(() => {
     const signals = navigator as Navigator & { globalPrivacyControl?: boolean };
-    setAllowed(navigator.doNotTrack !== "1" && signals.globalPrivacyControl !== true);
+    setAllowed(
+      navigator.doNotTrack !== "1" && signals.globalPrivacyControl !== true
+      && !window.location.hash.startsWith(`#${LINK_KEY}=`),
+    );
   }, []);
 
   if (!allowed || externalAnalytics.domain === "") return null;

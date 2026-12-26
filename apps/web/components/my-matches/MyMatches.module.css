@@ -69,6 +69,10 @@
 .season summary:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
 .season:last-of-type { border-bottom: 1px solid var(--border); }
 
+.linked { max-width: 48rem; margin: 0 0 1.5rem; padding: 1rem 1.1rem; background: var(--surface); border: 1px solid var(--accent); border-radius: var(--radius-lg); }
+.linked p { margin: 0 0 0.8rem; }
+.linked .actions { margin: 0; }
+
 .keep { max-width: var(--measure); margin: 0 0 1.1rem; }
 .actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.6rem 0.9rem; }
 .actions button:disabled { opacity: 0.45; cursor: default; }

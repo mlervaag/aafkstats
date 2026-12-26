@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
-import { describe, expect, it } from "vitest";
-import { pageTypeOf } from "@/lib/analytics";
+import { afterEach, describe, expect, it, vi } from "vitest";
+import { pageTypeOf, redactEvent } from "@/lib/analytics";
 import { DETAILS_BLOCKS, ONWARD_BLOCKS } from "@/lib/analytics-attrs";
 
 describe("pageTypeOf", () => {
@@ -26,6 +26,27 @@ describe("pageTypeOf", () => {
     expect(pageTypeOf("/kilder?q=1972")).toBe("other");
     expect(pageTypeOf("/sesong/2007#troppen")).toBe("season");
     expect(pageTypeOf("/ukjent/side")).toBe("other");
+  });
+});
+
+describe("redactEvent", () => {
+  afterEach(() => vi.unstubAllGlobals());
+
+  it("fjerner spørrestrengen og det etter #, der lista fra «Mine kamper» kan stå", () => {
+    vi.stubGlobal("navigator", { doNotTrack: null });
+    expect(redactEvent({ url: "https://aafkarkivet.no/mine-kamper?fra=tlf#liste=1AbC" })).toEqual({ url: "https://aafkarkivet.no/mine-kamper" });
+  });
+
+  it("sender ingenting når nettleseren har bedt om det", () => {
+    vi.stubGlobal("navigator", { doNotTrack: "1" });
+    expect(redactEvent({ url: "https://aafkarkivet.no/" })).toBeNull();
+  });
+
+  // Begge skriptene fra Vercel leser hele adressen på siden.
+  it("står på både sidevisninger og ytelsesmåling", () => {
+    const component = readFileSync(join(__dirname, "../components/Analytics.tsx"), "utf8");
+    expect(component).toContain("<VercelAnalytics beforeSend={redactEvent} />");
+    expect(component).toContain("<SpeedInsights beforeSend={redactEvent} />");
   });
 });
 

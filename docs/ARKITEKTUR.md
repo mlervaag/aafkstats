@@ -424,12 +424,15 @@ inn ved neste henting.
 Lista ligger i `localStorage` ([`my-matches-store.ts`](../apps/web/lib/my-matches-store.ts))
 og sendes aldri til oss. Siden henter derfor hele kampregisteret som én ferdigbygd fil,
 `/mine-kamper/kamper.json`, og regner i nettleseren
-([`my-matches.ts`](../apps/web/lib/my-matches.ts)). Tre ting følger av løftet:
+([`my-matches.ts`](../apps/web/lib/my-matches.ts)). Fire ting følger av løftet:
 
 - Krysset på kampsiden telles ikke i statistikken. Hendelser har adressen med seg, og den
   ville røpet kampen. En test holder på dette.
 - Fila må være den samme for alle. Et oppslag på «disse kampene» ville sendt lista til oss.
 - Leseren må kunne laste lista ned og hente den inn igjen, for nettleseren kan slette den.
+- Lenken som flytter lista til en annen enhet, har den etter `#`
+  ([`my-matches-link.ts`](../apps/web/lib/my-matches-link.ts)). Den delen når aldri tjeneren.
+  Målingen leser den derimot fra adressen på siden, så `redactEvent` fjerner den.
 
 En kamp som får ny ID, følges med samme regel som gamle lenker
 ([`retired-match.ts`](../apps/web/lib/retired-match.ts)).

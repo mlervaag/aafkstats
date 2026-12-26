@@ -9,6 +9,7 @@ import {
   type MyMatch, type MyMatchesData,
 } from "../lib/my-matches.js";
 import { loadMyMatchesData } from "../lib/my-matches-data.js";
+import { decodeMatches, encodeMatches, findLinked, listFromHash } from "../lib/my-matches-link.js";
 
 let data: MyMatchesData;
 let matches: MyMatch[];
@@ -108,5 +109,41 @@ describe("løftet om at lista blir hos leseren", () => {
   it("henter bare registeret som er likt for alle", () => {
     const page = read("components/my-matches/MyMatches.tsx");
     expect(page.match(/fetch\([^)]*/g)).toEqual(['fetch("/mine-kamper/kamper.json", { signal: controller.signal }']);
+  });
+});
+
+describe("lenken som flytter lista", () => {
+  it("gir hver kamp i arkivet tilbake, også på dager med to kamper", () => {
+    const ids = matches.map((match) => match.id);
+    const days = matches.map((match) => match.date);
+    expect(new Set(days).size).toBeLessThan(days.length);
+    const found = findLinked(decodeMatches(encodeMatches(ids))!, matches);
+    expect(found.missing).toBe(0);
+    expect([...found.ids].sort()).toEqual([...ids].sort());
+  });
+
+  it("er kort nok til en melding, og har bare tegn som tåler å stå i en adresse", () => {
+    const text = encodeMatches(matches.slice(0, 100).map((match) => match.id));
+    expect(text).toMatch(/^[\w-]+$/);
+    expect(text.length).toBeLessThan(400);
+  });
+
+  it("avviser en lenke som er kuttet, i stedet for å gi en kortere liste", () => {
+    const text = encodeMatches(matches.slice(0, 40).map((match) => match.id));
+    for (let length = 0; length < text.length; length += 1) expect(decodeMatches(text.slice(0, length)), `${length} tegn`).toBeNull();
+    for (const other of ["", "1", "2abc", "1æøå", "1!!", `${text}AAAA`]) expect(decodeMatches(other), other).toBeNull();
+  });
+
+  it("finner kampen på datoen når laget har fått ny ID, og teller dem som er borte", () => {
+    const [match] = matches.filter((m) => matches.filter((o) => o.date === m.date).length === 1);
+    const linked = decodeMatches(encodeMatches([`${match!.date}-et-gammelt-navn`, "1901-01-01-aalesunds-fk-ingen"]))!;
+    expect(findLinked(linked, matches)).toEqual({ ids: [match!.id], missing: 1 });
+  });
+
+  it("leser bare sin egen del av adressen", () => {
+    expect(listFromHash("")).toBeNull();
+    expect(listFromHash("#ta-vare")).toBeNull();
+    expect(listFromHash("#liste=")).toBe("broken");
+    expect(listFromHash(`#liste=${encodeMatches([CUP_FINAL])}`)).toHaveLength(1);
   });
 });
