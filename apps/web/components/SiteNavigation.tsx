@@ -31,6 +31,7 @@ const personal: NavigationLink[] = [
 
 const project: NavigationLink[] = [
   { href: "/nytt", label: "Nytt i arkivet", active: (path) => path === "/nytt" },
+  { href: "/redaksjon", label: "For redaksjoner", active: (path) => path === "/redaksjon" },
   { href: "/data", label: "Datasettet", active: (path) => path === "/data" },
   { href: "/utviklere", label: "For utviklere", active: (path) => path === "/utviklere" },
   { href: "/om", label: "Om arkivet", active: (path) => path === "/om" },

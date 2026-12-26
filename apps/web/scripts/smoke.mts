@@ -59,6 +59,11 @@ const checks: Check[] = [
     must: ["Mine kamper", "Lagres bare i nettleseren din", "Henter kamplista"],
   },
   {
+    // Kampene som vises, følger kalenderen, så bare det faste sjekkes.
+    page: "redaksjon",
+    must: ["For redaksjoner", "Slik krediterer du", "Kilde: AaFK-arkivet, aafkarkivet.no"],
+  },
+  {
     page: "sesong/1998",
     // «Dette mangler for 1998» er dekningsgraden gjort handlingsorientert: den skal
     // stå der med en Bidra-knapp, ikke bare som et merke som sier «Delvis».

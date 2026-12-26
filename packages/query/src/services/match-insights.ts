@@ -292,6 +292,14 @@ export interface PendingMilestones {
 export const PENDING_MATCHES = 3;
 export const PENDING_GOALS = 2;
 
+/** Hvor langt unna et rundt tall kan være og fortsatt regnes med. */
+export interface MilestoneReach {
+  matches: number;
+  goals: number;
+}
+
+const BEFORE_MATCH: MilestoneReach = { matches: PENDING_MATCHES, goals: PENDING_GOALS };
+
 /**
  * Spillere som nærmer seg et rundt tall før neste kamp.
  *
@@ -300,7 +308,7 @@ export const PENDING_GOALS = 2;
  * klubben. En spiller på utlån står som ute, og nevnes heller ikke: en milepæl
  * som ikke kan nås, er verre enn en som mangler.
  */
-export function computePendingMilestones(db: Db): PendingMilestones | null {
+export function computePendingMilestones(db: Db, reach: MilestoneReach = BEFORE_MATCH): PendingMilestones | null {
   const types = [...COUNTING_TYPES].map((type) => `'${type}'`).join(", ");
   const next = all<{ match_id: string }>(
     db,
@@ -330,12 +338,12 @@ export function computePendingMilestones(db: Db): PendingMilestones | null {
     if (played.at(-1)!.match.season !== latestSeason || (person.id && gone.has(person.id))) continue;
     const count = played.length;
     const target = Math.ceil((count + 1) / MATCH_MILESTONE_STEP) * MATCH_MILESTONE_STEP;
-    if (target - count <= PENDING_MATCHES) {
+    if (target - count <= reach.matches) {
       milestones.push({ kind: "matches", player: person, count, target, exact: allKnown(lineupGaps, lineupFrom, end) });
     }
     const goals = played.reduce((sum, { state }) => sum + state.goals, 0);
     const goalTarget = Math.ceil((goals + 1) / GOAL_MILESTONE_STEP) * GOAL_MILESTONE_STEP;
-    if (goalTarget - goals <= PENDING_GOALS) {
+    if (goalTarget - goals <= reach.goals) {
       milestones.push({ kind: "goals", player: person, count: goals, target: goalTarget, exact: allKnown(scorerGaps, goalFrom, end) });
     }
   }
@@ -452,6 +460,23 @@ export function getPendingMilestones(): PendingMilestones | null {
   try {
     cachedPending = computePendingMilestones(db);
     return cachedPending;
+  } finally {
+    db.close();
+  }
+}
+
+let cachedInSight: PendingMilestones | null | undefined;
+
+/**
+ * Milepælene et stykke lenger fram, for den som planlegger en sak og ikke bare
+ * en kampdag. Ti kamper er omtrent to måneder med serie og cup.
+ */
+export function getMilestonesInSight(): PendingMilestones | null {
+  if (cachedInSight !== undefined) return cachedInSight;
+  const db = open();
+  try {
+    cachedInSight = computePendingMilestones(db, { matches: 10, goals: 5 });
+    return cachedInSight;
   } finally {
     db.close();
   }
