@@ -59,6 +59,11 @@ const checks: Check[] = [
     must: ["Mine kamper", "Lagres bare i nettleseren din", "Henter kamplista"],
   },
   {
+    // Fixture-arkivet har grunnlag for ett eneste spørsmål, så det er det samme hver dag.
+    page: "quiz",
+    must: ["Dagens quiz", "Hva ble resultatet i AaFK–Rosenborg BK i Tippeligaen 18. september 2005?"],
+  },
+  {
     // Kampene som vises, følger kalenderen, så bare det faste sjekkes.
     page: "redaksjon",
     must: ["For redaksjoner", "Slik krediterer du", "Kilde: AaFK-arkivet, aafkarkivet.no"],

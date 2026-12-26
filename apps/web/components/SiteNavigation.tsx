@@ -24,8 +24,9 @@ const primary: NavigationLink[] = [
   { href: "/bidra", label: "Bidra", active: (path) => ["/bidra", "/etterlyst", "/mangler"].some((root) => path === root || path.startsWith(`${root}/`)), className: "nav-cta" },
 ];
 
-/** Leserens egen side. Hører verken til arkivets innhold eller til prosjektet. */
+/** Det leseren gjør selv. Hører verken til arkivets innhold eller til prosjektet. */
 const personal: NavigationLink[] = [
+  { href: "/quiz", label: "Dagens quiz", active: (path) => path === "/quiz" },
   { href: "/mine-kamper", label: "Mine kamper", active: (path) => path === "/mine-kamper" },
 ];
 
@@ -56,8 +57,8 @@ function NavigationLinks({ links, pathname }: { links: NavigationLink[]; pathnam
  * Prosjektsidene (Nytt, Hva mangler?, Datasettet, For utviklere, Om) sto bare i
  * mobilmenyen og bunnteksten. På stor skjerm fantes de ikke i toppen i det hele
  * tatt, og den som sto på /mangler, så ingen menylenke markert. De ligger nå
- * under «Mer», foran Bidra, så hovedlenkene fortsatt får plassen. «Mine kamper»
- * står først der, av samme grunn.
+ * under «Mer», foran Bidra, så hovedlenkene fortsatt får plassen. Quizen og
+ * «Mine kamper» står først der, av samme grunn.
  */
 export function PrimaryNavigation() {
   const pathname = usePathname();

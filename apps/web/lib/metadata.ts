@@ -199,7 +199,7 @@ const DEFAULT_SHARE_IMAGE = {
  * holdes unna disse, ellers ville hver kamp blitt delt med forsidebildet.
  * `metadata.test.ts` kontrollerer lista mot mappene i app/.
  */
-export const OWN_SHARE_IMAGE = /^\/((kamp|sesong|personer|motstander|rekorder|pa-denne-dagen|etterlyst|mangler|historier)\/[^/]+|historier$)/;
+export const OWN_SHARE_IMAGE = /^\/((kamp|sesong|personer|motstander|rekorder|pa-denne-dagen|etterlyst|mangler|historier)\/[^/]+|historier$|quiz$)/;
 
 export function pageMetadata(
   title: string,

@@ -21,6 +21,7 @@ export function ShareButton({
   title,
   text,
   label = "Del",
+  copyText = false,
   className,
 }: {
   /** Stien som deles, f.eks. `/rekorder/flest-mal`. */
@@ -28,6 +29,8 @@ export function ShareButton({
   title: string;
   text?: string;
   label?: string;
+  /** Ta med teksten når det kopieres, der det er den som er verdt å dele og ikke bare lenken. */
+  copyText?: boolean;
   className?: string;
 }) {
   const [state, setState] = useState<"idle" | "copied" | "failed">("idle");
@@ -40,7 +43,7 @@ export function ShareButton({
         trackEvent("share", { page: pageTypeOf(path), method: "menu" });
         return;
       }
-      await navigator.clipboard.writeText(url);
+      await navigator.clipboard.writeText(copyText && text ? `${text}\n${url}` : url);
       trackEvent("share", { page: pageTypeOf(path), method: "copy" });
       setState("copied");
     } catch (error) {
@@ -60,7 +63,7 @@ export function ShareButton({
         <span>{label}</span>
       </button>
       <span className={styles.status} role="status" aria-live="polite">
-        {state === "copied" ? "Lenken er kopiert" : state === "failed" ? "Kunne ikke kopiere lenken" : ""}
+        {state === "copied" ? (copyText ? "Kopiert" : "Lenken er kopiert") : state === "failed" ? "Kunne ikke kopiere" : ""}
       </span>
     </span>
   );

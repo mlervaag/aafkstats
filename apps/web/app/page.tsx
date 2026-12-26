@@ -156,6 +156,16 @@ export default function Home() {
           {/* Står i samme spalte som kampene. Menyen ved siden av er mye høyere enn
               fem kamper, og på store skjermer lå det en halv skjerm tomrom under dem. */}
           {onThisDay && <OnThisDay day={onThisDay} today={today} sharePath={dayPath(today.slice(5))} />}
+          <div className="home-own">
+            <a className="public-access-card" href="/quiz">
+              <strong>Dagens quiz</strong>
+              <span>Fem nye spørsmål om AaFK hver dag. Hvert svar står i arkivet.</span>
+            </a>
+            <a className="public-access-card" href="/mine-kamper">
+              <strong>Mine kamper</strong>
+              <span>Kryss av kampene du har vært på, og se hva du har fått med deg.</span>
+            </a>
+          </div>
         </div>
         {/* Gruppert etter hva man leter etter, ikke en lang liste. Historie og
             rekorder var ikke med, og /rekorder hadde 3 besøkende på en måned. */}

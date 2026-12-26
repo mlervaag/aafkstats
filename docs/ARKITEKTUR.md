@@ -434,6 +434,15 @@ og sendes aldri til oss. Siden henter derfor hele kampregisteret som én ferdigb
 En kamp som får ny ID, følges med samme regel som gamle lenker
 ([`retired-match.ts`](../apps/web/lib/retired-match.ts)).
 
+**`/quiz`** er fem spørsmål om dagen, laget av arkivets egne tall i
+[`quiz-questions.ts`](../apps/web/lib/quiz-questions.ts). Ingen spørsmål er skrevet for hånd.
+Hver av de ni typene tar bare med det arkivet har fullstendig: en toppscorer krever navn på
+hvert seriemål, et tilskuertall krever tall på hver hjemmekamp. Typene går på omgang, og hver
+type går gjennom hele bunken sin før et spørsmål kommer igjen
+([`quiz.ts`](../apps/web/lib/quiz.ts)). Siden har med de to neste dagene også, og nettleseren
+velger dagen, for en side i mellomlageret kan være fra i går. Svarene ligger i
+`localStorage`.
+
 **`/redaksjon`** har fakta foran de to neste kampene som ferdige setninger til å kopiere, og
 hvordan arkivet krediteres. Setningene lages av
 [`apps/web/lib/press.ts`](../apps/web/lib/press.ts) fra de samme tallene som «Før kampen».
