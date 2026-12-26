@@ -133,6 +133,8 @@ interface EventProperties {
   "my-matches": { action: "ticked" | "downloaded" | "uploaded" };
   /** Noen kopierte ett faktum, eller alle foran en kamp, på siden for redaksjoner. */
   "press-copied": { what: "fact" | "all" | "credit"; status: "ok" | "error" };
+  /** Alle fem spørsmålene i dagens quiz er besvart. Hvilke svar som ble gitt, sendes ikke. */
+  "quiz-finished": { correct: number };
   /** Et filter ble brukt. Sendes én gang per filter og sidevisning, ikke per klikk. */
   "filter-used": { list: FilterList; filter: FilterKey };
   /** Et søk ga null treff og ble stående. Søketeksten sendes aldri. */

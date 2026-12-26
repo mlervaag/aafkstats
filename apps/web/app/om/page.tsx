@@ -53,7 +53,8 @@ export default function AboutPage() {
               sidevisninger og ytelse uten informasjonskapsler eller lagring av IP-adressen.
               Spørsmål du stiller til søket, lagres ikke i statistikken. Respekterer nettleseren
               din «ikke spor», sendes ingen målinger. Kampene du krysser av i{" "}
-              <a href="/mine-kamper">Mine kamper</a>, ligger bare i nettleseren din og sendes aldri til oss.
+              <a href="/mine-kamper">Mine kamper</a>, ligger bare i nettleseren din og sendes aldri til oss. Det gjør
+              også svarene på <a href="/quiz">dagens quiz</a>. Vi teller bare hvor mange som ble riktige.
             </p>
           </section>
         </div>
