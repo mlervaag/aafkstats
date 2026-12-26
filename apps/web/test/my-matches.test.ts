@@ -1,13 +1,36 @@
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
+import { mkdtempSync, readFileSync, rmSync } from "node:fs";
+import { tmpdir } from "node:os";
+import { join, resolve } from "node:path";
 import { all, open } from "@aafkstats/db";
-import { describe, expect, it } from "vitest";
-import { exportMyMatches, matchUp, parseMyMatches, serialiseMyMatches, summarise, unpackMatches } from "../lib/my-matches.js";
+import { loadValidateAndBuild } from "@aafkstats/db/build";
+import { afterAll, beforeAll, describe, expect, it } from "vitest";
+import {
+  exportMyMatches, matchUp, parseMyMatches, serialiseMyMatches, summarise, unpackMatches,
+  type MyMatch, type MyMatchesData,
+} from "../lib/my-matches.js";
 import { loadMyMatchesData } from "../lib/my-matches-data.js";
 
-const data = loadMyMatchesData();
-const matches = unpackMatches(data);
+let data: MyMatchesData;
+let matches: MyMatch[];
 const CUP_FINAL = "2009-11-08-aalesunds-fk-molde-fk";
+const previousDbPath = process.env.AAFK_DB_PATH;
+let databaseDir: string;
+
+// Testene i CI kjører før arkivet er bygget, så de lager sitt eget.
+beforeAll(async () => {
+  databaseDir = mkdtempSync(join(tmpdir(), "aafk-my-matches-"));
+  const dbPath = join(databaseDir, "archive.sqlite");
+  await loadValidateAndBuild(resolve(import.meta.dirname, "../../../data"), dbPath);
+  process.env.AAFK_DB_PATH = dbPath;
+  data = loadMyMatchesData();
+  matches = unpackMatches(data);
+}, 60_000);
+
+afterAll(() => {
+  if (previousDbPath === undefined) delete process.env.AAFK_DB_PATH;
+  else process.env.AAFK_DB_PATH = previousDbPath;
+  rmSync(databaseDir, { recursive: true, force: true });
+});
 
 describe("kampregisteret til «Mine kamper»", () => {
   it("har hver spilte kamp, og ingen som ikke er spilt", () => {
