@@ -36,6 +36,8 @@ export const ONWARD_BLOCKS = [
   "pre-match",
   // Ut av arkivet, til avissiden hos Nasjonalbiblioteket.
   "newspaper",
+  // Ut av arkivet, til avisas egen sak på nett.
+  "newspaper-online",
 ] as const;
 export type OnwardBlock = (typeof ONWARD_BLOCKS)[number];
 

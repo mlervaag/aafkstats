@@ -305,6 +305,14 @@ async function main(): Promise<void> {
         : "  Neste steg: pnpm db:build && pnpm validate, og commit YAML-diffen.",
     );
   }
+  // Avisas sak finnes ikke hos kampkilden, og smp.no ber KI-verktøy holde seg unna.
+  // Lenken må derfor legges inn av et menneske, og lettest mens saken er fersk.
+  if (written.length > 0) {
+    console.log(
+      "  Lenke til avisa: har Sunnmørsposten en sak om kampen, lim adressen inn under externalReports "
+      + "(publisher: Sunnmørsposten, title, url, date). Hent ikke smp.no med skript.",
+    );
+  }
   if (stillOpen.length > 0) {
     console.log(`  ${stillOpen.length} kamp(er) står fortsatt uten resultat. Kjør rutinen igjen senere.`);
   }

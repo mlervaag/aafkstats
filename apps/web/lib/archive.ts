@@ -1,7 +1,7 @@
 import { PLAYED_SQL, all, one, open, type Db } from "@aafkstats/db";
 import { RECORD_COMPETITION_TYPES } from "@aafkstats/query";
 import { slugify } from "@aafkstats/schema";
-import { NEWSPAPER_FACSIMILE } from "./newspaper-articles";
+import { NEWSPAPER_ARTICLE } from "./newspaper-articles";
 import { getPlayerIndex } from "@aafkstats/query/services/player-index";
 
 export interface ArchiveMatch {
@@ -267,7 +267,7 @@ const matchColumns = `match_id, date, kickoff, competition, status, is_home, opp
      FROM core_matches article_match
      JOIN json_each(article_match.external_reports) report
     WHERE article_match.id = matches.match_id
-      AND ${NEWSPAPER_FACSIMILE}) AS newspaper_article_count,
+      AND ${NEWSPAPER_ARTICLE}) AS newspaper_article_count,
   url`;
 
 function mapMatch(row: MatchRow): ArchiveMatch {
