@@ -1,0 +1,5 @@
+.wrap { display: inline-flex; flex-wrap: wrap; align-items: center; gap: 0.4rem 0.75rem; }
+.button { display: inline-flex; align-items: center; gap: 0.5rem; }
+.button[aria-pressed="true"] { color: var(--accent-ink); background: var(--accent-soft); border-color: var(--accent); }
+.status { font-size: 0.875rem; }
+.status:empty { display: none; }

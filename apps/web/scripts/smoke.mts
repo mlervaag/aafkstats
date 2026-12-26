@@ -54,6 +54,11 @@ const checks: Check[] = [
     must: ["Nytt i arkivet", "August 2026", "den eldste kampen i arkivet er nå fra 26. august 1917"],
   },
   {
+    // Tallene regnes ut i nettleseren, så HTML-en har bare rammen rundt.
+    page: "mine-kamper",
+    must: ["Mine kamper", "Lagres bare i nettleseren din", "Henter kamplista"],
+  },
+  {
     page: "sesong/1998",
     // «Dette mangler for 1998» er dekningsgraden gjort handlingsorientert: den skal
     // stå der med en Bidra-knapp, ikke bare som et merke som sier «Delvis».
@@ -153,6 +158,7 @@ const checks: Check[] = [
       // Den sammenfoldede linja under kampfaktaene. Uenigheten er avgjort, så
       // den står i fortid.
       "Kildene var uenige om tilskuertallet",
+      "Jeg var på kampen",
     ],
     mustNot: ["Kampen er ikke spilt"],
   },
@@ -192,7 +198,7 @@ const checks: Check[] = [
     page: "kamp/2024-11-24-sk-brann-aalesunds-fk",
     must: ["Kampen er ikke spilt", "24. november 2024", "Før kampen", "Få kampene i kalenderen"],
     // En kamp som ikke er spilt skal ikke ha tomme historikkseksjoner.
-    mustNot: ["Ingen hendelser registrert", "Lagoppstilling"],
+    mustNot: ["Ingen hendelser registrert", "Lagoppstilling", "Jeg var på kampen"],
   },
 ];
 

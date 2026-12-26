@@ -24,6 +24,11 @@ const primary: NavigationLink[] = [
   { href: "/bidra", label: "Bidra", active: (path) => ["/bidra", "/etterlyst", "/mangler"].some((root) => path === root || path.startsWith(`${root}/`)), className: "nav-cta" },
 ];
 
+/** Leserens egen side. Hører verken til arkivets innhold eller til prosjektet. */
+const personal: NavigationLink[] = [
+  { href: "/mine-kamper", label: "Mine kamper", active: (path) => path === "/mine-kamper" },
+];
+
 const project: NavigationLink[] = [
   { href: "/nytt", label: "Nytt i arkivet", active: (path) => path === "/nytt" },
   { href: "/data", label: "Datasettet", active: (path) => path === "/data" },
@@ -50,12 +55,13 @@ function NavigationLinks({ links, pathname }: { links: NavigationLink[]; pathnam
  * Prosjektsidene (Nytt, Hva mangler?, Datasettet, For utviklere, Om) sto bare i
  * mobilmenyen og bunnteksten. På stor skjerm fantes de ikke i toppen i det hele
  * tatt, og den som sto på /mangler, så ingen menylenke markert. De ligger nå
- * under «Mer», foran Bidra, så hovedlenkene fortsatt får plassen.
+ * under «Mer», foran Bidra, så hovedlenkene fortsatt får plassen. «Mine kamper»
+ * står først der, av samme grunn.
  */
 export function PrimaryNavigation() {
   const pathname = usePathname();
   const ref = useDismissableDetails();
-  const projectActive = project.some((link) => link.active(pathname));
+  const projectActive = [...personal, ...project].some((link) => link.active(pathname));
   const cta = primary.filter((link) => link.className === "nav-cta");
   const main = primary.filter((link) => link.className !== "nav-cta");
   return (
@@ -64,6 +70,7 @@ export function PrimaryNavigation() {
       <details className="project-menu" ref={ref}>
         <summary aria-current={projectActive ? "page" : undefined}>Mer</summary>
         <div className="project-menu-list">
+          <NavigationLinks links={personal} pathname={pathname} />
           <NavigationLinks links={project} pathname={pathname} />
         </div>
       </details>
@@ -108,6 +115,7 @@ function MobileNavigation() {
   return (
     <nav aria-label="Mobilmeny">
       <NavigationLinks links={primary} pathname={pathname} />
+      <NavigationLinks links={personal} pathname={pathname} />
       <span className="mobile-menu-divider">Prosjektet</span>
       <NavigationLinks links={project} pathname={pathname} />
     </nav>

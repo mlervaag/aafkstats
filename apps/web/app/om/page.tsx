@@ -52,7 +52,8 @@ export default function AboutPage() {
               Koden er åpen, og arkivarbeidet drives på fritiden. Nettstedet teller
               sidevisninger og ytelse uten informasjonskapsler eller lagring av IP-adressen.
               Spørsmål du stiller til søket, lagres ikke i statistikken. Respekterer nettleseren
-              din «ikke spor», sendes ingen målinger.
+              din «ikke spor», sendes ingen målinger. Kampene du krysser av i{" "}
+              <a href="/mine-kamper">Mine kamper</a>, ligger bare i nettleseren din og sendes aldri til oss.
             </p>
           </section>
         </div>
