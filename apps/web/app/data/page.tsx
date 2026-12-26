@@ -68,6 +68,22 @@ export default function DataPage() {
         </p>
       </section>
 
+      {/* API-et, MCP-serveren og siden for redaksjoner peker hit, så id-en må stå. */}
+      <section id="lisens-og-rettigheter" className="prose" style={{ marginTop: "2rem" }}>
+        <h2>Lisens og rettigheter</h2>
+        <p>
+          Egne tekster, sammendrag og grafikk har lisensen{" "}
+          <a href="https://creativecommons.org/licenses/by/4.0/deed.no">CC BY 4.0</a>. Krediter «AaFK-arkivet» med
+          lenke. Koden er MIT-lisensiert.
+        </p>
+        <p>
+          Datoer, resultater, målscorere og tilskuertall er fakta. Kildene de er hentet fra, kan likevel ha vilkår
+          for systematisk gjenbruk, og arkivet kan ikke gi videre rettigheter det ikke har selv. Henter du ut hele
+          lister eller store deler av datasettet, må du sjekke vilkårene til kildene. De står i{" "}
+          <a href="https://github.com/mlervaag/aafkstats/blob/main/DATA_LICENSE.md">lisensnotatet</a>.
+        </p>
+      </section>
+
       <h2 style={{ marginTop: "2rem" }}>Kamper per konkurranse</h2>
       <CompetitionTable />
       <p className="prose small muted">
