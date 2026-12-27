@@ -73,8 +73,13 @@ describe("sitemap", () => {
     }
   });
 
-  it("har den offentlige arbeidskøen", () => {
-    expect(sitemap().map((entry) => entry.url)).toContain(`${SITE_ORIGIN}/mangler`);
+  it("har Bidra, og ikke sidene som ble en del av den", () => {
+    const urls = sitemap().map((entry) => entry.url);
+    expect(urls).toContain(`${SITE_ORIGIN}/bidra`);
+    // Adressene videresendes. En søkemotor skal ikke bes om å indeksere dem.
+    for (const path of ["/etterlyst", "/mangler", "/mangler/saker", "/mangler/oversikt"]) {
+      expect(urls, path).not.toContain(`${SITE_ORIGIN}${path}`);
+    }
   });
 
   it("har utviklerveiledningen", () => {

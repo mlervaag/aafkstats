@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { AboutTabs } from "@/components/AboutTabs";
 import { pageMetadata } from "@/lib/metadata";
 import { exampleQueries, views } from "@aafkstats/query/dataset";
 import { CompetitionTable, DatasetHighlights } from "@/components/CoverageNote";
@@ -47,6 +48,7 @@ export default function DataPage() {
           utforskes her eller lastes ned og brukes videre.
         </p>
       </header>
+      <AboutTabs current="/data" />
       <h2 style={{ marginTop: "2rem" }}>Hva arkivet inneholder</h2>
       <DatasetHighlights />
 

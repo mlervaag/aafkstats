@@ -20,7 +20,7 @@ const primary: NavigationLink[] = [
   { href: "/rekorder", label: "Rekorder", active: (path) => path === "/rekorder" },
   { href: "/klubben", label: "Klubben", active: (path) => path === "/personer" || ["/klubben", "/historie", "/historier", "/trenere", "/organisasjon", "/hjemmebaner"].some((root) => path === root || path.startsWith(`${root}/`)) },
   { href: "/kilder", label: "Kilder", active: (path) => path === "/kilder" || path.startsWith("/kilder/") },
-  // Én vei inn. Etterlyst, avissakene og mangellista er faner under Bidra.
+  // Én vei inn. De enkelte spørsmålene og sakene har egne adresser, men hører til her.
   { href: "/bidra", label: "Bidra", active: (path) => ["/bidra", "/etterlyst", "/mangler"].some((root) => path === root || path.startsWith(`${root}/`)), className: "nav-cta" },
 ];
 
@@ -33,9 +33,8 @@ const personal: NavigationLink[] = [
 const project: NavigationLink[] = [
   { href: "/nytt", label: "Nytt i arkivet", active: (path) => path === "/nytt" },
   { href: "/redaksjon", label: "For redaksjoner", active: (path) => path === "/redaksjon" },
-  { href: "/data", label: "Datasettet", active: (path) => path === "/data" },
-  { href: "/utviklere", label: "For utviklere", active: (path) => path === "/utviklere" },
-  { href: "/om", label: "Om arkivet", active: (path) => path === "/om" },
+  // Datasettet og siden for utviklere hadde 5 og 2 besøk på en måned. De er faner under Om arkivet.
+  { href: "/om", label: "Om arkivet", active: (path) => ["/om", "/data", "/utviklere"].includes(path) },
 ];
 
 function NavigationLinks({ links, pathname }: { links: NavigationLink[]; pathname: string }) {
@@ -54,11 +53,9 @@ function NavigationLinks({ links, pathname }: { links: NavigationLink[]; pathnam
 /**
  * Menyen på store skjermer.
  *
- * Prosjektsidene (Nytt, Hva mangler?, Datasettet, For utviklere, Om) sto bare i
- * mobilmenyen og bunnteksten. På stor skjerm fantes de ikke i toppen i det hele
- * tatt, og den som sto på /mangler, så ingen menylenke markert. De ligger nå
- * under «Mer», foran Bidra, så hovedlenkene fortsatt får plassen. Quizen og
- * «Mine kamper» står først der, av samme grunn.
+ * Prosjektsidene ligger under «Mer», foran Bidra, så hovedlenkene får plassen.
+ * Quizen og «Mine kamper» står først der, av samme grunn. Menyen har tolv valg i
+ * alt, og `entry-points.test.ts` holder tallet nede.
  */
 export function PrimaryNavigation() {
   const pathname = usePathname();

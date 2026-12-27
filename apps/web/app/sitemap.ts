@@ -43,7 +43,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // fører den opp som «Side med omdirigering». Selve omdirigeringen skal bli
   // stående — gamle lenker utenfra skal fortsatt virke — men den hører ikke
   // hjemme i en liste over adresser vi ber om å få indeksert.
-  const staticPages = ["", "/sesonger", "/spillere", "/motstandere", "/rekorder", "/klubben", "/historie", "/historier", "/personer", "/trenere", "/organisasjon", "/hjemmebaner", "/kilder", "/nytt", "/mangler", "/etterlyst", "/mangler/saker", "/mangler/oversikt", "/data", "/utviklere", "/om", "/bidra", "/mine-kamper", "/quiz", "/redaksjon"];
+  const staticPages = ["", "/sesonger", "/spillere", "/motstandere", "/rekorder", "/klubben", "/historie", "/historier", "/personer", "/trenere", "/organisasjon", "/hjemmebaner", "/kilder", "/nytt", "/data", "/utviklere", "/om", "/bidra", "/mine-kamper", "/quiz", "/redaksjon"];
 
   return [
     ...staticPages.map((path) => ({

@@ -2,12 +2,13 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { pageMetadata } from "@/lib/metadata";
 import { PromptCard } from "@/components/PromptCard";
-import { GapNote } from "@/components/CoverageNote";
 import { contributionIssueUrl } from "@/lib/contribution-links";
 import { contributionPrompts } from "@/lib/prompts";
 import { CONTACT_EMAIL } from "@/lib/site";
 import { loadVerificationCases } from "@/lib/verifications";
-import { HelpTabs } from "@/components/HelpTabs";
+import { ArchiveGaps } from "@/components/contribute/ArchiveGaps";
+import { OpenCases } from "@/components/contribute/OpenCases";
+import { OpenQuestions } from "@/components/contribute/OpenQuestions";
 import { WantedQuestion } from "@/components/WantedQuestion";
 import { nowInOslo } from "@/lib/date";
 import { askOfTheDay, loadWanted } from "@/lib/wanted";
@@ -24,17 +25,22 @@ export const metadata: Metadata = pageMetadata(
 export const revalidate = 86400;
 
 /**
- * Én side med tre veier inn, etter hva leseren har.
+ * Den eneste siden for den som vil hjelpe til.
  *
- * Siden åpnet med kontrollsakene, som krever en halvtime og innlogging hos
- * Nasjonalbiblioteket. De fleste som trykker «Bidra», husker noe eller har sett en
- * feil. De får nå sine valg først, og det første er et spørsmål de kan svare på
- * uten å gå videre.
+ * Etterlyst, avissakene, sakslista og mangellista var fire sider til, og leseren
+ * måtte åpne dem for å finne ut hva som skilte dem. Lista over spørsmål lå én
+ * side unna, og de konkrete sakene to. Nå er sidene deler av denne, og de gamle
+ * adressene sendes hit (`next.config.mjs`).
+ *
+ * De tre valgene øverst er for den som ikke vet hva arkivet trenger. De fleste
+ * som trykker «Bidra», husker noe eller har sett en feil, så det første er et
+ * spørsmål de kan svare på uten å gå videre.
  */
 export default function ContributePage() {
-  const { asks } = loadWanted();
+  const { asks, withoutScorers } = loadWanted();
   const ask = askOfTheDay(asks, nowInOslo().date);
-  const cases = loadVerificationCases("open");
+  const published = loadVerificationCases("all").filter((item) => item.publishedAt !== null);
+  const cases = published.filter((item) => item.status === "open");
   const minutes = cases.map((item) => item.estimatedMinutes);
   const shortest = Math.min(...minutes);
   const longest = Math.max(...minutes);
@@ -48,14 +54,12 @@ export default function ContributePage() {
           blir en del av arkivet.
         </p>
       </header>
-      <HelpTabs current="/bidra" />
-
       <div className="contribute-ways">
         <section className="archive-card">
           <h2>Jeg husker eller vet noe</h2>
           {ask ? <WantedQuestion ask={ask} /> : null}
           <p>
-            <Link href="/etterlyst">Se alle {asks.length.toLocaleString("nb-NO")} spørsmålene</Link>, eller{" "}
+            <a href="#sporsmal">Se alle {asks.length.toLocaleString("nb-NO")} spørsmålene</a>, eller{" "}
             <ContributionButton
               scope="archive"
               targetId="arkivet"
@@ -93,12 +97,18 @@ export default function ContributePage() {
               ? ` ${cases.length} saker er åpne, og de tar ${shortest === longest ? shortest : `${shortest}–${longest}`} minutter hver.`
               : " Akkurat nå er alle sakene tatt."}
           </p>
-          <nav className="contribution-template-links" aria-label="Avissakene">
-            <Link href="/mangler">Få en sak</Link>
-            <Link href="/mangler/saker">Velg sak selv</Link>
-          </nav>
+          {cases[0] ? (
+            <nav className="contribution-template-links" aria-label="Avissakene">
+              <Link href={cases[0].href}>Få en sak</Link>
+              <a href="#saker">Velg sak selv</a>
+            </nav>
+          ) : null}
         </section>
       </div>
+
+      <OpenQuestions asks={asks} withoutScorers={withoutScorers} />
+      <OpenCases cases={published} />
+      <ArchiveGaps />
 
       <section className="content-section prose-stack">
         <h2>Hva skjer med bidraget mitt?</h2>
@@ -224,15 +234,6 @@ export default function ContributePage() {
           <a href={contributionIssueUrl("feil-i-koden")}>Meld en feil på nettstedet</a>
           <a href={contributionIssueUrl("forslag")}>Foreslå noe, eller spør</a>
         </nav>
-      </section>
-
-      <section className="content-section prose-stack">
-        <h2>Hva som mangler mest</h2>
-        <GapNote />
-        <p>
-          <a href="/mangler/oversikt">Alle hullene arkivet kjenner</a> står samlet, også
-          resultatene som mangler dato og kildene som er uenige.
-        </p>
       </section>
         </div>
       </details>

@@ -65,6 +65,19 @@ const CSP = [
   "upgrade-insecure-requests",
 ].join("; ");
 
+/**
+ * Sidene som ble en del av Bidra i desember 2026.
+ *
+ * De enkelte spørsmålene (`/etterlyst/…`) og sakene (`/mangler/…`) har fortsatt
+ * hver sin adresse. Det er de som deles.
+ */
+const mergedPages = {
+  "/etterlyst": "/bidra#sporsmal",
+  "/mangler": "/bidra#saker",
+  "/mangler/saker": "/bidra#saker",
+  "/mangler/oversikt": "/bidra#mangler",
+};
+
 /** @type {import('next').NextConfig} */
 export default {
   // Ingen grunn til å fortelle hvert svar hvilket rammeverk som står bak.
@@ -105,13 +118,15 @@ export default {
    * se `lib/retired-match.ts`.
    */
   async redirects() {
-    return Object.entries(retiredPaths).flatMap(([section, ids]) =>
+    const merged = Object.entries(mergedPages).map(([source, destination]) => ({ source, destination, permanent: true }));
+    const retired = Object.entries(retiredPaths).flatMap(([section, ids]) =>
       Object.entries(ids).map(([from, to]) => ({
         source: `/${section}/${from}`,
         destination: `/${section}/${to}`,
         permanent: true,
       })),
     );
+    return [...merged, ...retired];
   },
 
   // Arbeidspakkene distribueres som TypeScript-kilde, ikke ferdigbygget.

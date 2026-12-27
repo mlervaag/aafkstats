@@ -1,7 +1,6 @@
 import { open } from "@aafkstats/db";
 import { readCoverage } from "@aafkstats/query/coverage";
 import type { DatasetCoverage } from "@aafkstats/query/coverage";
-import { TYPE_WORDS } from "@/components/Coverage";
 import { loadCoverage } from "@/lib/archive";
 import type { ArchiveCoverage } from "@/lib/archive";
 import { getPeople, getPersonRoles } from "@/lib/people";
@@ -69,37 +68,19 @@ export function GapNote() {
   const c = loadCoverage();
   if (!c.firstSeason) return null;
   const gap = c.firstSeason - FOUNDED;
+  if (gap <= 0) return null;
   const gapLabel = gap === 1
     ? `året ${FOUNDED}`
     : `de ${gap} årene fra ${FOUNDED} til ${c.firstSeason - 1}`;
   const gapPronoun = gap === 1 ? "det" : "dem";
 
-  // Sto som «Europacupkampene mangler helt» mens arkivet hadde fjorten av dem.
-  // En håndskrevet påstand om hva som mangler blir gal i samme øyeblikk som
-  // noen fyller hullet, og da er det siden som lyver, ikke dataene.
-  const present = new Set(c.byCompetition.map((row) => row.type));
-  const missing = Object.keys(TYPE_WORDS).filter((type) => !present.has(type));
-
   return (
     <p className="prose">
-      {gap > 0 ? (
-        <>
-          Arkivet mangler fortsatt {gapLabel}, fordi protokollene som skal til for å
-          dokumentere {gapPronoun}, enten mangler eller ikke er tilgjengelige.{" "}
-        </>
-      ) : null}
-      {missing.length > 0 && (
-        <>
-          {capitalize(missing.map((type) => TYPE_WORDS[type]).join(" og "))} mangler helt.{" "}
-        </>
-      )}
-      <a href="/bidra">Bidrag</a> monner mest der.
+      Arkivet mangler fortsatt {gapLabel}, fordi protokollene som skal til for å
+      dokumentere {gapPronoun}, enten mangler eller ikke er tilgjengelige. Bidrag monner
+      mest der.
     </p>
   );
-}
-
-function capitalize(text: string): string {
-  return text.charAt(0).toUpperCase() + text.slice(1);
 }
 
 /**

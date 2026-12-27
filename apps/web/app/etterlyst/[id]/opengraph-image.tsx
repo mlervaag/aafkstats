@@ -26,7 +26,7 @@ export default async function Image({ params }: { params: Promise<{ id: string }
         kind="ETTERLYST"
         title="Vet du svaret?"
         subtitle="Spørsmål AaFK-arkivet ikke kan svare på selv."
-        path="/etterlyst"
+        path="/bidra"
       />,
     );
   }

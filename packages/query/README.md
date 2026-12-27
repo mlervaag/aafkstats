@@ -98,7 +98,7 @@ feil. Det er derfra loggingen i webappen henter tallene sine.
 
 `services/research.ts` skiller intern historikk fra den eksterne grensen. Draft, paused og
 resolved kan leses av redaksjonelle sider, men `loadPublicVerificationCase(s)` returnerer
-bare publiserte, åpne saker. `services/missing.ts` bygger samme oversikt for `/mangler`,
+bare publiserte, åpne saker. `services/missing.ts` bygger samme oversikt for `/bidra`,
 REST og MCP uten å importere webappen eller lese `core_*` direkte.
 
 ## Systemprompten

@@ -42,7 +42,7 @@ Arkivet vet allerede hva som mangler: kampfelt som ikke er fylt, ufullstendige s
 kildedokumenterte resultater uten dato, uavklarte personkonflikter, faktakandidater fra
 NB, lagoppstillingskandidater uten kamp og navnevarianter som ikke er løst.
 
-Den offentlige siden [`/mangler`](https://aafkarkivet.no/mangler) samler nå de delene som
+Den offentlige siden [`/bidra`](https://aafkarkivet.no/bidra#mangler) samler nå de delene som
 kan forstås og etterprøves uten internverktøy: kampfelt som ikke er fylt,
 kildedokumenterte resultater uten sikker kampidentitet, uavklarte personkonflikter og
 lagoppstillingskandidater som må kontrolleres mot originalen.

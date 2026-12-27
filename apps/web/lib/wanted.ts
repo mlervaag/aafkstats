@@ -5,7 +5,7 @@ import { formatDate, formatDateShort } from "./date";
 import { isPlaceholderName, missingScorersPrompt, scorerGap, scorerPrompt, unknownAafkGoals, type GoalEventLike } from "./match-asks";
 
 /**
- * «Etterlyst»: spørsmålene arkivet kan stille, samlet på ett sted.
+ * Spørsmålene arkivet kan stille, samlet på ett sted. De står på Bidra.
  *
  * Hvert spørsmål står allerede ved hullet, på kampen eller trenersiden. Her
  * står de samlet, med en egen adresse og et eget delingsbilde, slik at et
@@ -200,7 +200,7 @@ export function loadWanted(): WantedOverview {
   return cached;
 }
 
-/** Eldre enn dette husker få noe selv. Spørsmålene står på Etterlyst, men velges ikke for forsida. */
+/** Eldre enn dette husker få noe selv. Spørsmålene står i lista på Bidra, men velges ikke som dagens. */
 const REMEMBERED_FROM = 1960;
 
 /**

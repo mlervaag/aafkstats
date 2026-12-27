@@ -64,7 +64,7 @@ If you add a field to the data model, it must be updated in **four** places:
   every visitor-written line in a blockquote.
 - A contribution never edits match data, and a human decides what gets published. Automation may
   do the checking and propose the change; it does not merge it.
-- Answers submitted through `/mangler` are verification inputs, not contribution records. Assessing
+- Answers submitted through `/mangler/[id]` are verification inputs, not contribution records. Assessing
   one, updating the affected YAML layers, merging after human approval, and closing the inbox issue
   follows [`VERIFISERINGSVURDERING.md`](VERIFISERINGSVURDERING.md).
 

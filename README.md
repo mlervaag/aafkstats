@@ -122,7 +122,7 @@ og kilder bevart. De to evidensnivåene skal ikke summeres til én statistisk to
 AI-assistert research er velkommen, men **AI er ikke en kilde**. MCP kan bare sende
 dokumenterte funn til den eksisterende innboksen som `pending_review`; et menneske
 kontrollerer kilden og avgjør om arkivet skal endres. Se [API-kontrakten](docs/API.md),
-[MCP-veiledningen](docs/MCP.md) og de [åpne researchsakene](https://aafkarkivet.no/mangler).
+[MCP-veiledningen](docs/MCP.md) og de [åpne sakene](https://aafkarkivet.no/bidra#saker).
 
 ## Kom i gang
 
@@ -304,7 +304,7 @@ Sju kilder er i bruk for kampdata, og de utfyller hverandre gjennom historien:
 De tre i midten beriker kamper som finnes fra før: et tomt felt fylles, et felt med verdi
 røres ikke, og er kilden uenig om tilskuertall eller dommer, føres begge verdiene i
 `conflicts[]`. Hvor komplett arkivet er nå, og hva som mangler, regnes ut på
-[/mangler](https://aafkarkivet.no/mangler). [Arkivevalueringen](docs/research/ARKIVEVALUERING_2026-12.md)
+[/bidra](https://aafkarkivet.no/bidra#mangler). [Arkivevalueringen](docs/research/ARKIVEVALUERING_2026-12.md)
 viser hvordan det så ut 6. desember 2026, og hvilke kilder som kan fylle hullene.
 
 Dekningsdokumentene sier hvor kildene slutter og hvorfor — det er lettere å lese enn å
@@ -490,7 +490,7 @@ Minner, rettelser og manglende opplysninger fra skjemaet på nettstedet går til
 innboks og vurderes mot arkivet før noe tas inn. GitHub-malene står igjen for den som har
 konto. Hva som kontrolleres for minner, og hvordan feltene settes, står i
 [bidragsvurderingen](.agents/BIDRAGSVURDERING.md).
-JA/NEI-svar fra `/mangler` behandles etter den separate
+JA/NEI-svar fra sakene (`/mangler/[id]`) behandles etter den separate
 [verifiseringsrutinen](.agents/VERIFISERINGSVURDERING.md), som dekker kildekontroll,
 YAML-endringer, PR, merge og lukking av innboks-saken.
 

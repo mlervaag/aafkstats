@@ -1,20 +1,15 @@
 import { AskBox } from "@/components/AskBox";
-import { Carousel } from "@/components/Carousel";
 import { TYPE_WORDS } from "@/components/Coverage";
-import { CoverageNote } from "@/components/CoverageNote";
 import { MatchList } from "@/components/MatchList";
 import { NextMatch } from "@/components/NextMatch";
 import { OnThisDay } from "@/components/OnThisDay";
-import { HomePlayers } from "@/components/people/HomePlayers";
 import { dayPath } from "@/lib/day-path";
 import { nowInOslo } from "@/lib/date";
 import { getOnThisDay } from "@aafkstats/query";
 import { loadCoverage, loadNextMatch, loadOverview } from "@/lib/archive";
 import { getPlayerIndex } from "@/lib/player-register";
 import { StoryCards } from "@/components/StoryCards";
-import { WantedQuestion } from "@/components/WantedQuestion";
 import { featuredStories, loadStories } from "@/lib/stories";
-import { askOfTheDay, loadWanted } from "@/lib/wanted";
 import { getSources } from "@/lib/sources";
 import type { Metadata } from "next";
 
@@ -78,6 +73,12 @@ export const revalidate = 3600;
 /** Tusenskille som i resten av arkivet: «1 724», ikke «1724». */
 const count = (value: number) => value.toLocaleString("nb-NO");
 
+/**
+ * Søk, neste kamp, siste kamper, én liste med innganger og historiene.
+ *
+ * Forsiden var ni skjermer lang på telefon og sendte leseren til de samme sidene
+ * tre ganger. Vil noe nytt inn her, må det ta plassen til noe annet.
+ */
 export default function Home() {
   const { recent, totals } = loadOverview();
   const next = loadNextMatch();
@@ -89,7 +90,6 @@ export default function Home() {
   const players = getPlayerIndex().filter((entry) => entry.played > 0).length;
   const sources = getSources().length;
   const stories = featuredStories(loadStories(), today, 3);
-  const ask = askOfTheDay(loadWanted().asks, today);
   return (
     <>
       <section className="hero">
@@ -150,44 +150,55 @@ export default function Home() {
             <div><h2>Siste kamper</h2></div>
             {/* Kampene over er fra inneværende sesong. «Alle sesonger» sendte
                 leseren til registeret, et steg lenger unna enn det de så på. */}
-            {recent[0] ? <a href={`/sesong/${recent[0].date.slice(0, 4)}`}>Hele {recent[0].date.slice(0, 4)} →</a> : <a href="/sesonger">Alle sesonger →</a>}
+            {recent[0] ? <a href={`/sesong/${recent[0].date.slice(0, 4)}`}>Hele {recent[0].date.slice(0, 4)} →</a> : null}
           </div>
           <MatchList matches={recent} />
-          {/* Står i samme spalte som kampene. Menyen ved siden av er mye høyere enn
-              fem kamper, og på store skjermer lå det en halv skjerm tomrom under dem. */}
           {onThisDay && <OnThisDay day={onThisDay} today={today} sharePath={dayPath(today.slice(5))} />}
-          <div className="home-own">
-            <a className="public-access-card" href="/quiz">
-              <strong>Dagens quiz</strong>
-              <span>Fem nye spørsmål om AaFK hver dag. Hvert svar står i arkivet.</span>
-            </a>
-            <a className="public-access-card" href="/mine-kamper">
-              <strong>Mine kamper</strong>
-              <span>Kryss av kampene du har vært på, og se hva du har fått med deg.</span>
-            </a>
+        </div>
+        {/* Det leseren gjør selv. */}
+        <div className="home-own">
+          <a className="public-access-card" href="/quiz">
+            <strong>Dagens quiz</strong>
+            <span>Fem nye spørsmål om AaFK hver dag. Hvert svar står i arkivet.</span>
+          </a>
+          <a className="public-access-card" href="/mine-kamper">
+            <strong>Mine kamper</strong>
+            <span>Kryss av kampene du har vært på, og se hva du har fått med deg.</span>
+          </a>
+        </div>
+      </section>
+
+      {/* Den eneste lista med innganger på forsiden, gruppert etter hva man leter
+          etter. Historiene har sin egen del under. På telefon står bare navnene. */}
+      <nav className="explore content-section" aria-labelledby="explore-title">
+        <h2 id="explore-title">Gå rett i arkivet</h2>
+        <div className="explore-groups">
+          <div>
+            <h3 className="subsection-heading">Kamper</h3>
+            <a href="/sesonger"><strong>Sesonger</strong><span>Resultater og alle kamper, år for år</span></a>
+            <a href="/motstandere"><strong>Motstandere</strong><span>Innbyrdes statistikk gjennom historien</span></a>
+            <a href="/rekorder"><strong>Rekorder</strong><span>Største seire, lengste rekker og flest mål</span></a>
+          </div>
+          <div>
+            <h3 className="subsection-heading">Folk</h3>
+            <a href="/spillere"><strong>Spillere</strong><span>Alle som har spilt, tiår for tiår</span></a>
+            <a href="/trenere"><strong>Trenere</strong><span>Hver trener med kamper og resultater</span></a>
+            <a href="/personer"><strong>Personer</strong><span>Hele registeret, også styret og æresmedlemmene</span></a>
+          </div>
+          <div>
+            <h3 className="subsection-heading">Klubben</h3>
+            <a href="/historie"><strong>Klubbens historie</strong><span>Fra 1914 til i dag, med titler og hjemmebaner</span></a>
+            <a href="/organisasjon"><strong>Organisasjon</strong><span>Styrer og verv, kildeført over tid</span></a>
+            <a href="/hjemmebaner"><strong>Hjemmebaner</strong><span>Nørvebana, Aksla, Kråmyra og Color Line</span></a>
+          </div>
+          <div>
+            <h3 className="subsection-heading">Prosjektet</h3>
+            <a href="/bidra"><strong>Bidra</strong><span>Svar på et spørsmål, rett en feil eller del et minne</span></a>
+            <a href="/nytt"><strong>Nytt i arkivet</strong><span>Hva som er lagt inn og rettet, dag for dag</span></a>
+            <a href="/om"><strong>Om arkivet</strong><span>Hva det dekker, og hvem som står bak</span></a>
           </div>
         </div>
-        {/* Gruppert etter hva man leter etter, ikke en lang liste. Historie og
-            rekorder var ikke med, og /rekorder hadde 3 besøkende på en måned. */}
-        <nav className="explore-panel" aria-labelledby="explore-title">
-          <h2 id="explore-title">Gå rett i arkivet</h2>
-          <h3 className="subsection-heading">Kamper</h3>
-          <a href="/sesonger"><strong>Sesonger</strong><span>Resultater og alle kamper, år for år</span></a>
-          <a href="/motstandere"><strong>Motstandere</strong><span>Innbyrdes statistikk gjennom historien</span></a>
-          <a href="/rekorder"><strong>Rekorder</strong><span>Største seire, lengste rekker og flest mål</span></a>
-          <h3 className="subsection-heading">Folk</h3>
-          <a href="/spillere"><strong>Spillere</strong><span>Alle som har spilt, tiår for tiår</span></a>
-          <a href="/trenere"><strong>Trenere</strong><span>Hver trener med kamper og resultater</span></a>
-          <a href="/personer"><strong>Personer</strong><span>Hele registeret, også styret og æresmedlemmene</span></a>
-          <h3 className="subsection-heading">Klubben</h3>
-          <a href="/historie"><strong>Klubbens historie</strong><span>Fra 1914 til i dag, med titler og hjemmebaner</span></a>
-          <a href="/historier"><strong>Historier fra arkivet</strong><span>Sesonger og kamprekker fortalt i dybden</span></a>
-          <a href="/organisasjon"><strong>Organisasjon</strong><span>Styrer og verv, kildeført over tid</span></a>
-          <a href="/hjemmebaner"><strong>Hjemmebaner</strong><span>Nørvebana, Aksla, Kråmyra og Color Line</span></a>
-          <h3 className="subsection-heading">Hjelp arkivet</h3>
-          <a href="/bidra"><strong>Bidra</strong><span>Svar på et spørsmål, rett en feil eller del et minne</span></a>
-        </nav>
-      </section>
+      </nav>
 
       <section className="content-section" aria-labelledby="stories-title">
         <div className="section-heading">
@@ -196,72 +207,6 @@ export default function Home() {
         </div>
         <StoryCards stories={stories} />
       </section>
-
-      <HomePlayers />
-
-      {ask ? (
-        <section className="content-section" aria-labelledby="ask-title">
-          <div className="section-heading">
-            <div><h2 id="ask-title">Vet du dette?</h2></div>
-            <a href="/etterlyst">Alle spørsmålene →</a>
-          </div>
-          <WantedQuestion ask={ask} />
-        </section>
-      ) : null}
-
-      <section className="public-access content-section" aria-labelledby="public-access-title">
-        <div className="section-heading">
-          <div>
-            <h2 id="public-access-title">Bruk arkivet</h2>
-          </div>
-        </div>
-        <p className="prose public-access-intro">
-          Alt i arkivet er gratis å bruke og krever ingen konto.
-        </p>
-        <div className="public-access-grid">
-          <a className="public-access-card" href="/sesonger">
-            <strong>Utforsk arkivet</strong>
-            <span>Gå gjennom kamper, sesonger, motstandere og personer.</span>
-          </a>
-          <a className="public-access-card" href="#sporre">
-            <strong>Spør AI</strong>
-            <span>Still spørsmål med egne ord og få svar fra arkivet.</span>
-          </a>
-          <a className="public-access-card" href="/utviklere#mcp-title">
-            <strong>Koble til med MCP</strong>
-            <span>Bruk AaFK-arkivet direkte i AI-verktøyet ditt.</span>
-          </a>
-          <a className="public-access-card" href="/bidra">
-            <strong>Bidra</strong>
-            <span>Undersøk et åpent spørsmål, rett en feil eller del en kilde.</span>
-          </a>
-        </div>
-        <p className="small muted public-access-secondary">
-          Bygger du noe med AaFK-historikk? Dataene er også tilgjengelige som{" "}
-          <a href="/data">åpent datasett</a> og <a href="/utviklere#rest-title">REST API</a>.
-        </p>
-      </section>
-
-      {/* To spalter, ikke tre: overskriften til venstre og innholdet til høyre.
-          Tidligere sto overskriften alene i en spalte som ellers var tom, og
-          notisen lå som en boks inni en tekst som allerede sa det samme. */}
-      <section className="scope-note">
-        <div>
-          <h2>Hva arkivet dekker</h2>
-        </div>
-        <div className="prose">
-          <p>
-            Alle spilte kamper har dato, motstander og sluttresultat. Hvor mye mer vi har,
-            varierer fra kamp til kamp, og kilden står alltid oppgitt. Kamper som ikke er
-            spilt ennå, teller med i totalen, men holdes utenfor resultatstatistikken.
-            Arkivet er ikke en offisiell AaFK-publikasjon.{" "}
-            <a href="/om">Les om omfang og forbehold.</a>
-          </p>
-          <CoverageNote heading={false} />
-        </div>
-      </section>
-
-      <Carousel />
     </>
   );
 }

@@ -209,17 +209,6 @@
 .trust { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 1.5rem; margin: 1.2rem 0 0; padding: 1rem 0; border-bottom: 1px solid var(--border); color: var(--muted); font-size: 0.875rem; }
 .trust strong { color: var(--text); }
 .trust p { max-width: 65ch; margin: 0; }
-.completeOverview {
-  display: grid;
-  grid-template-columns: minmax(16rem, 0.8fr) minmax(0, 1.2fr);
-  gap: clamp(1.5rem, 5vw, 4rem);
-  margin-top: clamp(3rem, 8vw, 6rem);
-  padding: clamp(1.5rem, 4vw, 2.5rem) 0;
-  border-block: 3px double var(--border);
-}
-.completeOverview h2 { margin: 0.35rem 0 0; font-family: var(--font-display); font-size: clamp(1.8rem, 4vw, 2.8rem); font-weight: 500; line-height: 1.08; }
-.completeOverview > div:last-child { display: flex; flex-direction: column; align-items: flex-start; gap: 1.1rem; }
-.completeOverview p { max-width: 62ch; margin: 0; color: var(--muted); }
 .empty { max-width: 44rem; margin: 5rem auto; text-align: center; }
 .empty h1 { font-family: var(--font-display); font-size: clamp(2.2rem, 6vw, 4rem); }
 
@@ -245,7 +234,6 @@
   .success { grid-template-columns: 1fr; }
   .success button { width: 100%; }
   .trust { grid-template-columns: 1fr; gap: 0.25rem; }
-  .completeOverview { grid-template-columns: 1fr; }
 }
 
 @media (max-width: 430px) {

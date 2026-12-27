@@ -20,7 +20,7 @@ export function generateStaticParams(): { id: string }[] {
 export async function generateMetadata({ params }: { params: Promise<{ id: string }> }): Promise<Metadata> {
   const { id } = await params;
   const ask = loadWantedAsk(id);
-  if (!ask) return pageMetadata("Etterlyst", "Spørsmål AaFK-arkivet ikke kan svare på selv.", "/etterlyst", "website");
+  if (!ask) return pageMetadata("Hjelp arkivet", "Spørsmål AaFK-arkivet ikke kan svare på selv.", "/bidra", "website");
   return pageMetadata(ask.question, `${ask.context} Vet du svaret? Ingen konto trengs.`, `/etterlyst/${id}`, "article");
 }
 
@@ -29,13 +29,13 @@ export default async function WantedAskPage({ params }: { params: Promise<{ id: 
   const ask = loadWantedAsk(id);
   // Et spørsmål som er besvart, finnes ikke lenger. En delt lenke skal ende på
   // lista over det som fortsatt etterlyses, ikke på en 404.
-  if (!ask) permanentRedirect("/etterlyst");
+  if (!ask) permanentRedirect("/bidra#sporsmal");
 
   const others = loadWanted().asks.filter((other) => other.id !== ask.id && other.group === ask.group).slice(0, 5);
 
   return (
     <article className={styles.single}>
-      <nav className="small" aria-label="Brødsmuler"><Link href="/etterlyst">Etterlyst</Link></nav>
+      <nav className="small" aria-label="Brødsmuler"><Link href="/bidra#sporsmal">Hjelp arkivet</Link></nav>
       <header>
         <p className="eyebrow">{ask.group === "trenerbytte" ? "Trenerbytte" : "Målscorer"} · {ask.year}</p>
         <h1 className={styles.singleQuestion}>{ask.question}</h1>
@@ -62,7 +62,7 @@ export default async function WantedAskPage({ params }: { params: Promise<{ id: 
         <section className={styles.more} aria-labelledby="flere">
           <div className={styles.groupHeading}>
             <h2 id="flere">Flere etterlysninger</h2>
-            <Link href="/etterlyst" className="small">Se alle</Link>
+            <Link href="/bidra#sporsmal" className="small">Se alle</Link>
           </div>
           <ul className={styles.list}>
             {others.map((other) => (

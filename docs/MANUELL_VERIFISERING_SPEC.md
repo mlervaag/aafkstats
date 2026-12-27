@@ -6,6 +6,12 @@ Datagrunnlag: `main` ved commit `ae542b9` (PR #122 inkludert)
 
 Sist kontrollert: 2026-08-13
 
+> **Endret 27. desember 2026:** `/mangler`, `/mangler/saker` og `/mangler/oversikt` er slått
+> sammen med Bidra og videresendes til `/bidra#saker` og `/bidra#mangler`. Hver sak har
+> fortsatt sin egen side på `/mangler/[id]`, og flyten der er uendret. Filtrene, køen over
+> innsendte saker og visningen av én anbefalt sak på `/mangler` finnes ikke lenger. Resten av
+> dokumentet beskriver løsningen slik den ble laget i august.
+
 ## Aviskandidater fra NB (PR #192)
 
 Den samme verifiseringsflyten kan nå publisere redaksjonelt godkjente kampkandidater fra

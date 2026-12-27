@@ -5,7 +5,7 @@ import type { VerificationCase } from "./verification-case.js";
  * Publiserte community-saker fryser et øyeblikksbilde av kilderesultatet de spør om.
  * Arkivet endrer seg videre — årsforskyvninger repareres, funn kanoniseres — og da
  * kan køen bli stående og be frivillige om å kontrollere påstander som ikke lenger
- * finnes. Denne kontrollen fanger avviket før listen på /mangler gjør det.
+ * finnes. Denne kontrollen fanger avviket før listen på /bidra gjør det.
  */
 export type CommunityCaseFindingKind =
   | "missing_claim"
