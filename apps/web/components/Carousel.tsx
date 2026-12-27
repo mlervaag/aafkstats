@@ -149,7 +149,6 @@ export function Carousel() {
                 alt={isCurrent ? image.alt : ""}
                 aria-hidden={!isCurrent}
                 fill
-                priority={index === 0}
                 quality={82}
                 sizes="(max-width: 760px) calc(100vw - 2rem), 1112px"
               />

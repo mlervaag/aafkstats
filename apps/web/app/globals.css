@@ -1096,33 +1096,27 @@ a.next-match:hover { border-color: var(--accent); background: var(--surface-2); 
 }
 .section-heading h2 { margin: 0; }
 .home-grid { display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(16rem, 0.75fr); gap: clamp(2rem, 5vw, 4rem); }
-/* Marginalspalte, ikke boks. Den følger samme oppbygning som spalten ved siden
-   av — kicker, overskrift, hårstrek, liste — så de to spaltene leser som ett
-   oppslag. En fyllflate her ville gjort den til et «kort» ved siden av en liste
-   som ikke er det. */
-.explore-panel { align-self: start; }
-.explore-panel h2 { margin-bottom: 0; padding-bottom: 0.7rem; border-bottom: 1px solid var(--border); }
-.explore-panel > a { display: flex; flex-direction: column; gap: 0.1rem; padding: 0.9rem 0; color: var(--text); text-decoration: none; border-top: 1px solid var(--border); }
-.explore-panel > a:first-of-type { border-top: 0; }
-.explore-panel .subsection-heading { margin: 1.4rem 0 0; padding-bottom: 0.2rem; }
-.explore-panel .subsection-heading + a { border-top: 0; padding-top: 0.5rem; }
-.explore-panel > a span { color: var(--muted); font-size: 0.875rem; }
-.explore-panel > a:hover strong { color: var(--accent); }
-.public-access-intro { max-width: 58rem; margin: 0 0 1.25rem; }
-.public-access-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1rem; }
+/* Fire spalter med hårstreker, ikke fire kort. Lista er et register over arkivet. */
+.explore h2 { margin: 0; padding-bottom: 0.7rem; border-bottom: 1px solid var(--border); }
+.explore-groups { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 0 clamp(1.25rem, 3vw, 2.5rem); }
+.explore .subsection-heading { margin: 1.2rem 0 0; }
+.explore-groups a { display: flex; flex-direction: column; gap: 0.1rem; padding: 0.8rem 0; color: var(--text); text-decoration: none; border-top: 1px solid var(--border); }
+.explore .subsection-heading + a { border-top: 0; padding-top: 0.5rem; }
+.explore-groups a span { color: var(--muted); font-size: 0.875rem; }
+.explore-groups a:hover strong { color: var(--accent); }
+@media (max-width: 62rem) { .explore-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 42rem) { .explore-groups a span { display: none; } }
 .public-access-card { display: flex; flex-direction: column; gap: 0.35rem; padding: 1.2rem; color: var(--text); background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); text-decoration: none; }
 .public-access-card span { color: var(--muted); font-size: 0.9rem; line-height: 1.45; }
 .public-access-card:hover { border-color: var(--accent); background: var(--surface-2); }
 .public-access-card:hover strong { color: var(--accent); }
-.public-access-secondary { margin: 1rem 0 0; }
-/* Quizen og «Mine kamper» under siste kamper, der menyen ved siden av er høyere enn lista. */
-.home-own { display: grid; grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr)); gap: 1rem; margin-top: 2rem; }
+/* Spalten ved siden av siste kamper: quizen og «Mine kamper». */
+.home-own { display: grid; align-content: start; gap: 1rem; }
 .scope-note { display: grid; grid-template-columns: minmax(15rem, 0.75fr) minmax(0, 1.25fr); align-items: start; gap: clamp(1.5rem, 4vw, 3rem); margin-top: clamp(3.5rem, 8vw, 6rem); padding: clamp(1.75rem, 4vw, 3rem); border: 1px solid var(--border); border-radius: var(--radius-lg); background: var(--surface); }
 /* Teksten og dekningsnotisen står i samme spalte som ett innhold. Tidligere var
    notisen et eget rutenettbarn som måtte plasseres i kolonne 2 for hånd, og som
    dermed lå som en boks i en boks. */
 .scope-note > .prose > p { max-width: var(--measure); margin: 0; font-size: 1.05rem; }
-.scope-note .notice { margin-top: 1.5rem; }
 
 .page-intro { max-width: 52rem; margin-bottom: clamp(2rem, 5vw, 3.5rem); }
 
@@ -1350,14 +1344,9 @@ footer { margin-top: 0; padding: 0 0 3rem; color: var(--muted); background: none
 
 @media (max-width: 50rem) {
   .hero, .home-grid, .scope-note, .article-grid { grid-template-columns: 1fr; }
-  .public-access-grid { grid-template-columns: 1fr; }
   .hero { grid-template-areas: "text" "ask" "side"; }
   .hero-stats { max-width: 30rem; }
   .masthead { position: static; }
-}
-
-@media (min-width: 50.01rem) and (max-width: 70rem) {
-  .public-access-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
 @media (max-width: 42rem) {

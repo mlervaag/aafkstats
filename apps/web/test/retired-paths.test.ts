@@ -191,7 +191,10 @@ describe("utgåtte adresser mot det ekte arkivet", () => {
   });
 
   it("gir Next én permanent viderekobling per utgått adresse", async () => {
-    const redirects = (await nextConfig.redirects?.()) ?? [];
+    // Sidene som ble en del av Bidra, videresendes også. De prøves i entry-points.test.ts.
+    const sections = Object.keys(retiredPaths).map((section) => `/${section}/`);
+    const redirects = ((await nextConfig.redirects?.()) ?? [])
+      .filter(({ source }) => sections.some((section) => source.startsWith(section)));
     expect(redirects).toContainEqual({
       source: "/personer/olaf-bigset",
       destination: "/personer/olaf-bigseth",

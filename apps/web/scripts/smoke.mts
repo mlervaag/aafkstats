@@ -34,7 +34,7 @@ interface Check {
 const checks: Check[] = [
   {
     page: "index",
-    must: ["AaFK-arkivet", "Spør arkivet", "kamper", "Bruk arkivet", "gratis"],
+    must: ["AaFK-arkivet", "Spør arkivet", "Siste kamper", "Gå rett i arkivet", "Historier fra arkivet"],
   },
   {
     page: "data",
@@ -119,10 +119,23 @@ const checks: Check[] = [
     must: ["Organisasjon", "Klubbens øverste ledere", "Trenere og sportslig apparat", "Om kildene"],
   },
   {
-    page: "mangler",
+    // Alt for den som vil hjelpe til. Etterlyst, avissakene, sakslista og
+    // mangellista var egne sider til desember 2026.
+    page: "bidra",
+    must: [
+      "Hjelp arkivet", "Spørsmål arkivet ikke kan svare på", "Saker fra gamle aviser og bøker",
+      "Er Tor Hogne Aarøy riktig person i fixture-arkivet?", "Avgjorte saker", "Alt vi vet at mangler",
+      // Begge formene for ufullstendige sesonger: med kjent omfang og uten.
+      "Resultater uten sikker dato", "Runder mangler", "3 av 6 kamper", "2 kamper registrert",
+      "Verv der kildene er uenige", "Fixture Spiller A", "Spillere vi vet lite om",
+      "Lagoppstillinger uten kamp", "Jeg kjenner igjen kampen",
+    ],
+  },
+  {
+    page: "mangler/fixture-open-high",
     must: [
       "Kan du kontrollere dette?", "Er Tor Hogne Aarøy riktig person i fixture-arkivet?",
-      "Undersøk én konkret kildeoppgave", "Noen saker har JA/NEI", "Arbeidskø", "Se hele arbeidskøen",
+      "Undersøk én konkret kildeoppgave", "Noen saker har JA/NEI", "Velg en annen kontrollsak",
       "AI er ikke en kilde", "samme redaksjonelle kø",
     ],
   },
@@ -132,24 +145,6 @@ const checks: Check[] = [
       "For utviklere", "Bruk og begrensninger", "REST API", "OpenAPI",
       "canonical_match", "source_claim", "https://aafkarkivet.no/mcp",
       "AI kan hjelpe med research, men er ikke en kilde", "pending_review",
-    ],
-  },
-  {
-    // Den brede arbeidsoversikten ble ikke fjernet da /mangler ble en enkel
-    // community-kø. Den har fått en egen, stabil rute og skal fortsatt bygges.
-    page: "mangler/oversikt",
-    must: [
-      "Hva mangler i AaFK-arkivet?", "Historiske resultater å identifisere",
-      "Finn datoen bak et resultat", "Avklar historiske verv",
-      "Knytt lagoppstillinger til riktig kamp", "Fixture Spiller A",
-      "Om publikasjonen", "Jeg kjenner igjen kampen",
-      // Sesongdekningen ble en oppgave i seg selv. Fixturen har to sesonger
-      // som ikke kan kalles hele, og begge formene skal vises: med kjent
-      // omfang («3 av 6») og uten («2 kamper registrert»).
-      "Gjør en sesong hel", "Runder mangler", "3 av 6 kamper", "2 kamper registrert",
-      // Identitetsjobben, begge veier: spillere uten personfil, og filer ført
-      // som spillere uten at en eneste kamp er koblet til dem.
-      "Knytt spillere til riktig identitet", "spillere uten personfil",
     ],
   },
   {

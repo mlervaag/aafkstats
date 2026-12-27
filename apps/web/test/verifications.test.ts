@@ -3,14 +3,14 @@ import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import React from "react";
 import { renderToStaticMarkup } from "react-dom/server";
-import { afterAll, afterEach, beforeAll, describe, expect, it, vi } from "vitest";
+import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
 import { loadValidateAndBuild } from "@aafkstats/db/build";
 import { parseNewspaperVerificationIssue } from "@aafkstats/schema";
 import VerificationCasePage, { generateStaticParams } from "../app/mangler/[id]/page.js";
 import { GET as getCheckout, POST as postCheckout } from "../app/api/verifications/checkout/route.js";
 import { POST } from "../app/api/verifications/route.js";
 import { availableVerificationCases, VerificationExperience } from "../components/verifications/VerificationExperience.js";
-import { VerificationHistory } from "../components/verifications/VerificationHistory.js";
+import { OpenCases } from "../components/contribute/OpenCases.js";
 import { restoreVerificationDraft } from "../lib/verification-draft.js";
 import { checkedOutCaseIds, claimVerificationCase, releaseVerificationCase } from "../lib/verification-checkout.js";
 import { resetVerificationSubmissionCache } from "../lib/verification-submissions.js";
@@ -41,6 +41,9 @@ afterEach(() => {
 });
 
 describe("verifiseringskøen", () => {
+  // Next setter inn React selv i serverkomponentene. Vitest gjør ikke det.
+  beforeEach(() => { vi.stubGlobal("React", React); });
+
   it("publiserer pilotkøen i prioritert rekkefølge", () => {
     const cases = loadVerificationCases("open");
     expect(loadVerificationCases("all")).toHaveLength(12);
@@ -142,13 +145,19 @@ describe("verifiseringskøen", () => {
     expect(html).toContain("https://github.com/mlervaag/aafkstats/pull/1");
   });
 
-  it("viser avgjorte saker og forklarer arbeidsflyten i historikken", () => {
-    const html = renderToStaticMarkup(React.createElement(VerificationHistory, {
-      cases: loadVerificationCases("all"),
+  it("lister de åpne sakene, og de avgjorte med konklusjonen", () => {
+    const html = renderToStaticMarkup(React.createElement(OpenCases, {
+      cases: loadVerificationCases("all").filter((item) => item.publishedAt !== null),
     }));
-    expect(html).toContain("Se hva andre har kontrollert");
-    expect(html).toContain("Fixture-kilden identifiserer personen uttrykkelig.");
-    expect(html).toContain("Se konklusjon og kilder");
+    for (const item of loadVerificationCases("open")) expect(html).toContain(`href="/mangler/${item.id}"`);
+    expect(html).toContain("Avgjorte saker");
+    expect(html).toMatch(/href="\/mangler\/fixture-resolved">[^<]+<\/a><span>Ja<\/span>/);
+  });
+
+  it("sier fra når ingen saker er åpne, uten en tom liste", () => {
+    const html = renderToStaticMarkup(React.createElement(OpenCases, { cases: [] }));
+    expect(html).toContain("ingen saker åpne");
+    expect(html).not.toContain("<details");
   });
 
   it("lover ikke et totaltall før ventende innsendelser er kontrollert", () => {

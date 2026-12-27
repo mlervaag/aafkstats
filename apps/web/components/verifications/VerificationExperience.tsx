@@ -208,10 +208,10 @@ export function VerificationExperience({ cases, startCaseId }: { cases: Verifica
   if (!current) {
     return (
       <section className={styles.empty}>
-        <p className="eyebrow">Arbeidskøen er tom</p>
+        <p className="eyebrow">Ingen flere saker</p>
         <h1>Alt er kontrollert akkurat nå</h1>
         <p>Nye konkrete spørsmål blir lagt ut etter hvert som arkivet finner usikkerhet.</p>
-        <a className={styles.secondaryButton} href="/mangler/oversikt">Se hele mangellista</a>
+        <a className={styles.secondaryButton} href="/bidra">Se andre måter å hjelpe på</a>
       </section>
     );
   }
@@ -485,12 +485,10 @@ export function VerificationExperience({ cases, startCaseId }: { cases: Verifica
         ) : null}
       </header>
 
-      <nav className={styles.utilityNav} aria-label="Arbeidskø">
-        <a href="/mangler/saker">
+      <nav className={styles.utilityNav} aria-label="Andre saker">
+        <a href="/bidra#saker">
           {availabilityChecked ? `Velg blant ${availableCases.length} kontrollsaker` : "Velg en annen kontrollsak"}
         </a>
-        <a href="/mangler/oversikt">Se hele arbeidskøen</a>
-        <a href="/etterlyst">Vet du noe fra før? Se Etterlyst</a>
       </nav>
 
       <aside className={styles.aiNote} aria-labelledby="ai-research-title">
@@ -680,22 +678,6 @@ export function VerificationExperience({ cases, startCaseId }: { cases: Verifica
         <strong>Trygt å bidra anonymt</strong>
         <p>Ingen konto kreves. Svaret går til arkivets redaksjon, blir vurdert av et menneske, og konklusjonen vises her med begrunnelse når saken er avgjort.</p>
       </aside>
-
-      <section className={styles.completeOverview} aria-labelledby="complete-overview-title">
-        <div>
-          <h2 id="complete-overview-title">Hele mangellista</h2>
-        </div>
-        <div>
-          <p>
-            Kontrollkøen viser bare saker som kan avgjøres med manuell kontroll. Den fullstendige
-            mangellista dekker også historiske resultater, sesongdekning, kampdetaljer,
-            personkonflikter, identitet og maskinelt foreslåtte kildefunn.
-          </p>
-          <a className={styles.secondaryButton} href="/mangler/oversikt">
-            Åpne hele mangellista <span aria-hidden="true">→</span>
-          </a>
-        </div>
-      </section>
     </div>
   );
 }

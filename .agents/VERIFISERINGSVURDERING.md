@@ -1,6 +1,6 @@
 # Vurdering av JA/NEI-verifiseringer
 
-Saker fra `/mangler` opprettes i repoet som er satt i `GITHUB_INBOX_REPO`. De er
+Svar fra `/mangler/[id]` opprettes i repoet som er satt i `GITHUB_INBOX_REPO`. De er
 redaksjonelle innspill, ikke fasit. En agent kan kontrollere kildene og foreslå en data-PR,
 men merger bare når et menneske uttrykkelig ber om det.
 

@@ -53,7 +53,7 @@ Disse gjelder hver sakstype, uansett hva en sak eller et underdokument måtte si
      kamp eller ny kilde lenger ned, ikke etter bidragsvurderingen. Står det et
      «Spørsmålet på siden» i saken, er det spørsmålet nettstedet stilte; svaret er
      innspillet under. Scope `archive` gjelder arkivet som helhet og har ingen side.
-   - **Alt fra `/mangler` og MCP research kommer som `verifisering`.** Begge bruker samme
+   - **Alt fra `/mangler/[id]` og MCP research kommer som `verifisering`.** Begge bruker samme
      servervalidering og issueformat. Skjemaet legger på to ekstra
      etiketter — svaret (`yes`/`no`/`inconclusive`) og sakskategorien — men det er `verifisering`
      som fanger dem. Hent derfor på `verifisering` alene, så får du hver kategori (ufylte

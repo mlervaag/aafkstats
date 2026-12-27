@@ -1,4 +1,6 @@
 import type { Metadata } from "next";
+import { AboutTabs } from "@/components/AboutTabs";
+import { CoverageNote } from "@/components/CoverageNote";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = pageMetadata(
@@ -12,6 +14,7 @@ export default function AboutPage() {
   return (
     <article>
       <header className="page-intro"><h1>Om arkivet</h1><p className="lede">AaFK-arkivet er et uoffisielt fritidsprosjekt. Målet er å samle klubbhistorien i en åpen struktur som kan kontrolleres, rettes og bygges videre på.</p></header>
+      <AboutTabs current="/om" />
       <div className="article-grid">
         <div className="prose-stack">
           <section>
@@ -27,8 +30,10 @@ export default function AboutPage() {
             <p>
               Kamper og sesonger, motstandere, personer, organisasjon, hjemmebaner og
               historiske kilder. Dekningen varierer: noen år har komplette seriesesonger,
-              andre bare enkeltkamper eller løse resultater fra gamle kilder.
+              andre bare enkeltkamper eller løse resultater fra gamle kilder. Alle spilte
+              kamper har dato, motstander og sluttresultat.
             </p>
+            <CoverageNote heading={false} />
           </section>
           <section>
             <h2>Hvor sikkert er innholdet?</h2>
@@ -58,7 +63,7 @@ export default function AboutPage() {
             </p>
           </section>
         </div>
-        <aside className="facts-panel"><h2>Videre</h2><nav className="project-links" aria-label="Les mer om prosjektet"><a href="/kilder">Se kildene</a><a href="/data">Se datasettet</a><a href="/redaksjon">Fakta for redaksjoner</a><a href="#personvern">Les om personvern og måling</a><a href="https://github.com/mlervaag/aafkstats">Se prosjektet på GitHub</a></nav><dl><dt>Status</dt><dd>Aktivt, åpent supporterarkiv</dd><dt>Tilknytning</dt><dd>Ingen offisiell tilknytning til AaFK</dd><dt>Kode</dt><dd>MIT</dd><dt>Egne tekster</dt><dd>CC BY 4.0</dd></dl></aside>
+        <aside className="facts-panel"><h2>Videre</h2><nav className="project-links" aria-label="Les mer om prosjektet"><a href="/kilder">Se kildene</a><a href="/redaksjon">Fakta for redaksjoner</a><a href="#personvern">Les om personvern og måling</a><a href="https://github.com/mlervaag/aafkstats">Se prosjektet på GitHub</a></nav><dl><dt>Status</dt><dd>Aktivt, åpent supporterarkiv</dd><dt>Tilknytning</dt><dd>Ingen offisiell tilknytning til AaFK</dd><dt>Kode</dt><dd>MIT</dd><dt>Egne tekster</dt><dd>CC BY 4.0</dd></dl></aside>
       </div>
     </article>
   );

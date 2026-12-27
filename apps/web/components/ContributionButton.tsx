@@ -16,7 +16,7 @@ interface Props {
   /**
    * `inline` er en tekstknapp i løpende tekst eller ved siden av et hull, som
    * «Vet du hvem?» ved et mål uten målscorer. `primary` er den fylte knappen
-   * som hovedhandling i en seksjon, som på mangellista. Standard er den vanlige
+   * som hovedhandling i en seksjon. Standard er den vanlige
    * knappen.
    */
   variant?: "button" | "inline" | "primary";

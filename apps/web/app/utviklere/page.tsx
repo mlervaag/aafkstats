@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { AboutTabs } from "@/components/AboutTabs";
 import { pageMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = pageMetadata(
@@ -27,6 +28,7 @@ export default function DevelopersPage() {
           publiserte dataene og åpne researchsakene.
         </p>
       </header>
+      <AboutTabs current="/utviklere" />
 
       <section className="notice prose">
         <h2>Bruk og begrensninger</h2>
@@ -114,7 +116,7 @@ export default function DevelopersPage() {
           draft-PR og avgjør om endringen skal merges. AI kan ikke endre data, opprette en
           publiserings-PR eller merge på egen hånd.
         </p>
-        <p><a href="/mangler">Velg en åpen researchsak →</a></p>
+        <p><a href="/bidra#saker">Velg en åpen sak →</a></p>
       </section>
 
       <section className="content-section prose">

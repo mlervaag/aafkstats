@@ -44,7 +44,7 @@ export default async function Image({ params }: { params: Promise<{ id: string }
         kind="ARKIVSAK"
         title="Arkivsaken finnes ikke"
         subtitle="Se de åpne spørsmålene og hjelp oss med en kilde."
-        path="/mangler"
+        path="/bidra"
       />,
     );
   }

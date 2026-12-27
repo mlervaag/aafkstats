@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { pageMetadata } from "@/lib/metadata";
 import { ArchiveTabs } from "@/components/ArchiveTabs";
+import { Carousel } from "@/components/Carousel";
 import { SectionIndex } from "@/components/SectionIndex";
 import { SourceChips } from "@/components/SourceChips";
 import { getSourceTitles } from "@/lib/people";
@@ -86,6 +87,8 @@ export default function HomeVenuesPage() {
       <div className={styles.grid}>
         {venues.map((venue) => <VenueCard key={venue.id} venue={venue} titles={titles} />)}
       </div>
+
+      <Carousel />
 
       <section className="content-section prose-stack">
         <h2>Vet du mer om banene?</h2>

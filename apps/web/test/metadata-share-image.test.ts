@@ -26,7 +26,7 @@ describe("delingsbildet i pageMetadata", () => {
   });
 
   it("gir faste sider og registre forsidebildet", () => {
-    for (const path of ["/om", "/rekorder", "/trenere", "/personer", "/etterlyst", "/kilder/aafk-medlemsblad"]) {
+    for (const path of ["/om", "/rekorder", "/trenere", "/personer", "/bidra", "/kilder/aafk-medlemsblad"]) {
       const meta = pageMetadata("Tittel", "Beskrivelse", path);
       expect(meta.openGraph.images?.[0]?.url, path).toBe("/opengraph-image");
     }
