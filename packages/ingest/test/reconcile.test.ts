@@ -225,6 +225,73 @@ describe("reconcile", () => {
 });
 
 /**
+ * Terminlista for 2027 ble ført fra NFF, uten kilde-ID fra FotMob. Rutinen etter
+ * kamp fant Stabæk–AaFK på datoen, men nektet å skrive resultatet fordi kampen
+ * «finnes fra før». En kamp som ikke er spilt, har ikke noe resultat å verne om.
+ */
+describe("en terminfestet kamp fra en annen kilde", () => {
+  async function fixtureFrom(other: Partial<Match> = {}): Promise<{ root: string; before: Archive }> {
+    const root = await seedFixture(SCHEDULED);
+    const before = await loadArchive(root);
+    const matches = before.matches.map((entry) => entry.aliases.fotmob !== "4385655" ? entry : {
+      ...entry,
+      aliases: { "fotball-no": "99120101007" },
+      kickoff: "14:30",
+      venueId: before.venues[0]!.id,
+      providers: [{ providerId: "fotball-no", retrievedAt: "2023-12-23", fields: ["date", "venueId"] }],
+      sources: [{ sourceId: "terminliste", fields: ["date"] }],
+      ...other,
+    } as Match & { file: string });
+    return { root, before: { ...before, matches } };
+  }
+  const result: SourceMatch = {
+    ...SCHEDULED, status: "played", homeScore: 3, awayScore: 1, kickoff: undefined, venueName: undefined,
+    fields: ["date", "status", "home.score", "away.score"],
+  };
+
+  it("får resultatet og kilde-ID-en, og beholder det den andre kilden sa", async () => {
+    const { root, before } = await fixtureFrom();
+    try {
+      const plan = reconcile(before, [result], MOVE_OPTIONS);
+      expect(plan.issues).toEqual([]);
+      const written = plan.files.find((file) => file.relativePath.includes("/matches/"));
+      expect(written?.action).toBe("update");
+      const value = written?.value as Match;
+      expect([value.status, value.home.score, value.away.score]).toEqual(["played", 3, 1]);
+      expect(value.aliases).toEqual({ "fotball-no": "99120101007", fotmob: "4385655" });
+      expect(value.providers.map((entry) => entry.providerId)).toEqual(["fotball-no", "fotmob"]);
+      expect(value.sources).toEqual([{ sourceId: "terminliste", fields: ["date"] }]);
+      expect(value.kickoff).toBe("14:30");
+      expect(value.venueId).toBe(before.venues[0]!.id);
+    } finally {
+      await rm(root, { recursive: true, force: true });
+    }
+  });
+
+  it("følger med når kampen er flyttet", async () => {
+    const { root, before } = await fixtureFrom();
+    try {
+      const plan = reconcile(before, [{ ...result, date: "2024-04-22" }], MOVE_OPTIONS);
+      expect(plan.issues).toEqual([]);
+      expect(plan.removed).toEqual(["seasons/2024/matches/2024-04-20-aalesunds-fk-stabaek.yaml"]);
+    } finally {
+      await rm(root, { recursive: true, force: true });
+    }
+  });
+
+  it("overskriver fortsatt ikke en spilt kamp en annen kilde eier", async () => {
+    const { root, before } = await fixtureFrom({ status: "played" });
+    try {
+      const plan = reconcile(before, [result], MOVE_OPTIONS);
+      expect(plan.issues).toEqual([expect.stringContaining("krever manuell reconcile")]);
+      expect(plan.files.some((file) => file.relativePath.includes("/matches/"))).toBe(false);
+    } finally {
+      await rm(root, { recursive: true, force: true });
+    }
+  });
+});
+
+/**
  * Observasjonslaget finnes for at kampfila ikke skal være det eneste sporet etter
  * en innhøsting. Da Haugesund-dubletten skulle rettes, måtte det rekonstrueres
  * fra adapterkoden hva kilden hadde stått med. Testene under holder på nettopp

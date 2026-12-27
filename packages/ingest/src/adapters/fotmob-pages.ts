@@ -36,7 +36,8 @@ export const fotmobPageUrl = {
   match: (matchId: string) => `${SITE}/match/${encodeURIComponent(matchId)}`,
 };
 
-const denied = (error: unknown) => error instanceof Error && /^40[13] /.test(error.message);
+/** Nekter kilden oss (401/403)? Alle andre feil er noe annet enn et nei. */
+export const denied = (error: unknown) => error instanceof Error && /^40[13] /.test(error.message);
 
 let warned = false;
 

@@ -8,7 +8,9 @@ import { fetchFotmobSeason, FOTMOB_ADAPTER } from "../adapters/fotmob.js";
 import { assertMayFetch, assertMayPublish } from "../policy.js";
 import { reconcile, writePlan } from "../reconcile.js";
 import type { ReconcilePlan } from "../reconcile.js";
-import { matchesDue, ongoingLeagues, plannedMatches, sourceForDue, todayInOslo } from "../etter-kamp.js";
+import {
+  matchesDue, ongoingLeagues, plannedMatches, sourceForDue, sourceSeason, sourcesToWrite, todayInOslo,
+} from "../etter-kamp.js";
 import type { Due } from "../etter-kamp.js";
 import { updateStandings } from "../standings-update.js";
 import { fetchTransferArticles } from "../wikipedia-transfer-articles.js";
@@ -156,6 +158,7 @@ async function main(): Promise<void> {
     const fetched = await fetchFotmobSeason({
       leagueId: String(leagueId),
       season,
+      sourceSeason: sourceSeason(competition?.type, season, dates),
       withDetails: true,
       detailsDates: dates,
       detailsIds: ids,
@@ -186,7 +189,7 @@ async function main(): Promise<void> {
     stillOpen.push(...notYet);
     if (notYet.length === matches.length) continue;
 
-    const plan = reconcile(archive, fetched.matches, {
+    const plan = reconcile(archive, sourcesToWrite(archive, competitionId, fetched.matches), {
       providerId: "fotmob",
       competitionId,
       retrievedAt: args.retrievedAt,

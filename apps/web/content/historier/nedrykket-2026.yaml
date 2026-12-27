@@ -131,7 +131,7 @@ checks:
   - { kind: seasonLeagueGoals, claim: "38 i 2017", season: 2017, goalsFor: 38 }
   - { kind: seasonLeagueGoals, claim: "bare 2013, med 55, flere enn 53 på øverste nivå", season: 2026, goalsFor: 53, rank: 2, tier: 1 }
   - { kind: seasonLeagueGoals, claim: "2013 med 55", season: 2013, goalsFor: 55, rank: 1, tier: 1 }
-  - { kind: seasonFlow, claim: "tolv kamper ledet uten å vinne, flest av 40 sesonger fra 1982", season: 2026, metric: leadsNotWon, value: 12, rank: 1, seasons: 40 }
+  - { kind: seasonFlow, claim: "tolv kamper ledet uten å vinne, flest av 40 sesonger fra 1982", season: 2026, metric: leadsNotWon, value: 12, rank: 1, to: 2026, seasons: 40 }
   - { kind: seasonFlow, claim: "Nærmest er ni i 2003", season: 2003, metric: leadsNotWon, value: 9, rank: 2 }
   - { kind: seasonFlow, claim: "og ni i 2020", season: 2020, metric: leadsNotWon, value: 9, rank: 2 }
   - { kind: seasonFlow, claim: "30 poeng forsvant fra en ledelse", season: 2026, metric: pointsDroppedFromLead, value: 30 }
@@ -151,9 +151,9 @@ checks:
   - { kind: goalPeriod, claim: "kvarter 4", season: 2026, period: 4, scored: 8, conceded: 13 }
   - { kind: goalPeriod, claim: "kvarter 5", season: 2026, period: 5, scored: 4, conceded: 10 }
   - { kind: goalPeriod, claim: "21 i det siste kvarteret", season: 2026, period: 6, scored: 10, conceded: 21 }
-  - { kind: seasonFlow, claim: "19 baklengsmål fra det 80. minutt, flest av 40 sesonger", season: 2026, metric: concededLate, value: 19, rank: 1, seasons: 40 }
+  - { kind: seasonFlow, claim: "19 baklengsmål fra det 80. minutt, flest av 40 sesonger", season: 2026, metric: concededLate, value: 19, rank: 1, to: 2026, seasons: 40 }
   - { kind: seasonFlow, claim: "Nest flest er 17 i 2023", season: 2023, metric: concededLate, value: 17, rank: 2 }
-  - { kind: seasonFlow, claim: "kostet 13 poeng, flest av de 40", season: 2026, metric: pointsLostLate, value: 13, rank: 1, seasons: 40 }
+  - { kind: seasonFlow, claim: "kostet 13 poeng, flest av de 40", season: 2026, metric: pointsLostLate, value: 13, rank: 1, to: 2026, seasons: 40 }
   - { kind: seasonFlow, claim: "AaFKs egne sene mål ga åtte poeng tilbake", season: 2026, metric: pointsGainedLate, value: 8 }
   - { kind: match, claim: "utligning mot Molde", match: 2026-07-11-aalesunds-fk-molde-fk, score: "2-2" }
   - { kind: match, claim: "utligning mot Rosenborg", match: 2026-11-22-aalesunds-fk-rosenborg-bk, score: "2-2" }
