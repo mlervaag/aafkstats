@@ -288,6 +288,25 @@ Kadensen hører ikke hjemme i repoet. Prosjektets begrunnelse for å hente fra F
 avgrenset uttrekk, ikke regelmessig høsting — se `permissionNote` i
 `data/providers/fotmob.yaml`. Skal rutinen kjøres jevnlig, styr det utenfra.
 
+#### Flettingen
+
+En PR fra rutinen flettes av seg selv når kontrollene er grønne. Jobben
+`.github/workflows/flett-etter-kamp.yml` gjør det, og gjelder bare PR-er eieren har åpnet
+fra en gren i dette repoet som heter `claude/etter-kamp-ÅÅÅÅ-MM-DD`. Reglene står i
+`packages/ingest/src/flett-rutinen.ts`. Disse blir stående, med en kommentar om hvorfor:
+
+- PR-er som endrer noe annet enn kamper, tabeller, personer, FotMob-observasjoner,
+  `README.md` og «Nytt i arkivet». Ny kode, en ny klubb og et nytt stadion er slike.
+- PR-er der en fil forsvinner uten at kampen bare har fått ny dato.
+- PR-er der rutinen antar at to skrivemåter er samme person.
+- Utkast. Er du usikker på noe i PR-en, så åpne den som utkast, eller gjør den om til det.
+
+Mangler en ny spiller en kildeført overgang, stanser det ikke flettingen: kampen er riktig,
+og overgangen kan føres etterpå. `pnpm data:new-players` viser hvem det gjelder.
+
+Vil du vite hva som ville skjedd med en PR, kjører du jobben for hånd under Actions med
+nummeret. Da blir PR-en verken flettet eller kommentert.
+
 ### Nye spillere i kamptroppen
 
 ```sh

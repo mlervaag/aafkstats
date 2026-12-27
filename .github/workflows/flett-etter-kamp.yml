@@ -1,0 +1,57 @@
+name: Flett etter kamp
+
+# Fletter PR-ene rutinen etter kamp åpner, når kontrollene er grønne og ingenting i dem
+# trenger et menneske. Reglene står i packages/ingest/src/flett-rutinen.ts.
+on:
+  # Starter når kontrollene er ferdige. Da kjøres fila slik den ligger på main, og ikke
+  # slik PR-en vil ha den.
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+
+  # En prøve for hånd: svarer på hva som ville skjedd, uten å flette eller kommentere.
+  workflow_dispatch:
+    inputs:
+      pr:
+        description: Nummeret på PR-en som skal prøves
+        required: true
+        type: number
+
+permissions: {}
+
+# Én gruppe per gren. Med én felles ville kontrollene på en helt annen PR kunne skjøvet
+# flettingen ut av køen.
+concurrency:
+  group: flett-etter-kamp-${{ github.event.workflow_run.head_branch || inputs.pr }}
+
+jobs:
+  flett:
+    if: >-
+      github.event_name == 'workflow_dispatch'
+      || (github.event.workflow_run.event == 'pull_request'
+      && github.event.workflow_run.conclusion == 'success'
+      && github.event.workflow_run.head_repository.full_name == github.repository
+      && startsWith(github.event.workflow_run.head_branch, 'claude/etter-kamp-'))
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      checks: read
+      contents: write
+      pull-requests: write
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+          persist-credentials: false
+
+      - uses: actions/setup-node@49933ea5288caeca8642d1e84afbd3f7d6820020 # v4
+        with:
+          node-version-file: .nvmrc
+
+      # Ingen pakker installeres her: jobben kan skrive til main.
+      - run: node packages/ingest/src/flett-rutinen.ts
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          HEAD_BRANCH: ${{ github.event.workflow_run.head_branch }}
+          PULL_NUMBER: ${{ inputs.pr }}
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' }}
