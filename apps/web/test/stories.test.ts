@@ -1,4 +1,5 @@
-import { mkdtempSync, readFileSync } from "node:fs";
+import { copyFileSync, mkdtempSync, readFileSync } from "node:fs";
+import { createRequire } from "node:module";
 import { tmpdir } from "node:os";
 import { join, resolve } from "node:path";
 import { afterAll, beforeAll, describe, expect, it } from "vitest";
@@ -27,6 +28,16 @@ afterAll(() => {
   if (previousDbPath === undefined) delete process.env.AAFK_DB_PATH;
   else process.env.AAFK_DB_PATH = previousDbPath;
 });
+
+const checkAll = (db: ReturnType<typeof open>) => {
+  const playerTotals = (personId: string) => {
+    const matches = getPlayerMatches({ personId });
+    const t = totals(matches);
+    const span = playedSeasonSpan(matches);
+    return { played: t.played, goals: t.goals, seasons: t.seasons, first: span?.first ?? null, last: span?.last ?? null };
+  };
+  return stories.flatMap((story) => runChecks(db, story, playerTotals));
+};
 
 /**
  * Historiene er skrevet for hånd, men hver påstand skal kunne kontrolleres.
@@ -69,13 +80,27 @@ describe("historiene mot hele arkivet", () => {
   it("har påstander som holder mot dataene", () => {
     const db = open(dbPath);
     try {
-      const playerTotals = (personId: string) => {
-        const matches = getPlayerMatches({ personId });
-        const t = totals(matches);
-        const span = playedSeasonSpan(matches);
-        return { played: t.played, goals: t.goals, seasons: t.seasons, first: span?.first ?? null, last: span?.last ?? null };
-      };
-      expect(stories.flatMap((story) => runChecks(db, story, playerTotals))).toEqual([]);
+      expect(checkAll(db)).toEqual([]);
+    } finally { db.close(); }
+  });
+
+  it("holder også når den neste seriekampen er spilt", () => {
+    // «Flest av 40 sesonger» sto uten sluttår, og ville gitt rød CI den dagen
+    // første kamp i 2027 ble ført inn. En påstand om en avsluttet sesong skal
+    // ikke falle på et vanlig resultat i en ny.
+    const later = join(mkdtempSync(join(tmpdir(), "aafk-neste-kamp-")), "archive.sqlite");
+    copyFileSync(dbPath, later);
+    const { DatabaseSync } = createRequire(import.meta.url)("node:sqlite") as typeof import("node:sqlite");
+    const writable = new DatabaseSync(later);
+    writable.exec(`UPDATE core_matches
+      SET status = 'played', home_score = 0, away_score = 0, aafk_score = 0, opponent_score = 0, goal_difference = 0, result = 'U',
+          stats = (SELECT stats FROM core_matches WHERE status = 'played' AND stats IS NOT NULL ORDER BY match_date DESC LIMIT 1)
+      WHERE id = (SELECT m.id FROM core_matches m JOIN core_competitions c ON c.id = m.competition_id
+                   WHERE m.status = 'scheduled' AND c.type = 'league' ORDER BY m.match_date LIMIT 1)`);
+    writable.close();
+    const db = open(later);
+    try {
+      expect(checkAll(db)).toEqual([]);
     } finally { db.close(); }
   });
 

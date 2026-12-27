@@ -1,6 +1,8 @@
 import type { Match } from "@aafkstats/schema";
 import type { Archive } from "@aafkstats/schema/load";
+import { isOpen, unlinkedFixture } from "./reconcile.js";
 import type { ReconcilePlan } from "./reconcile.js";
+import type { SourceMatch } from "./types.js";
 
 /**
  * Hva som skal oppdateres etter at AaFK har spilt, som en ren funksjon.
@@ -26,20 +28,6 @@ export interface Due {
    * ikke lenger kildens dato, og et oppslag på dato finner ingenting.
    */
   externalId?: string;
-}
-
-/**
- * Har kampen fortsatt ikke fått et utfall?
- *
- * En utsatt kamp er like åpen som en terminfestet. Kilden melder den som utsatt
- * den dagen den skulle vært spilt, og arkivet fører det. Regnes den da som
- * ferdig behandlet, er det ingen som spør etter den igjen: den faller ut av
- * etterslepet, og er den sesongens siste, slutter tabellen også å oppdatere
- * seg. Kampen blir spilt en vanlig tirsdag tre uker senere, og arkivet får
- * aldri vite det.
- */
-function isOpen(match: Pick<Match, "status">): boolean {
-  return match.status === "scheduled" || match.status === "postponed";
 }
 
 export function todayInOslo(now = new Date()): string {
@@ -112,6 +100,55 @@ export function sourceForDue<T extends SourceKey>(due: Due, sources: T[]): T | u
   return sources.find((source) => source.date === due.date);
 }
 
+
+/**
+ * Sesongen slik kilden kaller den, når det er noe annet enn årstallet.
+ *
+ * NM spilles fra høst til vår fra 2025. FotMob kaller den «2026/2027», arkivet
+ * fører den under startåret. Spør vi om «2026», svarer kilden med en annen
+ * sesong. Cupen våren 2025 ble spilt ferdig samme år og heter «2025» begge steder.
+ */
+export function sourceSeason(type: string | undefined, season: number, dates: string[]): string | undefined {
+  if (type !== "national_cup") return undefined;
+  return dates.some((date) => date >= `${season}-07-01`) ? `${season}/${season + 1}` : undefined;
+}
+
+/**
+ * Kildekampene som har noe nytt å si.
+ *
+ * Kilden svarer med hele sesongen. Ble alt skrevet, ville den første kampen i
+ * april gitt en endring i tretti filer, og de tjue kampene NFF ikke har satt tid
+ * på ville fått FotMobs foreløpige 16:30 som om den var bestemt.
+ *
+ * En kamp uten utfall skrives når kilden har et annet utfall, en annen dato
+ * eller et annet avspark enn arkivet. Et avspark kildene er uenige om, og et
+ * arkivet ikke har, avgjøres ikke her. En spilt kamp er ferdig.
+ */
+export function sourcesToWrite(
+  archive: Archive,
+  competitionId: string,
+  sources: SourceMatch[],
+  providerId = "fotmob",
+): SourceMatch[] {
+  const clubOf = (externalId: string | undefined) => externalId === undefined ? undefined
+    : archive.clubs.find((club) => String(club.aliases[providerId] ?? "") === externalId)?.id;
+  return sources.filter((source) => {
+    const homeClubId = clubOf(source.home.externalId);
+    const awayClubId = clubOf(source.away.externalId);
+    const known = archive.matches.find((match) => String(match.aliases[providerId] ?? "") === source.externalId)
+      ?? (homeClubId === undefined || awayClubId === undefined ? undefined : unlinkedFixture(
+        archive.matches,
+        { homeClubId, awayClubId, competitionId, season: source.season, providerId },
+      ));
+    if (known === undefined) return true;
+    if (!isOpen(known)) return false;
+    if (source.status !== known.status || source.date !== known.date) return true;
+    const disputed = known.manual.includes("kickoff")
+      || known.conflicts.some((conflict) => conflict.field === "kickoff" && !conflict.resolved);
+    return !disputed && known.kickoff !== undefined && known.kickoff !== null
+      && source.kickoff !== undefined && source.kickoff !== known.kickoff;
+  });
+}
 
 /** En seriesesong som ikke er ferdigspilt, og som derfor har en tabell som endrer seg. */
 export interface OngoingLeague {

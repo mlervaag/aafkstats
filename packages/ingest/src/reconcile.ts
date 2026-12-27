@@ -292,7 +292,13 @@ export function reconcile(
     const venue = resolveVenue(source);
     const id = matchId(source.date, home.id, away.id);
     const resolved = { matchId: id, homeClubId: home.id, awayClubId: away.id, venueId: venue?.id };
-    const bySource = existingBySource.get(source.externalId);
+    const bySource = existingBySource.get(source.externalId) ?? unlinkedFixture(archive.matches, {
+      homeClubId: home.id,
+      awayClubId: away.id,
+      competitionId: options.competitionId,
+      season: source.season,
+      providerId: options.providerId,
+    });
     const collision = existingById.get(id);
     if (!bySource && collision) {
       // Kampen skrives ikke, men observasjonen skrives. Det er hele grunnen til
@@ -428,6 +434,40 @@ function compact(values: Record<string, ObservationValue | undefined>): Record<s
   ) as Record<string, ObservationValue>;
 }
 
+/** Har kampen fortsatt ikke fått et utfall? En utsatt kamp er like åpen som en terminfestet. */
+export function isOpen(match: Pick<Match, "status">): boolean {
+  return match.status === "scheduled" || match.status === "postponed";
+}
+
+/**
+ * Kampen på terminlista som er den samme som kildens, når arkivet ikke har kildens ID.
+ *
+ * Terminlista for 2027 ble ført fra NFF før FotMob hadde sesongen. Uten denne
+ * sa rutinen etter kamp «finnes fra før, krever manuell reconcile» og lot
+ * resultatet ligge. Hjemmelag og bortelag møtes én gang per sesong i serien, så
+ * paret er en sikrere kobling enn datoen, som flytter seg.
+ *
+ * Bare kamper uten utfall. En spilt kamp fra en annen kilde har et resultat, og
+ * det skal et menneske avgjøre om FotMob får røre.
+ */
+export function unlinkedFixture<T extends Match>(
+  matches: T[],
+  key: { homeClubId: string; awayClubId: string; competitionId: string; season: number; providerId: string },
+): T | undefined {
+  const hits = matches.filter((match) => isOpen(match)
+    && match.aliases[key.providerId] === undefined
+    && match.home.clubId === key.homeClubId
+    && match.away.clubId === key.awayClubId
+    && match.competition.id === key.competitionId
+    && match.competition.season === key.season);
+  return hits.length === 1 ? hits[0] : undefined;
+}
+
+/** Feltene en kilde kan la være å si noe om. At den tier, betyr ikke at opplysningen er borte. */
+const KEPT_WHEN_SILENT = [
+  "kickoff", "venueId", "attendance", "referee", "lineups", "stats", "extraTime", "penaltyShootout",
+] as const;
+
 function mergeExisting(existingWithFile: Match & { file: string }, fresh: Match): Match {
   const { file: _file, ...existing } = existingWithFile;
   const freshProvider = fresh.providers[0];
@@ -446,6 +486,16 @@ function mergeExisting(existingWithFile: Match & { file: string }, fresh: Match)
     : existing.providers;
   const merged: Match = {
     ...fresh,
+    // Terminlista kan komme fra en annen kilde enn resultatet. Kampnummeret og
+    // kilden derfra gjelder fortsatt når kampen er spilt.
+    aliases: { ...existing.aliases, ...fresh.aliases },
+    sources: existing.sources,
+    neutralVenue: existing.neutralVenue,
+    competition: {
+      ...fresh.competition,
+      round: fresh.competition.round ?? existing.competition.round,
+      stage: freshFields.has("competition.stage") ? fresh.competition.stage : existing.competition.stage,
+    },
     providers,
     report: existing.report,
     externalReports: existing.externalReports,
@@ -454,6 +504,9 @@ function mergeExisting(existingWithFile: Match & { file: string }, fresh: Match)
     manual: existing.manual,
     note: existing.note,
   };
+  for (const field of KEPT_WHEN_SILENT) {
+    if (merged[field] === undefined || merged[field] === null) copyPath(existing, merged, field);
+  }
   for (const path of preservedFields) copyPath(existing, merged, path);
   for (const path of existing.manual) copyPath(existing, merged, path);
   return matchSchema.parse(merged);

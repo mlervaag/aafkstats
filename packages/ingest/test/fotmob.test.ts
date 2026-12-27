@@ -3,6 +3,7 @@ import { resolve } from "node:path";
 import { describe, expect, it } from "vitest";
 import {
   enrichFromDetails,
+  enrichTeamCountries,
   fetchFotmobTeamCountry,
   normalizeLeagueMatch,
   parseMinute,
@@ -319,6 +320,24 @@ describe("landkoder fra FotMob", () => {
     })) as typeof fetch;
     try {
       expect(await fetchFotmobTeamCountry("1")).toBeUndefined();
+    } finally {
+      globalThis.fetch = original;
+    }
+  });
+
+  it("lar landet stå åpent når kilden nekter, i stedet for å stoppe hele hentingen", async () => {
+    // Lag-API-et svarte 403 fra desember 2026. Et eneste ukjent lag i divisjonen
+    // stoppet da rutinen etter kamp, også når klubben alt sto i arkivet.
+    let asked = 0;
+    const original = globalThis.fetch;
+    globalThis.fetch = (async () => { asked += 1; return new Response("", { status: 403, statusText: "Forbidden" }); }) as typeof fetch;
+    const team = (externalId: string) => ({ externalId, name: externalId });
+    const matches = [{ home: team("stengt-1"), away: team("stengt-2") }] as unknown as Parameters<typeof enrichTeamCountries>[0];
+    try {
+      await enrichTeamCountries(matches);
+      expect(matches[0]!.home.country).toBeUndefined();
+      // Har kilden sagt nei én gang, spør vi ikke om resten.
+      expect(asked).toBe(1);
     } finally {
       globalThis.fetch = original;
     }

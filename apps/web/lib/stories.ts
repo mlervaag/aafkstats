@@ -789,7 +789,8 @@ export function runChecks(db: DatabaseSync, story: Pick<Story, "slug" | "checks"
         break;
       }
       case "seasonXg": {
-        const all = loadSeasonXg(db);
+        // Teksten er skrevet da sesongen var over. En ny sesong med xG gjør ikke «av fire» galt.
+        const all = loadSeasonXg(db).filter((r) => r.season <= check.season);
         const row = all.find((r) => r.season === check.season);
         if (!row) { fail(check, "at sesongen mangler xG"); break; }
         if (row.xgFor !== check.xgFor) fail(check, `xG for ${row.xgFor}`);

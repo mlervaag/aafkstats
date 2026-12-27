@@ -118,6 +118,22 @@ export async function updateStandings(options: {
     );
   }
 
+  // Før første kamp er rekkefølgen alfabetisk, ikke en plassering. Rutinen
+  // foreslo den samme tomme tabellen hver kveld fra 23. desember 2026.
+  if (fetched.results.length === 0) {
+    return {
+      changed: false,
+      written: false,
+      relativePath: standingsPath(options.competitionId, options.season),
+      position: ownRow + 1,
+      teams: table.length,
+      playedInDivision: 0,
+      unfinished: fetched.unfinished,
+      progressionRounds: 0,
+      notes: [`Sesongen ${options.season} har ikke startet: ingen av ${fetched.unfinished} kamper er spilt. Ingen tabell å lagre.`],
+    };
+  }
+
   const notes: string[] = [];
   if (fetched.unfinished > 0) {
     notes.push(

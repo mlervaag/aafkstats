@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
 import type { Archive } from "@aafkstats/schema/load";
-import { matchesDue, ongoingLeagues, plannedMatches, sourceForDue } from "../src/etter-kamp.js";
+import { matchesDue, ongoingLeagues, plannedMatches, sourceForDue, sourceSeason, sourcesToWrite } from "../src/etter-kamp.js";
 import type { ReconcilePlan } from "../src/reconcile.js";
+import type { SourceMatch } from "../src/types.js";
 
 function match(date: string, status: "played" | "scheduled" | "postponed", opponent = "hamarkameratene") {
   return {
@@ -162,5 +163,78 @@ describe("plannedMatches", () => {
 
   it("er tom når ingenting skal skrives", () => {
     expect(plannedMatches([])).toEqual([]);
+  });
+});
+
+describe("sourceSeason", () => {
+  // Fra 2025 spilles NM fra høst til vår, og FotMob kaller sesongen «2026/2027».
+  // Ber vi om «2026», svarer kilden med en annen sesong, og cupkampen blir
+  // stående uten resultat. Kristiansund 28. oktober 2026 sto slik i 56 dager.
+  it("ber om begge årene for en cup som går over nyttår", () => {
+    expect(sourceSeason("national_cup", 2026, ["2026-10-28"])).toBe("2026/2027");
+    expect(sourceSeason("national_cup", 2026, ["2027-03-07"])).toBe("2026/2027");
+  });
+
+  it("lar en cup som ble spilt om våren, stå med ett år", () => {
+    expect(sourceSeason("national_cup", 2025, ["2025-05-20"])).toBeUndefined();
+  });
+
+  it("rører ikke serien", () => {
+    expect(sourceSeason("league", 2026, ["2026-10-31"])).toBeUndefined();
+  });
+});
+
+describe("sourcesToWrite", () => {
+  const base = archive([]);
+  const withIds = (matches: ReturnType<typeof match>[]): Archive => ({
+    ...archive(matches),
+    clubs: base.clubs.map((club) => ({ ...club, aliases: { fotmob: club.id === "aalesunds-fk" ? "8404" : "8448" } })),
+  });
+  const source = (extra: Partial<SourceMatch>): SourceMatch => ({
+    externalId: "1", date: "2026-08-09", kickoff: "16:30", status: "scheduled", season: 2026,
+    home: { externalId: "8448", name: "Hamarkameratene" }, away: { externalId: "8404", name: "Aalesund" },
+    competitionExternalId: "59", competitionName: "Eliteserien", fields: [], ...extra,
+  });
+  const chosen = (stored: ReturnType<typeof match>, extra: Partial<SourceMatch>) =>
+    sourcesToWrite(withIds([stored]), "eliteserien", [source(extra)]).length === 1;
+  const fixture = (extra: object = {}) => ({ ...match("2026-08-09", "scheduled"), aliases: { fotmob: "1" }, ...extra });
+
+  it("tar med kampen som er ferdigspilt", () => {
+    expect(chosen(fixture(), { status: "played", homeScore: 1, awayScore: 1 })).toBe(true);
+  });
+
+  it("tar med kampen som er flyttet", () => {
+    expect(chosen(fixture(), { date: "2026-08-10" })).toBe(true);
+  });
+
+  it("tar med et avspark som er endret", () => {
+    expect(chosen(fixture({ kickoff: "14:30" }), {})).toBe(true);
+  });
+
+  it("lar en uendret kamp ligge", () => {
+    expect(chosen(fixture({ kickoff: "16:30" }), {})).toBe(false);
+  });
+
+  it("henter ikke et foreløpig avspark til en kamp arkivet ikke har tid på", () => {
+    // Runde 11 til 30 i 2027 har ingen tid før NFF tar ut kampene. FotMob setter
+    // 16:30 på alle sammen, og det ser ut som en opplysning uten å være det.
+    expect(chosen(fixture(), {})).toBe(false);
+  });
+
+  it("kjenner igjen en kamp uten kilde-ID på lagene", () => {
+    expect(chosen(fixture({ aliases: { "fotball-no": "7" } }), {})).toBe(false);
+  });
+
+  it("avgjør ikke et avspark kildene er uenige om", () => {
+    const conflicts = [{ field: "kickoff", values: [], resolved: false }];
+    expect(chosen(fixture({ kickoff: "15:00", conflicts }), {})).toBe(false);
+  });
+
+  it("lar en spilt kamp være i fred", () => {
+    expect(chosen({ ...match("2026-08-09", "played"), aliases: { fotmob: "1" } } as never, { status: "played", homeScore: 2, awayScore: 2 })).toBe(false);
+  });
+
+  it("tar med en kamp arkivet ikke kjenner", () => {
+    expect(chosen(match("2026-05-01", "scheduled", "sk-brann"), {})).toBe(true);
   });
 });

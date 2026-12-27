@@ -233,6 +233,18 @@ Kampen kjennes igjen på kildens ID, ikke på datoen. Blir en kamp flyttet etter
 terminlista er arkivert, finner rutinen den likevel — og siden kamp-ID-en er bygget av
 datoen, skrives kampen på ny fil og den gamle datofila fjernes i samme kjøring.
 
+Har arkivet ikke kildens ID — terminlista kan være ført fra NFF — kjennes kampen igjen på
+lagene, konkurransen og sesongen, så lenge den ikke er spilt. ID-en legges da til, og det
+den andre kilden sa, blir stående. En spilt kamp fra en annen kilde rører rutinen aldri.
+
+Bare kamper med noe nytt skrives: et utfall, en ny dato eller et endret avspark. Har
+arkivet ikke noe avspark, hentes det ikke derfra: FotMob setter 16:30 på runder NFF ikke
+har satt tid på. De tidene føres når NFF har tatt ut kampene.
+
+NM følger med på samme måte som serien. Cupen går over nyttår og heter «2026/2027» hos
+kilden, men ligger under startåret i arkivet. Tabellen hentes først når den første kampen
+i divisjonen er spilt.
+
 Kampen tar med seg oppstillingen, så rutinen ser også hvem som er ny i kamptroppen. «Ny»
 måles mot navnene som sto i en oppstilling fra før, ikke mot datoen: en kamp som hentes
 inn i etterkant kan være gammel, og en spiller som har spilt før er ikke ny selv om kampen

@@ -1,6 +1,6 @@
 import type { TimedMatchEvent } from "@aafkstats/schema";
 import { fetchJson } from "../http.js";
-import { fetchFotmobWithPageFallback, fotmobPageUrl } from "./fotmob-pages.js";
+import { denied, fetchFotmobWithPageFallback, fotmobPageUrl } from "./fotmob-pages.js";
 import type {
   FetchResult,
   SeasonFetchOptions,
@@ -80,8 +80,17 @@ export async function enrichTeamCountries(
   }
   const found = new Map<string, string>();
   for (const id of unknown) {
-    const country = await fetchFotmobTeamCountry(id, options);
-    if (country) found.set(id, country);
+    try {
+      const country = await fetchFotmobTeamCountry(id, options);
+      if (country) found.set(id, country);
+    } catch (error) {
+      // Landet trengs bare til en klubb arkivet ikke har. Står det åpent, sier
+      // `reconcile` fra om nettopp den klubben. Et nei gjelder hele endepunktet,
+      // så vi spør ikke om de neste lagene.
+      if (!denied(error)) throw error;
+      console.error("NB: FotMob nekter oppslag av lagenes land (401/403). Nye klubber må få land for hånd.");
+      break;
+    }
   }
   for (const match of matches) {
     for (const team of [match.home, match.away]) {
