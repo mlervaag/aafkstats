@@ -29,4 +29,21 @@ providers:
 sources: []
 conflicts: []
 note: Kampaktiviteten er utledet av lagoppstillingene, ikke av denne personfila.
-
+transfers:
+  - id: inn-academy-2026
+    direction: in
+    kind: academy
+    club: null
+    date: "2026"
+    sources: []
+    providers:
+      - providerId: aafk-no
+        url: https://www.aafk.no/nyheter/nye-kontrakter-for-pedersen-og-storas
+        retrievedAt: '2026-12-29'
+        fields:
+          - direction
+          - club
+          - date
+          - kind
+        note: 'Klubben 11.12.2026: flyttet opp på A-laget denne sesongen.'
+    note: Kom til AaFK fra Spjelkavik. Klubben oppgir sesongen, men ikke dagen han ble flyttet opp. Den første proffkontrakten ble meldt 11. desember 2026.
